@@ -179,7 +179,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Westchester Who designed the LAX Theme Building? A team of architects that included Paul R. Williams. It opened in 1961. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/westchester/#history) [Beverly Grove What was on the site of CBS Television City? Gilmore Stadium, home of midget-car racing and football from 1934 to 1952. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#history) [Beverly Hills Post Office Who lived at Falcon Lair? Rudolph Valentino bought it in 1925 and named it after his unmade film The Hooded Falcon. The original house was later torn down. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bhpo/#history)
+[Bel Air Is the Fresh Prince house in Bel Air? No. The mansion from the opening credits is on North Bristol Avenue in Brentwood. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bel-air/#history) [Beverly Hills Who drew the Beverly Hills Hotel's famous script logo? Architect Paul R. Williams, who also designed the Crescent Wing in 1949. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#history) [Century City Which building is Nakatomi Plaza? Fox Plaza, completed in 1987 and featured in Die Hard in 1988. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city/#history)
 
 ## Previous editions Every day, archived
 

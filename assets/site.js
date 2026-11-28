@@ -41,6 +41,34 @@
     });
   });
 
+  // Weekly newsletter signup. The daily CRM import adds each one to Compass tagged ALL.
+  document.querySelectorAll('form.nl').forEach((form) => {
+    const msg = form.querySelector('.nl-msg');
+    const say = (t) => { msg.textContent = t; msg.classList.add('on'); };
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const d = new FormData(form);
+      const name = (d.get('name') || '').trim();
+      const email = (d.get('email') || '').trim();
+      if (!/^\S+@\S+\.\S+$/.test(email)) { say('Add a valid email.'); return; }
+      const btn = form.querySelector('button[type=submit]');
+      btn.disabled = true;
+      try {
+        const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.to, {
+          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name: name || '(not given)', email, signup: 'Weekly newsletter', page: location.pathname,
+            _subject: 'Newsletter signup: ' + email + (name ? ' (' + name + ')' : ''), _template: 'table', _captcha: 'false' }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || j.success === 'false' || j.success === false) throw new Error('not sent');
+        form.reset();
+        if (window.gtag) window.gtag('event', 'sign_up', { method: 'newsletter' });
+        say("You're on the list" + (name ? ', ' + name.split(' ')[0] : '') + '.');
+      } catch (err) {
+        say('That did not go through. Email nate.grivas@compass.com and he will add you.');
+      } finally { btn.disabled = false; }
+    });
+  });
+
   // Guide filters
   const list = document.getElementById('postlist');
   const btns = document.querySelectorAll('.filters button');

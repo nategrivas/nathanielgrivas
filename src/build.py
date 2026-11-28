@@ -203,6 +203,20 @@ def nav(path, active, over=False):
 </div></header>"""
 
 
+def nl_form(cls=""):
+    """Weekly newsletter signup. Goes to Nathaniel through FormSubmit; the daily CRM import tags it ALL."""
+    return (f'<form class="nl {cls}" data-to="{FORM_TO}" novalidate>'
+            f'<label class="nl-f"><span class="sr-only">First name</span><input name="name" type="text" autocomplete="given-name" placeholder="First name"></label>'
+            f'<label class="nl-f nl-e"><span class="sr-only">Email</span><input name="email" type="email" autocomplete="email" placeholder="Email" required></label>'
+            f'<button class="btn solid" type="submit">Subscribe</button>'
+            f'<p class="nl-msg" role="status" aria-live="polite"></p></form>')
+
+
+def nl_band():
+    return (f'<section class="band nl-band"><div class="wrap nl-wrap"><div class="nl-copy"><p class="kick">The weekly newsletter</p>'
+            f'<h2>One email a week</h2><p>From Nathaniel and The Brodsky Group. Unsubscribe anytime.</p></div>{nl_form()}</div></section>')
+
+
 def foot(path, scripts=(), active=""):
     year = datetime.date.today().year
     cols = ""
@@ -216,6 +230,7 @@ def foot(path, scripts=(), active=""):
         return ' aria-current="page"' if k == active else ""
     strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
     return f"""{strip}<footer class="foot"><div class="wrap">
+<div class="foot-nl"><div><p class="kick">The weekly newsletter</p><p>One email a week from Nathaniel and The Brodsky Group.</p></div>{nl_form("dark")}</div>
 <div class="foot-top">
 <div class="me"><div class="name">Nathaniel Grivas</div>
 <p>REALTOR&reg; with <a href="{BG}" rel="noopener">The Brodsky Group</a> at Compass<br>{ADDR}<br>
@@ -1618,6 +1633,7 @@ def page_market():
 <p><b>County prices and sales:</b> <a href="{C["url"]}" rel="noopener">{e(C["src"])}</a>, {e(C["month"])}, existing single-family homes.</p>
 <p>Region counts use public listing data, so they can differ from MLS totals. Nathaniel can run any single neighborhood, pocket or price band from the MLS on request.</p></div>
 </div></section>
+{nl_band()}
 <section class="band mt-cta"><div class="wrap"><div class="lux-head"><p class="kick">What it means for you</p><h2>The market sets the strategy</h2><p class="res-sub">Get a number built on this week's data.</p></div>
 <div class="cta-row" style="justify-content:center"><a class="btn lux solid" href="{VALUE_URL}">Get a free home valuation</a><a class="btn lux" href="{BUY_URL}">Start a home search</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div></div></section>
 </main>
@@ -2109,6 +2125,7 @@ def page_guide(posts):
 <div class="lux-head"><p class="kick">Articles</p><h2>Living in LA</h2></div>
 <div class="posts" id="postlist">{listing}</div>
 </div></section>
+{nl_band()}
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 </main>
 {foot(path)}"""
@@ -2318,6 +2335,7 @@ def page_journal_day(j, newer, older):
 <div><p class="kick">Buying or selling?</p><h2>Talk to Nathaniel</h2><p>Off-market homes, lenders for any situation and creative deals. West LA, Beverly Hills and the Valley.</p>
 <div class="lh-cta"><a class="btn lux solid" href="#lead" data-tabgo="v">What's my home worth?</a><a class="btn lux" href="#lead" data-tabgo="b">Find me a home</a></div></div>
 </div></div></section>
+{nl_band()}
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 </main>
 {foot(path)}"""
@@ -2343,6 +2361,7 @@ def page_journal_index():
 <p class="lede">A short daily read on Los Angeles: city news, new openings, events and the real estate stories worth knowing, written in plain English with links to the original reporting.</p>
 </div></section>
 <div class="wrap narrow gbody"><div class="jrows">{rows}</div></div>
+{nl_band()}
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 </main>
 {foot(path)}"""
@@ -2499,6 +2518,7 @@ def page_news():
 </article>
 </div>
 </main>
+{nl_band()}
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 {foot(path, (), "news")}"""
     desc = "The Local LA Ledger: today's Los Angeles news, the week's biggest stories and the month's headline, written as plain facts with links to the original reporting."
