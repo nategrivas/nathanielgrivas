@@ -450,7 +450,7 @@ def lead_form(r, preset="", msg="", title="", need_first=False, btn="Send to Nat
 {body}
 <div class="f full"><button class="btn solid" type="submit">{e(btn)}</button></div>
 <p class="formmsg" role="status" aria-live="polite"></p>
-<p class="formnote">Goes straight to Nathaniel. He replies within a day, usually sooner. By sending, you agree Nathaniel can contact you by call, text or email about real estate. Reply STOP to opt out of texts. <a href="/privacy/">Privacy</a></p>
+<p class="formnote">Goes straight to Nathaniel. He replies within a day, usually sooner. By sending, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to opt out of texts. <a href="/privacy/">Privacy</a></p>
 </form>"""
 
 
@@ -1295,7 +1295,7 @@ def page_quiz():
 <div class="f full lenderbox" hidden><label class="check"><input type="checkbox" name="lender" value="yes"> Introduce me to a lender</label></div>
 <div class="f full"><button class="btn solid big" type="submit">Send to Nathaniel</button></div>
 <p class="formmsg" role="status" aria-live="polite"></p>
-<p class="formnote">By sending, you agree Nathaniel can contact you by call, text or email about real estate. Reply STOP to opt out of texts. <a href="/privacy/">Privacy</a></p>
+<p class="formnote">By sending, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to opt out of texts. <a href="/privacy/">Privacy</a></p>
 </form>"""
     return tool_shell("neighborhood-quiz", "Find Your Place in LA: Buy, Rent, Invest or Build",
                       "Share what you're looking for and get matched to the Los Angeles neighborhoods that fit: buyers, renters, investors and developers.",
@@ -2187,11 +2187,12 @@ def page_privacy():
 <h2>How it is used</h2>
 <p>To reply to you, set up home searches and listing alerts, follow up about buying, selling, renting, investing or building, and improve this site. Your contact details and search may be added to Nathaniel's client records at Compass.</p>
 <h2>Who it is shared with</h2>
-<p>Nathaniel does not sell your information. It is shared with the services that run this site and deliver messages (Vercel for hosting, FormSubmit for form email, Google Analytics for site statistics), with Compass and The Brodsky Group to provide real estate services, and when the law requires it. Pages also load fonts and satellite maps from Google, neighborhood photos from Unsplash, aerial imagery from the U.S. Geological Survey, and a listing video from Vimeo when you scroll to it. These services receive standard web request data.</p>
+<p>Nathaniel does not sell your information. It is shared with the services that run this site and deliver messages (Vercel for hosting, FormSubmit for form email, Google Analytics for site statistics, Compass for his contact list and newsletter), with Compass and The Brodsky Group to provide real estate services, and when the law requires it. Pages also load fonts and satellite maps from Google, neighborhood photos from Unsplash, aerial imagery from the U.S. Geological Survey, and a listing video from Vimeo when you scroll to it. These services receive standard web request data.</p>
 <h2>Site statistics</h2>
 <p>Google Analytics counts visits, pages viewed, taps on Call, Text and forms, the site or ad that sent you, your device type and your approximate city, using cookies. Google signals and ad personalization are turned off. Analytics does not load if your browser sends a Global Privacy Control signal, and you can opt out anywhere with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a>.</p>
-<h2>Calls and texts</h2>
-<p>If you send a form, you agree Nathaniel can contact you by call, text or email about real estate. Reply STOP to any text to opt out. Message and data rates may apply.</p>
+<h2>Calls, texts and email</h2>
+<p>If you send a form, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to any text to opt out. Message and data rates may apply.</p>
+<p>Website leads and newsletter signups are added to Nathaniel's contact list at Compass to receive The Brodsky Group's weekly newsletter. Every newsletter has an unsubscribe link.</p>
 <h2>Your choices</h2>
 <p>Email Nathaniel to see, correct or delete what he has about you. You can also clear this site's storage in your browser settings at any time.</p>
 <h2>Children</h2>

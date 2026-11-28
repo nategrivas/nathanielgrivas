@@ -26,15 +26,17 @@ To reply to you, set up home searches and listing alerts, follow up about buying
 
 ## Who it is shared with
 
-Nathaniel does not sell your information. It is shared with the services that run this site and deliver messages (Vercel for hosting, FormSubmit for form email, Google Analytics for site statistics), with Compass and The Brodsky Group to provide real estate services, and when the law requires it. Pages also load fonts and satellite maps from Google, neighborhood photos from Unsplash, aerial imagery from the U.S. Geological Survey, and a listing video from Vimeo when you scroll to it. These services receive standard web request data.
+Nathaniel does not sell your information. It is shared with the services that run this site and deliver messages (Vercel for hosting, FormSubmit for form email, Google Analytics for site statistics, Compass for his contact list and newsletter), with Compass and The Brodsky Group to provide real estate services, and when the law requires it. Pages also load fonts and satellite maps from Google, neighborhood photos from Unsplash, aerial imagery from the U.S. Geological Survey, and a listing video from Vimeo when you scroll to it. These services receive standard web request data.
 
 ## Site statistics
 
 Google Analytics counts visits, pages viewed, taps on Call, Text and forms, the site or ad that sent you, your device type and your approximate city, using cookies. Google signals and ad personalization are turned off. Analytics does not load if your browser sends a Global Privacy Control signal, and you can opt out anywhere with [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
 
-## Calls and texts
+## Calls, texts and email
 
-If you send a form, you agree Nathaniel can contact you by call, text or email about real estate. Reply STOP to any text to opt out. Message and data rates may apply.
+If you send a form, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to any text to opt out. Message and data rates may apply.
+
+Website leads and newsletter signups are added to Nathaniel's contact list at Compass to receive The Brodsky Group's weekly newsletter. Every newsletter has an unsubscribe link.
 
 ## Your choices
 

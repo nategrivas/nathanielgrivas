@@ -355,7 +355,7 @@
 <div class="lf-body">${body}</div>
 <p class="lf-err" role="alert"></p>
 <div class="lf-nav">${needsBtn ? `<button type="button" class="btn solid big lf-go">${esc(s.btn || (inPost ? 'Next' : 'Continue'))}</button>` : ''}${(inPost || (!s.req && s.t !== 'contact' && s.t !== 'record')) ? '<button type="button" class="lf-skip">Skip</button>' : ''}</div>
-${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you agree Nathaniel can contact you by call, text or email about real estate. Reply STOP to opt out. <a href="/privacy/">Privacy</a></p>` : ''}`;
+${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to opt out. <a href="/privacy/">Privacy</a></p>` : ''}`;
       const first = root.querySelector('input.lf-in, textarea.lf-in');
       if (first && root.dataset.started && s.t !== 'areas') first.focus({ preventScroll: true });
       if (s.t === 'record' && !A._rec.z) zoneFor(A._rec);
