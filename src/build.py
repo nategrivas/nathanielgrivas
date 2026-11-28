@@ -54,7 +54,7 @@ ADDR = "9454 Wilshire Blvd, Ste 100, Beverly Hills, CA 90212"
 DRE = "02410660"
 CO_DRE = "01991628"
 SAME_AS = [
-    "https://www.compass.com/agents/nate-grivas/",
+    "https://www.compass.com/agents/nathaniel-grivas/",
     "https://www.linkedin.com/in/nathaniel-grivas-ab15b7234/",
     "https://www.instagram.com/nategrivas/",
     "https://www.zillow.com/profile/nate%20grivas",
