@@ -829,6 +829,14 @@ LA News
 
 Things to do
 
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
+
+Things to do
+
 ### The Hollywood Christmas Parade rolls Sunday at 6 p.m.
 
 The 94th parade runs a loop of Hollywood and Sunset boulevards on Sunday, Nov. 29, with pre-show entertainment at 5:30 p.m. Hollywood Boulevard closes at La Brea Avenue starting at 6 a.m., and Sunset closes between La Brea and Highland in the afternoon. Reserved grandstand seats are sold out, but curbside viewing is free along much of the route east of Highland. Metro is the easy way in.

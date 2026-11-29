@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Friday Updated daily
+**Late edition** Saturday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 2 Los Angeles, Friday, November 27, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 3 Los Angeles, Saturday, November 28, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,92 +58,91 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A warm Black Friday, parade weekend in Hollywood and rain on the way
+A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday
 
-- WeatherLow 80s for Black Friday, then back-to-back storms next week
-- BeachesKing tides ease and the Manhattan Beach Pier is open again
-- Things to doThe Hollywood Christmas Parade rolls Sunday at 6 p.m.
-- SportsUSC and UCLA close the regular season at the Rose Bowl Saturday
-- Things to doLast weekend for the LA Auto Show downtown
-- SchoolsLAUSD turns off Google's AI summaries on student devices
-- Real estateA new Brentwood estate sells for $39 million
-- ShoppingBlack Friday crowds start the night before
+- EarthquakeA 5.0 quake off Manhattan Beach shakes the Westside and South Bay
+- WeatherShowers Monday, then a moderate flash flood risk Tuesday
+- SportsUSC routs UCLA 45-10 at the Rose Bowl
+- Things to doParade night in Hollywood, plus holiday markets and Zoo Lights
+- City HallRaman takes office Dec. 14
+- Real estateA $13 million West Hollywood condo goes into contract
+- Real estateNetflix closes in on Radford Studio Center
 
 Read today’s edition ↓
 
-## Today Friday, November 27, 2026
+## Today Saturday, November 28, 2026
 
-Low 80s today before back-to-back storms next week, the Hollywood Christmas Parade closes streets Sunday, USC plays UCLA at the Rose Bowl, and LAUSD switches off Google's AI summaries.
+The strongest LA-area earthquake since 2014 rattled the coast this morning, USC beat UCLA 45-10 at the Rose Bowl, and forecasters put Los Angeles under a moderate flash flood risk for Tuesday.
+
+Dockweiler Beach dunes in Playa del Rey. File photo of Playa del Rey via Unsplash, not of the news event.
+
+Earthquake
+
+### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
+
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista)
+
+A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
+
+Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
 
 Weather
 
-### Low 80s for Black Friday, then back-to-back storms next week
+### Showers Monday, then a moderate flash flood risk Tuesday
 
-Friday brought sunshine and highs around 83 in the basin and the valleys, with gusty winds through the canyons. The weekend cools a bit. A light storm is expected Monday, then a stronger one Tuesday into Wednesday that could bring 2 to 4 inches of rain depending on location, plus mountain snow. Clear gutters and check your drains before Tuesday.
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
 
-Sources: [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
+A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
 
-Beaches
-
-### King tides ease and the Manhattan Beach Pier is open again
-
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey)
-
-The Manhattan Beach Pier reopened Thursday afternoon after high surf forced it closed. A coastal flood advisory for the LA County coast ran until noon Friday, and a high surf advisory stays in effect until 9 p.m. Saturday, so expect strong currents if you head to the sand this weekend.
-
-Sources: [KTLA](https://ktla.com/news/local-news/manhattan-beach-pier-closed-high-surf-king-tides/), [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
-
-Things to do
-
-### The Hollywood Christmas Parade rolls Sunday at 6 p.m.
-
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood)
-
-The 94th parade runs a loop of Hollywood and Sunset boulevards on Sunday, Nov. 29, with pre-show entertainment at 5:30 p.m. Hollywood Boulevard closes at La Brea Avenue starting at 6 a.m., and Sunset closes between La Brea and Highland in the afternoon. Reserved grandstand seats are sold out, but curbside viewing is free along much of the route east of Highland. Metro is the easy way in.
-
-Sources: [Beverly Press](https://beverlypress.com/2026/11/hollywood-christmas-parade-rings-in-the-season/), [Our Los Angeles](https://ourlosangeles.com/hollywood-christmas-parade-set-for-nov-29-as-street-closures-begin-saturday/), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/)
+Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
 
 Sports
 
-### USC and UCLA close the regular season at the Rose Bowl Saturday
+### USC routs UCLA 45-10 at the Rose Bowl
 
-UCLA hosts crosstown rival USC in Pasadena on Saturday, Nov. 28, to end the 2026 regular season. USC won last year's meeting 29-10 at the Coliseum.
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood)
 
-Sources: [Sports Illustrated](https://www.si.com/college/ucla/bruins-3-early-thoughts-season-finale-against-usc), [theScore](https://www.thescore.com/ncaaf/event/140166)
+USC scored on its first drive and controlled the game from there, beating UCLA 45-10 in Pasadena on Saturday. The Trojans finish the regular season 9-3. The Bruins fall to 10-2 after a second straight loss that puts their Big Ten title game and playoff hopes in doubt.
+
+Sources: [Yahoo Sports](https://sports.yahoo.com/college-football/articles/no-15-usc-dominates-no-003716852.html), [UCLA Wire](https://sports.yahoo.com/college-football/articles/usc-vs-ucla-live-updates-183539389.html)
 
 Things to do
 
-### Last weekend for the LA Auto Show downtown
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
 
-The LA Auto Show wraps up its 10-day run at the Convention Center on Sunday, Nov. 29. Expect new hybrids and EVs, test drives and a classic car section.
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz)
 
-Sources: [ABC7](https://abc7.com/story/los-angeles-auto-show-begins-is-annual-10-day-run-convention-center/20057382/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/things-to-do-this-weekend-la-auto-show/3970995/)
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
 
-Schools
+Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
 
-### LAUSD turns off Google's AI summaries on student devices
+City Hall
 
-Los Angeles Unified has disabled Google's AI Overview in searches on school-issued devices, calling the step temporary while it reviews student safeguards. The move comes as Google has said schools that block its AI features could lose access to search, and some districts are weighing other search providers.
+### Raman takes office Dec. 14
 
-Sources: [ABC7](https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/), [PBS NewsHour](https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features)
+Mayor-elect Nithya Raman is sworn in on Dec. 14. LAPD Chief Jim McDonnell said this week she has not yet decided whether he will stay on through the 2028 Olympics. The department's early budget plan for next fiscal year sets aside nearly $30 million for Games staffing and costs.
+
+Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-says-nithya-raman-hasnt-decided-if-shell-replace-him-before-the-olympics)
 
 Real estate
 
-### A new Brentwood estate sells for $39 million
+### A $13 million West Hollywood condo goes into contract
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
 
-A newly built home at 401 N. Tigertail Road in Brentwood sold for $39 million, The Real Deal reported this week. It first shopped off market at $75 million and was later listed at $65 million.
+A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
 
-Sources: [The Real Deal](https://therealdeal.com/la/), [Listing record](https://pardeeproperties.com/listings/Los+Angeles/CA/90049/401+N+Tigertail+Rd%2C+Los+Angeles%2C+CA+90049/237456484/)
+Sources: [The Real Deal](https://therealdeal.com/la/)
 
-Shopping
+Real estate
 
-### Black Friday crowds start the night before
+### Netflix closes in on Radford Studio Center
 
-Shoppers headed to Citadel Outlets in Commerce straight from Thanksgiving dinner for its overnight sale, with discounts of up to 70% and the doors open until 11 p.m. Friday. Saturday is Small Business Saturday, a good day to shop the neighborhood stores near you.
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city)
 
-Sources: [KTLA](https://ktla.com/news/local-news/black-friday-shoppers-flock-to-citadel-outlets-for-27-hour-shopping-marathon/)
+Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
+
+Sources: [The Real Deal](https://therealdeal.com/la/)
 
 ## Also this month November 2026
 
@@ -183,7 +182,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## Previous editions Every day, archived
 
-[November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

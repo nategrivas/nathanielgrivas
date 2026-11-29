@@ -616,6 +616,20 @@ Next door
 
 [Coast · $$$$MalibuTwenty-one miles of coast, its own city, and septic tanks.](https://www.nathanielgrivas.com/neighborhoods/malibu)
 
+LA News
+
+## Pacific Palisades in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Weather
+
+### Showers Monday, then a moderate flash flood risk Tuesday
+
+A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
+
 Questions
 
 ## Pacific Palisades: common questions

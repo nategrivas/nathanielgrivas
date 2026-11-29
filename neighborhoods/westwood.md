@@ -640,6 +640,20 @@ Next door
 
 [Beverly Hills & the Hills · $$$$Beverly HillsIts own city, its own schools, its own police, and the Flats.](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
 
+LA News
+
+## Westwood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Sports
+
+### USC routs UCLA 45-10 at the Rose Bowl
+
+USC scored on its first drive and controlled the game from there, beating UCLA 45-10 in Pasadena on Saturday. The Trojans finish the regular season 9-3. The Bruins fall to 10-2 after a second straight loss that puts their Big Ten title game and playoff hopes in doubt.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) · Sources: [Yahoo Sports](https://sports.yahoo.com/college-football/articles/no-15-usc-dominates-no-003716852.html), [UCLA Wire](https://sports.yahoo.com/college-football/articles/usc-vs-ucla-live-updates-183539389.html)
+
 Questions
 
 ## Westwood: common questions

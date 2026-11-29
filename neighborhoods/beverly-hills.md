@@ -830,6 +830,20 @@ Next door
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
 
+LA News
+
+## Beverly Hills in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A $13 million West Hollywood condo goes into contract
+
+A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/)
+
 Questions
 
 ## Beverly Hills: common questions

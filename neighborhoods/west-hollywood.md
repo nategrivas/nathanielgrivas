@@ -1200,6 +1200,20 @@ Next door
 
 [Central · $$HollywoodStudios, nightlife and the B Line. Live a few blocks off the boulevard.](https://www.nathanielgrivas.com/neighborhoods/hollywood)
 
+LA News
+
+## West Hollywood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A $13 million West Hollywood condo goes into contract
+
+A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/)
+
 Questions
 
 ## West Hollywood: common questions

@@ -191,6 +191,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) (2026-11-28): The strongest LA-area earthquake since 2014 rattled the coast this morning, USC beat UCLA 45-10 at the Rose Bowl, and forecasters put Los Angeles under a moderate flash flood risk for Tuesday.
 - [A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) (2026-11-27): Low 80s today before back-to-back storms next week, the Hollywood Christmas Parade closes streets Sunday, USC plays UCLA at the Rose Bowl, and LAUSD switches off Google's AI summaries.
 - [King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26) (2026-11-26): Thanksgiving in LA: record high tides along the coast, trains halted south of Irvine, Netflix buys a historic Studio City lot, and what's on this weekend.
 
@@ -2184,6 +2185,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Weather
+
+### Showers Monday, then a moderate flash flood risk Tuesday
+
+A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
+
 Beaches
 
 ### King tides ease and the Manhattan Beach Pier is open again
@@ -3502,6 +3511,20 @@ Next door
 
 [Coast · $$$$MalibuTwenty-one miles of coast, its own city, and septic tanks.](https://www.nathanielgrivas.com/neighborhoods/malibu)
 
+LA News
+
+## Pacific Palisades in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Weather
+
+### Showers Monday, then a moderate flash flood risk Tuesday
+
+A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
+
 Questions
 
 ## Pacific Palisades: common questions
@@ -4067,6 +4090,20 @@ Next door
 
 [Westside · $$$Culver CityIts own city, its own schools, and a downtown that works.](https://www.nathanielgrivas.com/neighborhoods/culver-city)
 
+LA News
+
+## Playa Vista in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Earthquake
+
+### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
+
+A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
+
 Questions
 
 ## Playa Vista: common questions
@@ -4550,6 +4587,14 @@ LA News
 ## Playa del Rey in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Earthquake
+
+### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
+
+A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
 
 Beaches
 
@@ -11957,6 +12002,20 @@ Next door
 
 [Westside · $$$Culver CityIts own city, its own schools, and a downtown that works.](https://www.nathanielgrivas.com/neighborhoods/culver-city)
 
+LA News
+
+## Westchester in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Earthquake
+
+### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
+
+A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
+
 Questions
 
 ## Westchester: common questions
@@ -12659,6 +12718,20 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Beverly HillsIts own city, its own schools, its own police, and the Flats.](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
+
+LA News
+
+## Westwood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Sports
+
+### USC routs UCLA 45-10 at the Rose Bowl
+
+USC scored on its first drive and controlled the game from there, beating UCLA 45-10 in Pasadena on Saturday. The Trojans finish the regular season 9-3. The Bruins fall to 10-2 after a second straight loss that puts their Big Ten title game and playoff hopes in doubt.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) · Sources: [Yahoo Sports](https://sports.yahoo.com/college-football/articles/no-15-usc-dominates-no-003716852.html), [UCLA Wire](https://sports.yahoo.com/college-football/articles/usc-vs-ucla-live-updates-183539389.html)
 
 Questions
 
@@ -14056,6 +14129,20 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
+
+LA News
+
+## Beverly Hills in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A $13 million West Hollywood condo goes into contract
+
+A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/)
 
 Questions
 
@@ -18070,6 +18157,14 @@ LA News
 
 Things to do
 
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
+
+Things to do
+
 ### The Hollywood Christmas Parade rolls Sunday at 6 p.m.
 
 The 94th parade runs a loop of Hollywood and Sunset boulevards on Sunday, Nov. 29, with pre-show entertainment at 5:30 p.m. Hollywood Boulevard closes at La Brea Avenue starting at 6 a.m., and Sunset closes between La Brea and Highland in the afternoon. Reserved grandstand seats are sold out, but curbside viewing is free along much of the route east of Highland. Metro is the easy way in.
@@ -19927,6 +20022,20 @@ Next door
 
 [Central · $$HollywoodStudios, nightlife and the B Line. Live a few blocks off the boulevard.](https://www.nathanielgrivas.com/neighborhoods/hollywood)
 
+LA News
+
+## West Hollywood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A $13 million West Hollywood condo goes into contract
+
+A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/)
+
 Questions
 
 ## West Hollywood: common questions
@@ -21317,6 +21426,20 @@ Next door
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
 
+LA News
+
+## Echo Park in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Things to do
+
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
+
 Questions
 
 ## Echo Park: common questions
@@ -22203,6 +22326,20 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Hollywood HillsCity views five minutes from Sunset.](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+
+LA News
+
+## Los Feliz in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Things to do
+
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
 
 Questions
 
@@ -25510,6 +25647,14 @@ LA News
 ## Studio City in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### Netflix closes in on Radford Studio Center
+
+Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [The Real Deal](https://therealdeal.com/la/)
 
 Real estate
 

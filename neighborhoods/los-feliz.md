@@ -824,6 +824,20 @@ Next door
 
 [Beverly Hills & the Hills · $$$$Hollywood HillsCity views five minutes from Sunset.](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
 
+LA News
+
+## Los Feliz in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Things to do
+
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
+
 Questions
 
 ## Los Feliz: common questions

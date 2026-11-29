@@ -630,6 +630,14 @@ LA News
 
 Real estate
 
+### Netflix closes in on Radford Studio Center
+
+Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [The Real Deal](https://therealdeal.com/la/)
+
+Real estate
+
 ### Netflix buys the Radford Studio Center lot in Studio City for $380 million
 
 The 55-acre, 22-stage lot where Seinfeld and Gunsmoke were filmed drew no bids at Tuesday's foreclosure auction in Pomona, so it went back to the Goldman Sachs-led lenders, and Netflix announced its purchase about an hour later. The price is about a fifth of the $1.85 billion Hackman Capital paid in 2021. ABC7 reports Netflix paid the city's Measure ULA transfer tax on the deal, and the lot will keep running as a working studio.
