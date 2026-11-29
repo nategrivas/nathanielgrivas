@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-29",
+  "title": "Burn scar warnings, nearly 100 aftershocks and parade night",
+  "dek": "LA County set an evacuation warning for the Palisades burn scar ahead of Tuesday's storm, aftershocks kept rattling the coast, and LAX hits the busiest day of its holiday rush.",
+  "items": [
+    {
+      "tag": "Storm",
+      "h": "Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm",
+      "t": "LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.",
+      "hoods": ["pacific-palisades", "malibu"],
+      "src": [
+        ["Santa Monica Daily Press", "https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/"],
+        ["MyNewsLA", "https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/"],
+        ["FOX Weather", "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"]
+      ]
+    },
+    {
+      "tag": "Earthquake",
+      "h": "Nearly 100 aftershocks, and inspectors tag some Manhattan Beach buildings",
+      "t": "Aftershocks from Saturday's 5.0 off Manhattan Beach kept coming through the night, with close to 100 recorded by Sunday morning and three of them above magnitude 4. Manhattan Beach officials said some buildings have been posted with yellow or red tags after inspections, and the pier reopened Sunday morning. As of Saturday, USGS put the chance of another magnitude 4 or larger within a week at about 41 percent. With heavy rain due Tuesday, it is a good time to check roofs, chimneys and gutters for quake damage.",
+      "hoods": [],
+      "src": [
+        ["CBS Los Angeles", "https://www.cbsnews.com/losangeles/news/los-angeles-area-earthquakes-continue-overnight/"],
+        ["NBC Los Angeles", "https://www.nbclosangeles.com/news/earthquakes/manhattan-beach-earthquake-aftershocks/3975857/"]
+      ]
+    },
+    {
+      "tag": "Transit",
+      "h": "Today is the busiest day of the Thanksgiving rush at LAX",
+      "t": "LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.",
+      "hoods": ["westchester"],
+      "src": [
+        ["Los Angeles World Airports", "https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12"]
+      ]
+    },
+    {
+      "tag": "Things to do",
+      "h": "Parade night in Hollywood: what closes and when",
+      "t": "The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.",
+      "hoods": ["hollywood"],
+      "src": [
+        ["Hollywood Christmas Parade", "https://thehollywoodchristmasparade.org/road-closures-2026/"],
+        ["LA Unfolded", "https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026"]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "Backup quarterbacks meet at SoFi as the Chargers host the Patriots",
+      "t": "The 1-9 Chargers host the 5-5 Patriots at 1:05 p.m. Sunday on CBS, and neither team has its starter. Justin Herbert is out with a concussion, so DJ Uiagalelei makes his first NFL start, while Tommy DeVito starts for New England in place of the injured Drake Maye. The Lakers play at Memphis at 1 p.m., and the 7-4 Rams, coming off Wednesday's 26-13 win over Green Bay, host Kansas City on Thursday night.",
+      "hoods": [],
+      "src": [
+        ["Athlon Sports", "https://athlonsports.com/nfl/new-england-patriots-at-los-angeles-chargers-nfl-prediction-picks-odds-week12-2026"],
+        ["NBA.com", "https://www.nba.com/game/lal-vs-mem-0022600302"],
+        ["NFL.com", "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams"]
+      ]
+    },
+    {
+      "tag": "Real estate",
+      "h": "Coastal Commission clears a 20-unit building on Venice's Main Street",
+      "t": "The California Coastal Commission upheld the city's approval of a five-story building at 1410-1422 S. Main St. in Venice, rejecting an appeal from neighbors who raised coastal access, traffic and safety concerns. The project pairs 20 apartments, four of them reserved for very low-income households, with a ground-floor restaurant and 28 parking spaces. Commission staff had recommended approval.",
+      "hoods": ["venice"],
+      "src": [
+        ["Urbanize LA", "https://la.urbanize.city/post/coastal-commission-upholds-approval-project-1410-s-main-st-venice"],
+        ["The Real Deal", "https://therealdeal.com/la/2026/11/25/california-officials-deny-appeal-against-venice-apartments/"]
+      ]
+    },
+    {
+      "tag": "Food",
+      "h": "Silver Lake picks up a cluster of new spots",
+      "t": "Several of November's openings sit within a mile of each other in Silver Lake. Saade serves a Middle Eastern menu with Persian and Mexican-Lebanese touches on a rooftop on Sunset, Dear Guest bakes laminated pastries a few blocks away, and Jyan Isaac Bread has opened on Hyperion with sandwiches and weekend brunch. Swingers is running a takeout window in the old All Day Baby space, with its dining room due in December.",
+      "hoods": ["silver-lake"],
+      "src": [
+        ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+      ]
+    },
+    {
+      "tag": "This week",
+      "h": "Holiday lights to plan around the rain",
+      "t": "Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.",
+      "hoods": ["marina-del-rey", "century-city", "los-feliz"],
+      "src": [
+        ["Discover Los Angeles", "https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles"],
+        ["LA Unfolded", "https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026"]
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "n": "Hwa On KBBQ",
+      "hood": "culver-city",
+      "w": "An upscale Korean barbecue room with tabletop grills in the former Citizen Public Market building. Beef sets for two to three start at $165. 9355 Culver Blvd.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    },
+    {
+      "n": "Little Sister",
+      "hood": "beverly-grove",
+      "w": "A Vietnamese restaurant inside the Beverly Center, in the old Angler space, with banh xeo, bo kho and bouillabaisse. 8500 Beverly Blvd, Suite 117.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    },
+    {
+      "n": "Lillie Frozen Yogurt",
+      "hood": "beverly-hills",
+      "w": "A frozen yogurt shop with rotating flavors and toppings that grew out of a pop-up inside Layla Bagels. 162 S Beverly Dr.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    },
+    {
+      "n": "The Ravine Club",
+      "hood": "echo-park",
+      "w": "A sports bar with more than 20 TVs and all-day chilaquiles, wings and burgers, in the former Button Mash space. 1391 Sunset Blvd.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    },
+    {
+      "n": "Kyu",
+      "hood": "century-city",
+      "w": "A wood-fired pan-Asian restaurant now open in Century City. 10200 Constellation Blvd, Suite 225.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    }
+  ]
+}
