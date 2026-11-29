@@ -552,6 +552,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Holiday lights to plan around the rain
+
+Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
+
+[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
+
 Weather
 
 ### Record king tides and big surf hit the coast on Thanksgiving morning
