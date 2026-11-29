@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Saturday Updated daily
+**Late edition** Sunday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 3 Los Angeles, Saturday, November 28, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 4 Los Angeles, Sunday, November 29, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,91 +58,132 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday
+Burn scar warnings, nearly 100 aftershocks and parade night
 
-- EarthquakeA 5.0 quake off Manhattan Beach shakes the Westside and South Bay
-- WeatherShowers Monday, then a moderate flash flood risk Tuesday
-- SportsUSC routs UCLA 45-10 at the Rose Bowl
-- Things to doParade night in Hollywood, plus holiday markets and Zoo Lights
-- City HallRaman takes office Dec. 14
-- Real estateA $13 million West Hollywood condo goes into contract
-- Real estateNetflix closes in on Radford Studio Center
+- StormEvacuation warnings for the Palisades burn scar ahead of Tuesday's storm
+- EarthquakeNearly 100 aftershocks, and inspectors tag some Manhattan Beach buildings
+- TransitToday is the busiest day of the Thanksgiving rush at LAX
+- Things to doParade night in Hollywood: what closes and when
+- SportsBackup quarterbacks meet at SoFi as the Chargers host the Patriots
+- Real estateCoastal Commission clears a 20-unit building on Venice's Main Street
+- FoodSilver Lake picks up a cluster of new spots
+- This weekHoliday lights to plan around the rain
 
 Read today’s edition ↓
 
-## Today Saturday, November 28, 2026
+## Today Sunday, November 29, 2026
 
-The strongest LA-area earthquake since 2014 rattled the coast this morning, USC beat UCLA 45-10 at the Rose Bowl, and forecasters put Los Angeles under a moderate flash flood risk for Tuesday.
+LA County set an evacuation warning for the Palisades burn scar ahead of Tuesday's storm, aftershocks kept rattling the coast, and LAX hits the busiest day of its holiday rush.
 
-Dockweiler Beach dunes in Playa del Rey. File photo of Playa del Rey via Unsplash, not of the news event.
+Pacific Palisades view over Santa Monica Bay. File photo of Pacific Palisades via Unsplash, not of the news event.
 
-Earthquake
+Storm
 
-### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
-
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista)
-
-A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
-
-Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
-
-Weather
-
-### Showers Monday, then a moderate flash flood risk Tuesday
+### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
 
 [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
 
-A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
+LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
 
-Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
+Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
 
-Sports
+Earthquake
 
-### USC routs UCLA 45-10 at the Rose Bowl
+### Nearly 100 aftershocks, and inspectors tag some Manhattan Beach buildings
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood)
+Aftershocks from Saturday's 5.0 off Manhattan Beach kept coming through the night, with close to 100 recorded by Sunday morning and three of them above magnitude 4. Manhattan Beach officials said some buildings have been posted with yellow or red tags after inspections, and the pier reopened Sunday morning. As of Saturday, USGS put the chance of another magnitude 4 or larger within a week at about 41 percent. With heavy rain due Tuesday, it is a good time to check roofs, chimneys and gutters for quake damage.
 
-USC scored on its first drive and controlled the game from there, beating UCLA 45-10 in Pasadena on Saturday. The Trojans finish the regular season 9-3. The Bruins fall to 10-2 after a second straight loss that puts their Big Ten title game and playoff hopes in doubt.
+Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/los-angeles-area-earthquakes-continue-overnight/), [NBC Los Angeles](https://www.nbclosangeles.com/news/earthquakes/manhattan-beach-earthquake-aftershocks/3975857/)
 
-Sources: [Yahoo Sports](https://sports.yahoo.com/college-football/articles/no-15-usc-dominates-no-003716852.html), [UCLA Wire](https://sports.yahoo.com/college-football/articles/usc-vs-ucla-live-updates-183539389.html)
+Transit
+
+### Today is the busiest day of the Thanksgiving rush at LAX
+
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
+
+LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
+
+Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
 
 Things to do
 
-### Parade night in Hollywood, plus holiday markets and Zoo Lights
+### Parade night in Hollywood: what closes and when
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz)
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood)
 
-The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.
 
-Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
+Sources: [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
-City Hall
+Sports
 
-### Raman takes office Dec. 14
+### Backup quarterbacks meet at SoFi as the Chargers host the Patriots
 
-Mayor-elect Nithya Raman is sworn in on Dec. 14. LAPD Chief Jim McDonnell said this week she has not yet decided whether he will stay on through the 2028 Olympics. The department's early budget plan for next fiscal year sets aside nearly $30 million for Games staffing and costs.
+The 1-9 Chargers host the 5-5 Patriots at 1:05 p.m. Sunday on CBS, and neither team has its starter. Justin Herbert is out with a concussion, so DJ Uiagalelei makes his first NFL start, while Tommy DeVito starts for New England in place of the injured Drake Maye. The Lakers play at Memphis at 1 p.m., and the 7-4 Rams, coming off Wednesday's 26-13 win over Green Bay, host Kansas City on Thursday night.
 
-Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-says-nithya-raman-hasnt-decided-if-shell-replace-him-before-the-olympics)
-
-Real estate
-
-### A $13 million West Hollywood condo goes into contract
-
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
-
-A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
-
-Sources: [The Real Deal](https://therealdeal.com/la/)
+Sources: [Athlon Sports](https://athlonsports.com/nfl/new-england-patriots-at-los-angeles-chargers-nfl-prediction-picks-odds-week12-2026), [NBA.com](https://www.nba.com/game/lal-vs-mem-0022600302), [NFL.com](https://www.nfl.com/schedules/2026/by-team/los-angeles-rams)
 
 Real estate
 
-### Netflix closes in on Radford Studio Center
+### Coastal Commission clears a 20-unit building on Venice's Main Street
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city)
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice)
 
-Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
+The California Coastal Commission upheld the city's approval of a five-story building at 1410-1422 S. Main St. in Venice, rejecting an appeal from neighbors who raised coastal access, traffic and safety concerns. The project pairs 20 apartments, four of them reserved for very low-income households, with a ground-floor restaurant and 28 parking spaces. Commission staff had recommended approval.
 
-Sources: [The Real Deal](https://therealdeal.com/la/)
+Sources: [Urbanize LA](https://la.urbanize.city/post/coastal-commission-upholds-approval-project-1410-s-main-st-venice), [The Real Deal](https://therealdeal.com/la/2026/11/25/california-officials-deny-appeal-against-venice-apartments/)
+
+Food
+
+### Silver Lake picks up a cluster of new spots
+
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake)
+
+Several of November's openings sit within a mile of each other in Silver Lake. Saade serves a Middle Eastern menu with Persian and Mexican-Lebanese touches on a rooftop on Sunset, Dear Guest bakes laminated pastries a few blocks away, and Jyan Isaac Bread has opened on Hyperion with sandwiches and weekend brunch. Swingers is running a takeout window in the old All Day Baby space, with its dining room due in December.
+
+Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+This week
+
+### Holiday lights to plan around the rain
+
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz)
+
+Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
+
+Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
+
+## New openings Just opened around town
+
+**Hwa On KBBQ**
+
+An upscale Korean barbecue room with tabletop grills in the former Citizen Public Market building. Beef sets for two to three start at $165. 9355 Culver Blvd.
+
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Little Sister**
+
+A Vietnamese restaurant inside the Beverly Center, in the old Angler space, with banh xeo, bo kho and bouillabaisse. 8500 Beverly Blvd, Suite 117.
+
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Lillie Frozen Yogurt**
+
+A frozen yogurt shop with rotating flavors and toppings that grew out of a pop-up inside Layla Bagels. 162 S Beverly Dr.
+
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**The Ravine Club**
+
+A sports bar with more than 20 TVs and all-day chilaquiles, wings and burgers, in the former Button Mash space. 1391 Sunset Blvd.
+
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Kyu**
+
+A wood-fired pan-Asian restaurant now open in Century City. 10200 Constellation Blvd, Suite 225.
+
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
 ## Also this month November 2026
 
@@ -178,11 +219,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Bel Air Is the Fresh Prince house in Bel Air? No. The mansion from the opening credits is on North Bristol Avenue in Brentwood. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bel-air/#history) [Beverly Hills Who drew the Beverly Hills Hotel's famous script logo? Architect Paul R. Williams, who also designed the Crescent Wing in 1949. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#history) [Century City Which building is Nakatomi Plaza? Fox Plaza, completed in 1987 and featured in Die Hard in 1988. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city/#history)
+[Beverly Hills Why is it called Beverly Hills? Burton Green named it after Beverly Farms, Massachusetts, a seaside town he remembered fondly. The Hills part described the land. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#history) [Brentwood Who planted Brentwood's trees? John McLaren, the gardener behind Golden Gate Park, supervised the planting of about 87,000 trees and shrubs for the original tract. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/brentwood/#history) [Culver City Who baked the bread for the 1932 Olympics? Helms Bakery, whose 1931 building on Venice Boulevard is now a dining and design district. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city/#history)
 
 ## Previous editions Every day, archived
 
-[November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
