@@ -23,7 +23,7 @@ Life here runs around the water: paddleboarding in the harbor, calm water at Mot
 
 Marina del Rey is unincorporated LA County, built around a small-craft harbor that opened in the 1960s. The county owns most of the land, so most buildings sit on long-term ground leases.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want water views, the bike path and an easy condo lifestyle.
 
 You want to own your land outright or have a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=la-county) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=marina-del-rey&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare](https://www.nathanielgrivas.com/tools/compare?a=marina-del-rey&b=venice)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA County's rent stabilization ordinance covers most apartments built before February 1, 1995
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -551,14 +551,6 @@ LA News
 ## Marina del Rey in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Weather
 

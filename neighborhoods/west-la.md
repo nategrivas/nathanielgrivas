@@ -23,7 +23,7 @@ Ramen, boba, sushi and dessert lines on Sawtelle, the Nuart Theatre on Santa Mon
 
 West Los Angeles is the City of LA area between Santa Monica, Brentwood, Westwood and Palms. Sawtelle Boulevard is its food street, officially designated Sawtelle Japantown.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want a condo in the middle of the Westside with food you can walk to.
 
 You want a house with space.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=west-la&b=westwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-la&b=westwood)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

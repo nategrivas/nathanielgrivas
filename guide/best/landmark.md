@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 42505 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 42505 Pacific Coast Hwy
 
 A retro 1960s-style seafood stop at the far end of Malibu, famous with motorcyclists.
 
@@ -28,7 +28,7 @@ Seafood Cheap eats
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23000 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23000 Pacific Coast Hwy
 
 Malibu's historic pier next to the famous point break.
 
@@ -42,7 +42,7 @@ Beaches Fitness & outdoor sports
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 32350 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 32350 Pacific Coast Hwy
 
 A dramatic cove of sea stacks, arches and small caves at the bottom of a steep path.
 
@@ -56,7 +56,7 @@ Beaches
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 17985 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 17985 Pacific Coast Hwy
 
 The Getty's re-created Roman villa, with Greek and Roman antiquities and gardens above the ocean. Free with a timed reservation.
 
@@ -70,7 +70,7 @@ Museums Art & galleries
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 15225 Palisades Village Ln
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 15225 Palisades Village Ln
 
 The neighborhood's walkable town square of shops, restaurants and lawns, reopened in August 2026 after a full restoration.
 
@@ -84,7 +84,7 @@ Shopping Kids & family
 
 $
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1501 Will Rogers State Park Rd
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1501 Will Rogers State Park Rd
 
 Will Rogers' old ranch, with a polo field, horses and the Inspiration Point trail's big ocean and city views. Some areas are still being repaired.
 
@@ -98,7 +98,7 @@ Hikes & nature Parks Dog-friendly
 
 $
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 12000 Vista Del Mar
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 12000 Vista Del Mar
 
 A wide beach with fire pits, a bike path and jets taking off from LAX right overhead.
 
@@ -112,7 +112,7 @@ Beaches
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1657 Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1657 Ocean Ave
 
 A quirky nautical shack by the pier that's been the classic Santa Monica bar for decades.
 
@@ -126,7 +126,7 @@ Dinner
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Ocean Ave
 
 The bluff-top park with views down the coast and across to the Santa Monica Mountains.
 
@@ -140,7 +140,7 @@ Parks
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Colorado Ave at Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Colorado Ave at Ocean Ave
 
 The waterfront icon, with the Ferris wheel, arcade and the end of Route 66.
 
@@ -154,7 +154,7 @@ Kids & family Beaches
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1450 Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1450 Ocean Ave
 
 A historic optical room that projects the street and ocean onto a table. Offbeat and very Santa Monica.
 
@@ -168,7 +168,7 @@ Museums
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Santa Monica Airport
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Santa Monica Airport
 
 A public deck right beside an active runway where you can hear the jets up close.
 
@@ -182,7 +182,7 @@ Kids & family
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Off Dell Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Off Dell Ave
 
 Four blocks of canal houses and arched footbridges, and the calm counterpoint to the boardwalk.
 
@@ -196,7 +196,7 @@ Parks
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1800 Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1800 Ocean Front Walk
 
 The famous concrete bowls by the sand, often mid-video shoot. Watch from the fence.
 
@@ -210,7 +210,7 @@ Fitness & outdoor sports
 
 $
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1800 Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1800 Ocean Front Walk
 
 The outdoor bodybuilding gym where Arnold trained. Fun to watch, and you can train there yourself.
 
@@ -224,7 +224,7 @@ Fitness & outdoor sports
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Ocean Front Walk
 
 LA's best people-watching, wide soft sand and the flat bike path that runs about 22 miles up and down the coast.
 
@@ -238,7 +238,7 @@ Beaches Fitness & outdoor sports
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Ocean Front Walk
 
 The legendary pickup courts by the boardwalk, where a lot of NBA careers got noticed.
 
@@ -252,7 +252,7 @@ Fitness & outdoor sports
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Windward Ave and the boardwalk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Windward Ave and the boardwalk
 
 Street art everywhere, including the Touch of Venice mural on Windward that nods to Touch of Evil.
 
@@ -266,7 +266,7 @@ Art & galleries
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Washington Blvd at the beach
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Washington Blvd at the beach
 
 A long, quiet pier at the south end of the boardwalk, good for a sunset walk away from the crowds.
 
@@ -282,7 +282,7 @@ Beaches
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 1200 Getty Center Dr
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 1200 Getty Center Dr
 
 The hilltop museum with world-class art, gardens and views from downtown to the ocean. Admission is free; parking is paid.
 
@@ -296,7 +296,7 @@ Museums Art & galleries
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 17500 Mulholland Dr
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 17500 Mulholland Dr
 
 A ridgetop park at an old Cold War Nike missile site with a lookout tower and huge views.
 
@@ -310,7 +310,7 @@ Hikes & nature Parks
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 11222 Washington Pl
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 11222 Washington Pl
 
 A walk-up taco stand open since 1959 and a true LA institution.
 
@@ -324,7 +324,7 @@ Tacos & Mexican Cheap eats
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 9400 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 9400 Culver Blvd
 
 A 1924 flatiron hotel with an old Hollywood lobby bar.
 
@@ -338,7 +338,7 @@ Cocktail bars & lounges
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10202 W Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10202 W Washington Blvd
 
 A walking tour of a working studio lot with Art Deco buildings and Wizard of Oz history.
 
@@ -352,7 +352,7 @@ Movies
 
 Free
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 6300 Hetzler Rd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 6300 Hetzler Rd
 
 A steep 282-step staircase up to a 360-degree view from the ocean to downtown.
 
@@ -366,7 +366,7 @@ Hikes & nature Fitness & outdoor sports
 
 Free
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 1945 Purdue Ave
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 1945 Purdue Ave
 
 Frank Gehry's first house design, built to show a Pop Art collection. View it from the street.
 
@@ -384,7 +384,7 @@ What's my home worth? Find me a home
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9641 Sunset Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9641 Sunset Blvd
 
 The pink hotel's famous lounge, worth a visit even if you aren't staying.
 
@@ -398,7 +398,7 @@ Cocktail bars & lounges Brunch
 
 Free
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · Santa Monica Blvd near Canon Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · Santa Monica Blvd near Canon Dr
 
 A long, tree-lined park with the Beverly Hills sign everyone photographs.
 
@@ -412,7 +412,7 @@ Parks
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · Rodeo Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · Rodeo Dr
 
 The luxury shopping street, including Two Rodeo and Anderson Court.
 
@@ -426,7 +426,7 @@ Shopping
 
 Free
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 905 Loma Vista Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 905 Loma Vista Dr
 
 A 55-room Tudor estate whose gardens and grounds are free to walk.
 
@@ -440,7 +440,7 @@ Parks
 
 $$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 1008 Elden Way
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 1008 Elden Way
 
 A lavish 1911 estate with formal gardens and a mansion.
 
@@ -454,7 +454,7 @@ Parks
 
 Free
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 516 Walden Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 516 Walden Dr
 
 The storybook 1921 'Witch's House.' You can't go in, but it's worth the detour.
 
@@ -466,7 +466,7 @@ The storybook 1921 'Witch's House.' You can't go in, but it's worth the detour.
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9641 Sunset Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9641 Sunset Blvd
 
 A pink, 1949 soda-fountain counter inside the Beverly Hills Hotel with about 20 stools and breakfast served all day. It is walk-in only, so you sit at the counter and watch the room.
 
@@ -480,7 +480,7 @@ Breakfast
 
 $
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 2108 Laurel Canyon Blvd
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 2108 Laurel Canyon Blvd
 
 The 1929 Laurel Canyon market linked to the area's 1960s music scene, with a deli counter and a small terrace.
 
@@ -494,7 +494,7 @@ Lunch Shopping
 
 Free
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 3200 Canyon Dr
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 3200 Canyon Dr
 
 A short, easy walk to the cave used as the Batcave in the 1960s TV show, with a clear view of the Hollywood Sign.
 
@@ -510,7 +510,7 @@ Hikes & nature Kids & family
 
 $
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 6333 W 3rd St
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 6333 W 3rd St
 
 LA's historic open-air market of food stalls and grocers, open since 1934.
 
@@ -524,7 +524,7 @@ Markets Lunch Kids & family
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7312 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7312 Beverly Blvd
 
 A huge, festive Mexican landmark where the margaritas are the main event.
 
@@ -538,7 +538,7 @@ Dinner Tacos & Mexican Cocktail bars & lounges
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6667 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6667 Hollywood Blvd
 
 Hollywood's oldest restaurant, open since 1919, with red-jacketed waiters and a legendary martini.
 
@@ -552,7 +552,7 @@ Dinner Cocktail bars & lounges
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1999 N Sycamore Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1999 N Sycamore Ave
 
 A hillside Japanese palace with one of the best views over Hollywood.
 
@@ -566,7 +566,7 @@ Dinner Rooftops & views
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 2301 N Highland Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 2301 N Highland Ave
 
 LA's legendary outdoor amphitheater, where a summer picnic and concert is a rite of passage.
 
@@ -580,7 +580,7 @@ Live music
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6233 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6233 Hollywood Blvd
 
 An Art Deco palace for touring Broadway musicals.
 
@@ -594,7 +594,7 @@ Comedy & theater
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6925 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6925 Hollywood Blvd
 
 The historic movie palace with handprints in the forecourt and a giant IMAX screen.
 
@@ -608,7 +608,7 @@ Movies
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6712 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6712 Hollywood Blvd
 
 A beautifully restored 1922 cinema for classics, cult films and festivals.
 
@@ -622,7 +622,7 @@ Movies
 
 $
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6000 Santa Monica Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6000 Santa Monica Blvd
 
 A historic cemetery that hosts summer movie screenings, concerts and morning yoga.
 
@@ -636,7 +636,7 @@ Movies Live music
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 7001 Franklin Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 7001 Franklin Ave
 
 A private club for magicians in a Victorian mansion, with nightly shows.
 
@@ -650,7 +650,7 @@ Comedy & theater
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 5515 Melrose Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 5515 Melrose Ave
 
 A guided tram tour of the last major studio still in Hollywood.
 
@@ -664,7 +664,7 @@ Movies
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Hollywood Blvd and Vine St
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood Blvd and Vine St
 
 The famous sidewalk of stars. Expect crowds and souvenir shops.
 
@@ -676,7 +676,7 @@ The famous sidewalk of stars. Expect crowds and souvenir shops.
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Mulholland Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Mulholland Dr
 
 A roadside lookout with wide views of the sign and the city.
 
@@ -690,7 +690,7 @@ Hikes & nature
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5905 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5905 Wilshire Blvd
 
 LA's biggest art museum, with the new David Geffen Galleries inside and Chris Burden's Urban Light lampposts out front.
 
@@ -704,7 +704,7 @@ Museums Art & galleries
 
 Free
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5801 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5801 Wilshire Blvd
 
 Ice Age asphalt seeps and active excavation sites in the park. The museum building is closed for renovation until about 2028, but much of the park stays open.
 
@@ -718,7 +718,7 @@ Parks Kids & family
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 692 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 692 N Robertson Blvd
 
 West Hollywood's most famous bar, and one of the best known LGBTQ+ bars in the world. Several rooms, dancing at night and the neighborhood's best drag brunch.
 
@@ -732,7 +732,7 @@ Cocktail bars & lounges Brunch
 
 $
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8512 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8512 Santa Monica Blvd
 
 The restored 1946 hot-dog-shaped stand, now with a big mid-century patio. A hidden tiki bar sits behind it.
 
@@ -746,7 +746,7 @@ Lunch Cheap eats
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7156 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7156 Santa Monica Blvd
 
 A restored 1939 Hollywood bar with a quiet back room and Taiwanese bar snacks.
 
@@ -760,7 +760,7 @@ Cocktail bars & lounges
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8901 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8901 Sunset Blvd
 
 The club where the Doors were the house band. These days it books rock, punk and metal.
 
@@ -774,7 +774,7 @@ Live music
 
 $
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 835 N Kings Rd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 835 N Kings Rd
 
 Rudolph Schindler's 1922 house, a modern architecture landmark that hosts art shows.
 
@@ -788,7 +788,7 @@ Art & galleries
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · Sunset Blvd, Doheny Dr to Crescent Heights
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · Sunset Blvd, Doheny Dr to Crescent Heights
 
 The mile and a half of billboards, music clubs, comedy rooms and hotels that made West Hollywood famous.
 
@@ -800,7 +800,7 @@ The mile and a half of billboards, music clubs, comedy rooms and hotels that mad
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · Santa Monica Blvd and N San Vicente Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · Santa Monica Blvd and N San Vicente Blvd
 
 The permanent rainbow crosswalks at the center of WeHo Pride every June.
 
@@ -814,7 +814,7 @@ The permanent rainbow crosswalks at the center of WeHo Pride every June.
 
 Free
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 751 Echo Park Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 751 Echo Park Ave
 
 A palm-ringed lake with swan pedal boats, a fountain and a walking loop. The lotus bed blooms each summer.
 
@@ -828,7 +828,7 @@ Parks Kids & family
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1000 Vin Scully Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1000 Vin Scully Ave
 
 The Dodgers' hilltop home in Chavez Ravine, right above the neighborhood.
 
@@ -842,7 +842,7 @@ Kids & family
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2800 E Observatory Rd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2800 E Observatory Rd
 
 LA's Art Deco hilltop observatory, with free astronomy exhibits, a planetarium and the city's best sunset view.
 
@@ -856,7 +856,7 @@ Museums Hikes & nature
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4473 Sunset Dr
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4473 Sunset Dr
 
 A century-old single-screen movie palace with an Egyptian interior. Every other row was removed, so there's real legroom.
 
@@ -870,7 +870,7 @@ Movies
 
 $
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4800 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4800 Hollywood Blvd
 
 A hilltop park around Frank Lloyd Wright's Hollyhock House, with summer wine tastings and outdoor movies.
 
@@ -884,7 +884,7 @@ Art & galleries Parks
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Sunset Blvd at Santa Monica Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Sunset Blvd at Santa Monica Blvd
 
 Where Santa Monica Boulevard ends and the closest thing Silver Lake has to a walkable center.
 
@@ -900,7 +900,7 @@ Shopping
 
 Free
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino/#eat) · 16756 Moorpark St
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino#eat) · 16756 Moorpark St
 
 A small historic park with an 1800s adobe, a spring-fed duck pond and citrus trees.
 
@@ -914,7 +914,7 @@ Parks Kids & family
 
 $
 
-[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys/#eat) · 6100 Woodley Ave
+[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys#eat) · 6100 Woodley Ave
 
 A peaceful formal garden with waterfalls, koi ponds and a teahouse in the Sepulveda Basin. Entry is a few dollars.
 

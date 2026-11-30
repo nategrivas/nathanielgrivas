@@ -23,7 +23,7 @@ Wide lawns, big trees and no sidewalk clutter. Larchmont Boulevard has the coffe
 
 Hancock Park is one of LA's oldest wealthy neighborhoods, developed in the 1920s on land owned by the Hancock family. Larchmont Village is its walkable main street.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -219,7 +219,7 @@ You want an old-LA house on a quiet, walkable street.
 
 You want a modern build with no review process.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hancock-park&b=miracle-mile)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hancock-park&b=miracle-mile)
 
 The rules here
 
@@ -229,7 +229,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

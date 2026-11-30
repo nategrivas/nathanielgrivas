@@ -161,7 +161,7 @@ def head(title, desc, path, extra="", og="hero.jpg"):
 <link rel="alternate" type="text/markdown" href="{md_url(path)}" title="Plain text version for AI and screen readers">
 <meta name="ng-to" content="{FORM_TO}">
 <link rel="icon" href="{rel(path)}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<script type="speculationrules">{{"prefetch":[{{"where":{{"and":[{{"href_matches":"/*"}},{{"not":{{"href_matches":"/*.md"}}}},{{"not":{{"href_matches":"/*.txt"}}}}]}},"eagerness":"moderate"}}]}}</script>
+<script type="speculationrules">{{"prefetch":[{{"where":{{"and":[{{"selector_matches":"a[href^='/']"}},{{"not":{{"selector_matches":"a[href$='.md'],a[href$='.txt']"}}}}]}},"eagerness":"moderate"}}]}}</script>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://basemap.nationalmap.gov">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2658,8 +2658,13 @@ TRAIL = re.compile(r'(="(?:https://www\.nathanielgrivas\.com)?/[^"?#\s]+)/(?=[?#
 TRAIL_JSON = re.compile(r'("https://www\.nathanielgrivas\.com/[^"?#\s]+)/(?=")')
 
 
+# Any quoted internal path ending in "/" (attributes, inline JSON, JSON-LD), also before #frag or ?query.
+# Skips string pieces that JS joins with "+" so built URLs stay intact.
+TRAIL_ANY = re.compile(r"""(["'](?:https://www\.nathanielgrivas\.com)?/[A-Za-z0-9][^"'?#\s<>${}+]*?)/(?=[?#]|["'](?!\s*\+))""")
+
+
 def flat(text):
-    return TRAIL_JSON.sub(r"\1", TRAIL.sub(r"\1", text))
+    return TRAIL_ANY.sub(r"\1", TRAIL_JSON.sub(r"\1", TRAIL.sub(r"\1", text)))
 
 
 def redirects(pages):
@@ -2685,6 +2690,8 @@ def export_deploy(pages, today):
         shutil.rmtree(out)
     out.mkdir()
     shutil.copytree(DIST / "assets", out / "assets")
+    for j in (out / "assets").glob("*.json"):
+        j.write_text(flat(j.read_text()))
     shutil.copytree(DIST / "img", out / "img")
     for u, t in pages.items():
         f = out / ("index.html" if u == "/" else u.strip("/") + ".html")
@@ -2718,6 +2725,7 @@ def export_deploy(pages, today):
 
 def flat_txt(text):
     text = re.sub(r"(https://www\.nathanielgrivas\.com/[^)\s]+)/\)", r"\1)", text)
+    text = re.sub(r"(https://www\.nathanielgrivas\.com/[^\s)?#]+)/(?=[?#])", r"\1", text)
     return re.sub(r"(https://www\.nathanielgrivas\.com/[^\s)]+)/(?=[\s.,;]|$)", r"\1", text, flags=re.M)
 
 

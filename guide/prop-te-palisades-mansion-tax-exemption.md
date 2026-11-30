@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/guide/prop-te-palisades-mansion-tax-exemption
 
-[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods/#articles) / Laws & Money
+[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods#articles) / Laws & Money
 
 # Prop TE: Palisades fire sellers can skip LA's mansion tax
 
@@ -37,7 +37,7 @@ Malibu homes that burned were never subject to ULA, because Malibu is its own ci
 
 ## Before you list
 
-Confirm three things: that you owned the property on January 7, 2025, that the property is on record as fire damaged, and that the sale can close before January 6, 2030. Then run the numbers in the [transfer tax calculator](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles&price=6000000) with and without the exemption.
+Confirm three things: that you owned the property on January 7, 2025, that the property is on record as fire damaged, and that the sale can close before January 6, 2030. Then run the numbers in the [transfer tax calculator](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles&price=6000000) with and without the exemption.
 
 This is general information, not tax or legal advice. Confirm your eligibility with the City of Los Angeles and your CPA or attorney.
 

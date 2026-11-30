@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 28128 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 28128 Pacific Coast Hwy
 
 The only Malibu restaurant actually on the sand. You come for the setting.
 
@@ -28,7 +28,7 @@ Lunch Cocktail bars & lounges
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23000 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23000 Pacific Coast Hwy
 
 Malibu's historic pier next to the famous point break.
 
@@ -42,7 +42,7 @@ Landmarks & sights Fitness & outdoor sports
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · Zuma Beach
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · Zuma Beach
 
 A huge, clean stretch of sand with lifeguards, showers and easy parking right next to the water.
 
@@ -56,7 +56,7 @@ Kids & family Fitness & outdoor sports
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 6800 Westward Beach Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 6800 Westward Beach Rd
 
 A beach and a short bluff hike with sweeping views, wildflowers in spring and whales in season.
 
@@ -70,7 +70,7 @@ Hikes & nature
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 32350 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 32350 Pacific Coast Hwy
 
 A dramatic cove of sea stacks, arches and small caves at the bottom of a steep path.
 
@@ -84,7 +84,7 @@ Landmarks & sights
 
 $
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4101 Admiralty Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4101 Admiralty Way
 
 A calm, wave-free harbor beach with a lifeguard, a playground and easy kayak and paddleboard launching.
 
@@ -98,7 +98,7 @@ Kids & family Fitness & outdoor sports
 
 $
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 12000 Vista Del Mar
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 12000 Vista Del Mar
 
 A wide beach with fire pits, a bike path and jets taking off from LAX right overhead.
 
@@ -112,7 +112,7 @@ Landmarks & sights
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Colorado Ave at Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Colorado Ave at Ocean Ave
 
 The waterfront icon, with the Ferris wheel, arcade and the end of Route 66.
 
@@ -126,7 +126,7 @@ Landmarks & sights Kids & family
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Ocean Front Walk
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Ocean Front Walk
 
 Wide, sandy beach with the bike path running south to Venice and beyond.
 
@@ -140,7 +140,7 @@ Fitness & outdoor sports
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Ocean Front Walk
 
 LA's best people-watching, wide soft sand and the flat bike path that runs about 22 miles up and down the coast.
 
@@ -154,7 +154,7 @@ Landmarks & sights Fitness & outdoor sports
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Washington Blvd at the beach
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Washington Blvd at the beach
 
 A long, quiet pier at the south end of the boardwalk, good for a sunset walk away from the crowds.
 

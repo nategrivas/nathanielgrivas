@@ -23,7 +23,7 @@ The Sunset Strip's music venues, the Rainbow District's nightlife on Santa Monic
 
 West Hollywood is its own city of about 1.9 square miles between Beverly Hills and Hollywood. It has its own rent stabilization rules and no city transfer tax beyond the county's 0.11%.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -105,7 +105,7 @@ You want to walk to dinner and stay out late.
 
 You want a yard or a quiet Saturday night.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=west-hollywood) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=west-hollywood&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-hollywood&b=beverly-hills)
 
 The rules here
 
@@ -115,7 +115,7 @@ The rules here
 - **Rent control:** West Hollywood rent stabilization covers most apartments built before July 1, 1979
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

@@ -191,7 +191,6 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
-- [Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) (2026-11-29): LA County set an evacuation warning for the Palisades burn scar ahead of Tuesday's storm, aftershocks kept rattling the coast, and LAX hits the busiest day of its holiday rush.
 - [A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) (2026-11-28): The strongest LA-area earthquake since 2014 rattled the coast this morning, USC beat UCLA 45-10 at the Rose Bowl, and forecasters put Los Angeles under a moderate flash flood risk for Tuesday.
 - [A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) (2026-11-27): Low 80s today before back-to-back storms next week, the Hollywood Christmas Parade closes streets Sunday, USC plays UCLA at the Rose Bowl, and LAUSD switches off Google's AI summaries.
 - [King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26) (2026-11-26): Thanksgiving in LA: record high tides along the coast, trains halted south of Irvine, Netflix buys a historic Studio City lot, and what's on this weekend.
@@ -724,17 +723,17 @@ Active listings and the share showing a price reduction. A lower share means sel
 
 RegionFor saleReducedShare reduced
 
-[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods/#beverly-hills-the-hills)69681 **11.6%**
+[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)69681 **11.6%**
 
-[Central](https://www.nathanielgrivas.com/neighborhoods/#central)54271 **13.1%**
+[Central](https://www.nathanielgrivas.com/neighborhoods#central)54271 **13.1%**
 
-[Eastside](https://www.nathanielgrivas.com/neighborhoods/#eastside)18725 **13.4%**
+[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)18725 **13.4%**
 
-[Coast](https://www.nathanielgrivas.com/neighborhoods/#coast)899122 **13.6%**
+[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)899122 **13.6%**
 
-[Westside](https://www.nathanielgrivas.com/neighborhoods/#westside)693124 **17.9%**
+[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)693124 **17.9%**
 
-[Valley](https://www.nathanielgrivas.com/neighborhoods/#valley)1,331259 **19.5%**
+[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,331259 **19.5%**
 
 How it is measured
 
@@ -1534,7 +1533,7 @@ Life runs along PCH: Point Dume and Zuma in the west, the Malibu Country Mart an
 
 Malibu is its own city stretching along about 21 miles of coastline west of Pacific Palisades. Parts of eastern Malibu burned in the January 2025 Palisades Fire.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -1658,7 +1657,7 @@ You want privacy, ocean and space, and the drive into town doesn't bother you.
 
 You want walkability or a short commute anywhere.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=malibu) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=malibu&b=pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare](https://www.nathanielgrivas.com/tools/compare?a=malibu&b=pacific-palisades)
 
 The rules here
 
@@ -1668,7 +1667,7 @@ The rules here
 - **Rent control:** No local rent control. California's statewide cap (AB 1482) covers eligible rentals
 - **Public schools:** Santa Monica-Malibu Unified, with a separate Malibu Unified in the works
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -2186,14 +2185,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-Storm
-
-### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
-
-LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
-
 Weather
 
 ### Showers Monday, then a moderate flash flood risk Tuesday
@@ -2304,7 +2295,7 @@ Life here runs around the water: paddleboarding in the harbor, calm water at Mot
 
 Marina del Rey is unincorporated LA County, built around a small-craft harbor that opened in the 1960s. The county owns most of the land, so most buildings sit on long-term ground leases.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable)
 
 ## At a glance
 
@@ -2362,7 +2353,7 @@ You want water views, the bike path and an easy condo lifestyle.
 
 You want to own your land outright or have a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=la-county) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=marina-del-rey&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare](https://www.nathanielgrivas.com/tools/compare?a=marina-del-rey&b=venice)
 
 The rules here
 
@@ -2372,7 +2363,7 @@ The rules here
 - **Rent control:** LA County's rent stabilization ordinance covers most apartments built before February 1, 1995
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -2833,14 +2824,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
 Weather
 
 ### Record king tides and big surf hit the coast on Thanksgiving morning
@@ -2935,7 +2918,7 @@ Before the fire it was the Westside's small town: a village center, canyon trail
 
 Pacific Palisades is part of the City of LA, between Santa Monica and Malibu. The January 2025 Palisades Fire destroyed thousands of homes here, and much of the community is now in rebuild.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -3195,7 +3178,7 @@ You want space, the coast and a long-term hold, and you're comfortable buying in
 
 You need a finished neighborhood and everyday services right now.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=pacific-palisades&b=brentwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=pacific-palisades&b=brentwood)
 
 The rules here
 
@@ -3205,7 +3188,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -3534,14 +3517,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-Storm
-
-### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
-
-LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
-
 Weather
 
 ### Showers Monday, then a moderate flash flood risk Tuesday
@@ -3636,7 +3611,7 @@ Everything is new and close: Runway for shopping and dinner, Central Park with a
 
 Playa Vista was built from scratch starting in the early 2000s on the former Hughes Aircraft site, where Howard Hughes built the Spruce Goose. The hangar is now office space, and tech campuses fill the area.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -3688,7 +3663,7 @@ You want new construction, parks and a short walk to work.
 
 You want character, older architecture or no HOA.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=playa-vista&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-vista&b=playa-del-rey)
 
 The rules here
 
@@ -3698,7 +3673,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -4215,7 +4190,7 @@ It feels like a beach town from a few decades ago: a short strip of bars and res
 
 Playa del Rey is a small beach community in the City of LA, between Marina del Rey and LAX, with the Ballona Wetlands on one side and Dockweiler State Beach on the other.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -4267,7 +4242,7 @@ You want the beach without the crowds and don't mind plane noise near the south 
 
 You want a big dining scene at your door.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=playa-del-rey&b=playa-vista)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-del-rey&b=playa-vista)
 
 The rules here
 
@@ -4277,7 +4252,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -4723,7 +4698,7 @@ North of Montana Avenue is the quiet, polished side: wide streets, big trees and
 
 Santa Monica is its own city, about eight square miles of bluffs and flats between Pacific Palisades, Brentwood and Venice. It runs its own transfer tax, rent control and school district, so the rules change the second you cross the city line.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury)
 
 ## At a glance
 
@@ -4817,7 +4792,7 @@ You want the beach, walkability and a train line, and you're fine paying for all
 
 You want the most space for the money, or you don't want summer beach traffic near your street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=santa-monica) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=santa-monica&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare](https://www.nathanielgrivas.com/tools/compare?a=santa-monica&b=venice)
 
 The rules here
 
@@ -4827,7 +4802,7 @@ The rules here
 - **Rent control:** Santa Monica rent control covers most apartments built before April 10, 1979
 - **Public schools:** Santa Monica-Malibu Unified (SMMUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -5669,7 +5644,7 @@ Abbot Kinney Boulevard is the dinner-and-shopping strip. Ocean Front Walk, the s
 
 Venice is part of the City of Los Angeles, between Santa Monica and Marina del Rey. Abbot Kinney built it in 1905 as Venice of America, and LA annexed it in 1926.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife)
 
 ## At a glance
 
@@ -5757,7 +5732,7 @@ You want to walk to the beach and to dinner, and you like energy around you.
 
 You want quiet weekends or a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=venice&b=santa-monica)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=venice&b=santa-monica)
 
 The rules here
 
@@ -5767,7 +5742,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -6548,14 +6523,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-Real estate
-
-### Coastal Commission clears a 20-unit building on Venice's Main Street
-
-The California Coastal Commission upheld the city's approval of a five-story building at 1410-1422 S. Main St. in Venice, rejecting an appeal from neighbors who raised coastal access, traffic and safety concerns. The project pairs 20 apartments, four of them reserved for very low-income households, with a ground-floor restaurant and 28 parking spaces. Commission staff had recommended approval.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Urbanize LA](https://la.urbanize.city/post/coastal-commission-upholds-approval-project-1410-s-main-st-venice), [The Real Deal](https://therealdeal.com/la/2026/11/25/california-officials-deny-appeal-against-venice-apartments/)
-
 Beaches
 
 ### King tides ease and the Manhattan Beach Pier is open again
@@ -6658,7 +6625,7 @@ The Brentwood Country Mart and San Vicente's coral tree median set the tone. Bre
 
 Brentwood is a City of LA neighborhood west of the 405, running from the Wilshire flats up into Mandeville Canyon. The Getty Center sits on the ridge above it.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -6910,7 +6877,7 @@ You want space, trees and a quiet street close to the beach.
 
 You want a bargain.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=brentwood&b=pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=brentwood&b=pacific-palisades)
 
 The rules here
 
@@ -6920,7 +6887,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -7482,7 +7449,7 @@ Westfield Century City for shopping and dinner, wide sidewalks, and a straight s
 
 Century City was built starting in the 1960s on land that was once the 20th Century Fox backlot. The studio is still next door, and the district is a City of LA neighborhood of office and condo towers.
 
-[Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury)
+[Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury)
 
 ## At a glance
 
@@ -7540,7 +7507,7 @@ You want a doorman building in the middle of the Westside.
 
 You want character or a garden.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=century-city&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=century-city&b=beverly-hills)
 
 The rules here
 
@@ -7550,7 +7517,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -7917,20 +7884,6 @@ Next door
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
 
-LA News
-
-## Century City in the news
-
-[All LA news →](https://www.nathanielgrivas.com/news)
-
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
 Questions
 
 ## Century City: common questions
@@ -8017,7 +7970,7 @@ Cheviot Hills Recreation Center has tennis courts, a pool and even an archery ra
 
 Cheviot Hills and Rancho Park are City of LA neighborhoods between Century City, Palms and Culver City, wrapped around the Rancho Park golf course and Hillcrest Country Club.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -8170,7 +8123,7 @@ You want a quiet residential street with a big public park in walking distance.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=cheviot-hills&b=century-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=cheviot-hills&b=century-city)
 
 The rules here
 
@@ -8180,7 +8133,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -8511,7 +8464,7 @@ Downtown Culver City has the restaurants, theaters and the Metro E Line station.
 
 Culver City is an independent city of about five square miles surrounded by Los Angeles. It's home to Sony Pictures Studios and Amazon Studios, and it runs its own schools, rent control and transfer tax.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -8611,7 +8564,7 @@ You want a small-city feel, walkable dinners and a train.
 
 You're selling above $1.5M and want to avoid an extra transfer tax.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=culver-city) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=culver-city&b=palms)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare](https://www.nathanielgrivas.com/tools/compare?a=culver-city&b=palms)
 
 The rules here
 
@@ -8621,7 +8574,7 @@ The rules here
 - **Rent control:** Culver City rent control covers most apartments built before February 1, 1995
 - **Public schools:** Culver City Unified (CCUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -9391,7 +9344,7 @@ Sunday means the Mar Vista Farmers Market on Grand View Boulevard. Venice Boulev
 
 Mar Vista is a City of LA neighborhood between Venice, Culver City and Palms. It grew up after World War II, and it's one of the most active new-construction areas on the Westside.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -9449,7 +9402,7 @@ You want a house with a yard on the Westside and quick freeway access.
 
 You want to walk to most of what you need.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=mar-vista&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=mar-vista&b=venice)
 
 The rules here
 
@@ -9459,7 +9412,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -10037,7 +9990,7 @@ Two Metro E Line stations, a short drive to Culver City's restaurants, and a lot
 
 Palms is one of the oldest neighborhoods on LA's Westside, founded in 1886 and annexed to the City of LA in 1915. It sits between Culver City, Mar Vista, Cheviot Hills and West LA.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable)
 
 ## At a glance
 
@@ -10089,7 +10042,7 @@ You rent or want a first condo in a central Westside spot with a train.
 
 You want quiet streets and a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=palms&b=culver-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=palms&b=culver-city)
 
 The rules here
 
@@ -10099,7 +10052,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -10533,7 +10486,7 @@ Pico Boulevard is lined with kosher bakeries, restaurants and small shops, and t
 
 Pico-Robertson and Beverlywood sit just south and east of Beverly Hills in the City of LA, centered on Pico and Robertson Boulevards.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -10585,7 +10538,7 @@ You want to walk to everything and be minutes from Beverly Hills.
 
 You want big lots.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=pico-robertson&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=pico-robertson&b=beverly-hills)
 
 The rules here
 
@@ -10595,7 +10548,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -11000,7 +10953,7 @@ Ramen, boba, sushi and dessert lines on Sawtelle, the Nuart Theatre on Santa Mon
 
 West Los Angeles is the City of LA area between Santa Monica, Brentwood, Westwood and Palms. Sawtelle Boulevard is its food street, officially designated Sawtelle Japantown.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit)
 
 ## At a glance
 
@@ -11058,7 +11011,7 @@ You want a condo in the middle of the Westside with food you can walk to.
 
 You want a house with space.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=west-la&b=westwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-la&b=westwood)
 
 The rules here
 
@@ -11068,7 +11021,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -11713,7 +11666,7 @@ Suburban and steady: Kentwood and Westport Heights for houses, the Sepulveda and
 
 Westchester grew up in the 1940s around LAX and the aircraft plants. It's a City of LA neighborhood with Loyola Marymount University on the bluff above Playa Vista.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value)
 
 ## At a glance
 
@@ -11777,7 +11730,7 @@ You want a house and a yard on the Westside for less, and you fly a lot.
 
 Plane noise bothers you.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=westchester&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=westchester&b=playa-del-rey)
 
 The rules here
 
@@ -11787,7 +11740,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -12055,14 +12008,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-Transit
-
-### Today is the busiest day of the Thanksgiving rush at LAX
-
-LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
-
 Earthquake
 
 ### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
@@ -12157,7 +12102,7 @@ Westwood Village has the old movie palaces, the Hammer Museum and campus energy.
 
 Westwood is the City of LA neighborhood around UCLA, from the Wilshire Corridor high-rises to the single-family streets of Westwood Hills and Holmby Westwood.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit)
 
 ## At a glance
 
@@ -12233,7 +12178,7 @@ You want a condo with service, or a classic house close to UCLA.
 
 You want parking to be easy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=westwood&b=bel-air)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=westwood&b=bel-air)
 
 The rules here
 
@@ -12243,7 +12188,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -12874,7 +12819,7 @@ Private and green: the Hotel Bel-Air, Bel-Air Country Club, Stone Canyon Reservo
 
 Bel Air is a City of LA hillside neighborhood north of UCLA, founded by Alphonzo Bell in 1923. Its East Gate and West Gate sit on Sunset Boulevard.
 
-[Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -13075,7 +13020,7 @@ You want maximum privacy and land close to the Westside.
 
 You want a neighborhood you can walk.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=bel-air&b=bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=bel-air&b=bhpo)
 
 The rules here
 
@@ -13085,7 +13030,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -13378,7 +13323,7 @@ Rodeo Drive and the Golden Triangle for shopping, Beverly Gardens Park along San
 
 Beverly Hills is an independent city of about 5.7 square miles surrounded by Los Angeles. It has its own police and fire departments and its own school district.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -13606,7 +13551,7 @@ You want city services, walkable shopping and a famous address.
 
 You assume every 90210 address is in Beverly Hills. Many aren't.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=beverly-hills) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=beverly-hills&b=bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-hills&b=bhpo)
 
 The rules here
 
@@ -13616,7 +13561,7 @@ The rules here
 - **Rent control:** Beverly Hills rent stabilization covers most multi-family rentals
 - **Public schools:** Beverly Hills Unified (BHUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -14285,7 +14230,7 @@ Coldwater Canyon, Benedict Canyon and Franklin Canyon, with Mulholland on top. F
 
 Beverly Hills Post Office, or BHPO, is the hillside area above Beverly Hills that uses the 90210 ZIP code but sits in the City of Los Angeles. That means LA's transfer tax, Measure ULA and LAUSD schools apply here.
 
-[Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet)
+[Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet)
 
 ## At a glance
 
@@ -14485,7 +14430,7 @@ You want privacy and views 10 minutes from Beverly Hills.
 
 You want to walk anywhere, or you assumed 90210 means Beverly Hills schools.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=bhpo&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=bhpo&b=beverly-hills)
 
 The rules here
 
@@ -14495,7 +14440,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -14830,7 +14775,7 @@ Runyon Canyon for the crowded hike, Lake Hollywood for the quiet loop, the Holly
 
 The Hollywood Hills run along the Santa Monica Mountains above Hollywood and West Hollywood, from the Bird Streets to Laurel Canyon and Lake Hollywood. Almost all of it is in the City of LA.
 
-[Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -15107,7 +15052,7 @@ You want views and nightlife close by.
 
 You hate stairs, hairpin turns or street parking.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hollywood-hills&b=west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood-hills&b=west-hollywood)
 
 The rules here
 
@@ -15117,7 +15062,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -15549,7 +15494,7 @@ West Third Street for shops and restaurants, Melrose Place for boutiques, La Cie
 
 Beverly Grove is the City of LA neighborhood between West Hollywood, Beverly Hills and the Fairfax District, home to Cedars-Sinai and the Beverly Center.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -15619,7 +15564,7 @@ You want a central, walkable spot, or a duplex to live in and rent out.
 
 You want a big backyard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=beverly-grove&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-grove&b=fairfax)
 
 The rules here
 
@@ -15629,7 +15574,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -16153,7 +16098,7 @@ The Original Farmers Market has been at Third and Fairfax since 1934. The Grove 
 
 The Fairfax District is a City of LA neighborhood around Fairfax Avenue between Melrose and Wilshire, next to The Grove and CBS Television City.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -16211,7 +16156,7 @@ You want to walk to the market and live in a classic LA building.
 
 You want new construction.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=fairfax&b=beverly-grove)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=fairfax&b=beverly-grove)
 
 The rules here
 
@@ -16221,7 +16166,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -16815,7 +16760,7 @@ Wide lawns, big trees and no sidewalk clutter. Larchmont Boulevard has the coffe
 
 Hancock Park is one of LA's oldest wealthy neighborhoods, developed in the 1920s on land owned by the Hancock family. Larchmont Village is its walkable main street.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -17011,7 +16956,7 @@ You want an old-LA house on a quiet, walkable street.
 
 You want a modern build with no review process.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hancock-park&b=miracle-mile)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hancock-park&b=miracle-mile)
 
 The rules here
 
@@ -17021,7 +16966,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -17406,7 +17351,7 @@ Busy and loud around Hollywood and Highland, calmer on the side streets. The Hol
 
 Hollywood is the City of LA neighborhood around Hollywood Boulevard and Sunset, with Paramount Pictures on Melrose and Metro B Line stations under the boulevard.
 
-[Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value)
+[Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value)
 
 ## At a glance
 
@@ -17482,7 +17427,7 @@ You want energy, a train and to be close to the studios.
 
 You want quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hollywood&b=hollywood-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood&b=hollywood-hills)
 
 The rules here
 
@@ -17492,7 +17437,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -18212,14 +18157,6 @@ LA News
 
 Things to do
 
-### Parade night in Hollywood: what closes and when
-
-The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
-Things to do
-
 ### Parade night in Hollywood, plus holiday markets and Zoo Lights
 
 The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
@@ -18328,7 +18265,7 @@ Museums at your door, Park La Brea's towers, and Metro D Line subway stations on
 
 Miracle Mile is the City of LA neighborhood along Wilshire Boulevard between Fairfax and La Brea, home to LACMA, the Academy Museum, the Petersen and the La Brea Tar Pits.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -18380,7 +18317,7 @@ You want culture and a subway stop in walking distance.
 
 You want to change a historic facade.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=miracle-mile&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=miracle-mile&b=fairfax)
 
 The rules here
 
@@ -18390,7 +18327,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -18908,7 +18845,7 @@ The Sunset Strip's music venues, the Rainbow District's nightlife on Santa Monic
 
 West Hollywood is its own city of about 1.9 square miles between Beverly Hills and Hollywood. It has its own rent stabilization rules and no city transfer tax beyond the county's 0.11%.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -18990,7 +18927,7 @@ You want to walk to dinner and stay out late.
 
 You want a yard or a quiet Saturday night.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=west-hollywood) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=west-hollywood&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-hollywood&b=beverly-hills)
 
 The rules here
 
@@ -19000,7 +18937,7 @@ The rules here
 - **Rent control:** West Hollywood rent stabilization covers most apartments built before July 1, 1979
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -20185,7 +20122,7 @@ Barnsdall Art Park holds Frank Lloyd Wright's Hollyhock House, a UNESCO World He
 
 East Hollywood is a City of LA neighborhood between Hollywood, Los Feliz and Silver Lake. It includes Thai Town and Little Armenia, and Metro B Line stations at Vermont.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -20243,7 +20180,7 @@ You want value next to the Eastside's best neighborhoods.
 
 You want quiet, leafy streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=east-hollywood&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=east-hollywood&b=los-feliz)
 
 The rules here
 
@@ -20253,7 +20190,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -20819,7 +20756,7 @@ Echo Park Lake with the paddle boats and lotus beds, Dodger Stadium up the hill,
 
 Echo Park is a City of LA neighborhood northwest of Downtown, between Silver Lake and Elysian Park.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value)
 
 ## At a glance
 
@@ -20889,7 +20826,7 @@ You want character close to Downtown.
 
 Game-day traffic would drive you crazy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=echo-park&b=silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=echo-park&b=silver-lake)
 
 The rules here
 
@@ -20899,7 +20836,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -21590,7 +21527,7 @@ Los Feliz Village on Vermont and Hillhurst has the restaurants, bars and booksto
 
 Los Feliz is a City of LA neighborhood at the foot of Griffith Park, one of the largest city parks in the country, with the Griffith Observatory and the Greek Theatre in the hills above.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury)
 
 ## At a glance
 
@@ -21666,7 +21603,7 @@ You want a walkable village and a huge park at your door.
 
 You need to be on the Westside every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=los-feliz&b=silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=los-feliz&b=silver-lake)
 
 The rules here
 
@@ -21676,7 +21613,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -22396,14 +22333,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
 Things to do
 
 ### Parade night in Hollywood, plus holiday markets and Zoo Lights
@@ -22499,7 +22428,7 @@ The reservoir walking path and the Meadow on weekends, Sunset Junction's coffee 
 
 Silver Lake is a City of LA neighborhood built around the Silver Lake Reservoir, between Los Feliz and Echo Park.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife)
 
 ## At a glance
 
@@ -22575,7 +22504,7 @@ You want design, walkability and an Eastside creative crowd.
 
 You want a flat lot and a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=silver-lake&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=silver-lake&b=los-feliz)
 
 The rules here
 
@@ -22585,7 +22514,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -23190,20 +23119,6 @@ Next door
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
 
-LA News
-
-## Silver Lake in the news
-
-[All LA news →](https://www.nathanielgrivas.com/news)
-
-Food
-
-### Silver Lake picks up a cluster of new spots
-
-Several of November's openings sit within a mile of each other in Silver Lake. Saade serves a Middle Eastern menu with Persian and Mexican-Lebanese touches on a rooftop on Sunset, Dear Guest bakes laminated pastries a few blocks away, and Jyan Isaac Bread has opened on Hyperion with sandwiches and weekend brunch. Swingers is running a takeout window in the old All Day Baby space, with its dining room due in December.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
 Questions
 
 ## Silver Lake: common questions
@@ -23293,7 +23208,7 @@ Quiet and residential. Ventura Boulevard has the restaurants and errands, Los En
 
 Encino is a City of LA neighborhood in the south Valley, west of Sherman Oaks, with the Sepulveda Basin's parks and golf courses on its east side.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -23363,7 +23278,7 @@ You want land and privacy in the Valley, or an easy condo near Ventura.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=encino&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=encino&b=sherman-oaks)
 
 The rules here
 
@@ -23373,7 +23288,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -23742,7 +23657,7 @@ The NoHo Arts District's small theaters and bars, Lankershim Boulevard, and a qu
 
 North Hollywood is a City of LA neighborhood in the east Valley, where the Metro B Line ends and connects to the G Line busway across the Valley.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -23800,7 +23715,7 @@ You want a train, a scene and Valley prices.
 
 You want leafy, quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=north-hollywood&b=valley-village)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=north-hollywood&b=valley-village)
 
 The rules here
 
@@ -23810,7 +23725,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -24264,7 +24179,7 @@ Suburban and spread out. Reseda Park has a small lake and fields, Lake Balboa is
 
 Reseda is a City of LA neighborhood in the west-central Valley, north of Tarzana and Encino.
 
-[More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -24316,7 +24231,7 @@ You want a real yard and the most house for the money inside the City of LA.
 
 You want walkability.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=reseda&b=tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=reseda&b=tarzana)
 
 The rules here
 
@@ -24326,7 +24241,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -24654,7 +24569,7 @@ Ventura Boulevard's restaurants and shops, the Sherman Oaks Galleria, Westfield 
 
 Sherman Oaks is a City of LA neighborhood in the south Valley where the 405 meets the 101, a straight shot over the hill to the Westside.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views)
 
 ## At a glance
 
@@ -24724,7 +24639,7 @@ You work on the Westside and want a Valley house.
 
 You can't stand the 405.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=sherman-oaks&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=sherman-oaks&b=studio-city)
 
 The rules here
 
@@ -24734,7 +24649,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -25128,7 +25043,7 @@ Ventura Boulevard's restaurants, Tujunga Village's small shops, Fryman Canyon fo
 
 Studio City is a City of LA neighborhood in the southeast Valley, named for the studio lot that is now CBS Studio Center. Laurel Canyon connects it straight to the Sunset Strip.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -25186,7 +25101,7 @@ You want Valley space with a 15-minute drive to Hollywood.
 
 You need to be on the Westside every morning.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=studio-city&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=studio-city&b=sherman-oaks)
 
 The rules here
 
@@ -25196,7 +25111,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -25835,7 +25750,7 @@ Ventura Boulevard for errands and restaurants, Providence Tarzana Medical Center
 
 Tarzana is a City of LA neighborhood in the southwest Valley, named after Edgar Rice Burroughs' ranch. Burroughs wrote the Tarzan books.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views)
 
 ## At a glance
 
@@ -25893,7 +25808,7 @@ You want more house and yard for the money than Encino.
 
 You need to be over the hill fast every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=tarzana&b=encino)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=tarzana&b=encino)
 
 The rules here
 
@@ -25903,7 +25818,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -26229,7 +26144,7 @@ Residential and calm, with Valley Village Park in the middle and Studio City's r
 
 Valley Village is a small City of LA neighborhood between Studio City, Sherman Oaks and North Hollywood.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -26281,7 +26196,7 @@ You want Studio City access at a lower price.
 
 You want a walkable main street right outside.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=valley-village&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=valley-village&b=studio-city)
 
 The rules here
 
@@ -26291,7 +26206,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -26692,7 +26607,7 @@ Practical and central. Lake Balboa and the Sepulveda Basin are on the south side
 
 Van Nuys is a City of LA neighborhood in the center of the Valley, home to the Van Nuys Civic Center and Van Nuys Airport, one of the busiest general aviation airports in the country.
 
-[More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -26750,7 +26665,7 @@ You want your first house in LA, or a lot with room to add a unit.
 
 You want a trendy main street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=van-nuys&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=van-nuys&b=sherman-oaks)
 
 The rules here
 
@@ -26760,7 +26675,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -27090,7 +27005,7 @@ Warner Center has Westfield Topanga and The Village for shopping and dinner. Top
 
 Woodland Hills is a City of LA neighborhood at the west end of the Valley, next to Calabasas and Topanga.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet)
 
 ## At a glance
 
@@ -27154,7 +27069,7 @@ You want space, a pool and trails.
 
 You commute to Santa Monica every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=woodland-hills&b=tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=woodland-hills&b=tarzana)
 
 The rules here
 
@@ -27164,7 +27079,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -27436,7 +27351,7 @@ Nathaniel Grivas, REALTOR® (California DRE #02410660), The Brodsky Group at Com
 
 Source page: https://www.nathanielgrivas.com/guide/prop-te-palisades-mansion-tax-exemption
 
-[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods/#articles) / Laws & Money
+[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods#articles) / Laws & Money
 
 # Prop TE: Palisades fire sellers can skip LA's mansion tax
 
@@ -27471,7 +27386,7 @@ Malibu homes that burned were never subject to ULA, because Malibu is its own ci
 
 ## Before you list
 
-Confirm three things: that you owned the property on January 7, 2025, that the property is on record as fire damaged, and that the sale can close before January 6, 2030. Then run the numbers in the [transfer tax calculator](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles&price=6000000) with and without the exemption.
+Confirm three things: that you owned the property on January 7, 2025, that the property is on record as fire damaged, and that the sale can close before January 6, 2030. Then run the numbers in the [transfer tax calculator](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles&price=6000000) with and without the exemption.
 
 This is general information, not tax or legal advice. Confirm your eligibility with the City of Los Angeles and your CPA or attorney.
 
@@ -27542,7 +27457,7 @@ Nathaniel Grivas, REALTOR® (California DRE #02410660), The Brodsky Group at Com
 
 Source page: https://www.nathanielgrivas.com/guide/90210-beverly-hills-post-office-city-of-la
 
-[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods/#articles) / Laws & Money
+[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods#articles) / Laws & Money
 
 # The 90210 homes that pay LA's mansion tax
 
@@ -27650,7 +27565,7 @@ Nathaniel Grivas, REALTOR® (California DRE #02410660), The Brodsky Group at Com
 
 Source page: https://www.nathanielgrivas.com/guide/measure-ula-mansion-tax-2026
 
-[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods/#articles) / Laws & Money
+[Local LA](https://www.nathanielgrivas.com/neighborhoods) / [Articles](https://www.nathanielgrivas.com/neighborhoods#articles) / Laws & Money
 
 # Measure ULA in 2026: what LA's mansion tax actually costs a seller
 

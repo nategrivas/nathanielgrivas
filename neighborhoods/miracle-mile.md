@@ -23,7 +23,7 @@ Museums at your door, Park La Brea's towers, and Metro D Line subway stations on
 
 Miracle Mile is the City of LA neighborhood along Wilshire Boulevard between Fairfax and La Brea, home to LACMA, the Academy Museum, the Petersen and the La Brea Tar Pits.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -75,7 +75,7 @@ You want culture and a subway stop in walking distance.
 
 You want to change a historic facade.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=miracle-mile&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=miracle-mile&b=fairfax)
 
 The rules here
 
@@ -85,7 +85,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

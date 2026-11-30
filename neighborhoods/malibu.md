@@ -23,7 +23,7 @@ Life runs along PCH: Point Dume and Zuma in the west, the Malibu Country Mart an
 
 Malibu is its own city stretching along about 21 miles of coastline west of Pacific Palisades. Parts of eastern Malibu burned in the January 2025 Palisades Fire.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -147,7 +147,7 @@ You want privacy, ocean and space, and the drive into town doesn't bother you.
 
 You want walkability or a short commute anywhere.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=malibu) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=malibu&b=pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare](https://www.nathanielgrivas.com/tools/compare?a=malibu&b=pacific-palisades)
 
 The rules here
 
@@ -157,7 +157,7 @@ The rules here
 - **Rent control:** No local rent control. California's statewide cap (AB 1482) covers eligible rentals
 - **Public schools:** Santa Monica-Malibu Unified, with a separate Malibu Unified in the works
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -674,14 +674,6 @@ LA News
 ## Malibu in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-Storm
-
-### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
-
-LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
 
 Weather
 

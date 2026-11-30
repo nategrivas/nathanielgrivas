@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · Kanan Dume Rd and W Newton Canyon Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · Kanan Dume Rd and W Newton Canyon Rd
 
 A local winery's tasting patio, reopened at a new canyon location after the fire.
 
@@ -26,7 +26,7 @@ A local winery's tasting patio, reopened at a new canyon location after the fire
 
 $$
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 6805 S Vista Del Mar Ln
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 6805 S Vista Del Mar Ln
 
 A Mediterranean small-plates restaurant and the neighborhood's go-to for a night out.
 
@@ -40,7 +40,7 @@ Dinner Date night
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 516 Santa Monica Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 516 Santa Monica Blvd
 
 Lively, hyper-regional northern Spanish tapas and wine.
 
@@ -54,7 +54,7 @@ Dinner
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 3008 Santa Monica Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 3008 Santa Monica Blvd
 
 A casual natural wine bar where the staff actually explain the bottles.
 
@@ -68,7 +68,7 @@ Date night
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Main St
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Main St
 
 A candlelit bungalow on Main Street. Critics recommend it more for the romance and the wine list than for the pasta.
 
@@ -84,7 +84,7 @@ Date night Dinner
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 145 S Barrington Ave
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 145 S Barrington Ave
 
 A casual walk-in Roman pizzeria and wine bar where everything is under $30.
 
@@ -98,7 +98,7 @@ Pizza Cheap eats
 
 $$$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3523 S Centinela Ave
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3523 S Centinela Ave
 
 A neighborhood French bistro with an open kitchen counter and a reasonably priced tasting menu.
 
@@ -118,7 +118,7 @@ What's my home worth? Find me a home
 
 $$$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8700 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8700 W 3rd St
 
 Suzanne Goin's small-plates restaurant with one of the best wine lists in LA and a beautiful courtyard.
 
@@ -132,7 +132,7 @@ Dinner Date night
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8114 Beverly Blvd
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8114 Beverly Blvd
 
 A cozy French bistro built for snacking and wine.
 
@@ -146,7 +146,7 @@ Dinner
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 6333 W 3rd St
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 6333 W 3rd St
 
 A French bistro and gourmet market inside the Farmers Market.
 
@@ -160,7 +160,7 @@ Lunch Seafood
 
 $$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 223 N Larchmont Blvd
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 223 N Larchmont Blvd
 
 A wine and cheese shop with a sandwich counter that draws a lunch line. Closed Sundays.
 
@@ -174,7 +174,7 @@ Lunch
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9045 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9045 Santa Monica Blvd
 
 A French bistro with a jasmine-covered patio that's perfect before a show at the Troubadour.
 
@@ -190,7 +190,7 @@ Dinner Late night
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 632 N Western Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 632 N Western Ave
 
 A cozy French wine bar with a short, satisfying menu.
 
@@ -204,7 +204,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1360 Allison Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1360 Allison Ave
 
 Tsubaki's casual sake bar next door, made for sharing plates.
 
@@ -218,7 +218,7 @@ Sushi & Japanese
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4628 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4628 Hollywood Blvd
 
 A friendly wine bar where the staff pours by your taste instead of a long list.
 
@@ -230,7 +230,7 @@ A friendly wine bar where the staff pours by your taste instead of a long list.
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3510 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3510 W Sunset Blvd
 
 An Afro-Caribbean wine bar where bar seats are often open for walk-ins.
 
@@ -244,7 +244,7 @@ Dinner
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 1710 Silver Lake Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 1710 Silver Lake Blvd
 
 A packed, lively spot for tinned seafood, tapas and wine.
 
@@ -260,7 +260,7 @@ Dinner
 
 $$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 14704 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 14704 Ventura Blvd
 
 A family-run Thai restaurant that ranks among the best in LA, with a big natural wine list.
 
@@ -274,7 +274,7 @@ Dinner Date night
 
 $$$$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 13447 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 13447 Ventura Blvd
 
 A sushi bar with a serious wine program.
 

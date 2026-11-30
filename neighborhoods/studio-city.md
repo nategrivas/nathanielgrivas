@@ -23,7 +23,7 @@ Ventura Boulevard's restaurants, Tujunga Village's small shops, Fryman Canyon fo
 
 Studio City is a City of LA neighborhood in the southeast Valley, named for the studio lot that is now CBS Studio Center. Laurel Canyon connects it straight to the Sunset Strip.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want Valley space with a 15-minute drive to Hollywood.
 
 You need to be on the Westside every morning.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=studio-city&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=studio-city&b=sherman-oaks)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

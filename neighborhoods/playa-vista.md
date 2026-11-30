@@ -23,7 +23,7 @@ Everything is new and close: Runway for shopping and dinner, Central Park with a
 
 Playa Vista was built from scratch starting in the early 2000s on the former Hughes Aircraft site, where Howard Hughes built the Spruce Goose. The hangar is now office space, and tech campuses fill the area.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -75,7 +75,7 @@ You want new construction, parks and a short walk to work.
 
 You want character, older architecture or no HOA.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=playa-vista&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-vista&b=playa-del-rey)
 
 The rules here
 
@@ -85,7 +85,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

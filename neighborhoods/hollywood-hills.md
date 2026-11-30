@@ -23,7 +23,7 @@ Runyon Canyon for the crowded hike, Lake Hollywood for the quiet loop, the Holly
 
 The Hollywood Hills run along the Santa Monica Mountains above Hollywood and West Hollywood, from the Bird Streets to Laurel Canyon and Lake Hollywood. Almost all of it is in the City of LA.
 
-[Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -300,7 +300,7 @@ You want views and nightlife close by.
 
 You hate stairs, hairpin turns or street parking.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hollywood-hills&b=west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood-hills&b=west-hollywood)
 
 The rules here
 
@@ -310,7 +310,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

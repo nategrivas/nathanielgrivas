@@ -14,7 +14,7 @@ Local LA
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 17985 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 17985 Pacific Coast Hwy
 
 The Getty's re-created Roman villa, with Greek and Roman antiquities and gardens above the ocean. Free with a timed reservation.
 
@@ -28,7 +28,7 @@ Art & galleries Landmarks & sights
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1450 Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1450 Ocean Ave
 
 A historic optical room that projects the street and ocean onto a table. Offbeat and very Santa Monica.
 
@@ -44,7 +44,7 @@ Landmarks & sights
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 1200 Getty Center Dr
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 1200 Getty Center Dr
 
 The hilltop museum with world-class art, gardens and views from downtown to the ocean. Admission is free; parking is paid.
 
@@ -58,7 +58,7 @@ Art & galleries Landmarks & sights
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 9341 Venice Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 9341 Venice Blvd
 
 One of the strangest and most memorable museums in America.
 
@@ -70,7 +70,7 @@ One of the strangest and most memorable museums in America.
 
 Free
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10808 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10808 Culver Blvd
 
 A Cold War museum with Berlin Wall pieces and a sculpture garden.
 
@@ -84,7 +84,7 @@ Art & galleries
 
 Free
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 10899 Wilshire Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 10899 Wilshire Blvd
 
 UCLA's free contemporary art museum with a courtyard, a strong shop and free screenings and talks.
 
@@ -104,7 +104,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air/#eat) · 2701 N Sepulveda Blvd
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air#eat) · 2701 N Sepulveda Blvd
 
 A cultural center and museum with rotating exhibits, a famous Noah's Ark play space for kids and summer concerts.
 
@@ -120,7 +120,7 @@ Kids & family Live music
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5905 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5905 Wilshire Blvd
 
 LA's biggest art museum, with the new David Geffen Galleries inside and Chris Burden's Urban Light lampposts out front.
 
@@ -134,7 +134,7 @@ Art & galleries Landmarks & sights
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 6067 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 6067 Wilshire Blvd
 
 Floors of film history and rotating exhibits, plus screenings and a terrace that looks toward the Hollywood Hills.
 
@@ -148,7 +148,7 @@ Movies
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 6060 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 6060 Wilshire Blvd
 
 One of the world's great car museums, behind its famous ribbon-wrapped facade.
 
@@ -162,7 +162,7 @@ Kids & family
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 626 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 626 N Robertson Blvd
 
 A gallery of LGBTQ+ history exhibits on Robertson.
 
@@ -178,7 +178,7 @@ Art & galleries
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2800 E Observatory Rd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2800 E Observatory Rd
 
 LA's Art Deco hilltop observatory, with free astronomy exhibits, a planetarium and the city's best sunset view.
 
@@ -192,7 +192,7 @@ Landmarks & sights Hikes & nature
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4700 Western Heritage Way
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4700 Western Heritage Way
 
 A big museum of the American West inside Griffith Park.
 

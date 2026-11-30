@@ -23,7 +23,7 @@ Two Metro E Line stations, a short drive to Culver City's restaurants, and a lot
 
 Palms is one of the oldest neighborhoods on LA's Westside, founded in 1886 and annexed to the City of LA in 1915. It sits between Culver City, Mar Vista, Cheviot Hills and West LA.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable)
 
 ## At a glance
 
@@ -75,7 +75,7 @@ You rent or want a first condo in a central Westside spot with a train.
 
 You want quiet streets and a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=palms&b=culver-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=palms&b=culver-city)
 
 The rules here
 
@@ -85,7 +85,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

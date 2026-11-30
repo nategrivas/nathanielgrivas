@@ -14,7 +14,7 @@ Local LA
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · Zuma Beach
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · Zuma Beach
 
 A huge, clean stretch of sand with lifeguards, showers and easy parking right next to the water.
 
@@ -28,7 +28,7 @@ Beaches Fitness & outdoor sports
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 1925 Las Virgenes Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 1925 Las Virgenes Rd
 
 Canyon trails, a rock pool for swimming and the old M*A*S*H filming site.
 
@@ -42,7 +42,7 @@ Hikes & nature Parks
 
 $
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · Marina del Rey
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · Marina del Rey
 
 A coffee bar and gelato shop with classic and creative flavors.
 
@@ -56,7 +56,7 @@ Bakeries & dessert Coffee
 
 $
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4101 Admiralty Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4101 Admiralty Way
 
 A calm, wave-free harbor beach with a lifeguard, a playground and easy kayak and paddleboard launching.
 
@@ -70,7 +70,7 @@ Beaches Fitness & outdoor sports
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 15225 Palisades Village Ln
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 15225 Palisades Village Ln
 
 The neighborhood's walkable town square of shops, restaurants and lawns, reopened in August 2026 after a full restoration.
 
@@ -84,7 +84,7 @@ Shopping Landmarks & sights
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · Palisades Village
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · Palisades Village
 
 A local toy shop that lost its home in the fire and reopened inside Palisades Village.
 
@@ -98,7 +98,7 @@ Shopping
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 542 Palisades Dr
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 542 Palisades Dr
 
 A karate dojo that has taught in the Palisades for more than 40 years and reopened in June 2026.
 
@@ -112,7 +112,7 @@ Fitness & outdoor sports
 
 $$
 
-[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista/#eat) · 12775 W Millennium
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista#eat) · 12775 W Millennium
 
 The neighborhood's walkable center, with restaurants, a Whole Foods, a movie theater, fire pits and play areas.
 
@@ -126,7 +126,7 @@ Shopping Movies
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Colorado Ave at Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Colorado Ave at Ocean Ave
 
 The waterfront icon, with the Ferris wheel, arcade and the end of Route 66.
 
@@ -140,7 +140,7 @@ Landmarks & sights Beaches
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Santa Monica Airport
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Santa Monica Airport
 
 A public deck right beside an active runway where you can hear the jets up close.
 
@@ -156,7 +156,7 @@ Landmarks & sights
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 225 26th St
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 225 26th St
 
 A red barn-style courtyard of boutiques, a bookstore, a toy store and cafes.
 
@@ -170,7 +170,7 @@ Shopping
 
 Free
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 2551 Motor Ave
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 2551 Motor Ave
 
 A big park with tennis courts, a pool, ball fields, basketball and an off-leash dog area.
 
@@ -184,7 +184,7 @@ Parks Fitness & outdoor sports Dog-friendly
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 4100 S La Cienega Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 4100 S La Cienega Blvd
 
 A large Baldwin Hills park with miles of trails, a fishing lake and big basin views.
 
@@ -198,7 +198,7 @@ Parks Hikes & nature
 
 Free
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · Grand View Blvd and Venice Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · Grand View Blvd and Venice Blvd
 
 A Sunday morning market with produce, flowers, prepared food, music and kids' activities.
 
@@ -212,7 +212,7 @@ Markets
 
 Free
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 11430 Woodbine St
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 11430 Woodbine St
 
 The neighborhood's big park, with a pool, tennis and basketball courts, a roller hockey rink, ball fields and shaded picnic areas.
 
@@ -226,7 +226,7 @@ Parks Fitness & outdoor sports
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2105 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2105 Sawtelle Blvd
 
 Travel-inspired ice cream flavors and house-made cones.
 
@@ -240,7 +240,7 @@ Bakeries & dessert
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 11311 Mississippi Ave
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 11311 Mississippi Ave
 
 Fish-shaped taiyaki cones filled with soft serve.
 
@@ -254,7 +254,7 @@ Bakeries & dessert Cheap eats
 
 $
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 926 Broxton Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 926 Broxton Ave
 
 The ice cream cookie sandwich institution. The line is long and worth it.
 
@@ -268,7 +268,7 @@ Bakeries & dessert Cheap eats
 
 $
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1385 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1385 Westwood Blvd
 
 Persian ice cream with shorter lines than Diddy Riese.
 
@@ -288,7 +288,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air/#eat) · 2701 N Sepulveda Blvd
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air#eat) · 2701 N Sepulveda Blvd
 
 A cultural center and museum with rotating exhibits, a famous Noah's Ark play space for kids and summer concerts.
 
@@ -302,7 +302,7 @@ Museums Live music
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 100 N La Cienega Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 100 N La Cienega Blvd
 
 A Beverly Hills rite of passage since long before the chain spread.
 
@@ -316,7 +316,7 @@ Dinner
 
 Free
 
-[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo/#eat) · 2600 Franklin Canyon Dr
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo#eat) · 2600 Franklin Canyon Dr
 
 A quiet canyon park with a lake and duck pond, shady trails and old-growth trees, minutes from Beverly Hills.
 
@@ -330,7 +330,7 @@ Hikes & nature Parks Dog-friendly
 
 Free
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 3200 Canyon Dr
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 3200 Canyon Dr
 
 A short, easy walk to the cave used as the Batcave in the 1960s TV show, with a clear view of the Hollywood Sign.
 
@@ -346,7 +346,7 @@ Hikes & nature Landmarks & sights
 
 $
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 6333 W 3rd St
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 6333 W 3rd St
 
 LA's historic open-air market of food stalls and grocers, open since 1934.
 
@@ -360,7 +360,7 @@ Markets Landmarks & sights Lunch
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 189 The Grove Dr
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 189 The Grove Dr
 
 An outdoor shopping village with a trolley, a fountain show and a movie theater, next to the Farmers Market.
 
@@ -374,7 +374,7 @@ Shopping Movies
 
 Free
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7600 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7600 Beverly Blvd
 
 A big, shady park next to The Grove with lawns, walking paths and sports facilities.
 
@@ -388,7 +388,7 @@ Parks Dog-friendly Fitness & outdoor sports
 
 $$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 133 N Larchmont Blvd
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 133 N Larchmont Blvd
 
 A well-curated independent bookstore on Larchmont with a cozy kids' section.
 
@@ -402,7 +402,7 @@ Shopping
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6838 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6838 Hollywood Blvd
 
 Disney's movie palace with a live organ, a soda fountain and costume displays downstairs.
 
@@ -416,7 +416,7 @@ Movies
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 3160 Canyon Lake Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 3160 Canyon Lake Dr
 
 A grassy park with one of the closest, clearest views of the Hollywood Sign.
 
@@ -430,7 +430,7 @@ Parks Dog-friendly
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 3400 N Beachwood Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 3400 N Beachwood Dr
 
 Guided horseback rides in Griffith Park with close views of the sign.
 
@@ -444,7 +444,7 @@ Hikes & nature Fitness & outdoor sports
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 6060 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 6060 Wilshire Blvd
 
 One of the world's great car museums, behind its famous ribbon-wrapped facade.
 
@@ -458,7 +458,7 @@ Museums
 
 Free
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5801 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5801 Wilshire Blvd
 
 Ice Age asphalt seeps and active excavation sites in the park. The museum building is closed for renovation until about 2028, but much of the park stays open.
 
@@ -472,7 +472,7 @@ Parks Landmarks & sights
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 647 N San Vicente Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 647 N San Vicente Blvd
 
 The city's main park, with a modern playground, courts, a dog park and the library next door.
 
@@ -486,7 +486,7 @@ Parks Dog-friendly Fitness & outdoor sports
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7377 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7377 Santa Monica Blvd
 
 A busy neighborhood park with tennis and pickleball courts, a playground and free summer concerts.
 
@@ -500,7 +500,7 @@ Parks Fitness & outdoor sports
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 1000 Kings Rd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 1000 Kings Rd
 
 A small, shady pocket park with water features and a toddler playground.
 
@@ -516,7 +516,7 @@ Parks
 
 $
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1814 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1814 W Sunset Blvd
 
 A retro soda fountain for ice cream.
 
@@ -530,7 +530,7 @@ Bakeries & dessert
 
 Free
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 751 Echo Park Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 751 Echo Park Ave
 
 A palm-ringed lake with swan pedal boats, a fountain and a walking loop. The lotus bed blooms each summer.
 
@@ -544,7 +544,7 @@ Parks Landmarks & sights
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1000 Vin Scully Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1000 Vin Scully Ave
 
 The Dodgers' hilltop home in Chavez Ravine, right above the neighborhood.
 
@@ -558,7 +558,7 @@ Landmarks & sights
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · Vermont Ave entrance
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · Vermont Ave entrance
 
 More than 4,000 acres of trails, canyons and picnic lawns right behind the neighborhood.
 
@@ -572,7 +572,7 @@ Parks Hikes & nature Dog-friendly
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4700 Western Heritage Way
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4700 Western Heritage Way
 
 A big museum of the American West inside Griffith Park.
 
@@ -586,7 +586,7 @@ Museums
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 5200 Zoo Dr
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 5200 Zoo Dr
 
 A free outdoor railroad museum in Griffith Park where kids can climb on real trains.
 
@@ -602,7 +602,7 @@ Parks
 
 Free
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino/#eat) · 16756 Moorpark St
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino#eat) · 16756 Moorpark St
 
 A small historic park with an 1800s adobe, a spring-fed duck pond and citrus trees.
 
@@ -616,7 +616,7 @@ Parks Landmarks & sights
 
 $
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 4989 Sepulveda Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 4989 Sepulveda Blvd
 
 Three castle-themed mini golf courses plus batting cages and an arcade, open since 1974.
 
@@ -630,7 +630,7 @@ Golf
 
 Free
 
-[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys/#eat) · 6300 Balboa Blvd
+[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys#eat) · 6300 Balboa Blvd
 
 A big park around a lake with a 1.3-mile loop path, paddle boats and plenty of birds.
 
@@ -644,7 +644,7 @@ Parks Dog-friendly
 
 Free
 
-[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills/#eat) · 5800 Topanga Canyon Blvd
+[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills#eat) · 5800 Topanga Canyon Blvd
 
 A big, shady lawn that hosts free concerts in the summer.
 

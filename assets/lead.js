@@ -314,7 +314,7 @@
           + (AD ? open.map((r) => { const g = AD.g.find((x) => x.r === r); if (!g) return ''; return `<div class="lf-hg"><div class="lf-hgt"><span>${esc(regLabel(r))}</span><button type="button" class="lf-h lf-any${S.any.includes(r) ? ' on' : ''}" data-any="${esc(r)}">Anywhere here</button></div><div class="lf-hc">${g.h.map((h) => `<button type="button" class="lf-h${S.h.includes(h[1]) ? ' on' : ''}" data-h="${esc(h[1])}" aria-pressed="${S.h.includes(h[1])}">${esc(h[1])}</button>`).join('')}</div></div>`; }).join('') : '')
           + (S.x.length ? `<div class="lf-tags">${S.x.map((x) => `<button type="button" class="lf-tag" data-x="${esc(x)}" aria-label="Remove ${esc(x)}">${esc(x)} <i>&times;</i></button>`).join('')}</div>` : '')
           + `<div class="lf-asw"><input class="lf-in lf-as" name="_q" placeholder="Search a neighborhood, pocket or ZIP, like Bird Streets or 90066" autocomplete="off"><div class="lf-sug lf-asug" role="listbox" hidden></div></div>`
-          + `<p class="lf-alink">Not sure yet? <a href="/neighborhoods/">Compare all 40 neighborhoods</a> or <a href="/neighborhoods/map/">see every pocket on the map</a>. Your answers stay saved.</p>`;
+          + `<p class="lf-alink">Not sure yet? <a href="/neighborhoods">Compare all 40 neighborhoods</a> or <a href="/neighborhoods/map">see every pocket on the map</a>. Your answers stay saved.</p>`;
       }
       if (s.t === 'money') {
         const C = SC[s.sc || 'buy'], lo = A._lo != null ? A._lo : near(C, C.lo), hi = A._hi != null ? A._hi : near(C, C.hi), top = C.v.length - 1, pc = (x) => (100 * x / top).toFixed(2);
@@ -355,7 +355,7 @@
 <div class="lf-body">${body}</div>
 <p class="lf-err" role="alert"></p>
 <div class="lf-nav">${needsBtn ? `<button type="button" class="btn solid big lf-go">${esc(s.btn || (inPost ? 'Next' : 'Continue'))}</button>` : ''}${(inPost || (!s.req && s.t !== 'contact' && s.t !== 'record')) ? '<button type="button" class="lf-skip">Skip</button>' : ''}</div>
-${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to opt out. <a href="/privacy/">Privacy</a></p>` : ''}`;
+${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you agree Nathaniel can contact you by call, text or email about real estate, including his weekly newsletter. Reply STOP to opt out. <a href="/privacy">Privacy</a></p>` : ''}`;
       const first = root.querySelector('input.lf-in, textarea.lf-in');
       if (first && root.dataset.started && s.t !== 'areas') first.focus({ preventScroll: true });
       if (s.t === 'record' && !A._rec.z) zoneFor(A._rec);

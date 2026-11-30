@@ -23,7 +23,7 @@ Ventura Boulevard's restaurants and shops, the Sherman Oaks Galleria, Westfield 
 
 Sherman Oaks is a City of LA neighborhood in the south Valley where the 405 meets the 101, a straight shot over the hill to the Westside.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views)
 
 ## At a glance
 
@@ -93,7 +93,7 @@ You work on the Westside and want a Valley house.
 
 You can't stand the 405.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=sherman-oaks&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=sherman-oaks&b=studio-city)
 
 The rules here
 
@@ -103,7 +103,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

@@ -23,7 +23,7 @@ Before the fire it was the Westside's small town: a village center, canyon trail
 
 Pacific Palisades is part of the City of LA, between Santa Monica and Malibu. The January 2025 Palisades Fire destroyed thousands of homes here, and much of the community is now in rebuild.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -283,7 +283,7 @@ You want space, the coast and a long-term hold, and you're comfortable buying in
 
 You need a finished neighborhood and everyday services right now.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=pacific-palisades&b=brentwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=pacific-palisades&b=brentwood)
 
 The rules here
 
@@ -293,7 +293,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -621,14 +621,6 @@ LA News
 ## Pacific Palisades in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-Storm
-
-### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
-
-LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
 
 Weather
 

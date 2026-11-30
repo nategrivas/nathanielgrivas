@@ -23,7 +23,7 @@ North of Montana Avenue is the quiet, polished side: wide streets, big trees and
 
 Santa Monica is its own city, about eight square miles of bluffs and flats between Pacific Palisades, Brentwood and Venice. It runs its own transfer tax, rent control and school district, so the rules change the second you cross the city line.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury)
 
 ## At a glance
 
@@ -117,7 +117,7 @@ You want the beach, walkability and a train line, and you're fine paying for all
 
 You want the most space for the money, or you don't want summer beach traffic near your street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=santa-monica) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=santa-monica&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare](https://www.nathanielgrivas.com/tools/compare?a=santa-monica&b=venice)
 
 The rules here
 
@@ -127,7 +127,7 @@ The rules here
 - **Rent control:** Santa Monica rent control covers most apartments built before April 10, 1979
 - **Public schools:** Santa Monica-Malibu Unified (SMMUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

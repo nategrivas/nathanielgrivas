@@ -23,7 +23,7 @@ Suburban and steady: Kentwood and Westport Heights for houses, the Sepulveda and
 
 Westchester grew up in the 1940s around LAX and the aircraft plants. It's a City of LA neighborhood with Loyola Marymount University on the bluff above Playa Vista.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value)
 
 ## At a glance
 
@@ -87,7 +87,7 @@ You want a house and a yard on the Westside for less, and you fly a lot.
 
 Plane noise bothers you.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=westchester&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=westchester&b=playa-del-rey)
 
 The rules here
 
@@ -97,7 +97,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -364,14 +364,6 @@ LA News
 ## Westchester in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-Transit
-
-### Today is the busiest day of the Thanksgiving rush at LAX
-
-LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
 
 Earthquake
 

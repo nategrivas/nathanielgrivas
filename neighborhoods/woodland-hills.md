@@ -23,7 +23,7 @@ Warner Center has Westfield Topanga and The Village for shopping and dinner. Top
 
 Woodland Hills is a City of LA neighborhood at the west end of the Valley, next to Calabasas and Topanga.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet)
 
 ## At a glance
 
@@ -87,7 +87,7 @@ You want space, a pool and trails.
 
 You commute to Santa Monica every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=woodland-hills&b=tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=woodland-hills&b=tarzana)
 
 The rules here
 
@@ -97,7 +97,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

@@ -23,7 +23,7 @@ Sunday means the Mar Vista Farmers Market on Grand View Boulevard. Venice Boulev
 
 Mar Vista is a City of LA neighborhood between Venice, Culver City and Palms. It grew up after World War II, and it's one of the most active new-construction areas on the Westside.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want a house with a yard on the Westside and quick freeway access.
 
 You want to walk to most of what you need.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=mar-vista&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=mar-vista&b=venice)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

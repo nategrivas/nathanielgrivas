@@ -23,7 +23,7 @@ The NoHo Arts District's small theaters and bars, Lankershim Boulevard, and a qu
 
 North Hollywood is a City of LA neighborhood in the east Valley, where the Metro B Line ends and connects to the G Line busway across the Valley.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want a train, a scene and Valley prices.
 
 You want leafy, quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=north-hollywood&b=valley-village)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=north-hollywood&b=valley-village)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

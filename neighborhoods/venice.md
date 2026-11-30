@@ -23,7 +23,7 @@ Abbot Kinney Boulevard is the dinner-and-shopping strip. Ocean Front Walk, the s
 
 Venice is part of the City of Los Angeles, between Santa Monica and Marina del Rey. Abbot Kinney built it in 1905 as Venice of America, and LA annexed it in 1926.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife)
 
 ## At a glance
 
@@ -111,7 +111,7 @@ You want to walk to the beach and to dinner, and you like energy around you.
 
 You want quiet weekends or a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=venice&b=santa-monica)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=venice&b=santa-monica)
 
 The rules here
 
@@ -121,7 +121,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -901,14 +901,6 @@ LA News
 ## Venice in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-Real estate
-
-### Coastal Commission clears a 20-unit building on Venice's Main Street
-
-The California Coastal Commission upheld the city's approval of a five-story building at 1410-1422 S. Main St. in Venice, rejecting an appeal from neighbors who raised coastal access, traffic and safety concerns. The project pairs 20 apartments, four of them reserved for very low-income households, with a ground-floor restaurant and 28 parking spaces. Commission staff had recommended approval.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Urbanize LA](https://la.urbanize.city/post/coastal-commission-upholds-approval-project-1410-s-main-st-venice), [The Real Deal](https://therealdeal.com/la/2026/11/25/california-officials-deny-appeal-against-venice-apartments/)
 
 Beaches
 

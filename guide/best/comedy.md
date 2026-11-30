@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 9820 Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 9820 Washington Blvd
 
 A former movie house with its neon sign intact, now staging adventurous theater.
 
@@ -28,7 +28,7 @@ A former movie house with its neon sign intact, now staging adventurous theater.
 
 $$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9390 N Santa Monica Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9390 N Santa Monica Blvd
 
 A performing arts center in a converted 1933 post office, booking everything from jazz to comedy.
 
@@ -48,7 +48,7 @@ What's my home worth? Find me a home
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6233 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6233 Hollywood Blvd
 
 An Art Deco palace for touring Broadway musicals.
 
@@ -62,7 +62,7 @@ Landmarks & sights
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 7001 Franklin Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 7001 Franklin Ave
 
 A private club for magicians in a Victorian mansion, with nightly shows.
 
@@ -76,7 +76,7 @@ Landmarks & sights
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8288 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8288 Santa Monica Blvd
 
 The original home of WeHo drag brunch, plus drag bingo nights. You go for the show more than the food.
 
@@ -90,7 +90,7 @@ Brunch
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8433 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8433 Sunset Blvd
 
 LA's most famous comedy club, with stand-up every night and surprise drop-ins from big names.
 
@@ -104,7 +104,7 @@ Late night
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8001 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8001 Sunset Blvd
 
 A Strip comedy club known for celebrity sets.
 
@@ -118,7 +118,7 @@ A Strip comedy club known for celebrity sets.
 
 $
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 4356 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 4356 W Sunset Blvd
 
 A dive-y gay dance bar with a mixed, local crowd, cheap drinks and events in the back room that are actually fun.
 

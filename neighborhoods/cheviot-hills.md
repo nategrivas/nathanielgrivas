@@ -23,7 +23,7 @@ Cheviot Hills Recreation Center has tennis courts, a pool and even an archery ra
 
 Cheviot Hills and Rancho Park are City of LA neighborhoods between Century City, Palms and Culver City, wrapped around the Rancho Park golf course and Hillcrest Country Club.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -176,7 +176,7 @@ You want a quiet residential street with a big public park in walking distance.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=cheviot-hills&b=century-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=cheviot-hills&b=century-city)
 
 The rules here
 
@@ -186,7 +186,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

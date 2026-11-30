@@ -14,7 +14,7 @@ Local LA
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23000 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23000 Pacific Coast Hwy
 
 Malibu's historic pier next to the famous point break.
 
@@ -28,7 +28,7 @@ Beaches Landmarks & sights
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · Zuma Beach
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · Zuma Beach
 
 A huge, clean stretch of sand with lifeguards, showers and easy parking right next to the water.
 
@@ -42,7 +42,7 @@ Beaches Kids & family
 
 $
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4101 Admiralty Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4101 Admiralty Way
 
 A calm, wave-free harbor beach with a lifeguard, a playground and easy kayak and paddleboard launching.
 
@@ -56,7 +56,7 @@ Beaches Kids & family
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 542 Palisades Dr
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 542 Palisades Dr
 
 A karate dojo that has taught in the Palisades for more than 40 years and reopened in June 2026.
 
@@ -70,7 +70,7 @@ Kids & family
 
 Free
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Ocean Front Walk
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Ocean Front Walk
 
 Wide, sandy beach with the bike path running south to Venice and beyond.
 
@@ -84,7 +84,7 @@ Beaches
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1800 Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1800 Ocean Front Walk
 
 The famous concrete bowls by the sand, often mid-video shoot. Watch from the fence.
 
@@ -98,7 +98,7 @@ Landmarks & sights
 
 $
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1800 Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1800 Ocean Front Walk
 
 The outdoor bodybuilding gym where Arnold trained. Fun to watch, and you can train there yourself.
 
@@ -112,7 +112,7 @@ Landmarks & sights
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Ocean Front Walk
 
 LA's best people-watching, wide soft sand and the flat bike path that runs about 22 miles up and down the coast.
 
@@ -126,7 +126,7 @@ Beaches Landmarks & sights
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Ocean Front Walk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Ocean Front Walk
 
 The legendary pickup courts by the boardwalk, where a lot of NBA careers got noticed.
 
@@ -142,7 +142,7 @@ Landmarks & sights
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 2660 Westridge Rd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 2660 Westridge Rd
 
 A dog-friendly ridge hike with an easy fire road and a steeper parallel trail, and views from downtown to the ocean.
 
@@ -156,7 +156,7 @@ Hikes & nature Dog-friendly
 
 Free
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 2551 Motor Ave
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 2551 Motor Ave
 
 A big park with tennis courts, a pool, ball fields, basketball and an off-leash dog area.
 
@@ -170,7 +170,7 @@ Parks Dog-friendly Kids & family
 
 Free
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 6300 Hetzler Rd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 6300 Hetzler Rd
 
 A steep 282-step staircase up to a 360-degree view from the ocean to downtown.
 
@@ -184,7 +184,7 @@ Hikes & nature Landmarks & sights
 
 Free
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 11430 Woodbine St
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 11430 Woodbine St
 
 The neighborhood's big park, with a pool, tennis and basketball courts, a roller hockey rink, ball fields and shaded picnic areas.
 
@@ -204,7 +204,7 @@ What's my home worth? Find me a home
 
 Free
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7600 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7600 Beverly Blvd
 
 A big, shady park next to The Grove with lawns, walking paths and sports facilities.
 
@@ -218,7 +218,7 @@ Parks Dog-friendly Kids & family
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 2000 N Fuller Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 2000 N Fuller Ave
 
 LA's most famous city hike, with dirt trails and big views right above Hollywood.
 
@@ -232,7 +232,7 @@ Hikes & nature Dog-friendly
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 3400 N Beachwood Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 3400 N Beachwood Dr
 
 Guided horseback rides in Griffith Park with close views of the sign.
 
@@ -246,7 +246,7 @@ Hikes & nature Kids & family
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 647 N San Vicente Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 647 N San Vicente Blvd
 
 The city's main park, with a modern playground, courts, a dog park and the library next door.
 
@@ -260,7 +260,7 @@ Parks Kids & family Dog-friendly
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7377 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7377 Santa Monica Blvd
 
 A busy neighborhood park with tennis and pickleball courts, a playground and free summer concerts.
 
@@ -276,7 +276,7 @@ Parks Kids & family
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · N Berendo St
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · N Berendo St
 
 A historic public staircase that gives you a real workout on the way toward Griffith Park.
 
@@ -290,7 +290,7 @@ Hikes & nature
 
 Free
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Silver Lake Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Silver Lake Blvd
 
 The neighborhood's centerpiece: a loop for running, a meadow for picnics and room for dogs.
 
@@ -304,7 +304,7 @@ Parks Dog-friendly
 
 Free
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Throughout the hills
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Throughout the hills
 
 Dozens of public stairways wind through the hillsides, a way to see the neighborhood off the main streets.
 

@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 22333 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 22333 Pacific Coast Hwy
 
 A well-run espresso bar with a garden patio out back.
 
@@ -26,7 +26,7 @@ A well-run espresso bar with a garden patio out back.
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 29169 Heathercliff Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 29169 Heathercliff Rd
 
 A busy French-style cafe near Point Dume, popular after a morning hike.
 
@@ -40,7 +40,7 @@ Breakfast Bakeries & dessert
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 34 Washington Blvd
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 34 Washington Blvd
 
 A two-story beach cafe by the Venice Pier that regulars hit every morning, with fresh juices and sandwiches.
 
@@ -54,7 +54,7 @@ Breakfast Healthy & plant-based
 
 $
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · Marina del Rey
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · Marina del Rey
 
 A coffee bar and gelato shop with classic and creative flavors.
 
@@ -68,7 +68,7 @@ Bakeries & dessert Kids & family
 
 $
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 200 Culver Blvd, Suite C
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 200 Culver Blvd, Suite C
 
 A small neighborhood cafe with vintage photos of the area and solid breakfast sandwiches.
 
@@ -82,7 +82,7 @@ Breakfast
 
 $
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 427 Culver Blvd
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 427 Culver Blvd
 
 A tiny coffee bar with a patio over the wetlands and a Greek food truck out back. Open Wednesday through Sunday.
 
@@ -96,7 +96,7 @@ Breakfast
 
 $
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1614 Ocean Park Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1614 Ocean Park Blvd
 
 A counter-service bagel shop with good coffee and fresh, seasonal toppings. It's become the Ocean Park morning stop.
 
@@ -110,7 +110,7 @@ Breakfast Cheap eats
 
 $
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 56 Windward Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 56 Windward Ave
 
 A tiny espresso bar a few steps off the boardwalk. People describe it as a friendly escape from the crowds, and the weekend line regularly spills onto the sidewalk.
 
@@ -122,7 +122,7 @@ A tiny espresso bar a few steps off the boardwalk. People describe it as a frien
 
 $
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 671 Rose Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 671 Rose Ave
 
 Organic, house-roasted coffee from one of LA's best-known local roasters. Discover LA and longtime regulars point to the Rose Avenue shop as the Venice location worth the trip.
 
@@ -134,7 +134,7 @@ Organic, house-roasted coffee from one of LA's best-known local roasters. Discov
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1331 Abbot Kinney Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1331 Abbot Kinney Blvd
 
 An airy, lab-like coffee bar that holds one of the highest Foursquare scores in Venice. Regulars rate the coffee and warn that it's busy and very much a scene.
 
@@ -146,7 +146,7 @@ An airy, lab-like coffee bar that holds one of the highest Foursquare scores in 
 
 $
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1001 Venice Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1001 Venice Blvd
 
 An espresso bar inside a custom motorcycle and surf shop. Visitors like browsing the bikes and boards while they wait.
 
@@ -160,7 +160,7 @@ Shopping
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1604 Pacific Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1604 Pacific Ave
 
 A bright, plant-filled Australian-style cafe a block from the sand. It's known first for brunch, and coffee guides rank it with Venice's best.
 
@@ -176,7 +176,7 @@ Brunch Breakfast
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11640 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11640 San Vicente Blvd
 
 A small European-style espresso bar that's been Brentwood's neighborhood coffee stop for years.
 
@@ -188,7 +188,7 @@ A small European-style espresso bar that's been Brentwood's neighborhood coffee 
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 13050 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 13050 San Vicente Blvd
 
 A bright, friendly cafe at the west end of San Vicente with protein-forward breakfasts and creative lattes.
 
@@ -202,7 +202,7 @@ Breakfast Healthy & plant-based
 
 $$
 
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city/#eat) · 1751 Ensley Ave
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city#eat) · 1751 Ensley Ave
 
 A neighborhood bakery cafe with pastries, sandwiches and a small patio off Santa Monica Boulevard.
 
@@ -216,7 +216,7 @@ Breakfast Bakeries & dessert Lunch
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10117 Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10117 Washington Blvd
 
 A decades-old roaster with a cult following, an eclectic room full of tins and instruments, and a line out the door.
 
@@ -228,7 +228,7 @@ A decades-old roaster with a cult following, an eclectic room full of tins and i
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10606 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10606 Culver Blvd
 
 A calm, minimal new cafe with carefully made espresso and creative matcha.
 
@@ -240,7 +240,7 @@ A calm, minimal new cafe with carefully made espresso and creative matcha.
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 3829 Main St
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 3829 Main St
 
 A quiet retro cafe downtown that works for a solo lunch.
 
@@ -254,7 +254,7 @@ Breakfast Bakeries & dessert
 
 $
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 12511 Venice Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 12511 Venice Blvd
 
 The neighborhood's coffee hangout, roasting on site with playful drinks and a shaded patio. It has its own small parking lot.
 
@@ -266,7 +266,7 @@ The neighborhood's coffee hangout, roasting on site with playful drinks and a sh
 
 $
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3838 S Centinela Ave
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3838 S Centinela Ave
 
 A big, calm cafe with a courtyard and long tables that make it one of the easiest places to work in Mar Vista.
 
@@ -278,7 +278,7 @@ A big, calm cafe with a courtyard and long tables that make it one of the easies
 
 $
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3759 Sawtelle Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3759 Sawtelle Blvd
 
 A bright little cafe with a roomy patio, creative matcha drinks and a dog-friendly policy.
 
@@ -292,7 +292,7 @@ Dog-friendly
 
 $
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 12912 Venice Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 12912 Venice Blvd
 
 A surf-themed cafe and shop with plenty of seating and outlets, plus occasional night markets.
 
@@ -304,7 +304,7 @@ A surf-themed cafe and shop with plenty of seating and outlets, plus occasional 
 
 $
 
-[Palms](https://www.nathanielgrivas.com/neighborhoods/palms/#eat) · 3570 Motor Ave
+[Palms](https://www.nathanielgrivas.com/neighborhoods/palms#eat) · 3570 Motor Ave
 
 A small, friendly espresso bar on Motor known for Australian-style coffee and a well-made matcha.
 
@@ -316,7 +316,7 @@ A small, friendly espresso bar on Motor known for Australian-style coffee and a 
 
 $
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 1173 S Robertson Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 1173 S Robertson Blvd
 
 A small, friendly coffee and boba shop with house-made syrups.
 
@@ -328,7 +328,7 @@ A small, friendly coffee and boba shop with house-made syrups.
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 11309 Mississippi Ave
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 11309 Mississippi Ave
 
 A Korean-Japanese cafe with house-roasted coffee and fresh-baked specialty pretzels.
 
@@ -342,7 +342,7 @@ Bakeries & dessert
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 11705 National Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 11705 National Blvd
 
 A cheerful all-day cafe with lots of vegan, vegetarian and high-protein options and plenty of seating.
 
@@ -356,7 +356,7 @@ Breakfast Healthy & plant-based
 
 $
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 7403 S La Tijera Blvd
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 7403 S La Tijera Blvd
 
 A coffee roaster with a roomy cafe, good wifi and easy parking, popular for working.
 
@@ -368,7 +368,7 @@ A coffee roaster with a roomy cafe, good wifi and easy parking, popular for work
 
 $$
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 8751 S La Tijera Blvd
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 8751 S La Tijera Blvd
 
 A busy corner cafe minutes from LAX with a long breakfast menu and house-made biscuits.
 
@@ -382,7 +382,7 @@ Breakfast Brunch
 
 $
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 939 Broxton Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 939 Broxton Ave
 
 A Yemeni coffeehouse with comfortable seating upstairs, board games and late hours. A favorite study spot.
 
@@ -396,7 +396,7 @@ Late night
 
 $
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1427 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1427 Westwood Blvd
 
 A cozy local coffee shop with good music and Wi-Fi.
 
@@ -414,7 +414,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 459 N Roxbury Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 459 N Roxbury Dr
 
 A bright corner cafe that has become the Beverly Hills breakfast burrito spot. The kitchen cooks without seed oils, and the matcha menu is as big a draw as the coffee.
 
@@ -430,7 +430,7 @@ Breakfast Healthy & plant-based
 
 $
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8151 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8151 W 3rd St
 
 A small specialty coffee shop with a walk-up window, outdoor seating and its own parking.
 
@@ -442,7 +442,7 @@ A small specialty coffee shop with a walk-up window, outdoor seating and its own
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8048 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8048 W 3rd St
 
 A Japanese cafe known for tall souffle pancakes and omurice. Expect a short wait.
 
@@ -456,7 +456,7 @@ Breakfast Brunch
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8361 Beverly Blvd
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8361 Beverly Blvd
 
 A longtime brunch spot with strong coffee and a busy sidewalk patio.
 
@@ -470,7 +470,7 @@ Brunch
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7311 Melrose Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7311 Melrose Ave
 
 A competition-level specialty roaster with single-origin pour-overs and tasting flights.
 
@@ -482,7 +482,7 @@ A competition-level specialty roaster with single-origin pour-overs and tasting 
 
 $
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7201 Melrose Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7201 Melrose Ave
 
 A calm Melrose cafe with plenty of seating and outlets, good for getting work done.
 
@@ -494,7 +494,7 @@ A calm Melrose cafe with plenty of seating and outlets, good for getting work do
 
 $
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6115 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6115 Sunset Blvd
 
 A bright new coffee bar with house-made syrups, plenty of seating, Wi-Fi and outlets.
 
@@ -506,7 +506,7 @@ A bright new coffee bar with house-made syrups, plenty of seating, Wi-Fi and out
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6290 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6290 Hollywood Blvd
 
 A Yemeni coffeehouse near the Pantages, open late, with spiced lattes and rich desserts.
 
@@ -520,7 +520,7 @@ Bakeries & dessert Late night
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5657 Wilshire Blvd, Suite 150
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5657 Wilshire Blvd, Suite 150
 
 A family-owned cafe with good espresso drinks, sandwiches and a small sidewalk patio.
 
@@ -534,7 +534,7 @@ Lunch
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 866 Huntley Dr
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 866 Huntley Dr
 
 A specialty coffee bar with a rotating menu of house drinks and guest roasters.
 
@@ -546,7 +546,7 @@ A specialty coffee bar with a rotating menu of house drinks and guest roasters.
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8925 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8925 Melrose Ave
 
 A big indoor-outdoor cafe from the Santa Cruz roaster, and one of the easiest places in WeHo to work for an hour.
 
@@ -558,7 +558,7 @@ A big indoor-outdoor cafe from the Santa Cruz roaster, and one of the easiest pl
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 510 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 510 N Robertson Blvd
 
 A plant-filled cafe on Robertson built for slow mornings. There's no Wi-Fi on purpose.
 
@@ -572,7 +572,7 @@ Healthy & plant-based
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8157 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8157 Santa Monica Blvd
 
 A tiny pop-music-themed cafe that regulars treat like a secret. The lattes are named after songs and the Mexican breakfast plates are the surprise.
 
@@ -586,7 +586,7 @@ Breakfast
 
 $
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7962 Fountain Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7962 Fountain Ave
 
 A small neighborhood coffee shop on Fountain with a friendly counter and fun flavored lattes.
 
@@ -602,7 +602,7 @@ Cheap eats
 
 $
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 4972 Hollywood Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 4972 Hollywood Blvd
 
 A roomy neighborhood cafe in a converted industrial space, with a calm back area for working.
 
@@ -614,7 +614,7 @@ A roomy neighborhood cafe in a converted industrial space, with a calm back area
 
 $
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1294 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1294 Sunset Blvd
 
 A bright, roomy cafe with free Wi-Fi, great croissants and no charge for alternative milks.
 
@@ -626,7 +626,7 @@ A bright, roomy cafe with free Wi-Fi, great croissants and no charge for alterna
 
 $
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1559 Echo Park Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1559 Echo Park Ave
 
 A small, sunny roaster's cafe with a long bar and very fresh beans to take home.
 
@@ -638,7 +638,7 @@ A small, sunny roaster's cafe with a long bar and very fresh beans to take home.
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1532 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1532 Sunset Blvd
 
 A relaxed neighborhood coffee bar that's been on Sunset for more than a decade.
 
@@ -650,7 +650,7 @@ A relaxed neighborhood coffee bar that's been on Sunset for more than a decade.
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1936 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1936 Hillhurst Ave
 
 A minimalist espresso bar that many coffee people rank among the best in LA. The line moves faster than it looks.
 
@@ -662,7 +662,7 @@ A minimalist espresso bar that many coffee people rank among the best in LA. The
 
 $
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4459 Sunset Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4459 Sunset Blvd
 
 A two-story cafe at the bottom of Los Feliz with strong, espresso-heavy drinks and a friendly counter.
 
@@ -674,7 +674,7 @@ A two-story cafe at the bottom of Los Feliz with strong, espresso-heavy drinks a
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3922 Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3922 Sunset Blvd
 
 The neighborhood's long-running coffee bar at Sunset Junction, and a people-watching post.
 
@@ -686,7 +686,7 @@ The neighborhood's long-running coffee bar at Sunset Junction, and a people-watc
 
 $
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 2900 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 2900 W Sunset Blvd
 
 A 50-year-old Cuban bakery that still gets the classics right. It's small, so get there early.
 
@@ -700,7 +700,7 @@ Breakfast Bakeries & dessert Cheap eats
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 654 N Hoover St
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 654 N Hoover St
 
 An all-day spot with strong coffee and a relaxed hillside patio out back.
 
@@ -716,7 +716,7 @@ Breakfast Lunch
 
 $
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino/#eat) · 16550 Ventura Blvd, #110
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino#eat) · 16550 Ventura Blvd, #110
 
 A friendly coffee bar that also makes rolled ice cream.
 
@@ -728,7 +728,7 @@ A friendly coffee bar that also makes rolled ice cream.
 
 $
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 5300 Lankershim Blvd, Suite 115
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 5300 Lankershim Blvd, Suite 115
 
 A bright Arts District coffee bar with creative lattes and plenty of dairy-free and sugar-free options.
 
@@ -740,7 +740,7 @@ A bright Arts District coffee bar with creative lattes and plenty of dairy-free 
 
 $
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 5050 Vineland Ave
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 5050 Vineland Ave
 
 A bakery cafe with a hidden, plant-filled back patio and generous breakfast plates.
 
@@ -754,7 +754,7 @@ Bakeries & dessert Breakfast Lunch
 
 $
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 14622 Ventura Blvd, Ste 116
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 14622 Ventura Blvd, Ste 116
 
 A bright specialty coffee bar with good pastries and a few patio tables.
 
@@ -766,7 +766,7 @@ A bright specialty coffee bar with good pastries and a few patio tables.
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11706 Moorpark St
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11706 Moorpark St
 
 A busy neighborhood coffee shop with well-balanced espresso drinks and good pastries.
 
@@ -780,7 +780,7 @@ Breakfast
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · Ventura Blvd
 
 An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.
 
@@ -794,7 +794,7 @@ Breakfast Lunch Bakeries & dessert
 
 $$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 19239 Ventura Blvd
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 19239 Ventura Blvd
 
 A newer Persian cafe with a calm, sunny room, creative drinks and good breakfast toasts.
 

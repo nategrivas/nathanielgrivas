@@ -23,7 +23,7 @@ Downtown Culver City has the restaurants, theaters and the Metro E Line station.
 
 Culver City is an independent city of about five square miles surrounded by Los Angeles. It's home to Sony Pictures Studios and Amazon Studios, and it runs its own schools, rent control and transfer tax.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -123,7 +123,7 @@ You want a small-city feel, walkable dinners and a train.
 
 You're selling above $1.5M and want to avoid an extra transfer tax.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=culver-city) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=culver-city&b=palms)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare](https://www.nathanielgrivas.com/tools/compare?a=culver-city&b=palms)
 
 The rules here
 
@@ -133,7 +133,7 @@ The rules here
 - **Rent control:** Culver City rent control covers most apartments built before February 1, 1995
 - **Public schools:** Culver City Unified (CCUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

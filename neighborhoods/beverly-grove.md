@@ -23,7 +23,7 @@ West Third Street for shops and restaurants, Melrose Place for boutiques, La Cie
 
 Beverly Grove is the City of LA neighborhood between West Hollywood, Beverly Hills and the Fairfax District, home to Cedars-Sinai and the Beverly Center.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -93,7 +93,7 @@ You want a central, walkable spot, or a duplex to live in and rent out.
 
 You want a big backyard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=beverly-grove&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-grove&b=fairfax)
 
 The rules here
 
@@ -103,7 +103,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

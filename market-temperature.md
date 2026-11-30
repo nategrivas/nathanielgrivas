@@ -35,17 +35,17 @@ Active listings and the share showing a price reduction. A lower share means sel
 
 RegionFor saleReducedShare reduced
 
-[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods/#beverly-hills-the-hills)69681 **11.6%**
+[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)69681 **11.6%**
 
-[Central](https://www.nathanielgrivas.com/neighborhoods/#central)54271 **13.1%**
+[Central](https://www.nathanielgrivas.com/neighborhoods#central)54271 **13.1%**
 
-[Eastside](https://www.nathanielgrivas.com/neighborhoods/#eastside)18725 **13.4%**
+[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)18725 **13.4%**
 
-[Coast](https://www.nathanielgrivas.com/neighborhoods/#coast)899122 **13.6%**
+[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)899122 **13.6%**
 
-[Westside](https://www.nathanielgrivas.com/neighborhoods/#westside)693124 **17.9%**
+[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)693124 **17.9%**
 
-[Valley](https://www.nathanielgrivas.com/neighborhoods/#valley)1,331259 **19.5%**
+[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,331259 **19.5%**
 
 How it is measured
 

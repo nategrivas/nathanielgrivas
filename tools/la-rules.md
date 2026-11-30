@@ -27,7 +27,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills) [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista) [Palms](https://www.nathanielgrivas.com/neighborhoods/palms) [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson) [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la) [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air) [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove) [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax) [Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park) [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) [East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood) [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park) [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) [Encino](https://www.nathanielgrivas.com/neighborhoods/encino) [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) [Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda) [Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks) [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) [Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana) [Valley Village](https://www.nathanielgrivas.com/neighborhoods/valley-village) [Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys) [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles)
 
 ### City of Santa Monica
 
@@ -38,7 +38,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=santa-monica)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica)
 
 ### City of Beverly Hills
 
@@ -49,7 +49,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=beverly-hills)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills)
 
 ### City of Culver City
 
@@ -60,7 +60,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=culver-city)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city)
 
 ### City of West Hollywood
 
@@ -71,7 +71,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=west-hollywood)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood)
 
 ### City of Malibu
 
@@ -82,7 +82,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=malibu)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu)
 
 ### Unincorporated LA County
 
@@ -93,7 +93,7 @@ To check an exact address, LA's [ZIMAS](https://zimas.lacity.org/) shows whether
 
 [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey)
 
-[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax/?city=la-county)
+[Run a sale here](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county)
 
 Sources: [LA Office of Finance](https://finance.lacity.gov/faq/measure-ula), [City of Santa Monica](https://santamonica.gov/documentary-transfer-tax-real-property-transfer-tax), [City of Culver City](https://www.culvercity.gov/City-Hall/General-Info-Finance/Local-Voter-Approved-Tax-Measures), [City of West Hollywood](https://weho.org/city-government/city-departments/finance-and-technology-services/taxes/property-taxes), [LA County Registrar-Recorder](https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes), [City of Malibu](https://www.malibucity.org/MUSD). Rent control summaries are simplified and every ordinance has exemptions.
 

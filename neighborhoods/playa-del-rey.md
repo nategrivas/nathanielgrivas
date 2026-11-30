@@ -23,7 +23,7 @@ It feels like a beach town from a few decades ago: a short strip of bars and res
 
 Playa del Rey is a small beach community in the City of LA, between Marina del Rey and LAX, with the Ballona Wetlands on one side and Dockweiler State Beach on the other.
 
-[Beach](https://www.nathanielgrivas.com/neighborhoods/#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo)
+[Beach](https://www.nathanielgrivas.com/neighborhoods#beach) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo)
 
 ## At a glance
 
@@ -75,7 +75,7 @@ You want the beach without the crowds and don't mind plane noise near the south 
 
 You want a big dining scene at your door.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=playa-del-rey&b=playa-vista)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-del-rey&b=playa-vista)
 
 The rules here
 
@@ -85,7 +85,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

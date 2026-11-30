@@ -14,7 +14,7 @@ Local LA
 
 $
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1501 Will Rogers State Park Rd
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1501 Will Rogers State Park Rd
 
 Will Rogers' old ranch, with a polo field, horses and the Inspiration Point trail's big ocean and city views. Some areas are still being repaired.
 
@@ -30,7 +30,7 @@ Hikes & nature Parks Landmarks & sights
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 2660 Westridge Rd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 2660 Westridge Rd
 
 A dog-friendly ridge hike with an easy fire road and a steeper parallel trail, and views from downtown to the ocean.
 
@@ -44,7 +44,7 @@ Hikes & nature Fitness & outdoor sports
 
 Free
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 2551 Motor Ave
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 2551 Motor Ave
 
 A big park with tennis courts, a pool, ball fields, basketball and an off-leash dog area.
 
@@ -58,7 +58,7 @@ Parks Fitness & outdoor sports Kids & family
 
 $
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3759 Sawtelle Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3759 Sawtelle Blvd
 
 A bright little cafe with a roomy patio, creative matcha drinks and a dog-friendly policy.
 
@@ -78,7 +78,7 @@ What's my home worth? Find me a home
 
 Free
 
-[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo/#eat) · 2600 Franklin Canyon Dr
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo#eat) · 2600 Franklin Canyon Dr
 
 A quiet canyon park with a lake and duck pond, shady trails and old-growth trees, minutes from Beverly Hills.
 
@@ -92,7 +92,7 @@ Hikes & nature Parks Kids & family
 
 Free
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 8260 Mulholland Dr
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 8260 Mulholland Dr
 
 A big off-leash dog park in a wooded hollow, with a separate area for small dogs.
 
@@ -108,7 +108,7 @@ Parks
 
 Free
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7600 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7600 Beverly Blvd
 
 A big, shady park next to The Grove with lawns, walking paths and sports facilities.
 
@@ -122,7 +122,7 @@ Parks Kids & family Fitness & outdoor sports
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 2000 N Fuller Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 2000 N Fuller Ave
 
 LA's most famous city hike, with dirt trails and big views right above Hollywood.
 
@@ -136,7 +136,7 @@ Hikes & nature Fitness & outdoor sports
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 3160 Canyon Lake Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 3160 Canyon Lake Dr
 
 A grassy park with one of the closest, clearest views of the Hollywood Sign.
 
@@ -150,7 +150,7 @@ Parks Kids & family
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 647 N San Vicente Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 647 N San Vicente Blvd
 
 The city's main park, with a modern playground, courts, a dog park and the library next door.
 
@@ -166,7 +166,7 @@ Parks Kids & family Fitness & outdoor sports
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · Vermont Ave entrance
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · Vermont Ave entrance
 
 More than 4,000 acres of trails, canyons and picnic lawns right behind the neighborhood.
 
@@ -180,7 +180,7 @@ Parks Hikes & nature Kids & family
 
 Free
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Silver Lake Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Silver Lake Blvd
 
 The neighborhood's centerpiece: a loop for running, a meadow for picnics and room for dogs.
 
@@ -196,7 +196,7 @@ Parks Fitness & outdoor sports
 
 Free
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3493 Laurel Canyon Blvd (trailhead)
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3493 Laurel Canyon Blvd (trailhead)
 
 A shady canyon loop with a steady climb and Valley views, popular with dog walkers.
 
@@ -210,7 +210,7 @@ Hikes & nature Parks
 
 Free
 
-[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys/#eat) · 6300 Balboa Blvd
+[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys#eat) · 6300 Balboa Blvd
 
 A big park around a lake with a 1.3-mile loop path, paddle boats and plenty of birds.
 

@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 13813 Fiji Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 13813 Fiji Way
 
 A touristy spot where the marina view is the reason to go.
 
@@ -28,7 +28,7 @@ Cocktail bars & lounges
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 700 Wilshire Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 700 Wilshire Blvd
 
 A rooftop with an indoor lounge, a pool patio and private couches. Weekends get loud and dressy.
 
@@ -42,7 +42,7 @@ Cocktail bars & lounges
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1332 2nd St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1332 2nd St
 
 A buzzy rooftop restaurant and bar with a beach-house look, one of the busiest scenes downtown.
 
@@ -56,7 +56,7 @@ Dinner
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 10 W Washington Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 10 W Washington Blvd
 
 A two-story bar steps from the sand with better bar food than it needs to have. Weekends are lively.
 
@@ -70,7 +70,7 @@ Cocktail bars & lounges
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1697 Pacific Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1697 Pacific Ave
 
 The rooftop bar a block from the beach, one of the few on this stretch of coast. Reserve for sunset, even as a hotel guest.
 
@@ -86,7 +86,7 @@ Cocktail bars & lounges
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 9355 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 9355 Culver Blvd
 
 A downtown food hall with a laid-back rooftop bar.
 
@@ -106,7 +106,7 @@ What's my home worth? Find me a home
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9388 S Santa Monica Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9388 S Santa Monica Blvd
 
 A three-level pasta palace with reliably excellent handmade pasta. The rooftop bar is walk-in only.
 
@@ -120,7 +120,7 @@ Dinner Date night
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9850 Wilshire Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9850 Wilshire Blvd
 
 A garden-style rooftop 12 floors above Beverly Hills with one of the widest views in the city. It is the see-and-be-seen sunset drink in town, and the prices match.
 
@@ -136,7 +136,7 @@ Cocktail bars & lounges Date night
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Hollywood
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood
 
 A wellness-minded rooftop restaurant known for its happy hour.
 
@@ -150,7 +150,7 @@ Healthy & plant-based Dinner
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1999 N Sycamore Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1999 N Sycamore Ave
 
 A hillside Japanese palace with one of the best views over Hollywood.
 
@@ -164,7 +164,7 @@ Dinner Landmarks & sights
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6126 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6126 Hollywood Blvd
 
 A great mid-size music hall with a rooftop bar over Hollywood Boulevard.
 
@@ -178,7 +178,7 @@ Live music
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1541 N Wilcox Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1541 N Wilcox Ave
 
 A French Riviera-style lounge on the roof of the Thompson Hollywood, with a straight view of the Hollywood Sign. Jazz on Tuesdays, a packed dance floor on Saturdays.
 
@@ -192,7 +192,7 @@ Cocktail bars & lounges Date night
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8430 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8430 Sunset Blvd
 
 A rooftop Art Deco room with one of the best skyline views on the Strip.
 
@@ -206,7 +206,7 @@ Dinner Date night
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 603 N La Cienega Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 603 N La Cienega Blvd
 
 A rooftop bar with big Hollywood Hills views.
 
@@ -220,7 +220,7 @@ Cocktail bars & lounges
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8564 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8564 Melrose Ave
 
 A furniture showroom with a rooftop garden and Hollywood Hills views that feels like a secret.
 
@@ -234,7 +234,7 @@ Shopping
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8440 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8440 Sunset Blvd
 
 The rooftop pool lounge that used to be Skybar, renamed in 2026 when the Mondrian became the Valorian. Day-to-night parties with a view over the whole city.
 
@@ -250,7 +250,7 @@ Cocktail bars & lounges
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1542 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1542 Sunset Blvd
 
 An upstairs bar with a lovely patio and some of the best margaritas on the Eastside.
 

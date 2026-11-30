@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2424 Main St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2424 Main St
 
 A loud, fun cocktail bar that also happens to make very good bubbly-crusted pizza.
 
@@ -28,7 +28,7 @@ Cocktail bars & lounges Pizza
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 101 Wilshire Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 101 Wilshire Blvd
 
 A Baja beach house of a bar on the Fairmont Miramar grounds, with fire pits, living rooms and a crowd that fills it on weekends. Santa Monica's go-to night out.
 
@@ -42,7 +42,7 @@ Cocktail bars & lounges
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 52 Windward Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 52 Windward Ave
 
 A bar that's more than 100 years old, with a Prohibition-era speakeasy downstairs that books live acts. It gets very loud.
 
@@ -56,7 +56,7 @@ Cocktail bars & lounges Live music
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Venice
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Venice
 
 A small dance bar with 80s hits, a disco ball, inventive cocktails and natural wine.
 
@@ -72,7 +72,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 10982 W Pico Blvd
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 10982 W Pico Blvd
 
 A casual Brazilian restaurant with a huge menu that stays open late.
 
@@ -86,7 +86,7 @@ Dinner
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2208 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2208 Sawtelle Blvd
 
 Rich tonkotsu ramen with late hours and cheap rice bowls.
 
@@ -100,7 +100,7 @@ Dinner Cheap eats
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2111 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2111 Sawtelle Blvd
 
 Sawtelle's oldest boba shop.
 
@@ -114,7 +114,7 @@ Cheap eats
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 11700 National Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 11700 National Blvd
 
 A classy cocktail lounge with a small dance floor and local DJs on weekends.
 
@@ -128,7 +128,7 @@ Cocktail bars & lounges
 
 $
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 939 Broxton Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 939 Broxton Ave
 
 A Yemeni coffeehouse with comfortable seating upstairs, board games and late hours. A favorite study spot.
 
@@ -142,7 +142,7 @@ Coffee
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1441 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1441 Westwood Blvd
 
 Thin, crunchy Persian-style pizza, open late on weekends.
 
@@ -156,7 +156,7 @@ Pizza
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1083 Gayley Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1083 Gayley Ave
 
 A roomy Yemeni restaurant built for big groups, serving until 1am.
 
@@ -176,7 +176,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 419 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 419 N Fairfax Ave
 
 The classic Fairfax deli, open late with great people-watching.
 
@@ -190,7 +190,7 @@ Lunch
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6290 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6290 Hollywood Blvd
 
 A Yemeni coffeehouse near the Pantages, open late, with spiced lattes and rich desserts.
 
@@ -204,7 +204,7 @@ Coffee Bakeries & dessert
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 7617 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 7617 Sunset Blvd
 
 A European-style bistro in an old Hollywood haunt with an anything-goes energy.
 
@@ -218,7 +218,7 @@ Dinner Date night
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1611 N El Centro Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1611 N El Centro Ave
 
 A 1970s house party of a bar, entered through a refrigerator door.
 
@@ -232,7 +232,7 @@ Cocktail bars & lounges
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 1113 N Harper Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 1113 N Harper Ave
 
 A retro Tex-Mex roadhouse where nights run late on mezcal and crispy tacos.
 
@@ -246,7 +246,7 @@ Dinner Tacos & Mexican
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9045 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9045 Santa Monica Blvd
 
 A French bistro with a jasmine-covered patio that's perfect before a show at the Troubadour.
 
@@ -260,7 +260,7 @@ Dinner Wine bars
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9071 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9071 Santa Monica Blvd
 
 Red-checked tablecloths, red sauce and decades of Hollywood regulars.
 
@@ -274,7 +274,7 @@ Dinner
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7205 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7205 Santa Monica Blvd
 
 A dark, casual Italian spot that works for a date or a late martini.
 
@@ -288,7 +288,7 @@ Pizza Dinner Cocktail bars & lounges
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7953 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7953 Santa Monica Blvd
 
 The New York cocktail bar's LA outpost, now a relaxed neighborhood spot for very good drinks.
 
@@ -302,7 +302,7 @@ Cocktail bars & lounges
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8433 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8433 Sunset Blvd
 
 LA's most famous comedy club, with stand-up every night and surprise drop-ins from big names.
 
@@ -316,7 +316,7 @@ Comedy & theater
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 401 N La Cienega Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 401 N La Cienega Blvd
 
 A dark, red-booth Italian lounge that has been the city's most reliable celebrity scene since 2014. Getting in without a reservation is hard on weekends.
 
@@ -330,7 +330,7 @@ Cocktail bars & lounges
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9040 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9040 Sunset Blvd
 
 A basement nightclub under the EDITION hotel with a strict door and a dressed-up crowd. The most polished late-night room on the Strip.
 
@@ -344,7 +344,7 @@ Cocktail bars & lounges
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 643 N La Cienega Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 643 N La Cienega Blvd
 
 A small, high-end nightclub on La Cienega known for its Sunday party. Entry is at the door's discretion and most people book a table.
 
@@ -360,7 +360,7 @@ Cocktail bars & lounges
 
 $
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5257 Hollywood Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5257 Hollywood Blvd
 
 A late-night Thai Town standby that is best for stir-fries.
 
@@ -374,7 +374,7 @@ Dinner Cheap eats
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 864 N Virgil Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 864 N Virgil Ave
 
 A stylish little cocktail bar in Virgil Village with a smoking patio.
 
@@ -388,7 +388,7 @@ Cocktail bars & lounges
 
 $
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1185 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1185 W Sunset Blvd
 
 Tijuana-style tacos off the trompo, worth the long line.
 
@@ -402,7 +402,7 @@ Tacos & Mexican Cheap eats
 
 $
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 4356 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 4356 W Sunset Blvd
 
 A dive-y gay dance bar with a mixed, local crowd, cheap drinks and events in the back room that are actually fun.
 
@@ -416,7 +416,7 @@ Cocktail bars & lounges Comedy & theater
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Sunset Blvd
 
 A bright pink lesbian bar in a strip mall where the party spills onto the sidewalk most nights.
 
@@ -432,7 +432,7 @@ Cocktail bars & lounges
 
 $$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 14633 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 14633 Ventura Blvd
 
 A high-energy cantina known for inventive margaritas.
 
@@ -446,7 +446,7 @@ Cocktail bars & lounges
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3787 Cahuenga Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3787 Cahuenga Blvd
 
 A small, long-running jazz club where the menu is giant stuffed baked potatoes.
 
@@ -460,7 +460,7 @@ Live music
 
 $$$$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 5442 Yolanda Ave
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 5442 Yolanda Ave
 
 An upscale kosher Mediterranean tapas restaurant that turns into a party with a DJ later at night.
 

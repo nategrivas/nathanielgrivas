@@ -14,7 +14,7 @@ Local LA
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1415 Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1415 Ocean Ave
 
 A moody basement piano lounge under the Georgian Hotel with a hidden entrance and live singing. Reservations required.
 
@@ -28,7 +28,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 52 Windward Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 52 Windward Ave
 
 A bar that's more than 100 years old, with a Prohibition-era speakeasy downstairs that books live acts. It gets very loud.
 
@@ -44,7 +44,7 @@ Cocktail bars & lounges Late night
 
 $$
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air/#eat) · 2701 N Sepulveda Blvd
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air#eat) · 2701 N Sepulveda Blvd
 
 A cultural center and museum with rotating exhibits, a famous Noah's Ark play space for kids and summer concerts.
 
@@ -58,7 +58,7 @@ Museums Kids & family
 
 $$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9390 N Santa Monica Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9390 N Santa Monica Blvd
 
 A performing arts center in a converted 1933 post office, booking everything from jazz to comedy.
 
@@ -72,7 +72,7 @@ Comedy & theater
 
 $$
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 2580 Cahuenga Blvd E
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 2580 Cahuenga Blvd E
 
 An intimate 1,200-seat outdoor amphitheater built into the hillside, across the freeway from the Hollywood Bowl.
 
@@ -92,7 +92,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 448 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 448 N Fairfax Ave
 
 A kitschy Chinese-American spot made for groups, with a small music room.
 
@@ -106,7 +106,7 @@ Dinner
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 2301 N Highland Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 2301 N Highland Ave
 
 LA's legendary outdoor amphitheater, where a summer picnic and concert is a rite of passage.
 
@@ -120,7 +120,7 @@ Landmarks & sights
 
 $
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6000 Santa Monica Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6000 Santa Monica Blvd
 
 A historic cemetery that hosts summer movie screenings, concerts and morning yoga.
 
@@ -134,7 +134,7 @@ Landmarks & sights Movies
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6126 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6126 Hollywood Blvd
 
 A great mid-size music hall with a rooftop bar over Hollywood Boulevard.
 
@@ -148,7 +148,7 @@ Rooftops & views
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6215 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6215 Sunset Blvd
 
 A big Art Deco ballroom for touring acts.
 
@@ -160,7 +160,7 @@ A big Art Deco ballroom for touring acts.
 
 $
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1623 N Cahuenga Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1623 N Cahuenga Blvd
 
 An intimate room for singer-songwriters.
 
@@ -174,7 +174,7 @@ Date night
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6200 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6200 Hollywood Blvd
 
 A huge independent record store with vinyl, CDs and movies, plus free in-store shows.
 
@@ -188,7 +188,7 @@ Shopping
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9081 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9081 Santa Monica Blvd
 
 A small, legendary music room with great sound.
 
@@ -200,7 +200,7 @@ A small, legendary music room with great sound.
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9009 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9009 Sunset Blvd
 
 A Sunset Strip original with a strong booking calendar. The Rainbow Bar and Grill is next door.
 
@@ -212,7 +212,7 @@ A Sunset Strip original with a strong booking calendar. The Rainbow Bar and Gril
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8901 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8901 Sunset Blvd
 
 The club where the Doors were the house band. These days it books rock, punk and metal.
 
@@ -226,7 +226,7 @@ Landmarks & sights
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7969 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7969 Santa Monica Blvd
 
 A Roaring Twenties supper club from the h.wood group, with live music, a grand bar and one of the hardest reservations in LA. Dress up; this is the room people book for the big night.
 
@@ -242,7 +242,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1822 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1822 Sunset Blvd
 
 A small, dark music room where you can get right up to the band.
 
@@ -254,7 +254,7 @@ A small, dark music room where you can get right up to the band.
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1760 N Vermont Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1760 N Vermont Ave
 
 A classic lounge and steakhouse with old-school cocktails and live music.
 
@@ -268,7 +268,7 @@ Cocktail bars & lounges Dinner
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2700 N Vermont Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2700 N Vermont Ave
 
 A 1929 open-air amphitheater in a canyon, and one of the best places in LA to see a summer show.
 
@@ -280,7 +280,7 @@ A 1929 open-air amphitheater in a canyon, and one of the best places in LA to se
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 240 Virgil Ave
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 240 Virgil Ave
 
 Fun, inventive takes on Filipino classics, with big portions and live music on weekends.
 
@@ -294,7 +294,7 @@ Dinner
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 4212 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 4212 W Sunset Blvd
 
 A doorway on Sunset that opens onto a hidden patio bar, with a little theater for live music and flamenco.
 
@@ -310,7 +310,7 @@ Cocktail bars & lounges
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 5269 Lankershim Blvd
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 5269 Lankershim Blvd
 
 A restored 1920s theater in the Arts District hosting plays, musicals and concerts.
 
@@ -324,7 +324,7 @@ Movies
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3787 Cahuenga Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3787 Cahuenga Blvd
 
 A small, long-running jazz club where the menu is giant stuffed baked potatoes.
 
@@ -338,7 +338,7 @@ Late night
 
 Free
 
-[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills/#eat) · 5800 Topanga Canyon Blvd
+[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills#eat) · 5800 Topanga Canyon Blvd
 
 A big, shady lawn that hosts free concerts in the summer.
 

@@ -14,7 +14,7 @@ Local LA
 
 Free
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 17985 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 17985 Pacific Coast Hwy
 
 The Getty's re-created Roman villa, with Greek and Roman antiquities and gardens above the ocean. Free with a timed reservation.
 
@@ -28,7 +28,7 @@ Museums Landmarks & sights
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1116 Palms Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1116 Palms Blvd
 
 Two artists' home covered floor to roof in tile, paint and ceramics. Nothing else in LA looks like it.
 
@@ -40,7 +40,7 @@ Two artists' home covered floor to roof in tile, paint and ceramics. Nothing els
 
 Free
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Windward Ave and the boardwalk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Windward Ave and the boardwalk
 
 Street art everywhere, including the Touch of Venice mural on Windward that nods to Touch of Evil.
 
@@ -56,7 +56,7 @@ Landmarks & sights
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 1200 Getty Center Dr
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 1200 Getty Center Dr
 
 The hilltop museum with world-class art, gardens and views from downtown to the ocean. Admission is free; parking is paid.
 
@@ -70,7 +70,7 @@ Museums Landmarks & sights
 
 Free
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10808 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10808 Culver Blvd
 
 A Cold War museum with Berlin Wall pieces and a sculpture garden.
 
@@ -84,7 +84,7 @@ Museums
 
 Free
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2015 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2015 Sawtelle Blvd
 
 The pop-culture shop that helped start the modern Sawtelle scene, with a gallery for emerging artists.
 
@@ -98,7 +98,7 @@ Shopping
 
 Free
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 10899 Wilshire Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 10899 Wilshire Blvd
 
 UCLA's free contemporary art museum with a courtyard, a strong shop and free screenings and talks.
 
@@ -118,7 +118,7 @@ What's my home worth? Find me a home
 
 Free
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 456 N Camden Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 456 N Camden Dr
 
 Exhibitions from major contemporary artists in a gallery a block off Rodeo.
 
@@ -130,7 +130,7 @@ Exhibitions from major contemporary artists in a gallery a block off Rodeo.
 
 Free
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 403 Foothill Rd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 403 Foothill Rd
 
 A gallery for emerging artists in a space designed by Ai Weiwei.
 
@@ -144,7 +144,7 @@ A gallery for emerging artists in a space designed by Ai Weiwei.
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Sycamore Ave south of Romaine St
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Sycamore Ave south of Romaine St
 
 A small strip of restaurants, cafes and boutiques with galleries nearby.
 
@@ -158,7 +158,7 @@ Shopping
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5905 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5905 Wilshire Blvd
 
 LA's biggest art museum, with the new David Geffen Galleries inside and Chris Burden's Urban Light lampposts out front.
 
@@ -172,7 +172,7 @@ Museums Landmarks & sights
 
 $
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 835 N Kings Rd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 835 N Kings Rd
 
 Rudolph Schindler's 1922 house, a modern architecture landmark that hosts art shows.
 
@@ -186,7 +186,7 @@ Landmarks & sights
 
 Free
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 626 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 626 N Robertson Blvd
 
 A gallery of LGBTQ+ history exhibits on Robertson.
 
@@ -202,7 +202,7 @@ Museums
 
 $
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4800 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4800 Hollywood Blvd
 
 A hilltop park around Frank Lloyd Wright's Hollyhock House, with summer wine tastings and outdoor movies.
 
@@ -216,7 +216,7 @@ Landmarks & sights Parks
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4633 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4633 Hollywood Blvd
 
 A pop-culture oddities shop that gets stranger the deeper you go, with a lowbrow art gallery in back.
 

@@ -23,7 +23,7 @@ Residential and calm, with Valley Village Park in the middle and Studio City's r
 
 Valley Village is a small City of LA neighborhood between Studio City, Sherman Oaks and North Hollywood.
 
-[Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods/#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard)
+[Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Quiet](https://www.nathanielgrivas.com/neighborhoods#quiet) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard)
 
 ## At a glance
 
@@ -75,7 +75,7 @@ You want Studio City access at a lower price.
 
 You want a walkable main street right outside.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=valley-village&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=valley-village&b=studio-city)
 
 The rules here
 
@@ -85,7 +85,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

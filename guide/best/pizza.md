@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1622 Ocean Park Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1622 Ocean Park Blvd
 
 Lively pizza spot with a semi-hidden back patio that's made for a casual night out.
 
@@ -28,7 +28,7 @@ Dinner
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2723 Wilshire Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2723 Wilshire Blvd
 
 Strong wood-fired pizza in a small room that still works for a date. The lines are shorter than they used to be.
 
@@ -42,7 +42,7 @@ Date night
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2424 Main St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2424 Main St
 
 A loud, fun cocktail bar that also happens to make very good bubbly-crusted pizza.
 
@@ -56,7 +56,7 @@ Cocktail bars & lounges Late night
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1429 Abbot Kinney Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1429 Abbot Kinney Blvd
 
 The restaurant that put Abbot Kinney on the food map. Critics still rate its vegetable dishes and pizzas highly; expect it to be loud and packed.
 
@@ -70,7 +70,7 @@ Dinner
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Near the boardwalk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Near the boardwalk
 
 Thin-crust pizza, rich pastas and a big patio a short walk from the sand. Book ahead on weekends.
 
@@ -86,7 +86,7 @@ Dinner
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11712 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11712 San Vicente Blvd
 
 Neapolitan pizza in a sleek room, and a Fodor's pick for the neighborhood.
 
@@ -100,7 +100,7 @@ Dinner
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 145 S Barrington Ave
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 145 S Barrington Ave
 
 A casual walk-in Roman pizzeria and wine bar where everything is under $30.
 
@@ -114,7 +114,7 @@ Wine bars Cheap eats
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11938 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11938 San Vicente Blvd
 
 Italian American comfort food from the Animal team.
 
@@ -128,7 +128,7 @@ Dinner
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 11918 W Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 11918 W Washington Blvd
 
 An organic whole-grain bakery and cafe with sandwiches, salads and pizza.
 
@@ -142,7 +142,7 @@ Bakeries & dessert Lunch
 
 $$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 8781 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 8781 W Pico Blvd
 
 A small pizza bar with an open kitchen, soft and airy crust, and creative toppings. Tables are hard to get.
 
@@ -156,7 +156,7 @@ Dinner
 
 $$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 8832 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 8832 W Pico Blvd
 
 A kosher dairy spot for thin-crust sourdough pizza and house-made pasta.
 
@@ -170,7 +170,7 @@ Dinner
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1441 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1441 Westwood Blvd
 
 Thin, crunchy Persian-style pizza, open late on weekends.
 
@@ -190,7 +190,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8142 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8142 W 3rd St
 
 A colorful Roman-leaning Italian spot with pinsa, a burrata bar and lush outdoor seating.
 
@@ -204,7 +204,7 @@ Dinner Date night
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 412 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 412 N Fairfax Ave
 
 The original all-day Italian American spot from the Animal team.
 
@@ -218,7 +218,7 @@ Breakfast Dinner
 
 $$$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 641 N Highland Ave
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 641 N Highland Ave
 
 Nancy Silverton's pizzeria, known for blistered, chewy-crisp pies.
 
@@ -232,7 +232,7 @@ Dinner
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7205 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7205 Santa Monica Blvd
 
 A dark, casual Italian spot that works for a date or a late martini.
 
@@ -246,7 +246,7 @@ Dinner Late night Cocktail bars & lounges
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8274 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8274 Santa Monica Blvd
 
 An all-vegan Italian restaurant and wine bar that doesn't feel like a compromise.
 
@@ -262,7 +262,7 @@ Dinner Healthy & plant-based
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 2100 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2100 Sunset Blvd
 
 A true neighborhood pizzeria, with blistered pies and a lively room.
 
@@ -276,7 +276,7 @@ Dinner
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1800 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1800 W Sunset Blvd
 
 A long-running spot famous for Chicago-style deep-dish pizza.
 
@@ -290,7 +290,7 @@ Dinner
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1305 Portia St
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1305 Portia St
 
 Buttery pan pizza in a retro dining room.
 
@@ -302,7 +302,7 @@ Buttery pan pizza in a retro dining room.
 
 $
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4681 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4681 Hollywood Blvd
 
 Thick, square slices for about five dollars.
 
@@ -316,7 +316,7 @@ Cheap eats
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 2711 Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 2711 Sunset Blvd
 
 An Indian sports bar with screens everywhere and food people talk about for weeks. Reservations go fast.
 
@@ -330,7 +330,7 @@ Dinner
 
 $
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 2847 Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 2847 Sunset Blvd
 
 Chewy, bubbly brick-oven pizza from a takeout window.
 

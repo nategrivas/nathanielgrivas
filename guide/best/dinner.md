@@ -14,7 +14,7 @@ Local LA
 
 $$$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23465 Civic Center Way
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23465 Civic Center Way
 
 An upscale raw bar with martinis.
 
@@ -28,7 +28,7 @@ Seafood Cocktail bars & lounges
 
 $$$$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 22706 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 22706 Pacific Coast Hwy
 
 The glamorous oceanfront flagship.
 
@@ -42,7 +42,7 @@ Sushi & Japanese Date night
 
 $$$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23410 Civic Center Way
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23410 Civic Center Way
 
 A lively indoor-outdoor Greek restaurant in the Country Mart.
 
@@ -54,7 +54,7 @@ A lively indoor-outdoor Greek restaurant in the Country Mart.
 
 $$$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 3835 Cross Creek Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 3835 Cross Creek Rd
 
 A classic white-tablecloth Italian spot since the early 1990s.
 
@@ -68,7 +68,7 @@ Date night
 
 $$$$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 3835 Cross Creek Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 3835 Cross Creek Rd
 
 A steakhouse with a lively room and solid food.
 
@@ -80,7 +80,7 @@ A steakhouse with a lively room and solid food.
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 31 Washington Blvd
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 31 Washington Blvd
 
 A relaxed beachside Italian spot with garlic knots and big portions.
 
@@ -94,7 +94,7 @@ Cheap eats
 
 $$$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4212 Lincoln Blvd
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4212 Lincoln Blvd
 
 A tiny Italian restaurant with excellent pasta in an unglamorous strip.
 
@@ -108,7 +108,7 @@ Date night
 
 $$$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · Panay Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · Panay Way
 
 A waterfront seafood restaurant from the team behind Dear John's.
 
@@ -122,7 +122,7 @@ Seafood
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4625 Admiralty Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4625 Admiralty Way
 
 The Westside's best upscale vegan dinner, on the marina.
 
@@ -136,7 +136,7 @@ Healthy & plant-based
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · Centinela Ave
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · Centinela Ave
 
 A neighborhood staple for classic Mexican food in big portions.
 
@@ -150,7 +150,7 @@ Tacos & Mexican Cheap eats
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · Marina del Rey
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · Marina del Rey
 
 A good-at-everything neighborhood restaurant.
 
@@ -164,7 +164,7 @@ Lunch
 
 $$$$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 15255 Palisades Village Ln
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 15255 Palisades Village Ln
 
 Nancy Silverton's new Italian steak and seafood restaurant in Palisades Village.
 
@@ -178,7 +178,7 @@ Date night
 
 $$$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1063 N Swarthmore Ave
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1063 N Swarthmore Ave
 
 A polished California restaurant on Swarthmore, freshly reopened with a patio.
 
@@ -192,7 +192,7 @@ Lunch
 
 $$$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1038 N Swarthmore Ave
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1038 N Swarthmore Ave
 
 An Italian restaurant and bar with indoor and outdoor seating in the Village.
 
@@ -206,7 +206,7 @@ Lunch Date night
 
 $$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1033 N Swarthmore Ave
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1033 N Swarthmore Ave
 
 A new neighborhood grill from the h.wood Group that opened with the Village.
 
@@ -220,7 +220,7 @@ Lunch Cocktail bars & lounges
 
 $$$
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 119 Culver Blvd
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 119 Culver Blvd
 
 Chef Brooke Williamson's beachside spot with a daytime counter, a seafood dining room, a whiskey bar and house-made ice cream.
 
@@ -234,7 +234,7 @@ Seafood Brunch Cocktail bars & lounges
 
 $$
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 6805 S Vista Del Mar Ln
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 6805 S Vista Del Mar Ln
 
 A Mediterranean small-plates restaurant and the neighborhood's go-to for a night out.
 
@@ -248,7 +248,7 @@ Date night Wine bars
 
 $$$
 
-[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey/#eat) · 6935 Pacific Ave
+[Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#eat) · 6935 Pacific Ave
 
 A Roman-run Italian restaurant serving fresh pasta near the beach since 1997, with a heated back patio.
 
@@ -262,7 +262,7 @@ Date night
 
 $$
 
-[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista/#eat) · 12746 W Jefferson Blvd
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista#eat) · 12746 W Jefferson Blvd
 
 A fast, fresh counter-service spot with plates, salads and a wine list.
 
@@ -276,7 +276,7 @@ Lunch Healthy & plant-based
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · Main St area
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · Main St area
 
 Bold, Indonesian-leaning cooking in a cheerful room. Weekend brunch doesn't need a reservation.
 
@@ -290,7 +290,7 @@ Brunch
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 395 Santa Monica Pl
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 395 Santa Monica Pl
 
 The soup dumpling chain, but this one has an ocean view from the third floor of the mall.
 
@@ -304,7 +304,7 @@ Lunch
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1622 Ocean Park Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1622 Ocean Park Blvd
 
 Lively pizza spot with a semi-hidden back patio that's made for a casual night out.
 
@@ -318,7 +318,7 @@ Pizza
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2828 Santa Monica Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2828 Santa Monica Blvd
 
 Original Thai dishes you won't find on other menus. The room is cramped and chaotic, and nobody minds.
 
@@ -332,7 +332,7 @@ Cheap eats
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 516 Santa Monica Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 516 Santa Monica Blvd
 
 Lively, hyper-regional northern Spanish tapas and wine.
 
@@ -346,7 +346,7 @@ Wine bars
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1119 Wilshire Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1119 Wilshire Blvd
 
 A seasonal menu built from the farmers market, and a Westside standard for years. Book ahead.
 
@@ -360,7 +360,7 @@ Date night
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2724 Main St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2724 Main St
 
 Sustainable seafood, a full raw bar and a patio on Main Street.
 
@@ -374,7 +374,7 @@ Seafood
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2732 Main St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2732 Main St
 
 A French restaurant reworked into a more relaxed bar menu. The famous pressed duck dinner is still there for a splurge.
 
@@ -388,7 +388,7 @@ Date night
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 424 Wilshire Blvd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 424 Wilshire Blvd
 
 An izakaya that works for a drink and a snack or a full dinner, often for under $100 a person.
 
@@ -402,7 +402,7 @@ Sushi & Japanese
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 2525 Michigan Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 2525 Michigan Ave
 
 Everything is cooked on an outdoor grill at Bergamot, with picnic tables and a block-party feel.
 
@@ -414,7 +414,7 @@ Everything is cooked on an outdoor grill at Bergamot, with picnic tables and a b
 
 $$$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 3110 Main St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 3110 Main St
 
 Inventive, seasonal fine dining that still feels fun. The tasting menu runs about $295.
 
@@ -428,7 +428,7 @@ Date night
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1018 Montana Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1018 Montana Ave
 
 The original gastropub, with a burger critics put near the top of LA's list and a rotating craft beer wall. It gets cramped at peak hours.
 
@@ -442,7 +442,7 @@ Cocktail bars & lounges
 
 $$$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 108 W Channel Rd
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 108 W Channel Rd
 
 An intimate Art Deco room in Santa Monica Canyon with ambitious French cooking.
 
@@ -456,7 +456,7 @@ Date night
 
 $$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1657 Ocean Ave
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1657 Ocean Ave
 
 A quirky nautical shack by the pier that's been the classic Santa Monica bar for decades.
 
@@ -470,7 +470,7 @@ Landmarks & sights
 
 $$$
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica/#eat) · 1332 2nd St
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica#eat) · 1332 2nd St
 
 A buzzy rooftop restaurant and bar with a beach-house look, one of the busiest scenes downtown.
 
@@ -484,7 +484,7 @@ Rooftops & views
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1429 Abbot Kinney Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1429 Abbot Kinney Blvd
 
 The restaurant that put Abbot Kinney on the food map. Critics still rate its vegetable dishes and pizzas highly; expect it to be loud and packed.
 
@@ -498,7 +498,7 @@ Pizza
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 1023 Abbot Kinney Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 1023 Abbot Kinney Blvd
 
 A handmade-pasta house at the beach end of Abbot Kinney and one of the hardest reservations on the Westside. Reviewers single out the pastas and the focaccia.
 
@@ -512,7 +512,7 @@ Date night
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Abbot Kinney Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Abbot Kinney Blvd
 
 An Abbot Kinney Italian classic that reopened after a long break and, by critics' accounts, kept its old energy.
 
@@ -524,7 +524,7 @@ An Abbot Kinney Italian classic that reopened after a long break and, by critics
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Venice
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Venice
 
 An upscale Baja-style marisquería with bright, citrusy plates and tequila cocktails.
 
@@ -538,7 +538,7 @@ Seafood Tacos & Mexican
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Venice
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Venice
 
 A dim, lively izakaya that mixes traditional Japanese small plates with California produce.
 
@@ -552,7 +552,7 @@ Date night Sushi & Japanese
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Venice
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Venice
 
 Upscale Panamanian cooking that stands apart from the usual Venice menus, with a leafy patio and good cocktails.
 
@@ -566,7 +566,7 @@ Date night
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 9 Dudley Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 9 Dudley Ave
 
 A fun, casual seafood spot by the boardwalk, run by a team with its own fishing boat.
 
@@ -580,7 +580,7 @@ Seafood
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 2533 Lincoln Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 2533 Lincoln Blvd
 
 Loud, high-energy Thai with a sharp natural wine list.
 
@@ -592,7 +592,7 @@ Loud, high-energy Thai with a sharp natural wine list.
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Main St
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Main St
 
 A candlelit bungalow on Main Street. Critics recommend it more for the romance and the wine list than for the pasta.
 
@@ -606,7 +606,7 @@ Date night Wine bars
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Near the boardwalk
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Near the boardwalk
 
 Thin-crust pizza, rich pastas and a big patio a short walk from the sand. Book ahead on weekends.
 
@@ -620,7 +620,7 @@ Pizza
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 425 Rose Ave
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 425 Rose Ave
 
 A classic steakhouse with a sunny front patio and strong cocktails.
 
@@ -632,7 +632,7 @@ A classic steakhouse with a sunny front patio and strong cocktails.
 
 $$$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Venice
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Venice
 
 A cozy, wood-paneled steakhouse that works for celebrations, though reviewers note service can run slow.
 
@@ -644,7 +644,7 @@ A cozy, wood-paneled steakhouse that works for celebrations, though reviewers no
 
 $$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · 220 Lincoln Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · 220 Lincoln Blvd
 
 A long-running, dependable Mexican restaurant with a tableside tortilla station and a tequila cart.
 
@@ -658,7 +658,7 @@ Tacos & Mexican
 
 $$$
 
-[Venice](https://www.nathanielgrivas.com/neighborhoods/venice/#eat) · Washington Blvd
+[Venice](https://www.nathanielgrivas.com/neighborhoods/venice#eat) · Washington Blvd
 
 A Tulum-style white room with a disco ball and genuinely good food at the bar. Walk-ins can usually grab a bar seat.
 
@@ -674,7 +674,7 @@ Cocktail bars & lounges
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11712 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11712 San Vicente Blvd
 
 Neapolitan pizza in a sleek room, and a Fodor's pick for the neighborhood.
 
@@ -688,7 +688,7 @@ Pizza
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11938 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11938 San Vicente Blvd
 
 Italian American comfort food from the Animal team.
 
@@ -702,7 +702,7 @@ Pizza
 
 $$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 148 S Barrington Ave
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 148 S Barrington Ave
 
 A charming old-school steakhouse.
 
@@ -716,7 +716,7 @@ Date night
 
 $$$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11777 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11777 San Vicente Blvd
 
 A modern, dim steakhouse built around wagyu.
 
@@ -730,7 +730,7 @@ Date night
 
 $$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11640 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11640 San Vicente Blvd
 
 A warm brick-walled Italian room.
 
@@ -744,7 +744,7 @@ Date night
 
 $$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11714 Barrington Ct
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11714 Barrington Ct
 
 A lively, dark Italian spot that regulars love.
 
@@ -756,7 +756,7 @@ A lively, dark Italian spot that regulars love.
 
 $$$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11628 Barrington Ct
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11628 Barrington Ct
 
 A pricey, old-school red-sauce Italian institution.
 
@@ -770,7 +770,7 @@ Date night
 
 $$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11650 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11650 San Vicente Blvd
 
 A quiet Italian room that works for a calm date night.
 
@@ -784,7 +784,7 @@ Date night
 
 $$$$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 11917 Wilshire Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 11917 Wilshire Blvd
 
 A classic sushi counter known for trust-the-chef omakase.
 
@@ -798,7 +798,7 @@ Sushi & Japanese
 
 $$$
 
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city/#eat) · 10250 Santa Monica Blvd (Westfield Century City)
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city#eat) · 10250 Santa Monica Blvd (Westfield Century City)
 
 An upscale Mexican restaurant with a lively bar.
 
@@ -812,7 +812,7 @@ Cocktail bars & lounges
 
 $$$
 
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city/#eat) · 10250 Santa Monica Blvd (Westfield Century City)
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city#eat) · 10250 Santa Monica Blvd (Westfield Century City)
 
 A Tuscan trattoria from chef Agostino Sciandri.
 
@@ -826,7 +826,7 @@ Lunch
 
 $$$
 
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city/#eat) · 10 W Century Dr
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city#eat) · 10 W Century Dr
 
 A Japanese-influenced California restaurant tucked under a residential tower, with a leafy patio.
 
@@ -840,7 +840,7 @@ Date night Lunch
 
 $$
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 10982 W Pico Blvd
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 10982 W Pico Blvd
 
 A casual Brazilian restaurant with a huge menu that stays open late.
 
@@ -854,7 +854,7 @@ Late night
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 3280 Helms Ave
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 3280 Helms Ave
 
 Fresh pasta with your choice of sauce, plus wine on the patio.
 
@@ -868,7 +868,7 @@ Lunch
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10406 Venice Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10406 Venice Blvd
 
 A strip-mall Kerala restaurant that's one of the Westside's best Indian meals.
 
@@ -882,7 +882,7 @@ Lunch Cheap eats
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 11740 W Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 11740 W Washington Blvd
 
 A decades-old Brazilian institution.
 
@@ -896,7 +896,7 @@ Lunch Cheap eats
 
 $$$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 9300 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 9300 Culver Blvd
 
 A polished hearth-cooking restaurant downtown, good for a business lunch.
 
@@ -910,7 +910,7 @@ Lunch
 
 $$$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 12517 W Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 12517 W Washington Blvd
 
 Live-fire Southern cooking on a leafy patio.
 
@@ -924,7 +924,7 @@ Date night
 
 $$$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 11208 Culver Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 11208 Culver Blvd
 
 A dark, old-school steakhouse and lounge that Frank Sinatra used to frequent.
 
@@ -938,7 +938,7 @@ Date night Cocktail bars & lounges
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 3229 Helms Ave
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 3229 Helms Ave
 
 The famous no-substitutions burger and a big craft beer list. This location is 21 and over.
 
@@ -952,7 +952,7 @@ Cocktail bars & lounges
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 3973 Sepulveda Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 3973 Sepulveda Blvd
 
 Westside barbecue smoked over peach wood.
 
@@ -966,7 +966,7 @@ Lunch
 
 $$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 12825 Venice Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 12825 Venice Blvd
 
 An airy, open-air cafe named after an Australian surf break. Easy lunches by day and a laid-back dinner with happy hour.
 
@@ -980,7 +980,7 @@ Lunch Brunch
 
 $$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 12904 Palms Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 12904 Palms Blvd
 
 Mar Vista's 75-year-old corner grocery, rebuilt into a rustic Italian restaurant with a patio. One of the restaurants that defined LA in 2025.
 
@@ -994,7 +994,7 @@ Brunch Date night
 
 $$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3809 Grand View Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3809 Grand View Blvd
 
 Taiwanese comfort food and the Mar Vista default for a weeknight dinner.
 
@@ -1008,7 +1008,7 @@ Cheap eats
 
 $$$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 12222 Venice Blvd
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 12222 Venice Blvd
 
 A small raw bar and Southern California bistro from the former chef at Dudley Market, and one of the Westside's best new spots.
 
@@ -1022,7 +1022,7 @@ Seafood Date night
 
 $$$
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista/#eat) · 3523 S Centinela Ave
+[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista#eat) · 3523 S Centinela Ave
 
 A neighborhood French bistro with an open kitchen counter and a reasonably priced tasting menu.
 
@@ -1036,7 +1036,7 @@ Date night Wine bars
 
 $$
 
-[Palms](https://www.nathanielgrivas.com/neighborhoods/palms/#eat) · 10422 National Blvd
+[Palms](https://www.nathanielgrivas.com/neighborhoods/palms#eat) · 10422 National Blvd
 
 One of the best ramen shops on the Westside, known for a rich tonkotsu broth. You order on tablets.
 
@@ -1050,7 +1050,7 @@ Lunch
 
 $$
 
-[Palms](https://www.nathanielgrivas.com/neighborhoods/palms/#eat) · 10319 Venice Blvd
+[Palms](https://www.nathanielgrivas.com/neighborhoods/palms#eat) · 10319 Venice Blvd
 
 A longtime LA Cuban restaurant with big plates and a lively dining room.
 
@@ -1064,7 +1064,7 @@ Lunch
 
 $$
 
-[Palms](https://www.nathanielgrivas.com/neighborhoods/palms/#eat) · 10835 Venice Blvd
+[Palms](https://www.nathanielgrivas.com/neighborhoods/palms#eat) · 10835 Venice Blvd
 
 A warm Latin-Caribbean dining room and bar whose cocktails use fresh-pressed sugar cane.
 
@@ -1078,7 +1078,7 @@ Date night Cocktail bars & lounges
 
 $$$$
 
-[Palms](https://www.nathanielgrivas.com/neighborhoods/palms/#eat) · 3455 S Overland Ave
+[Palms](https://www.nathanielgrivas.com/neighborhoods/palms#eat) · 3455 S Overland Ave
 
 Chef Niki Nakayama's celebrated modern kaiseki tasting menu, one of the hardest reservations in LA.
 
@@ -1092,7 +1092,7 @@ Date night
 
 $$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 8781 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 8781 W Pico Blvd
 
 A small pizza bar with an open kitchen, soft and airy crust, and creative toppings. Tables are hard to get.
 
@@ -1106,7 +1106,7 @@ Pizza
 
 $$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 8823 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 8823 W Pico Blvd
 
 A lively kosher Mexican restaurant with inventive cocktails and mocktails.
 
@@ -1120,7 +1120,7 @@ Tacos & Mexican Cocktail bars & lounges
 
 $$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 8832 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 8832 W Pico Blvd
 
 A kosher dairy spot for thin-crust sourdough pizza and house-made pasta.
 
@@ -1134,7 +1134,7 @@ Pizza
 
 $$$$
 
-[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson/#eat) · 9575 W Pico Blvd
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#eat) · 9575 W Pico Blvd
 
 A Michelin-recognized restaurant serving a seasonal four-course prix fixe.
 
@@ -1148,7 +1148,7 @@ Date night
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2057 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2057 Sawtelle Blvd
 
 The ramen shop that put Sawtelle on the map, famous for tsukemen dipping noodles in a long-simmered pork broth.
 
@@ -1162,7 +1162,7 @@ Lunch
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2030 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2030 Sawtelle Blvd
 
 Customizable tantanmen noodles with spice levels from zero to six.
 
@@ -1176,7 +1176,7 @@ Lunch Cheap eats
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2208 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2208 Sawtelle Blvd
 
 Rich tonkotsu ramen with late hours and cheap rice bowls.
 
@@ -1190,7 +1190,7 @@ Late night Cheap eats
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2119 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2119 Sawtelle Blvd
 
 A rare spot for Hiroshima-style okonomiyaki layered with yakisoba and a fried egg.
 
@@ -1204,7 +1204,7 @@ Cheap eats
 
 $$$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · Sawtelle Blvd
 
 A refined yakiniku grill.
 
@@ -1218,7 +1218,7 @@ Date night
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2068 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2068 Sawtelle Blvd
 
 A lively izakaya known for Nagoya-style chicken wings and a big beer and sake list.
 
@@ -1232,7 +1232,7 @@ Cocktail bars & lounges
 
 $$$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · Sawtelle Blvd
 
 Edomae sushi sets at gentler prices than most omakase counters.
 
@@ -1246,7 +1246,7 @@ Sushi & Japanese
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2049 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2049 Sawtelle Blvd
 
 Consistent modern Chinese with excellent soup dumplings.
 
@@ -1260,7 +1260,7 @@ Lunch
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 1638 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 1638 Sawtelle Blvd
 
 Stylish Thai street food from a sister-led kitchen, with a Bangkok-inspired mural.
 
@@ -1274,7 +1274,7 @@ Lunch
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2024 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2024 Sawtelle Blvd
 
 A Mexican bar with a great patio and inventive cocktails.
 
@@ -1288,7 +1288,7 @@ Tacos & Mexican Cocktail bars & lounges
 
 $$$
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 6261 W 87th St
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 6261 W 87th St
 
 A seasonal, garden-to-table restaurant and bakery with a rooftop patio that looks out on planes landing at LAX.
 
@@ -1302,7 +1302,7 @@ Date night Brunch Bakeries & dessert
 
 $$
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 6245 W 87th St
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 6245 W 87th St
 
 A family-owned Thai restaurant that has been a Westside favorite since 2004.
 
@@ -1316,7 +1316,7 @@ Lunch
 
 $$
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 6224 W Manchester Ave
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 6224 W Manchester Ave
 
 A newer Japanese restaurant known for handmade udon and katsu sets.
 
@@ -1330,7 +1330,7 @@ Lunch
 
 $$
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester/#eat) · 8522 Lincoln Blvd
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester#eat) · 8522 Lincoln Blvd
 
 A dim, speakeasy-style bar and restaurant with strong cocktails and a good happy hour.
 
@@ -1344,7 +1344,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1712 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1712 Westwood Blvd
 
 A Persian landmark on Westwood Boulevard since 1981.
 
@@ -1356,7 +1356,7 @@ A Persian landmark on Westwood Boulevard since 1981.
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 10861 Lindbrook Dr
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 10861 Lindbrook Dr
 
 A Persian spot in the Village with a sidewalk patio.
 
@@ -1370,7 +1370,7 @@ Lunch
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1083 Gayley Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1083 Gayley Ave
 
 A roomy Yemeni restaurant built for big groups, serving until 1am.
 
@@ -1384,7 +1384,7 @@ Late night
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 11057 Santa Monica Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 11057 Santa Monica Blvd
 
 Big, bold Sichuan cooking in a second-floor room good for groups.
 
@@ -1396,7 +1396,7 @@ Big, bold Sichuan cooking in a second-floor room good for groups.
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1929 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1929 Westwood Blvd
 
 A tiny izakaya of shareable plates made for beer and sake.
 
@@ -1410,7 +1410,7 @@ Sushi & Japanese
 
 $$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1275 Westwood Blvd
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1275 Westwood Blvd
 
 A family-run Southern Thai restaurant that's great for groups.
 
@@ -1422,7 +1422,7 @@ A family-run Southern Thai restaurant that's great for groups.
 
 $$$
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood/#eat) · 1121 Glendon Ave
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood#eat) · 1121 Glendon Ave
 
 A romantic French bistro with a patio in the Village.
 
@@ -1442,7 +1442,7 @@ What's my home worth? Find me a home
 
 $$$$
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air/#eat) · 701 Stone Canyon Rd
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air#eat) · 701 Stone Canyon Rd
 
 A garden dining room at the famous hotel, next to the swan pond, with live jazz at the bar some nights.
 
@@ -1456,7 +1456,7 @@ Date night Brunch Cocktail bars & lounges
 
 $$$
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air/#eat) · 2932 Beverly Glen Cir
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air#eat) · 2932 Beverly Glen Cir
 
 A warm Italian restaurant at the Beverly Glen Circle shopping center up the canyon.
 
@@ -1470,7 +1470,7 @@ Date night
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 176 N Canon Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 176 N Canon Dr
 
 The iconic LA dining room, with attentive service and a big-night feel.
 
@@ -1484,7 +1484,7 @@ Date night
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9388 S Santa Monica Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9388 S Santa Monica Blvd
 
 A three-level pasta palace with reliably excellent handmade pasta. The rooftop bar is walk-in only.
 
@@ -1498,7 +1498,7 @@ Date night Rooftops & views
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9785 S Santa Monica Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9785 S Santa Monica Blvd
 
 An old Hollywood red-sauce room with strong martinis and real glamour.
 
@@ -1512,7 +1512,7 @@ Date night Cocktail bars & lounges
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 122 S Beverly Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 122 S Beverly Dr
 
 A grand, people-watching room that makes an ordinary dinner feel ritzy. Weekend waits can hit two hours.
 
@@ -1524,7 +1524,7 @@ A grand, people-watching room that makes an ordinary dinner feel ritzy. Weekend 
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 9560 Dayton Way
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 9560 Dayton Way
 
 A showbiz power-lunch classic known for polished, professional service.
 
@@ -1538,7 +1538,7 @@ Lunch
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 400 N Canon Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 400 N Canon Dr
 
 A neighborhood-style Italian that suits big family and friend groups.
 
@@ -1550,7 +1550,7 @@ A neighborhood-style Italian that suits big family and friend groups.
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 430 N Camden Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 430 N Camden Dr
 
 Seafood-focused Italian that's consistently good and sometimes great, in a big room full of business dinners.
 
@@ -1564,7 +1564,7 @@ Seafood
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 239 S Beverly Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 239 S Beverly Dr
 
 A wagyu prix fixe that's real value for premium beef, at $87 for five courses.
 
@@ -1576,7 +1576,7 @@ A wagyu prix fixe that's real value for premium beef, at $87 for five courses.
 
 $$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 100 N La Cienega Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 100 N La Cienega Blvd
 
 A Beverly Hills rite of passage since long before the chain spread.
 
@@ -1590,7 +1590,7 @@ Kids & family
 
 $$$$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 129 N La Cienega Blvd
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 129 N La Cienega Blvd
 
 Nobu Matsuhisa's original, home of the yellowtail jalapeño, served without pretension.
 
@@ -1604,7 +1604,7 @@ Sushi & Japanese
 
 $$$
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 2100 Laurel Canyon Blvd
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 2100 Laurel Canyon Blvd
 
 A cozy, romantic Italian restaurant tucked below the Canyon Country Store.
 
@@ -1620,7 +1620,7 @@ Date night
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8136 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8136 W 3rd St
 
 An affordable French neighborhood bistro that fits almost any occasion.
 
@@ -1634,7 +1634,7 @@ Date night
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8142 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8142 W 3rd St
 
 A colorful Roman-leaning Italian spot with pinsa, a burrata bar and lush outdoor seating.
 
@@ -1648,7 +1648,7 @@ Pizza Date night
 
 $$$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8700 W 3rd St
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8700 W 3rd St
 
 Suzanne Goin's small-plates restaurant with one of the best wine lists in LA and a beautiful courtyard.
 
@@ -1662,7 +1662,7 @@ Wine bars Date night
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 8114 Beverly Blvd
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8114 Beverly Blvd
 
 A cozy French bistro built for snacking and wine.
 
@@ -1676,7 +1676,7 @@ Wine bars
 
 $$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 476 S San Vicente Blvd
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 476 S San Vicente Blvd
 
 A family-run Spanish restaurant that feels like an old tavern.
 
@@ -1690,7 +1690,7 @@ Seafood
 
 $$$
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · 7963 Melrose Ave
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 7963 Melrose Ave
 
 An old-school Argentinian steakhouse and one of the true neighborhood restaurants left in the area.
 
@@ -1704,7 +1704,7 @@ Date night
 
 $
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove/#eat) · Beverly Grove
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · Beverly Grove
 
 A casual Thai spot made for walk-ins, curry and beer.
 
@@ -1718,7 +1718,7 @@ Cheap eats
 
 $$$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7313 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7313 Beverly Blvd
 
 A quarter-century-old Italian institution.
 
@@ -1732,7 +1732,7 @@ Date night
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 7312 Beverly Blvd
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 7312 Beverly Blvd
 
 A huge, festive Mexican landmark where the margaritas are the main event.
 
@@ -1746,7 +1746,7 @@ Tacos & Mexican Cocktail bars & lounges Landmarks & sights
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 448 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 448 N Fairfax Ave
 
 A kitschy Chinese-American spot made for groups, with a small music room.
 
@@ -1760,7 +1760,7 @@ Live music
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 418 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 418 N Fairfax Ave
 
 Fun, untraditional Indian food.
 
@@ -1774,7 +1774,7 @@ Lunch
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 412 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 412 N Fairfax Ave
 
 The original all-day Italian American spot from the Animal team.
 
@@ -1788,7 +1788,7 @@ Pizza Breakfast
 
 $$$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 351 N Fairfax Ave
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 351 N Fairfax Ave
 
 A clubby Afro-Caribbean restaurant.
 
@@ -1802,7 +1802,7 @@ Date night
 
 $$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 232 N Larchmont Blvd
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 232 N Larchmont Blvd
 
 A long-running neighborhood Italian restaurant on Larchmont.
 
@@ -1816,7 +1816,7 @@ Lunch
 
 $$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 5732 Melrose Ave
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 5732 Melrose Ave
 
 A warm, family-run Italian osteria with house-made pasta.
 
@@ -1830,7 +1830,7 @@ Date night
 
 $$$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 641 N Highland Ave
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 641 N Highland Ave
 
 Nancy Silverton's pizzeria, known for blistered, chewy-crisp pies.
 
@@ -1844,7 +1844,7 @@ Pizza
 
 $$$$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 6602 Melrose Ave
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 6602 Melrose Ave
 
 Nancy Silverton's sit-down Italian dining room, with a mozzarella bar.
 
@@ -1858,7 +1858,7 @@ Date night
 
 $$$$
 
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park/#eat) · 6610 Melrose Ave
+[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 6610 Melrose Ave
 
 The meat-focused member of the Mozza group, built around big cuts and house charcuterie.
 
@@ -1872,7 +1872,7 @@ Date night
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 718 N Highland Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 718 N Highland Ave
 
 Ludo Lefebvre's small, buzzy French bistro.
 
@@ -1886,7 +1886,7 @@ Lunch
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6667 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6667 Hollywood Blvd
 
 Hollywood's oldest restaurant, open since 1919, with red-jacketed waiters and a legendary martini.
 
@@ -1900,7 +1900,7 @@ Cocktail bars & lounges Landmarks & sights
 
 $$$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 5955 Melrose Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 5955 Melrose Ave
 
 Two-Michelin-star seafood tasting menus in a hushed room. One of LA's great splurges.
 
@@ -1914,7 +1914,7 @@ Seafood Date night
 
 $$$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6600 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6600 Sunset Blvd
 
 Curtis Stone's Michelin-starred butcher shop and steakhouse with a fire-pit dining room.
 
@@ -1928,7 +1928,7 @@ Date night
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 7617 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 7617 Sunset Blvd
 
 A European-style bistro in an old Hollywood haunt with an anything-goes energy.
 
@@ -1942,7 +1942,7 @@ Date night Late night
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6660 Sunset Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6660 Sunset Blvd
 
 Southern Thai home cooking from family recipes, with real heat.
 
@@ -1956,7 +1956,7 @@ Lunch Cheap eats
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6516 Selma Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6516 Selma Ave
 
 A Yucatán-inspired restaurant inside the Tommie hotel that feels like a resort.
 
@@ -1970,7 +1970,7 @@ Tacos & Mexican Date night
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Hollywood
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood
 
 A wellness-minded rooftop restaurant known for its happy hour.
 
@@ -1984,7 +1984,7 @@ Healthy & plant-based Rooftops & views
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 1999 N Sycamore Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 1999 N Sycamore Ave
 
 A hillside Japanese palace with one of the best views over Hollywood.
 
@@ -1998,7 +1998,7 @@ Rooftops & views Landmarks & sights
 
 $
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 5400 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 5400 Wilshire Blvd
 
 A cafeteria-style Italian spot that has fed LA since the 1960s, now in a new home on Wilshire.
 
@@ -2012,7 +2012,7 @@ Lunch Cheap eats
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8764 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8764 Melrose Ave
 
 A Melrose and Robertson corner classic for Italian. Nights are a scene, mornings are calmer.
 
@@ -2026,7 +2026,7 @@ Brunch
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8615 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8615 Sunset Blvd
 
 A Boston seafood bar on the Strip with a huge tinned-fish menu.
 
@@ -2040,7 +2040,7 @@ Seafood Lunch
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9045 Nemo St
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9045 Nemo St
 
 A Michelin-level tasting counter with a long, theatrical, seafood-heavy menu. One of the most expensive meals in LA.
 
@@ -2054,7 +2054,7 @@ Date night
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 623 N La Peer Dr
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 623 N La Peer Dr
 
 A striking Art Deco room serving Lebanese food built for sharing.
 
@@ -2068,7 +2068,7 @@ Date night
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9041 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9041 Sunset Blvd
 
 Loud, spicy Thai food and natural wine, with the feel of a party every night.
 
@@ -2082,7 +2082,7 @@ Cheap eats
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 1113 N Harper Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 1113 N Harper Ave
 
 A retro Tex-Mex roadhouse where nights run late on mezcal and crispy tacos.
 
@@ -2096,7 +2096,7 @@ Tacos & Mexican Late night
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 631 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 631 N Robertson Blvd
 
 Sean Brock's hearth-cooking restaurant in a room built around a vinyl sound system.
 
@@ -2110,7 +2110,7 @@ Date night
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8451 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8451 Melrose Ave
 
 A lush courtyard Italian spot that's one of the liveliest scenes in WeHo.
 
@@ -2124,7 +2124,7 @@ Date night
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9045 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9045 Santa Monica Blvd
 
 A French bistro with a jasmine-covered patio that's perfect before a show at the Troubadour.
 
@@ -2138,7 +2138,7 @@ Wine bars Late night
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8226 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8226 Sunset Blvd
 
 A 1970s rock-era French room on the Strip known for steaks.
 
@@ -2150,7 +2150,7 @@ A 1970s rock-era French room on the Strip known for steaks.
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8430 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8430 Sunset Blvd
 
 A rooftop Art Deco room with one of the best skyline views on the Strip.
 
@@ -2164,7 +2164,7 @@ Rooftops & views Date night
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9040 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9040 Sunset Blvd
 
 A moody, vegetable-forward restaurant inside the Edition hotel.
 
@@ -2178,7 +2178,7 @@ Brunch Healthy & plant-based
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8905 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8905 Melrose Ave
 
 Plant-based Mexican under shade trees, and one of the busiest patios in the city.
 
@@ -2192,7 +2192,7 @@ Healthy & plant-based Tacos & Mexican
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9071 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9071 Santa Monica Blvd
 
 Red-checked tablecloths, red sauce and decades of Hollywood regulars.
 
@@ -2206,7 +2206,7 @@ Late night
 
 $$$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9001 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9001 Santa Monica Blvd
 
 A sleek Austin-born sushi spot with a huge menu.
 
@@ -2220,7 +2220,7 @@ Sushi & Japanese
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 7205 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 7205 Santa Monica Blvd
 
 A dark, casual Italian spot that works for a date or a late martini.
 
@@ -2234,7 +2234,7 @@ Pizza Late night Cocktail bars & lounges
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8151 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8151 Santa Monica Blvd
 
 Generous, comforting Eastern European cooking in a warm dining room.
 
@@ -2248,7 +2248,7 @@ Cheap eats
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8274 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8274 Santa Monica Blvd
 
 An all-vegan Italian restaurant and wine bar that doesn't feel like a compromise.
 
@@ -2264,7 +2264,7 @@ Healthy & plant-based Pizza
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5003 Melrose Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5003 Melrose Ave
 
 A Filipino grill whose big trays are built for sharing with a group.
 
@@ -2278,7 +2278,7 @@ Lunch
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5035 Melrose Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5035 Melrose Ave
 
 A small seafood cafe: sandwiches by day, a more ambitious menu at night.
 
@@ -2292,7 +2292,7 @@ Seafood Lunch
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5233 W Sunset Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5233 W Sunset Blvd
 
 A Thai Town institution known for fiery Southern Thai cooking.
 
@@ -2304,7 +2304,7 @@ A Thai Town institution known for fiery Southern Thai cooking.
 
 $
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5257 Hollywood Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5257 Hollywood Blvd
 
 A late-night Thai Town standby that is best for stir-fries.
 
@@ -2318,7 +2318,7 @@ Cheap eats Late night
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5520 Santa Monica Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5520 Santa Monica Blvd
 
 Oaxacan cooking anchored by a smoky goat birria.
 
@@ -2332,7 +2332,7 @@ Tacos & Mexican
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 4905 Santa Monica Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 4905 Santa Monica Blvd
 
 A family-run Lebanese and Armenian restaurant in Little Armenia.
 
@@ -2344,7 +2344,7 @@ A family-run Lebanese and Armenian restaurant in Little Armenia.
 
 $$$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 4845 Fountain Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 4845 Fountain Ave
 
 A wood-fired Middle Eastern kebab house from the team behind Bavel and Bestia.
 
@@ -2358,7 +2358,7 @@ Date night
 
 $$$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 4880 Fountain Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 4880 Fountain Ave
 
 A small, buzzing raw bar with excellent oysters.
 
@@ -2372,7 +2372,7 @@ Seafood Date night
 
 $$$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 737 N Western Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 737 N Western Ave
 
 A candlelit Italian room with a focus on grilled meats.
 
@@ -2386,7 +2386,7 @@ Date night
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 5652 Hollywood Blvd
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 5652 Hollywood Blvd
 
 Rotating dinners cooked by refugee and immigrant chefs, often with live jazz.
 
@@ -2398,7 +2398,7 @@ Rotating dinners cooked by refugee and immigrant chefs, often with live jazz.
 
 $$
 
-[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood/#eat) · 654 N Virgil Ave
+[East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#eat) · 654 N Virgil Ave
 
 A lively izakaya with shochu cocktails and shareable plates.
 
@@ -2412,7 +2412,7 @@ Cocktail bars & lounges
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 343 Glendale Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 343 Glendale Blvd
 
 A neighborhood American spot that works for a sandwich lunch or a full dinner.
 
@@ -2426,7 +2426,7 @@ Lunch
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1498 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1498 W Sunset Blvd
 
 Modern Mexican cooking with a patio built for cocktails.
 
@@ -2440,7 +2440,7 @@ Tacos & Mexican Date night
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1600 N Alvarado St
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1600 N Alvarado St
 
 A Peruvian-Japanese ceviche bar where most dishes are under $20.
 
@@ -2454,7 +2454,7 @@ Seafood
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1538 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1538 W Sunset Blvd
 
 A red-sauce Italian room with icy martinis.
 
@@ -2468,7 +2468,7 @@ Date night
 
 $$$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1356 Allison Ave
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1356 Allison Ave
 
 A cozy Japanese izakaya known for yakitori and sake.
 
@@ -2482,7 +2482,7 @@ Sushi & Japanese Date night
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1606 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1606 W Sunset Blvd
 
 A Mediterranean bar and restaurant with a hidden alley entrance and an easy weeknight feel.
 
@@ -2496,7 +2496,7 @@ Cocktail bars & lounges
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · Echo Park
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · Echo Park
 
 A Roman-inspired Italian restaurant with a big wood-framed dining room and patio, and one of the best Italian meals in LA.
 
@@ -2510,7 +2510,7 @@ Date night Brunch
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 2100 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2100 Sunset Blvd
 
 A true neighborhood pizzeria, with blistered pies and a lively room.
 
@@ -2524,7 +2524,7 @@ Pizza
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1800 W Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1800 W Sunset Blvd
 
 A long-running spot famous for Chicago-style deep-dish pizza.
 
@@ -2538,7 +2538,7 @@ Pizza
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 2135 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
 
 A small, dependable Mediterranean restaurant where vegetables are the stars.
 
@@ -2552,7 +2552,7 @@ Healthy & plant-based
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1267 W Temple St
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1267 W Temple St
 
 Filipino flavors meet Southern barbecue.
 
@@ -2566,7 +2566,7 @@ Lunch
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 1412 Glendale Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 1412 Glendale Blvd
 
 A warm, wood-paneled cocktail bar with Mediterranean food, a vintage sound system and a leafy patio.
 
@@ -2580,7 +2580,7 @@ Cocktail bars & lounges
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1760 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1760 Hillhurst Ave
 
 A big, friendly patio restaurant on Hillhurst that does everything from pancakes to burgers.
 
@@ -2594,7 +2594,7 @@ Brunch
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2040 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2040 Hillhurst Ave
 
 A mostly outdoor all-day spot built on seasonal produce. Breakfast is casual; dinner gets lively.
 
@@ -2608,7 +2608,7 @@ Brunch Lunch
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2128 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2128 Hillhurst Ave
 
 A time-capsule Italian room that works from breakfast to a late dinner.
 
@@ -2622,7 +2622,7 @@ Brunch Date night
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1850 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1850 Hillhurst Ave
 
 A candlelit British restaurant that's become the hardest table in the neighborhood.
 
@@ -2636,7 +2636,7 @@ Date night
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4648 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4648 Hollywood Blvd
 
 Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
 
@@ -2650,7 +2650,7 @@ Healthy & plant-based
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1712 N Vermont Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1712 N Vermont Ave
 
 A stunning multi-level Mexican courtyard where the cocktails are the main event.
 
@@ -2664,7 +2664,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1802 Hillhurst Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1802 Hillhurst Ave
 
 A cozy, affordable red-sauce pasta standby.
 
@@ -2678,7 +2678,7 @@ Cheap eats
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1760 N Vermont Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1760 N Vermont Ave
 
 A classic lounge and steakhouse with old-school cocktails and live music.
 
@@ -2692,7 +2692,7 @@ Cocktail bars & lounges Live music
 
 $
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 1521 Griffith Park Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 1521 Griffith Park Blvd
 
 Fast, reliable Taiwanese with a line out the door for years, and almost nothing over $16.
 
@@ -2706,7 +2706,7 @@ Lunch Cheap eats
 
 $$$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3131 Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3131 Sunset Blvd
 
 Candlelit Italian with clever Brazilian twists. The room is tight, which is part of the charm.
 
@@ -2720,7 +2720,7 @@ Date night
 
 $$$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 4156 Santa Monica Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 4156 Santa Monica Blvd
 
 An indulgent French-Italian bistro in a playful yellow bungalow. The menu changes monthly.
 
@@ -2734,7 +2734,7 @@ Date night
 
 $$$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3932 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3932 W Sunset Blvd
 
 Classic bistro food in a lively, slightly grungy courtyard. Book ahead.
 
@@ -2748,7 +2748,7 @@ Date night
 
 $$$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 2524 Hyperion Ave
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 2524 Hyperion Ave
 
 A tropical, club-like cevicheria with bright, vibrant seafood.
 
@@ -2762,7 +2762,7 @@ Seafood Tacos & Mexican
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3510 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3510 W Sunset Blvd
 
 An Afro-Caribbean wine bar where bar seats are often open for walk-ins.
 
@@ -2776,7 +2776,7 @@ Wine bars
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 1710 Silver Lake Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 1710 Silver Lake Blvd
 
 A packed, lively spot for tinned seafood, tapas and wine.
 
@@ -2790,7 +2790,7 @@ Wine bars
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 240 Virgil Ave
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 240 Virgil Ave
 
 Fun, inventive takes on Filipino classics, with big portions and live music on weekends.
 
@@ -2804,7 +2804,7 @@ Live music
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 3322 W Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 3322 W Sunset Blvd
 
 Some of the city's best Thai in a kitschy, casual room.
 
@@ -2816,7 +2816,7 @@ Some of the city's best Thai in a kitschy, casual room.
 
 $$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 2711 Sunset Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 2711 Sunset Blvd
 
 An Indian sports bar with screens everywhere and food people talk about for weeks. Reservations go fast.
 
@@ -2830,7 +2830,7 @@ Pizza
 
 $$$
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · 1637 Silver Lake Blvd
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · 1637 Silver Lake Blvd
 
 A neighborhood oyster bar with excellent oysters and an easy, solid menu. Walk-ins welcome.
 
@@ -2846,7 +2846,7 @@ Seafood
 
 $$$
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino/#eat) · 16120 Ventura Blvd
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino#eat) · 16120 Ventura Blvd
 
 A classic steak and seafood house, known for prime rib and its holiday decorations.
 
@@ -2860,7 +2860,7 @@ Date night
 
 $$$
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino/#eat) · 18047 Ventura Blvd
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino#eat) · 18047 Ventura Blvd
 
 An upscale kosher dairy restaurant serving fish, Mediterranean plates and sushi.
 
@@ -2874,7 +2874,7 @@ Date night Seafood
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 4222 Vineland Ave
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 4222 Vineland Ave
 
 The Garland hotel's restaurant, with a big courtyard patio and an easy weekend brunch.
 
@@ -2888,7 +2888,7 @@ Brunch
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 12843 Vanowen St
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 12843 Vanowen St
 
 A small family-run Thai restaurant open since 1984 and one of the most important Thai spots in LA.
 
@@ -2902,7 +2902,7 @@ Lunch
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 11018 Vanowen St
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 11018 Vanowen St
 
 Texas-style barbecue smoked in the alley out back, mostly for takeout.
 
@@ -2916,7 +2916,7 @@ Lunch
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 7515 Lankershim Blvd
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 7515 Lankershim Blvd
 
 A busy, multi-room sushi restaurant where the bar is the place to sit.
 
@@ -2930,7 +2930,7 @@ Sushi & Japanese
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 11009 Burbank Blvd, #117
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 11009 Burbank Blvd, #117
 
 A Lebanese restaurant with a garden patio and bread baked fresh in an outdoor oven.
 
@@ -2944,7 +2944,7 @@ Lunch
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 5757 Lankershim Blvd
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 5757 Lankershim Blvd
 
 One of LA's few Puerto Rican restaurants, with friendly servers who walk first-timers through the menu.
 
@@ -2958,7 +2958,7 @@ Lunch
 
 $$
 
-[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda/#eat) · 18625 Sherman Way, #101
+[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda#eat) · 18625 Sherman Way, #101
 
 A beloved vegan Vietnamese restaurant with bold flavors and owners who will happily order for you.
 
@@ -2972,7 +2972,7 @@ Lunch Healthy & plant-based
 
 $
 
-[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda/#eat) · 18845 Sherman Way
+[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda#eat) · 18845 Sherman Way
 
 A tiny spot serving Northern and Southern Vietnamese specialties you rarely see in the Valley.
 
@@ -2986,7 +2986,7 @@ Lunch Cheap eats
 
 $$
 
-[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda/#eat) · 19642 Sherman Way
+[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda#eat) · 19642 Sherman Way
 
 A warm, family-run Lebanese restaurant with generous portions and very fresh food.
 
@@ -3000,7 +3000,7 @@ Lunch
 
 $$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 4515 Sepulveda Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 4515 Sepulveda Blvd
 
 A bright, casual Mediterranean restaurant.
 
@@ -3014,7 +3014,7 @@ Lunch Healthy & plant-based
 
 $$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 14704 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 14704 Ventura Blvd
 
 A family-run Thai restaurant that ranks among the best in LA, with a big natural wine list.
 
@@ -3028,7 +3028,7 @@ Date night Wine bars
 
 $$$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 13422 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 13422 Ventura Blvd
 
 A decades-old French bistro, recently reopened.
 
@@ -3042,7 +3042,7 @@ Date night
 
 $$$$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 13817 Ventura Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 13817 Ventura Blvd
 
 A classic steakhouse with ice-cold martinis.
 
@@ -3056,7 +3056,7 @@ Date night Cocktail bars & lounges
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 12265 Ventura Blvd, Unit 102
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 12265 Ventura Blvd, Unit 102
 
 One of the strongest ramen shops in the Valley, with big bowls worth taking home.
 
@@ -3070,7 +3070,7 @@ Lunch
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11288 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11288 Ventura Blvd
 
 A cluttered, homey Japanese comfort food spot tucked into a strip mall.
 
@@ -3084,7 +3084,7 @@ Lunch
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3250 Cahuenga Blvd W
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3250 Cahuenga Blvd W
 
 A Northern Thai specialist known for its rich curry noodle soup.
 
@@ -3098,7 +3098,7 @@ Lunch
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 10962 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 10962 Ventura Blvd
 
 A family-run Armenian restaurant with generous plates and a warm room.
 
@@ -3112,7 +3112,7 @@ Lunch
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11915 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11915 Ventura Blvd
 
 A long-running gastropub under a brick barrel ceiling with a big shareable menu that works for groups.
 
@@ -3126,7 +3126,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11938 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11938 Ventura Blvd
 
 A friendly neighborhood bar with a solid happy hour.
 
@@ -3140,7 +3140,7 @@ Cocktail bars & lounges
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · Ventura Blvd
 
 A casual pasta bar making fresh pasta in a relaxed setting.
 
@@ -3154,7 +3154,7 @@ Date night
 
 $$$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 12345 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 12345 Ventura Blvd
 
 An Italian dining room pairing raw seafood with pastas and a good wine list. Dinner only, closed Mondays.
 
@@ -3168,7 +3168,7 @@ Date night Seafood
 
 $$$$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 12969 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 12969 Ventura Blvd
 
 A dark, moody Argentine steakhouse built around an open fire grill.
 
@@ -3182,7 +3182,7 @@ Date night
 
 $$$$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11941 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11941 Ventura Blvd
 
 An old-school sushi bar on Ventura's sushi row, known for pristine nigiri.
 
@@ -3196,7 +3196,7 @@ Sushi & Japanese Date night
 
 $$$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3791 Cahuenga Blvd W
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3791 Cahuenga Blvd W
 
 A neighborhood sushi bar where ordering nigiri at the counter is the move.
 
@@ -3210,7 +3210,7 @@ Sushi & Japanese
 
 $$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 10964 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 10964 Ventura Blvd
 
 A post-apocalyptic themed cocktail bar with fully committed decor and a real kitchen.
 
@@ -3224,7 +3224,7 @@ Cocktail bars & lounges
 
 $$$
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 11720 Ventura Blvd
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 11720 Ventura Blvd
 
 A candlelit restaurant and lounge with a library bar and heated patios with fireplaces. The Valley's dress-up night out, busy until late.
 
@@ -3238,7 +3238,7 @@ Cocktail bars & lounges Date night
 
 $$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 18743 Ventura Blvd
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 18743 Ventura Blvd
 
 An Israeli grill known for fresh hummus, hot bread and an endless spread of small salads.
 
@@ -3252,7 +3252,7 @@ Lunch
 
 $$$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 18588 Ventura Blvd
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 18588 Ventura Blvd
 
 A white-tablecloth Eastern European restaurant with house-infused vodka flights.
 
@@ -3266,7 +3266,7 @@ Date night
 
 $$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 19522 Ventura Blvd
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 19522 Ventura Blvd
 
 A busy neighborhood sushi bar with an all-you-can-eat option.
 
@@ -3280,7 +3280,7 @@ Sushi & Japanese
 
 $$$
 
-[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana/#eat) · 5522 Crebs Ave
+[Tarzana](https://www.nathanielgrivas.com/neighborhoods/tarzana#eat) · 5522 Crebs Ave
 
 A father-and-son French restaurant open for more than 50 years, with a cozy lodge-style dining room. Dinner Wednesday through Saturday.
 
@@ -3294,7 +3294,7 @@ Date night
 
 $$
 
-[Valley Village](https://www.nathanielgrivas.com/neighborhoods/valley-village/#eat) · 12500 Magnolia Blvd
+[Valley Village](https://www.nathanielgrivas.com/neighborhoods/valley-village#eat) · 12500 Magnolia Blvd
 
 A warmly decorated Thai restaurant that critics call one of the Valley's most overlooked.
 
@@ -3308,7 +3308,7 @@ Lunch
 
 $$
 
-[Valley Village](https://www.nathanielgrivas.com/neighborhoods/valley-village/#eat) · 5424 Laurel Canyon Blvd
+[Valley Village](https://www.nathanielgrivas.com/neighborhoods/valley-village#eat) · 5424 Laurel Canyon Blvd
 
 A cozy, old-school Italian spot with a record player spinning at the bar.
 
@@ -3322,7 +3322,7 @@ Date night
 
 $$
 
-[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys/#eat) · 7456 Van Nuys Blvd
+[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys#eat) · 7456 Van Nuys Blvd
 
 A Cuban-inspired spot built around charcoal-grilled chicken, with a pastry case and plenty of seating.
 
@@ -3336,7 +3336,7 @@ Lunch Cheap eats
 
 $$$
 
-[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills/#eat) · 21150 Ventura Blvd
+[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills#eat) · 21150 Ventura Blvd
 
 A small, ambitious neighborhood restaurant with a seasonal menu, a tasting menu option and weekend brunch.
 

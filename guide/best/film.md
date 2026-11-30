@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista/#eat) · 12775 W Millennium
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista#eat) · 12775 W Millennium
 
 The neighborhood's walkable center, with restaurants, a Whole Foods, a movie theater, fire pits and play areas.
 
@@ -30,7 +30,7 @@ Shopping Kids & family
 
 $$
 
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city/#eat) · 10250 Santa Monica Blvd
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city#eat) · 10250 Santa Monica Blvd
 
 A big open-air mall with a movie theater, a food hall and Eataly's multi-level Italian market.
 
@@ -44,7 +44,7 @@ Shopping Markets
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10202 W Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10202 W Washington Blvd
 
 A walking tour of a working studio lot with Art Deco buildings and Wizard of Oz history.
 
@@ -64,7 +64,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 2580 Cahuenga Blvd E
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 2580 Cahuenga Blvd E
 
 An intimate 1,200-seat outdoor amphitheater built into the hillside, across the freeway from the Hollywood Bowl.
 
@@ -80,7 +80,7 @@ Live music
 
 $$
 
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax/#eat) · 189 The Grove Dr
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax#eat) · 189 The Grove Dr
 
 An outdoor shopping village with a trolley, a fountain show and a movie theater, next to the Farmers Market.
 
@@ -94,7 +94,7 @@ Shopping Kids & family
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6925 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6925 Hollywood Blvd
 
 The historic movie palace with handprints in the forecourt and a giant IMAX screen.
 
@@ -108,7 +108,7 @@ Landmarks & sights
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6712 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6712 Hollywood Blvd
 
 A beautifully restored 1922 cinema for classics, cult films and festivals.
 
@@ -122,7 +122,7 @@ Landmarks & sights
 
 $$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6838 Hollywood Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6838 Hollywood Blvd
 
 Disney's movie palace with a live organ, a soda fountain and costume displays downstairs.
 
@@ -136,7 +136,7 @@ Kids & family
 
 $
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 6000 Santa Monica Blvd
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6000 Santa Monica Blvd
 
 A historic cemetery that hosts summer movie screenings, concerts and morning yoga.
 
@@ -150,7 +150,7 @@ Landmarks & sights Live music
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 5515 Melrose Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 5515 Melrose Ave
 
 A guided tram tour of the last major studio still in Hollywood.
 
@@ -164,7 +164,7 @@ Landmarks & sights
 
 $$
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile/#eat) · 6067 Wilshire Blvd
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#eat) · 6067 Wilshire Blvd
 
 Floors of film history and rotating exhibits, plus screenings and a terrace that looks toward the Hollywood Hills.
 
@@ -180,7 +180,7 @@ Museums
 
 $$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4473 Sunset Dr
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4473 Sunset Dr
 
 A century-old single-screen movie palace with an Egyptian interior. Every other row was removed, so there's real legroom.
 
@@ -194,7 +194,7 @@ Landmarks & sights
 
 $
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 1822 N Vermont Ave
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 1822 N Vermont Ave
 
 The neighborhood's other historic cinema, smaller and cheaper than the Vista.
 
@@ -208,7 +208,7 @@ The neighborhood's other historic cinema, smaller and cheaper than the Vista.
 
 $$
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood/#eat) · 5269 Lankershim Blvd
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#eat) · 5269 Lankershim Blvd
 
 A restored 1920s theater in the Arts District hosting plays, musicals and concerts.
 

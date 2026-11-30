@@ -96,7 +96,7 @@
       case 'rent': f = ['goal', 'budget', 'when', 'where', 'must', 'home', 'beds', 'pets']; break;
       case 'invest': f = ['goal', 'budget', 'strategy', 'areas', 'when']; break;
       case 'build': f = ['goal', 'build', 'land', 'budget', 'areas', 'when']; break;
-      case 'sell': if (!window.__intakeTest) { location.href = '/home-value/'; } f = ['goal', 'sell_addr', 'when', 'sell_next'].concat(A.sell_next === 'buyla' ? ['budget', 'where', 'must', 'home', 'beds'] : []); break;
+      case 'sell': if (!window.__intakeTest) { location.href = '/home-value'; } f = ['goal', 'sell_addr', 'when', 'sell_next'].concat(A.sell_next === 'buyla' ? ['budget', 'where', 'must', 'home', 'beds'] : []); break;
       default: f = ['goal'];
     }
     return f.filter((k) => !(k === 'pay' && A.budget === 'lender'));

@@ -159,7 +159,7 @@
       const q = input.value.trim().toLowerCase();
       let res;
       if (!q) {
-        const nav = [{ t: 'Explore the map', s: 'All 40 neighborhoods', u: '/neighborhoods/', g: 'Jump to' }];
+        const nav = [{ t: 'Explore the map', s: 'All 40 neighborhoods', u: '/neighborhoods', g: 'Jump to' }];
         res = (data || []).filter((x) => QUICK.includes(x.t)).map((x) => Object.assign({}, x, { g: 'Start here' })).concat(nav)
           .concat((data || []).filter((x) => x.g === 'Neighborhoods').slice(0, 6));
       } else {

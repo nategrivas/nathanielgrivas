@@ -23,7 +23,7 @@ Westfield Century City for shopping and dinner, wide sidewalks, and a straight s
 
 Century City was built starting in the 1960s on land that was once the 20th Century Fox backlot. The studio is still next door, and the district is a City of LA neighborhood of office and condo towers.
 
-[Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury)
+[Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want a doorman building in the middle of the Westside.
 
 You want character or a garden.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=century-city&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=century-city&b=beverly-hills)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -457,20 +457,6 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
-
-LA News
-
-## Century City in the news
-
-[All LA news →](https://www.nathanielgrivas.com/news)
-
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Questions
 

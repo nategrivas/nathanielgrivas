@@ -24,7 +24,7 @@ The Original Farmers Market has been at Third and Fairfax since 1934. The Grove 
 
 The Fairfax District is a City of LA neighborhood around Fairfax Avenue between Melrose and Wilshire, next to The Grove and CBS Television City.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -82,7 +82,7 @@ You want to walk to the market and live in a classic LA building.
 
 You want new construction.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=fairfax&b=beverly-grove)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=fairfax&b=beverly-grove)
 
 The rules here
 
@@ -92,7 +92,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

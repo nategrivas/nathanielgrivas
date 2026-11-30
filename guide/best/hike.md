@@ -14,7 +14,7 @@ Local LA
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 6800 Westward Beach Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 6800 Westward Beach Rd
 
 A beach and a short bluff hike with sweeping views, wildflowers in spring and whales in season.
 
@@ -28,7 +28,7 @@ Beaches
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 1925 Las Virgenes Rd
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 1925 Las Virgenes Rd
 
 Canyon trails, a rock pool for swimming and the old M*A*S*H filming site.
 
@@ -42,7 +42,7 @@ Parks Kids & family
 
 $
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · 1501 Will Rogers State Park Rd
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · 1501 Will Rogers State Park Rd
 
 Will Rogers' old ranch, with a polo field, horses and the Inspiration Point trail's big ocean and city views. Some areas are still being repaired.
 
@@ -56,7 +56,7 @@ Parks Landmarks & sights Dog-friendly
 
 Free
 
-[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista/#eat) · Ballona Wetlands
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista#eat) · Ballona Wetlands
 
 A protected coastal wetland with birding and a walking and bike path that links Marina del Rey and Playa del Rey.
 
@@ -72,7 +72,7 @@ Parks
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 2660 Westridge Rd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 2660 Westridge Rd
 
 A dog-friendly ridge hike with an easy fire road and a steeper parallel trail, and views from downtown to the ocean.
 
@@ -86,7 +86,7 @@ Dog-friendly Fitness & outdoor sports
 
 Free
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 17500 Mulholland Dr
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 17500 Mulholland Dr
 
 A ridgetop park at an old Cold War Nike missile site with a lookout tower and huge views.
 
@@ -100,7 +100,7 @@ Parks Landmarks & sights
 
 Free
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 6300 Hetzler Rd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 6300 Hetzler Rd
 
 A steep 282-step staircase up to a 360-degree view from the ocean to downtown.
 
@@ -114,7 +114,7 @@ Fitness & outdoor sports Landmarks & sights
 
 $
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 4100 S La Cienega Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 4100 S La Cienega Blvd
 
 A large Baldwin Hills park with miles of trails, a fishing lake and big basin views.
 
@@ -134,7 +134,7 @@ What's my home worth? Find me a home
 
 Free
 
-[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo/#eat) · 2600 Franklin Canyon Dr
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo#eat) · 2600 Franklin Canyon Dr
 
 A quiet canyon park with a lake and duck pond, shady trails and old-growth trees, minutes from Beverly Hills.
 
@@ -148,7 +148,7 @@ Parks Kids & family Dog-friendly
 
 Free
 
-[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo/#eat) · 12601 Mulholland Dr
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo#eat) · 12601 Mulholland Dr
 
 A well-kept forested park with wide trails and city and Valley views, run by a nonprofit.
 
@@ -162,7 +162,7 @@ Parks
 
 Free
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills/#eat) · 3200 Canyon Dr
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#eat) · 3200 Canyon Dr
 
 A short, easy walk to the cave used as the Batcave in the 1960s TV show, with a clear view of the Hollywood Sign.
 
@@ -178,7 +178,7 @@ Landmarks & sights Kids & family
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 2000 N Fuller Ave
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 2000 N Fuller Ave
 
 LA's most famous city hike, with dirt trails and big views right above Hollywood.
 
@@ -192,7 +192,7 @@ Dog-friendly Fitness & outdoor sports
 
 Free
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Mulholland Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Mulholland Dr
 
 A roadside lookout with wide views of the sign and the city.
 
@@ -206,7 +206,7 @@ Landmarks & sights
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · 3400 N Beachwood Dr
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 3400 N Beachwood Dr
 
 Guided horseback rides in Griffith Park with close views of the sign.
 
@@ -222,7 +222,7 @@ Kids & family Fitness & outdoor sports
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 2800 E Observatory Rd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 2800 E Observatory Rd
 
 LA's Art Deco hilltop observatory, with free astronomy exhibits, a planetarium and the city's best sunset view.
 
@@ -236,7 +236,7 @@ Landmarks & sights Museums
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · Vermont Ave entrance
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · Vermont Ave entrance
 
 More than 4,000 acres of trails, canyons and picnic lawns right behind the neighborhood.
 
@@ -250,7 +250,7 @@ Parks Kids & family Dog-friendly
 
 Free
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · N Berendo St
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · N Berendo St
 
 A historic public staircase that gives you a real workout on the way toward Griffith Park.
 
@@ -264,7 +264,7 @@ Fitness & outdoor sports
 
 Free
 
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake/#eat) · Throughout the hills
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Throughout the hills
 
 Dozens of public stairways wind through the hillsides, a way to see the neighborhood off the main streets.
 
@@ -280,7 +280,7 @@ Fitness & outdoor sports
 
 Free
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city/#eat) · 3493 Laurel Canyon Blvd (trailhead)
+[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city#eat) · 3493 Laurel Canyon Blvd (trailhead)
 
 A shady canyon loop with a steady climb and Valley views, popular with dog walkers.
 

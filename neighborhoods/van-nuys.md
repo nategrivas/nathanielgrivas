@@ -26,7 +26,7 @@ Practical and central. Lake Balboa and the Sepulveda Basin are on the south side
 
 Van Nuys is a City of LA neighborhood in the center of the Valley, home to the Van Nuys Civic Center and Van Nuys Airport, one of the busiest general aviation airports in the country.
 
-[More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods/#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Yards & space](https://www.nathanielgrivas.com/neighborhoods#yard) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -84,7 +84,7 @@ You want your first house in LA, or a lot with room to add a unit.
 
 You want a trendy main street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=van-nuys&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=van-nuys&b=sherman-oaks)
 
 The rules here
 
@@ -94,7 +94,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

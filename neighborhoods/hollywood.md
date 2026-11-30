@@ -23,7 +23,7 @@ Busy and loud around Hollywood and Highland, calmer on the side streets. The Hol
 
 Hollywood is the City of LA neighborhood around Hollywood Boulevard and Sunset, with Paramount Pictures on Melrose and Metro B Line stations under the boulevard.
 
-[Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods/#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value)
+[Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife) [Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [Condo friendly](https://www.nathanielgrivas.com/neighborhoods#condo) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value)
 
 ## At a glance
 
@@ -99,7 +99,7 @@ You want energy, a train and to be close to the studios.
 
 You want quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=hollywood&b=hollywood-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood&b=hollywood-hills)
 
 The rules here
 
@@ -109,7 +109,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -826,14 +826,6 @@ LA News
 ## Hollywood in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
-
-Things to do
-
-### Parade night in Hollywood: what closes and when
-
-The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Things to do
 

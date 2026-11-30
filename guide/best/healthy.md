@@ -14,7 +14,7 @@ Local LA
 
 $$
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 23000 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 23000 Pacific Coast Hwy
 
 A breezy all-day restaurant at the end of the Malibu Pier.
 
@@ -28,7 +28,7 @@ Brunch Lunch
 
 $
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu/#eat) · 22935 Pacific Coast Hwy
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu#eat) · 22935 Pacific Coast Hwy
 
 A casual Israeli patio across from Surfrider Beach.
 
@@ -42,7 +42,7 @@ Lunch Cheap eats
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 34 Washington Blvd
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 34 Washington Blvd
 
 A two-story beach cafe by the Venice Pier that regulars hit every morning, with fresh juices and sandwiches.
 
@@ -56,7 +56,7 @@ Coffee Breakfast
 
 $$
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey/#eat) · 4625 Admiralty Way
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#eat) · 4625 Admiralty Way
 
 The Westside's best upscale vegan dinner, on the marina.
 
@@ -70,7 +70,7 @@ Dinner
 
 $$$
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades/#eat) · Palisades Village
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#eat) · Palisades Village
 
 The luxury grocer, back in the Village with its smoothie and hot bars.
 
@@ -84,7 +84,7 @@ Markets
 
 $$
 
-[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista/#eat) · 12746 W Jefferson Blvd
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista#eat) · 12746 W Jefferson Blvd
 
 A fast, fresh counter-service spot with plates, salads and a wine list.
 
@@ -100,7 +100,7 @@ Lunch Dinner
 
 $$
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood/#eat) · 13050 San Vicente Blvd
+[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood#eat) · 13050 San Vicente Blvd
 
 A bright, friendly cafe at the west end of San Vicente with protein-forward breakfasts and creative lattes.
 
@@ -114,7 +114,7 @@ Breakfast Coffee
 
 $$
 
-[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills/#eat) · 10571 W Pico Blvd
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#eat) · 10571 W Pico Blvd
 
 A friendly neighborhood cafe with an all-day menu and plenty of healthy options.
 
@@ -128,7 +128,7 @@ Breakfast Lunch
 
 $$
 
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city/#eat) · 10000 Washington Blvd
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city#eat) · 10000 Washington Blvd
 
 Fast-casual Mediterranean roast chicken with plenty of vegetarian options.
 
@@ -142,7 +142,7 @@ Lunch
 
 $
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 11705 National Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 11705 National Blvd
 
 A cheerful all-day cafe with lots of vegan, vegetarian and high-protein options and plenty of seating.
 
@@ -156,7 +156,7 @@ Breakfast Coffee
 
 $$
 
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la/#eat) · 2047 Sawtelle Blvd
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2047 Sawtelle Blvd
 
 Organic buckwheat soba made in many styles, with tempura fried to order.
 
@@ -176,7 +176,7 @@ What's my home worth? Find me a home
 
 $$
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills/#eat) · 459 N Roxbury Dr
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#eat) · 459 N Roxbury Dr
 
 A bright corner cafe that has become the Beverly Hills breakfast burrito spot. The kitchen cooks without seed oils, and the matcha menu is as big a draw as the coffee.
 
@@ -192,7 +192,7 @@ Breakfast Coffee
 
 $$$
 
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood/#eat) · Hollywood
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood
 
 A wellness-minded rooftop restaurant known for its happy hour.
 
@@ -206,7 +206,7 @@ Rooftops & views Dinner
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 510 N Robertson Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 510 N Robertson Blvd
 
 A plant-filled cafe on Robertson built for slow mornings. There's no Wi-Fi on purpose.
 
@@ -220,7 +220,7 @@ Coffee
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8401 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8401 Santa Monica Blvd
 
 A WeHo breakfast staple for decades, with as many vegan and gluten-free options as regular ones.
 
@@ -234,7 +234,7 @@ Breakfast
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8755 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8755 Melrose Ave
 
 A bright, all-vegetarian cafe on Melrose that draws a crowd for brunch every day of the week.
 
@@ -248,7 +248,7 @@ Brunch
 
 $$$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 9040 Sunset Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 9040 Sunset Blvd
 
 A moody, vegetable-forward restaurant inside the Edition hotel.
 
@@ -262,7 +262,7 @@ Dinner Brunch
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8905 Melrose Ave
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8905 Melrose Ave
 
 Plant-based Mexican under shade trees, and one of the busiest patios in the city.
 
@@ -276,7 +276,7 @@ Dinner Tacos & Mexican
 
 $$
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood/#eat) · 8274 Santa Monica Blvd
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#eat) · 8274 Santa Monica Blvd
 
 An all-vegan Italian restaurant and wine bar that doesn't feel like a compromise.
 
@@ -292,7 +292,7 @@ Dinner Pizza
 
 $$
 
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park/#eat) · 2135 Sunset Blvd
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
 
 A small, dependable Mediterranean restaurant where vegetables are the stars.
 
@@ -306,7 +306,7 @@ Dinner
 
 $$$
 
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz/#eat) · 4648 Hollywood Blvd
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4648 Hollywood Blvd
 
 Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
 
@@ -322,7 +322,7 @@ Dinner
 
 $$
 
-[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda/#eat) · 18625 Sherman Way, #101
+[Reseda](https://www.nathanielgrivas.com/neighborhoods/reseda#eat) · 18625 Sherman Way, #101
 
 A beloved vegan Vietnamese restaurant with bold flavors and owners who will happily order for you.
 
@@ -336,7 +336,7 @@ Dinner Lunch
 
 $$
 
-[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks/#eat) · 4515 Sepulveda Blvd
+[Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#eat) · 4515 Sepulveda Blvd
 
 A bright, casual Mediterranean restaurant.
 

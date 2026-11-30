@@ -23,7 +23,7 @@ Rodeo Drive and the Golden Triangle for shopping, Beverly Gardens Park along San
 
 Beverly Hills is an independent city of about 5.7 square miles surrounded by Los Angeles. It has its own police and fire departments and its own school district.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods/#luxury) [Residential streets](https://www.nathanielgrivas.com/neighborhoods/#family)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Luxury](https://www.nathanielgrivas.com/neighborhoods#luxury) [Residential streets](https://www.nathanielgrivas.com/neighborhoods#family)
 
 ## At a glance
 
@@ -251,7 +251,7 @@ You want city services, walkable shopping and a famous address.
 
 You assume every 90210 address is in Beverly Hills. Many aren't.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=beverly-hills) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=beverly-hills&b=bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-hills&b=bhpo)
 
 The rules here
 
@@ -261,7 +261,7 @@ The rules here
 - **Rent control:** Beverly Hills rent stabilization covers most multi-family rentals
 - **Public schools:** Beverly Hills Unified (BHUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

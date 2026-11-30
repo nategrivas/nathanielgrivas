@@ -24,7 +24,7 @@ The reservoir walking path and the Meadow on weekends, Sunset Junction's coffee 
 
 Silver Lake is a City of LA neighborhood built around the Silver Lake Reservoir, between Los Feliz and Echo Park.
 
-[Walkable](https://www.nathanielgrivas.com/neighborhoods/#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative) [Hills & views](https://www.nathanielgrivas.com/neighborhoods/#views) [Nightlife](https://www.nathanielgrivas.com/neighborhoods/#nightlife)
+[Walkable](https://www.nathanielgrivas.com/neighborhoods#walkable) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative) [Hills & views](https://www.nathanielgrivas.com/neighborhoods#views) [Nightlife](https://www.nathanielgrivas.com/neighborhoods#nightlife)
 
 ## At a glance
 
@@ -100,7 +100,7 @@ You want design, walkability and an Eastside creative crowd.
 
 You want a flat lot and a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=silver-lake&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=silver-lake&b=los-feliz)
 
 The rules here
 
@@ -110,7 +110,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -714,20 +714,6 @@ Next door
 ###
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
-
-LA News
-
-## Silver Lake in the news
-
-[All LA news →](https://www.nathanielgrivas.com/news)
-
-Food
-
-### Silver Lake picks up a cluster of new spots
-
-Several of November's openings sit within a mile of each other in Silver Lake. Saade serves a Middle Eastern menu with Persian and Mexican-Lebanese touches on a rooftop on Sunset, Dear Guest bakes laminated pastries a few blocks away, and Jyan Isaac Bread has opened on Hyperion with sandwiches and weekend brunch. Swingers is running a takeout window in the old All Day Baby space, with its dining room due in December.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
 Questions
 

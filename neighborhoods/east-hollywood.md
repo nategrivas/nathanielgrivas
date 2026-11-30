@@ -23,7 +23,7 @@ Barnsdall Art Park holds Frank Lloyd Wright's Hollyhock House, a UNESCO World He
 
 East Hollywood is a City of LA neighborhood between Hollywood, Los Feliz and Silver Lake. It includes Thai Town and Little Armenia, and Metro B Line stations at Vermont.
 
-[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods/#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods/#value) [Creative](https://www.nathanielgrivas.com/neighborhoods/#creative)
+[Near Metro rail](https://www.nathanielgrivas.com/neighborhoods#transit) [More for the money](https://www.nathanielgrivas.com/neighborhoods#value) [Creative](https://www.nathanielgrivas.com/neighborhoods#creative)
 
 ## At a glance
 
@@ -81,7 +81,7 @@ You want value next to the Eastside's best neighborhoods.
 
 You want quiet, leafy streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare/?a=east-hollywood&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=east-hollywood&b=los-feliz)
 
 The rules here
 
@@ -91,7 +91,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
