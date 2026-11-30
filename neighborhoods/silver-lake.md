@@ -715,6 +715,20 @@ Next door
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
 
+LA News
+
+## Silver Lake in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Food
+
+### Silver Lake picks up a cluster of new spots
+
+Several of November's openings sit within a mile of each other in Silver Lake. Saade serves a Middle Eastern menu with Persian and Mexican-Lebanese touches on a rooftop on Sunset, Dear Guest bakes laminated pastries a few blocks away, and Jyan Isaac Bread has opened on Hyperion with sandwiches and weekend brunch. Swingers is running a takeout window in the old All Day Baby space, with its dining room due in December.
+
+[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
 Questions
 
 ## Silver Lake: common questions

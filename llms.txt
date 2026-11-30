@@ -191,6 +191,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) (2026-11-29): LA County set an evacuation warning for the Palisades burn scar ahead of Tuesday's storm, aftershocks kept rattling the coast, and LAX hits the busiest day of its holiday rush.
 - [A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) (2026-11-28): The strongest LA-area earthquake since 2014 rattled the coast this morning, USC beat UCLA 45-10 at the Rose Bowl, and forecasters put Los Angeles under a moderate flash flood risk for Tuesday.
 - [A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) (2026-11-27): Low 80s today before back-to-back storms next week, the Hollywood Christmas Parade closes streets Sunday, USC plays UCLA at the Rose Bowl, and LAUSD switches off Google's AI summaries.
 - [King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26) (2026-11-26): Thanksgiving in LA: record high tides along the coast, trains halted south of Irvine, Netflix buys a historic Studio City lot, and what's on this weekend.
