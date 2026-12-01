@@ -11,6 +11,11 @@ e = html.escape
 GBP_URL = "https://share.google/EwuPsirAOfl9Hvj1o"
 RATING = "5.0"
 REVIEWS = [
+    dict(name="Roman Gargantiel", who="Home seller, Reseda", when="November 2026", url="/homes/18748-lanark/", deal="18748 Lanark St",
+         short="His professionalism, dedication, and excellent communication made the entire process much easier and less stressful.",
+         text=("Nate was an absolute pleasure to work with! His professionalism, dedication, and excellent communication made the entire "
+               "process much easier and less stressful. We truly appreciate his guidance, patience, and hard work. We highly recommend Nate "
+               "to anyone looking for a reliable and trustworthy realtor!")),
     dict(name="Willy Blasquez", who="Home seller, Reseda", when="November 2026", url="/homes/18748-lanark/", deal="18748 Lanark St",
          short="He did an outstanding job marketing the property, generating multiple offers within the very first week it was on the market.",
          text=("We had a great experience working with our realtor, Nate [Grivas] in selling our Reseda property. He did an outstanding job "
@@ -49,7 +54,7 @@ def reviews_band(full=True, heading="What clients say", cls=""):
     return f"""<section class="band rv{(" " + cls) if cls else ""}" id="reviews"><div class="wrap">
 <div class="rv-head"><div><p class="kick">Reviews</p><h2>{e(heading)}</h2></div>
 <a class="rv-score" href="{GBP_URL}" target="_blank" rel="noopener"><span>{stars()}<small>{len(REVIEWS)} Google reviews &middot; read them on Google &#8599;</small></span></a></div>
-<div class="rv-grid">{"".join(review_card(r, full) for r in REVIEWS)}</div>
+<div class="rv-grid{" n3" if len(REVIEWS) == 3 else ""}">{"".join(review_card(r, full) for r in REVIEWS)}</div>
 </div></section>"""
 
 

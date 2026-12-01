@@ -80,7 +80,11 @@ Reviews
 
 ## What clients say
 
-[2 Google reviews · read them on Google ↗](https://share.google/EwuPsirAOfl9Hvj1o)
+[3 Google reviews · read them on Google ↗](https://share.google/EwuPsirAOfl9Hvj1o)
+
+“His professionalism, dedication, and excellent communication made the entire process much easier and less stressful.”
+
+**Roman Gargantiel** Home seller, Reseda · Google review, November 2026 [See the sale: 18748 Lanark St →](https://www.nathanielgrivas.com/homes/18748-lanark)
 
 “He did an outstanding job marketing the property, generating multiple offers within the very first week it was on the market.”
 

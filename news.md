@@ -219,7 +219,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Beverly Hills Why is it called Beverly Hills? Burton Green named it after Beverly Farms, Massachusetts, a seaside town he remembered fondly. The Hills part described the land. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#history) [Brentwood Who planted Brentwood's trees? John McLaren, the gardener behind Golden Gate Park, supervised the planting of about 87,000 trees and shrubs for the original tract. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/brentwood#history) [Culver City Who baked the bread for the 1932 Olympics? Helms Bakery, whose 1931 building on Venice Boulevard is now a dining and design district. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history)
+[Beverly Hills Post Office Why do these canyons matter to Beverly Hills? Their streams met below at the gathering of the waters, which gave the old rancho its name and the young town its water. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bhpo#history) [Cheviot Hills & Rancho Park What is New Cheviot? California Country Club Estates, built in 1952 on the site of a former country club. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#history) [Encino What does Encino mean? Live oak, after the trees the Portola expedition found here in 1769. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/encino#history)
 
 ## Previous editions Every day, archived
 

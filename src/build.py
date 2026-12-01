@@ -643,7 +643,7 @@ def agent_facts():
         ("License", f"California DRE #{DRE}"),
         ("Brokerage", f"Compass, Beverly Hills office, {ADDR} (Compass DRE #{CO_DRE})"),
         ("Team", "The Brodsky Group at Compass, led by Or Brodsky, with over $100M in annual team sales"),
-        ("Reviews", "5.0 stars on Google (2 reviews)"),
+        ("Reviews", f"{v8.RATING} stars on Google ({len(v8.REVIEWS)} reviews)"),
         ("Areas served", "West Los Angeles, Beverly Hills, the Hollywood Hills, Central LA, the Eastside and the San Fernando Valley: " + ", ".join(h["name"] for h in ORDER)),
         ("Services", "Buying, selling, leasing, investing and building: pricing and listing prep, competitive offers, leasing, new construction, teardown and lot analysis, ADU feasibility and off-market deals"),
         ("Closed deals", "; ".join(deal(k) for k in SOLD)),
@@ -1773,7 +1773,7 @@ def page_featured(k):
 <section class="band lux-band"><div class="wrap"><div class="lux-head"><p class="kick">Also featured</p><h2><a class="plain" href="{PROPS[other]["page"]}">{e(o["title"])}</a></h2></div>
 <a class="also" href="{PROPS[other]["page"]}"><img src="{o["poster"]}" alt="{e(o["title"])}" loading="lazy"><span><small>{e(o["status"])} &middot; {e(o["price"])}</small><b>{e(o["title"])}</b>{e(o["line"])} <i>Watch the film &rarr;</i></span></a></div></section>
 {resources_band("Creative deals, real resources", "A $100M+ annual team behind every deal.")}
-{sale_review(1) if k == "fuller" else reviews_band(False, "What clients say")}
+{sale_review(PROPS[k]["page"]) if k == "fuller" else reviews_band(False, "What clients say")}
 {lead_band("Want a result like this?", "Start with what your home is worth.", first="value") if f["status"] == "Sold" else lead_band("Want a home like this?", "Ask about this one, or see what else fits before it goes public.", first="buy")}
 {'<div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" class="lb-x" aria-label="Close">&times;</button><button type="button" class="lb-p" aria-label="Previous photo">&lsaquo;</button><img alt=""><button type="button" class="lb-n" aria-label="Next photo">&rsaquo;</button><p class="lb-c"></p></div>' if gal else ''}
 </main>
@@ -1825,11 +1825,12 @@ DEAL_PAGES = {
 }
 
 
-def sale_review(idx):
-    r_ = v8.REVIEWS[idx]
-    return (f'<section class="band rv"><div class="wrap narrow"><div class="rv-head"><div><p class="kick">From this sale</p><h2>What the sellers said</h2></div>'
-            f'<a class="rv-score" href="{GBP_URL}" target="_blank" rel="noopener"><b>{v8.RATING}</b><span>{stars()}<small>Read it on Google &#8599;</small></span></a></div>'
-            f'<div class="rv-grid one">{v8.review_card(r_, True, link=False)}</div></div></section>')
+def sale_review(path):
+    rs = [r_ for r_ in v8.REVIEWS if r_.get("url") == path]
+    one = len(rs) == 1
+    return (f'<section class="band rv"><div class="wrap{" narrow" if one else ""}"><div class="rv-head"><div><p class="kick">From this sale</p><h2>What the sellers said</h2></div>'
+            f'<a class="rv-score" href="{GBP_URL}" target="_blank" rel="noopener"><b>{v8.RATING}</b><span>{stars()}<small>Read {"it" if one else "them"} on Google &#8599;</small></span></a></div>'
+            f'<div class="rv-grid{" one" if one else ""}">{"".join(v8.review_card(r_, True, link=False) for r_ in rs)}</div></div></section>')
 
 
 def deal_sat(d):
@@ -1849,8 +1850,8 @@ def page_deal(k):
     if d.get("aerial"):
         photo2 = f'<figure class="deal-fig"><img src="/img/{d["aerial"]}" alt="{e(d["aerial_alt"])}" loading="lazy" width="1400" height="788"><figcaption>{e(d["aerial_alt"])}. Drone photo from the listing.</figcaption></figure>'
     rv = ""
-    if d.get("review") is not None:
-        rv = sale_review(d["review"])
+    if any(r_.get("url") == path for r_ in v8.REVIEWS):
+        rv = sale_review(path)
     else:
         rv = reviews_band(False, "What clients say")
     more = "".join(prop_card(x, "/") for x in SOLD if x != k)
