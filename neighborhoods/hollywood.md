@@ -827,6 +827,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
+
+The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/things-to-do/december-events-calendar)
+
 Things to do
 
 ### Parade night in Hollywood: what closes and when
@@ -850,14 +858,6 @@ Things to do
 The 94th parade runs a loop of Hollywood and Sunset boulevards on Sunday, Nov. 29, with pre-show entertainment at 5:30 p.m. Hollywood Boulevard closes at La Brea Avenue starting at 6 a.m., and Sunset closes between La Brea and Highland in the afternoon. Reserved grandstand seats are sold out, but curbside viewing is free along much of the route east of Highland. Metro is the easy way in.
 
 [November 27, 2026](https://www.nathanielgrivas.com/journal/2026-11-27) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Beverly Press](https://beverlypress.com/2026/11/hollywood-christmas-parade-rings-in-the-season/), [Our Los Angeles](https://ourlosangeles.com/hollywood-christmas-parade-set-for-nov-29-as-street-closures-begin-saturday/), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/)
-
-Things to do
-
-### A packed holiday weekend: the Hollywood Christmas Parade, the Auto Show and holiday concerts
-
-The Hollywood Christmas Parade returns Sunday, Nov. 29, and the LA Auto Show runs downtown through the same day. Walt Disney Concert Hall kicks off its holiday series this weekend with Home Alone and Elf screened with a live orchestra, and the Smorgasburg holiday market is on the calendar too.
-
-[November 26, 2026](https://www.nathanielgrivas.com/journal/2026-11-26) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Resident](https://resident.com/los-angeles/2026/11/03/las-holiday-season-begins-with-these-15-things-to-do-in-november-2026), [We Like LA](https://www.welikela.com/things-to-do-this-thanksgiving-weekend-in-los-angeles-11-26-2026-to-11-29-2026/)
 
 Questions
 

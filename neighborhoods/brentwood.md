@@ -753,6 +753,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Storm
+
+### About 215 properties ordered to evacuate near burn scars
+
+Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/)
+
+This week
+
+### After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
+
+The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/things-to-do/december-events-calendar)
+
 Real estate
 
 ### A new Brentwood estate sells for $39 million

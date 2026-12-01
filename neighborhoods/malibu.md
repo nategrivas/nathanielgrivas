@@ -675,6 +675,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+City
+
+### Mayor asks Angelenos to work from home Tuesday as Malibu schools close
+
+Mayor Karen Bass signed a local emergency declaration Monday and asked residents to work remotely and avoid driving on Tuesday, and the City Council canceled its Tuesday meeting. LAUSD is keeping most campuses open, though Palisades Charter High called off Tuesday classes, and Santa Monica-Malibu Unified closed its three Malibu schools and Webster Elementary. Pepperdine, Cal State LA and Cal State Dominguez Hills moved to remote classes. Free sandbags are available at LAFD fire stations, and the city sends storm alerts through NotifyLA.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/)
+
 Storm
 
 ### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
@@ -698,14 +706,6 @@ Beaches
 The Manhattan Beach Pier reopened Thursday afternoon after high surf forced it closed. A coastal flood advisory for the LA County coast ran until noon Friday, and a high surf advisory stays in effect until 9 p.m. Saturday, so expect strong currents if you head to the sand this weekend.
 
 [November 27, 2026](https://www.nathanielgrivas.com/journal/2026-11-27) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [KTLA](https://ktla.com/news/local-news/manhattan-beach-pier-closed-high-surf-king-tides/), [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
-
-Weather
-
-### Record king tides and big surf hit the coast on Thanksgiving morning
-
-An extreme high tide of about 8 feet arrived Thursday morning, with a coastal flood advisory for the Malibu coast and LA County beaches through noon and a high surf warning until 9 p.m. Forecasters expect waves of roughly 6 to 11 feet with strong rip currents, and the LA Harbor tied its all-time high-water mark. If you're heading to the beach this weekend, check tide times before parking in beach lots and stay off the rocks and jetties.
-
-[November 26, 2026](https://www.nathanielgrivas.com/journal/2026-11-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [ABC7 live updates](https://abc7.com/live-updates/king-tides-live-updates-socal-coastal-communities-brace-possible-record-breaking-high-surf-flooding-heres-timeline/20070299/), [Yahoo News / ABC7](https://www.yahoo.com/news/weather-news/articles/amtrak-pacific-surfliner-train-suspended-191750201.html)
 
 Questions
 

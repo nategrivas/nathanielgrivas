@@ -867,6 +867,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Food
+
+### Two new omakase counters in Santa Monica and Beverly Hills
+
+Kogen Omakase has opened at 109 Santa Monica Blvd., where chef Yasu Iwai serves 14 or more courses to up to 10 guests per seating for $295 a person. In Beverly Hills, The Brothers Sushi has added a 14-seat counter on South Beverly Drive, an offshoot of its Woodland Hills original, with a $160 omakase. Both made Time Out's November update of the city's best new restaurants.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
+
 Beaches
 
 ### King tides ease and the Manhattan Beach Pier is open again

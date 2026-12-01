@@ -583,6 +583,20 @@ Next door
 
 [Westside · $$$West LA & SawtelleSawtelle Japantown and the Westside's best casual food.](https://www.nathanielgrivas.com/neighborhoods/west-la)
 
+LA News
+
+## Mar Vista in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### Six townhomes proposed on a Mar Vista single-family lot
+
+A new application with LA City Planning would replace a vacant house at 3701 S. Inglewood Blvd. in Mar Vista with six two-story, three-bedroom homes on a lot of about 15,000 square feet. The plan uses SB 1123, the state law that fast-tracks small townhome-style subdivisions on single-family land. Another SB 1123 project, with seven houses, is already planned on the same stretch of Inglewood Boulevard.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista) · Sources: [Urbanize LA](https://la.urbanize.city/post/six-townhomes-proposed-3701-s-inglewood-blvd-mar-vista)
+
 Questions
 
 ## Mar Vista: common questions
