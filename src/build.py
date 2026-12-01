@@ -68,7 +68,7 @@ PROPS = {
                   img="evans.jpg", url="https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/", site="https://3721evans.com/", page="/homes/3721-evans/"),
     "zelzah": dict(tag="Coming soon", price="$599K", addr="5142 Zelzah Ave #26", area="Encino", spec="2 beds, 3 baths, 1,304 sq ft",
                    img="zelzah.jpg", url="https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/"),
-    "edgecliffe": dict(tag="For lease", price="$7,495", per="/mo", addr="1436 Edgecliffe Dr #103", area="Silver Lake", spec="4 beds, 4.5 baths, 2,600 sq ft",
+    "edgecliffe": dict(tag="For lease", price="$6,995", per="/mo", addr="1436 Edgecliffe Dr #103", area="Silver Lake", spec="4 beds, 4.5 baths, 2,600 sq ft",
                        img="edgecliffe.jpg", url="https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/"),
     "fuller": dict(tag="Sold", price="$3.275M", addr="616 N Fuller Ave", area="Fairfax District", rep="Buyer & seller", sold=True,
                    img="fuller.jpg", url="https://www.compass.com/homedetails/616-N-Fuller-Ave-Los-Angeles-CA-90036/2072900371372293281_lid/", page="/homes/616-fuller/"),

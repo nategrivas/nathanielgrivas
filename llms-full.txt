@@ -19,7 +19,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - Creative financing example: Sold 616 N Fuller Ave, Fairfax District, for $3,275,000 with seller financing (the sellers carried the loan), representing both sides
 - Free home valuation: https://www.nathanielgrivas.com/home-value
 - Find a home (buyer search): https://www.nathanielgrivas.com/buy
-- Current listings: 3721 Evans St, Los Feliz (for sale, $4.8M); 5142 Zelzah Ave #26, Encino (coming soon, $599K); 1436 Edgecliffe Dr #103, Silver Lake (for lease, $7,495/mo)
+- Current listings: 3721 Evans St, Los Feliz (for sale, $4.8M); 5142 Zelzah Ave #26, Encino (coming soon, $599K); 1436 Edgecliffe Dr #103, Silver Lake (for lease, $6,995/mo)
 - Education: Loyola Marymount University, Marketing and Business Law
 - Contact: Call or text 310-269-5541, email nate.grivas@compass.com
 
@@ -59,7 +59,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 
 - [3721 Evans St, Los Feliz](https://www.nathanielgrivas.com/homes/3721-evans): For sale, $4.8M (video tour on the page)
 - [5142 Zelzah Ave #26, Encino](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/): Coming soon, $599K
-- [1436 Edgecliffe Dr #103, Silver Lake](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/): For lease, $7,495/mo
+- [1436 Edgecliffe Dr #103, Silver Lake](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/): For lease, $6,995/mo
 - [616 N Fuller Ave, Fairfax District](https://www.nathanielgrivas.com/homes/616-fuller): Sold, $3.275M, represented the buyer & seller (video tour on the page)
 - [18748 Lanark St, Reseda](https://www.nathanielgrivas.com/homes/18748-lanark): Sold, $1.155M, represented the seller. Nathaniel Grivas marketed this half-acre Reseda lot to developers as a land play. It drew multiple offers in the first week and seven by day nine, went into escrow on day nine, and sold for $1,155,000, $156,000 over the $999,000 asking price and $46,700 above the appraisal. Closed September 25, 2026.
 - [14757 Hartland St, Van Nuys](https://www.nathanielgrivas.com/homes/14757-hartland): Sold, $825K, represented the buyer. Nathaniel Grivas represented an investor buyer on this Van Nuys corner lot, bought to remodel the house and add two ADUs in the back to rent out. He won it in a multiple-offer situation five days after it listed, then negotiated the price from $856,000 down to $825,000 in escrow using the inspection reports. Closed July 13, 2026.
@@ -251,7 +251,7 @@ Available:
 
 - 3721 Evans St, Los Feliz: For sale, $4.8M, 8 beds, 10 baths, 4,989 sq ft. Listing: https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/ Property website: https://3721evans.com/
 - 5142 Zelzah Ave #26, Encino: Coming soon, $599K, 2 beds, 3 baths, 1,304 sq ft. Listing: https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/
-- 1436 Edgecliffe Dr #103, Silver Lake: For lease, $7,495/mo, 4 beds, 4.5 baths, 2,600 sq ft. Listing: https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/
+- 1436 Edgecliffe Dr #103, Silver Lake: For lease, $6,995/mo, 4 beds, 4.5 baths, 2,600 sq ft. Listing: https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/
 
 Sold and leased:
 
@@ -668,7 +668,7 @@ For lease now and recently leased
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For lease $7,495 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
 [Leased $3,400 /mo1127 Glenville Dr #2 Pico-RobertsonRepresented tenant & landlord](https://www.compass.com/homedetails/1127-Glenville-Dr-Unit-2-Los-Angeles-CA-90035/2190057374525691585_lid/)
 
@@ -819,7 +819,7 @@ Now available
 
 [Coming soon $599K5142 Zelzah Ave #26 Encino2 beds, 3 baths, 1,304 sq ft](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 
-[For lease $7,495 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
 Track record
 
@@ -22597,7 +22597,7 @@ Source page: https://www.nathanielgrivas.com/neighborhoods/silver-lake
 - Price level: Upper. Good fit if: You want design, walkability and an Eastside creative crowd.
 - Silver Lake breaks into 6 pockets, mapped street by street: Moreno Highlands, Silver Lake Heights, Ivanhoe, Silver Lake West Hills, Silver Lake East, Sunset Junction & Silver Lake Flats.
 - Local real estate agent: Nathaniel Grivas, REALTOR® (California DRE #02410660) with The Brodsky Group at Compass Beverly Hills, buys, sells and leases homes in Silver Lake. Call or text 310-269-5541.
-- His Silver Lake deal: 1436 Edgecliffe Dr #103 (for lease, $7,495/mo)
+- His Silver Lake deal: 1436 Edgecliffe Dr #103 (for lease, $6,995/mo)
 - Free home valuation in Silver Lake: https://www.nathanielgrivas.com/home-value
 - This week's market by region: https://www.nathanielgrivas.com/market-temperature
 
@@ -23284,7 +23284,7 @@ Track record
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For lease $7,495 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
 Next door
 

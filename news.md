@@ -215,7 +215,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Beverly Hills Post Office Why do these canyons matter to Beverly Hills? Their streams met below at the gathering of the waters, which gave the old rancho its name and the young town its water. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bhpo#history) [Cheviot Hills & Rancho Park What is New Cheviot? California Country Club Estates, built in 1952 on the site of a former country club. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#history) [Encino What does Encino mean? Live oak, after the trees the Portola expedition found here in 1769. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/encino#history)
+[Century City What was Century City before the towers? The backlot of 20th Century Fox, sold to Alcoa in 1961. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city#history) [East Hollywood Why is it called Hollyhock House? Wright decorated it with stylized hollyhocks, Aline Barnsdall's favorite flower. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#history) [Hancock Park & Larchmont Where does the mayor of Los Angeles live? Getty House on Irving Boulevard in Windsor Square, donated to the city in 1977. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hancock-park#history)
 
 ## Previous editions Every day, archived
 

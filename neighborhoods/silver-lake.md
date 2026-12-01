@@ -8,7 +8,7 @@ Source page: https://www.nathanielgrivas.com/neighborhoods/silver-lake
 - Price level: Upper. Good fit if: You want design, walkability and an Eastside creative crowd.
 - Silver Lake breaks into 6 pockets, mapped street by street: Moreno Highlands, Silver Lake Heights, Ivanhoe, Silver Lake West Hills, Silver Lake East, Sunset Junction & Silver Lake Flats.
 - Local real estate agent: Nathaniel Grivas, REALTOR® (California DRE #02410660) with The Brodsky Group at Compass Beverly Hills, buys, sells and leases homes in Silver Lake. Call or text 310-269-5541.
-- His Silver Lake deal: 1436 Edgecliffe Dr #103 (for lease, $7,495/mo)
+- His Silver Lake deal: 1436 Edgecliffe Dr #103 (for lease, $6,995/mo)
 - Free home valuation in Silver Lake: https://www.nathanielgrivas.com/home-value
 - This week's market by region: https://www.nathanielgrivas.com/market-temperature
 
@@ -695,7 +695,7 @@ Track record
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For lease $7,495 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
 Next door
 

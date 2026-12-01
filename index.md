@@ -30,7 +30,7 @@ Available:
 
 - 3721 Evans St, Los Feliz: For sale, $4.8M, 8 beds, 10 baths, 4,989 sq ft. Listing: https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/ Property website: https://3721evans.com/
 - 5142 Zelzah Ave #26, Encino: Coming soon, $599K, 2 beds, 3 baths, 1,304 sq ft. Listing: https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/
-- 1436 Edgecliffe Dr #103, Silver Lake: For lease, $7,495/mo, 4 beds, 4.5 baths, 2,600 sq ft. Listing: https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/
+- 1436 Edgecliffe Dr #103, Silver Lake: For lease, $6,995/mo, 4 beds, 4.5 baths, 2,600 sq ft. Listing: https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/
 
 Sold and leased:
 

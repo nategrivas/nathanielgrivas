@@ -34,7 +34,7 @@ Now available
 
 [Coming soon $599K5142 Zelzah Ave #26 Encino2 beds, 3 baths, 1,304 sq ft](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 
-[For lease $7,495 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
 Track record
 
