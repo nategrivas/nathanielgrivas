@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-30",
+  "title": "A Level 4 flood alert, evacuation orders and a work-from-home Tuesday",
+  "dek": "Forecasters gave LA a rare top-level flash flood rating for Tuesday, the city ordered about 215 burn-scar properties to evacuate, and the mayor asked people to stay home and off the roads.",
+  "items": [
+    {
+      "tag": "Storm",
+      "h": "A rare top-level flash flood risk for LA on Tuesday",
+      "t": "The Weather Prediction Center put parts of LA and Ventura counties at Level 4 of 4 for excessive rain on Tuesday, a rating it gives out on only a small share of days each year. The National Weather Service expects 2 to 4 inches at the coast and in the valleys and 4 to 8 inches in the foothills and mountains, with bursts above an inch an hour and a chance of strong thunderstorms. Heavy rain should build Tuesday morning and peak from the afternoon into the evening, a wind advisory runs from 4 a.m. to 3 p.m., and skies should clear on Wednesday.",
+      "hoods": [],
+      "src": [
+        ["CBS Los Angeles", "https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/"],
+        ["Yahoo News", "https://www.yahoo.com/news/weather-news/article/los-angeles-braces-for-life-threatening-flash-flooding-as-rare-high-risk-storm-approaches-163905885.html"],
+        ["National Weather Service", "https://www.weather.gov/lox/"]
+      ]
+    },
+    {
+      "tag": "Storm",
+      "h": "About 215 properties ordered to evacuate near burn scars",
+      "t": "Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.",
+      "hoods": ["pacific-palisades", "brentwood", "hollywood-hills"],
+      "src": [
+        ["Office of Mayor Karen Bass", "https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi"],
+        ["Palisades News", "https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/"],
+        ["Los Angeles Magazine", "https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/"]
+      ]
+    },
+    {
+      "tag": "City",
+      "h": "Mayor asks Angelenos to work from home Tuesday as Malibu schools close",
+      "t": "Mayor Karen Bass signed a local emergency declaration Monday and asked residents to work remotely and avoid driving on Tuesday, and the City Council canceled its Tuesday meeting. LAUSD is keeping most campuses open, though Palisades Charter High called off Tuesday classes, and Santa Monica-Malibu Unified closed its three Malibu schools and Webster Elementary. Pepperdine, Cal State LA and Cal State Dominguez Hills moved to remote classes. Free sandbags are available at LAFD fire stations, and the city sends storm alerts through NotifyLA.",
+      "hoods": ["pacific-palisades", "malibu"],
+      "src": [
+        ["CBS Los Angeles", "https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/"],
+        ["Los Angeles Magazine", "https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/"],
+        ["Palisades News", "https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/"]
+      ]
+    },
+    {
+      "tag": "Real estate",
+      "h": "Six townhomes proposed on a Mar Vista single-family lot",
+      "t": "A new application with LA City Planning would replace a vacant house at 3701 S. Inglewood Blvd. in Mar Vista with six two-story, three-bedroom homes on a lot of about 15,000 square feet. The plan uses SB 1123, the state law that fast-tracks small townhome-style subdivisions on single-family land. Another SB 1123 project, with seven houses, is already planned on the same stretch of Inglewood Boulevard.",
+      "hoods": ["mar-vista"],
+      "src": [
+        ["Urbanize LA", "https://la.urbanize.city/post/six-townhomes-proposed-3701-s-inglewood-blvd-mar-vista"]
+      ]
+    },
+    {
+      "tag": "Housing",
+      "h": "LA permitted nearly a quarter of California's ADUs last year",
+      "t": "The city issued 7,439 permits for accessory dwelling units in 2025, about 23 percent of the state's 32,265 and more than the next 17 cities combined, based on state data compiled by Backyard Stack. Backyard units made up 41 percent of all housing permits in Los Angeles, compared with 26 percent statewide. Starting Jan. 1, a new state law, AB 956, makes clear that a single-family lot can hold two detached ADUs.",
+      "hoods": [],
+      "src": [
+        ["Los Angeles Business Journal", "https://labusinessjournal.com/real-estate/l-a-leads-state-in-adu-development/"],
+        ["Holland & Knight", "https://www.hklaw.com/en/insights/publications/2026/10/californias-2027-housing-laws-what-you-need-to-know"]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "The Chargers fall to 1-10 while the Lakers keep rolling",
+      "t": "New England beat the Chargers 35-10 at SoFi on Sunday, with Rhamondre Stevenson scoring four touchdowns and DJ Uiagalelei going 15 of 34 for 180 yards in his first NFL start. The Lakers won 103-95 in Memphis behind 38 points from Luka Doncic and 27 from Austin Reaves, moving to 16-4, and they play at Houston at 4:40 p.m. Monday on Peacock. The Rams host Kansas City on Thursday at 5:15 p.m.",
+      "hoods": [],
+      "src": [
+        ["ESPN", "https://www.espn.com/nfl/recap?gameId=401873093"],
+        ["ESPN", "https://www.espn.com/nba/recap?gameId=401910051"],
+        ["Sports Illustrated", "https://www.si.com/nba/rockets/onsi/luka-doncic-leads-lakers-into-revenge-minded-houston-preview-starters-injuries-how-to-watch-01m8q7kn56y4"]
+      ]
+    },
+    {
+      "tag": "This week",
+      "h": "After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies",
+      "t": "The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.",
+      "hoods": ["brentwood", "hollywood", "beverly-hills"],
+      "src": [
+        ["Los Angeles Magazine", "https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/"],
+        ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/things-to-do/december-events-calendar"]
+      ]
+    },
+    {
+      "tag": "Food",
+      "h": "Two new omakase counters in Santa Monica and Beverly Hills",
+      "t": "Kogen Omakase has opened at 109 Santa Monica Blvd., where chef Yasu Iwai serves 14 or more courses to up to 10 guests per seating for $295 a person. In Beverly Hills, The Brothers Sushi has added a 14-seat counter on South Beverly Drive, an offshoot of its Woodland Hills original, with a $160 omakase. Both made Time Out's November update of the city's best new restaurants.",
+      "hoods": ["santa-monica", "beverly-hills"],
+      "src": [
+        ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles"]
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "n": "Big Sur Grill",
+      "hood": "santa-monica",
+      "w": "Wood-fired California cooking from Phillip Wojtowicz of Big Sur Bakery, open for dinner Monday through Saturday. 2518 Wilshire Blvd.",
+      "src": ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles"]
+    },
+    {
+      "n": "Bad Roman",
+      "hood": "beverly-hills",
+      "w": "The New York Roman-style Italian restaurant has opened a Beverly Hills location behind a neon snake facade. 267 N Canon Dr.",
+      "src": ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles"]
+    },
+    {
+      "n": "Matilda's",
+      "hood": "santa-monica",
+      "w": "A French-California bakery from Francois Pied near Santa Monica Airport, known for slow-made croissants and sausage rolls. Open mornings Wednesday through Sunday. 3200 Airport Ave.",
+      "src": ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles"]
+    },
+    {
+      "n": "Kogi BBQ at LAX",
+      "hood": "westchester",
+      "w": "The Korean-Mexican taco brand now has a counter in LAX Terminal 1, with tacos and burritos for travelers.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    },
+    {
+      "n": "Marathon Burger at LAX",
+      "hood": "westchester",
+      "w": "The burger chain's fifth location, also in LAX Terminal 1, adds breakfast items found only at the airport.",
+      "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+    }
+  ]
+}
