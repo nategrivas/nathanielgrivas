@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-01",
+ "title": "Up to 9 inches of rain, Valley flood warnings and an empty commute",
+ "dek": "The storm hit hardest on the western side of the county, flash flood warnings covered much of the Valley and the Palisades burn scar, and most of LA stayed off the roads.",
+ "items": [
+  {
+   "tag": "Storm",
+   "h": "The storm drops 5 to 9 inches on the west side of the region",
+   "t": "Tuesday's storm put 5 to 9 inches of rain on parts of western Los Angeles, Ventura and Santa Barbara counties, with more than 7 inches in the Santa Monica Mountains, and crews made swift water rescues as streets and some homes flooded. The National Weather Service extended a flash flood warning for parts of LA and Ventura counties into the afternoon. The heaviest rain came in the morning, and the system was moving east toward Nevada and Arizona by evening.",
+   "hoods": [],
+   "src": [
+    ["The Weather Channel", "https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding"],
+    ["ABC7 Los Angeles", "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20107136/"],
+    ["NBC News", "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"]
+   ]
+  },
+  {
+   "tag": "Storm",
+   "h": "Flash flood warning across the Valley, and 217 burn-scar properties still under orders",
+   "t": "The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.",
+   "hoods": ["van-nuys", "encino", "woodland-hills", "north-hollywood", "pacific-palisades", "brentwood", "hollywood-hills"],
+   "src": [
+    ["Office of Mayor Karen Bass", "https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles"],
+    ["NBC News", "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"]
+   ]
+  },
+  {
+   "tag": "City",
+   "h": "Light traffic as most of LA works from home",
+   "t": "Freeways were unusually quiet Tuesday morning after the mayor asked people to work remotely, and every city meeting was called off. LAUSD kept its campuses open and said about 126,000 students showed up. Studio lots sat mostly empty, and Warner Bros. postponed Tuesday's Los Angeles premiere of Dune Part 3.",
+   "hoods": [],
+   "src": [
+    ["Yahoo News", "https://www.yahoo.com/news/us/live/southern-california-storm-live-updates-los-angeles-braces-for-life-threatening-flash-floods-heavy-rains-and-winds-prompting-evacuation-warnings-150201295.html"],
+    ["Deadline", "https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/"]
+   ]
+  },
+  {
+   "tag": "Real estate",
+   "h": "Luxury contracts slow over Thanksgiving week",
+   "t": "Only five high-end LA homes went into contract during the holiday week, with combined asking prices of $32.3 million, about half the total from the same week a year ago. The Palisades and Brentwood led the list, topped by a Pacific Palisades home on Alma Real Drive asking $8.8 million. Agents described buyers and sellers still far apart on price, with deals going to homes priced realistically.",
+   "hoods": ["pacific-palisades", "brentwood"],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/2026/12/01/la-signed-contracts-cool-during-holiday-week/"]
+   ]
+  },
+  {
+   "tag": "Real estate",
+   "h": "A $12 million Beverly Hills sale leads the Westside's week",
+   "t": "The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.",
+   "hoods": ["beverly-hills", "bel-air", "hollywood-hills", "mar-vista", "pacific-palisades"],
+   "src": [
+    ["RealtyWire", "https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/"]
+   ]
+  },
+  {
+   "tag": "Housing",
+   "h": "Apartment buyers come back as new construction slows",
+   "t": "Investors traded about $2.4 billion in Greater LA apartment buildings in the first nine months of 2026, up 6.3 percent from last year by Yardi Matrix's count, while Northmarq put LA County deal volume up about 30 percent with a median of $350,000 per unit. Builders finished 7,758 apartments through September, 28 percent of them fully affordable, and about 23,100 more are under construction.",
+   "hoods": [],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/2026/12/01/los-angeles-multifamily-investment-up-as-construction-drops/"],
+    ["Connect CRE", "https://www.connectcre.com/stories/l-a-multifamily-investment-activity-climbs-30-as-rents-and-vacancy-hold-steady/"]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "The Clippers try to stop a seven-game skid in Phoenix",
+   "t": "The Clippers play the Suns in Phoenix tonight at 6 p.m. at 4-15, with seven straight losses and several close games that got away late. The Lakers sit at 16-5, first in the Pacific Division.",
+   "hoods": [],
+   "src": [
+    ["NBA.com", "https://www.nba.com/clippers/schedule"],
+    ["ESPN", "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"],
+    ["Yahoo Sports", "https://sports.yahoo.com/nba/teams/la-clippers/schedule/"]
+   ]
+  },
+  {
+   "tag": "This week",
+   "h": "Holiday shows and a makers market this weekend",
+   "t": "John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.",
+   "hoods": ["north-hollywood", "miracle-mile", "brentwood"],
+   "src": [
+    ["Discover Los Angeles", "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend"]
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "n": "Birdie G's",
+   "hood": "century-city",
+   "w": "Jeremy Fox's restaurant, which left Santa Monica at the end of 2025, is back as an all-day spot at the Fairmont Century Plaza, from morning coffee through dinner with weekend brunch. 2025 Avenue of the Stars.",
+   "src": ["Haute Living", "https://hauteliving.com/2026/10/best-new-restaurants-los-angeles-fall-2026/799113/"]
+  }
+ ]
+}

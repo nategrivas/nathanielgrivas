@@ -517,6 +517,20 @@ Next door
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
 
+LA News
+
+## Miracle Mile in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+This week
+
+### Holiday shows and a makers market this weekend
+
+John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.
+
+[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
 Questions
 
 ## Miracle Mile: common questions

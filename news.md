@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Monday Updated daily
+**Late edition** Tuesday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 5 Los Angeles, Monday, November 30, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 6 Los Angeles, Tuesday, December 1, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,128 +58,102 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A Level 4 flood alert, evacuation orders and a work-from-home Tuesday
+Up to 9 inches of rain, Valley flood warnings and an empty commute
 
-- StormA rare top-level flash flood risk for LA on Tuesday
-- StormAbout 215 properties ordered to evacuate near burn scars
-- CityMayor asks Angelenos to work from home Tuesday as Malibu schools close
-- Real estateSix townhomes proposed on a Mar Vista single-family lot
-- HousingLA permitted nearly a quarter of California's ADUs last year
-- SportsThe Chargers fall to 1-10 while the Lakers keep rolling
-- This weekAfter the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
-- FoodTwo new omakase counters in Santa Monica and Beverly Hills
+- StormThe storm drops 5 to 9 inches on the west side of the region
+- StormFlash flood warning across the Valley, and 217 burn-scar properties still under orders
+- CityLight traffic as most of LA works from home
+- Real estateLuxury contracts slow over Thanksgiving week
+- Real estateA $12 million Beverly Hills sale leads the Westside's week
+- HousingApartment buyers come back as new construction slows
+- SportsThe Clippers try to stop a seven-game skid in Phoenix
+- This weekHoliday shows and a makers market this weekend
 
 Read today’s edition ↓
 
-## Today Monday, November 30, 2026
+## Today Tuesday, December 1, 2026
 
-Forecasters gave LA a rare top-level flash flood rating for Tuesday, the city ordered about 215 burn-scar properties to evacuate, and the mayor asked people to stay home and off the roads.
-
-Storm
-
-### A rare top-level flash flood risk for LA on Tuesday
-
-The Weather Prediction Center put parts of LA and Ventura counties at Level 4 of 4 for excessive rain on Tuesday, a rating it gives out on only a small share of days each year. The National Weather Service expects 2 to 4 inches at the coast and in the valleys and 4 to 8 inches in the foothills and mountains, with bursts above an inch an hour and a chance of strong thunderstorms. Heavy rain should build Tuesday morning and peak from the afternoon into the evening, a wind advisory runs from 4 a.m. to 3 p.m., and skies should clear on Wednesday.
-
-Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/), [Yahoo News](https://www.yahoo.com/news/weather-news/article/los-angeles-braces-for-life-threatening-flash-flooding-as-rare-high-risk-storm-approaches-163905885.html), [National Weather Service](https://www.weather.gov/lox/)
+The storm hit hardest on the western side of the county, flash flood warnings covered much of the Valley and the Palisades burn scar, and most of LA stayed off the roads.
 
 Storm
 
-### About 215 properties ordered to evacuate near burn scars
+### The storm drops 5 to 9 inches on the west side of the region
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+Tuesday's storm put 5 to 9 inches of rain on parts of western Los Angeles, Ventura and Santa Barbara counties, with more than 7 inches in the Santa Monica Mountains, and crews made swift water rescues as streets and some homes flooded. The National Weather Service extended a flash flood warning for parts of LA and Ventura counties into the afternoon. The heaviest rain came in the morning, and the system was moving east toward Nevada and Arizona by evening.
 
-Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.
+Sources: [The Weather Channel](https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding), [ABC7 Los Angeles](https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20107136/), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
 
-Sources: [Office of Mayor Karen Bass](https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/)
+Storm
+
+### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
+
+[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+
+The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
+
+Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
 
 City
 
-### Mayor asks Angelenos to work from home Tuesday as Malibu schools close
+### Light traffic as most of LA works from home
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+Freeways were unusually quiet Tuesday morning after the mayor asked people to work remotely, and every city meeting was called off. LAUSD kept its campuses open and said about 126,000 students showed up. Studio lots sat mostly empty, and Warner Bros. postponed Tuesday's Los Angeles premiere of Dune Part 3.
 
-Mayor Karen Bass signed a local emergency declaration Monday and asked residents to work remotely and avoid driving on Tuesday, and the City Council canceled its Tuesday meeting. LAUSD is keeping most campuses open, though Palisades Charter High called off Tuesday classes, and Santa Monica-Malibu Unified closed its three Malibu schools and Webster Elementary. Pepperdine, Cal State LA and Cal State Dominguez Hills moved to remote classes. Free sandbags are available at LAFD fire stations, and the city sends storm alerts through NotifyLA.
-
-Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/)
+Sources: [Yahoo News](https://www.yahoo.com/news/us/live/southern-california-storm-live-updates-los-angeles-braces-for-life-threatening-flash-floods-heavy-rains-and-winds-prompting-evacuation-warnings-150201295.html), [Deadline](https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/)
 
 Real estate
 
-### Six townhomes proposed on a Mar Vista single-family lot
+### Luxury contracts slow over Thanksgiving week
 
-[Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista)
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
 
-A new application with LA City Planning would replace a vacant house at 3701 S. Inglewood Blvd. in Mar Vista with six two-story, three-bedroom homes on a lot of about 15,000 square feet. The plan uses SB 1123, the state law that fast-tracks small townhome-style subdivisions on single-family land. Another SB 1123 project, with seven houses, is already planned on the same stretch of Inglewood Boulevard.
+Only five high-end LA homes went into contract during the holiday week, with combined asking prices of $32.3 million, about half the total from the same week a year ago. The Palisades and Brentwood led the list, topped by a Pacific Palisades home on Alma Real Drive asking $8.8 million. Agents described buyers and sellers still far apart on price, with deals going to homes priced realistically.
 
-Sources: [Urbanize LA](https://la.urbanize.city/post/six-townhomes-proposed-3701-s-inglewood-blvd-mar-vista)
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/la-signed-contracts-cool-during-holiday-week/)
+
+Real estate
+
+### A $12 million Beverly Hills sale leads the Westside's week
+
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+
+The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
+
+Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
 
 Housing
 
-### LA permitted nearly a quarter of California's ADUs last year
+### Apartment buyers come back as new construction slows
 
-The city issued 7,439 permits for accessory dwelling units in 2025, about 23 percent of the state's 32,265 and more than the next 17 cities combined, based on state data compiled by Backyard Stack. Backyard units made up 41 percent of all housing permits in Los Angeles, compared with 26 percent statewide. Starting Jan. 1, a new state law, AB 956, makes clear that a single-family lot can hold two detached ADUs.
+Investors traded about $2.4 billion in Greater LA apartment buildings in the first nine months of 2026, up 6.3 percent from last year by Yardi Matrix's count, while Northmarq put LA County deal volume up about 30 percent with a median of $350,000 per unit. Builders finished 7,758 apartments through September, 28 percent of them fully affordable, and about 23,100 more are under construction.
 
-Sources: [Los Angeles Business Journal](https://labusinessjournal.com/real-estate/l-a-leads-state-in-adu-development/), [Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/10/californias-2027-housing-laws-what-you-need-to-know)
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/los-angeles-multifamily-investment-up-as-construction-drops/), [Connect CRE](https://www.connectcre.com/stories/l-a-multifamily-investment-activity-climbs-30-as-rents-and-vacancy-hold-steady/)
 
 Sports
 
-### The Chargers fall to 1-10 while the Lakers keep rolling
+### The Clippers try to stop a seven-game skid in Phoenix
 
-New England beat the Chargers 35-10 at SoFi on Sunday, with Rhamondre Stevenson scoring four touchdowns and DJ Uiagalelei going 15 of 34 for 180 yards in his first NFL start. The Lakers won 103-95 in Memphis behind 38 points from Luka Doncic and 27 from Austin Reaves, moving to 16-4, and they play at Houston at 4:40 p.m. Monday on Peacock. The Rams host Kansas City on Thursday at 5:15 p.m.
+The Clippers play the Suns in Phoenix tonight at 6 p.m. at 4-15, with seven straight losses and several close games that got away late. The Lakers sit at 16-5, first in the Pacific Division.
 
-Sources: [ESPN](https://www.espn.com/nfl/recap?gameId=401873093), [ESPN](https://www.espn.com/nba/recap?gameId=401910051), [Sports Illustrated](https://www.si.com/nba/rockets/onsi/luka-doncic-leads-lakers-into-revenge-minded-houston-preview-starters-injuries-how-to-watch-01m8q7kn56y4)
+Sources: [NBA.com](https://www.nba.com/clippers/schedule), [ESPN](https://www.espn.com/nba/team/_/name/sac/sacramento-kings), [Yahoo Sports](https://sports.yahoo.com/nba/teams/la-clippers/schedule/)
 
 This week
 
-### After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
+### Holiday shows and a makers market this weekend
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
 
-The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.
+John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.
 
-Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/things-to-do/december-events-calendar)
-
-Food
-
-### Two new omakase counters in Santa Monica and Beverly Hills
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
-
-Kogen Omakase has opened at 109 Santa Monica Blvd., where chef Yasu Iwai serves 14 or more courses to up to 10 guests per seating for $295 a person. In Beverly Hills, The Brothers Sushi has added a 14-seat counter on South Beverly Drive, an offshoot of its Woodland Hills original, with a $160 omakase. Both made Time Out's November update of the city's best new restaurants.
-
-Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
+Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 ## New openings Just opened around town
 
-**Big Sur Grill**
+**Birdie G's**
 
-Wood-fired California cooking from Phillip Wojtowicz of Big Sur Bakery, open for dinner Monday through Saturday. 2518 Wilshire Blvd.
+Jeremy Fox's restaurant, which left Santa Monica at the end of 2025, is back as an all-day spot at the Fairmont Century Plaza, from morning coffee through dinner with weekend brunch. 2025 Avenue of the Stars.
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
-
-**Bad Roman**
-
-The New York Roman-style Italian restaurant has opened a Beverly Hills location behind a neon snake facade. 267 N Canon Dr.
-
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
-
-**Matilda's**
-
-A French-California bakery from Francois Pied near Santa Monica Airport, known for slow-made croissants and sausage rolls. Open mornings Wednesday through Sunday. 3200 Airport Ave.
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
-
-**Kogi BBQ at LAX**
-
-The Korean-Mexican taco brand now has a counter in LAX Terminal 1, with tacos and burritos for travelers.
-
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Marathon Burger at LAX**
-
-The burger chain's fifth location, also in LAX Terminal 1, adds breakfast items found only at the airport.
-
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · [Haute Living](https://hauteliving.com/2026/10/best-new-restaurants-los-angeles-fall-2026/799113/)
 
 ## Also this month November 2026
 
@@ -219,7 +193,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## Previous editions Every day, archived
 
-[November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
