@@ -189,7 +189,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Century City What was Century City before the towers? The backlot of 20th Century Fox, sold to Alcoa in 1961. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city#history) [East Hollywood Why is it called Hollyhock House? Wright decorated it with stylized hollyhocks, Aline Barnsdall's favorite flower. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/east-hollywood#history) [Hancock Park & Larchmont Where does the mayor of Los Angeles live? Getty House on Irving Boulevard in Windsor Square, donated to the city in 1977. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hancock-park#history)
+[Culver City Where was Gone with the Wind filmed? At the old Thomas Ince studio on Washington Boulevard, now The Culver Studios, with its famous colonial mansion facade. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history) [Fairfax District Where did Canter's start? In Boyle Heights in 1931. It moved to Fairfax Avenue in 1948 and into its current building in 1953. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/fairfax#history) [Hollywood Hills What did it cost to sponsor a letter in 1978? About $27,700. Nine donors paid to replace the sign with steel letters that still stand on Mount Lee. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history)
 
 ## Previous editions Every day, archived
 
