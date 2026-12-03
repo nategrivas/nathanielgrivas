@@ -624,6 +624,22 @@ LA News
 
 Storm
 
+### Orders lifted, totals in, and two more weak storms on the way
+
+Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
+
+[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
+
+Real estate
+
+### Two celebrity homes sell, one fast and one after a long slide
+
+Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
+
+[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
+
+Storm
+
 ### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
 
 The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
@@ -637,22 +653,6 @@ Real estate
 Only five high-end LA homes went into contract during the holiday week, with combined asking prices of $32.3 million, about half the total from the same week a year ago. The Palisades and Brentwood led the list, topped by a Pacific Palisades home on Alma Real Drive asking $8.8 million. Agents described buyers and sellers still far apart on price, with deals going to homes priced realistically.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/la-signed-contracts-cool-during-holiday-week/)
-
-Real estate
-
-### A $12 million Beverly Hills sale leads the Westside's week
-
-The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
-
-Storm
-
-### About 215 properties ordered to evacuate near burn scars
-
-Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.
-
-[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/)
 
 Questions
 

@@ -447,6 +447,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Storm
+
+### Orders lifted, totals in, and two more weak storms on the way
+
+Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
+
+[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
+
 Real estate
 
 ### A $12 million Beverly Hills sale leads the Westside's week

@@ -662,6 +662,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### Two celebrity homes sell, one fast and one after a long slide
+
+Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
+
+[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
+
 Storm
 
 ### Flash flood warning across the Valley, and 217 burn-scar properties still under orders

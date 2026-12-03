@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Tuesday Updated daily
+**Late edition** Wednesday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 6 Los Angeles, Tuesday, December 1, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 7 Los Angeles, Wednesday, December 2, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,102 +58,76 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Up to 9 inches of rain, Valley flood warnings and an empty commute
+Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales
 
-- StormThe storm drops 5 to 9 inches on the west side of the region
-- StormFlash flood warning across the Valley, and 217 burn-scar properties still under orders
-- CityLight traffic as most of LA works from home
-- Real estateLuxury contracts slow over Thanksgiving week
-- Real estateA $12 million Beverly Hills sale leads the Westside's week
-- HousingApartment buyers come back as new construction slows
-- SportsThe Clippers try to stop a seven-game skid in Phoenix
-- This weekHoliday shows and a makers market this weekend
+- StormOrders lifted, totals in, and two more weak storms on the way
+- CityThe City Council moves $1.5 million from winter shelters to motel vouchers
+- RentingA $7.65 million verdict against a Koreatown landlord
+- Real estateTwo celebrity homes sell, one fast and one after a long slide
+- SportsThe Clippers end their skid with their first road win
+- Next weekThe Marina del Rey boat parade lights up the harbor on Dec. 12
 
 Read today’s edition ↓
 
-## Today Tuesday, December 1, 2026
+## Today Wednesday, December 2, 2026
 
-The storm hit hardest on the western side of the county, flash flood warnings covered much of the Valley and the Palisades burn scar, and most of LA stayed off the roads.
+The burn-scar orders are lifted and the rain totals are in, the City Council shifts winter money to motel vouchers, and two well-known homes change hands.
 
-Storm
-
-### The storm drops 5 to 9 inches on the west side of the region
-
-Tuesday's storm put 5 to 9 inches of rain on parts of western Los Angeles, Ventura and Santa Barbara counties, with more than 7 inches in the Santa Monica Mountains, and crews made swift water rescues as streets and some homes flooded. The National Weather Service extended a flash flood warning for parts of LA and Ventura counties into the afternoon. The heaviest rain came in the morning, and the system was moving east toward Nevada and Arizona by evening.
-
-Sources: [The Weather Channel](https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding), [ABC7 Los Angeles](https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20107136/), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
+Pacific Palisades view over Santa Monica Bay. File photo of Pacific Palisades via Unsplash, not of the news event.
 
 Storm
 
-### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
+### Orders lifted, totals in, and two more weak storms on the way
 
-[Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
 
-The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
+Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
 
-Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
+Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
 
 City
 
-### Light traffic as most of LA works from home
+### The City Council moves $1.5 million from winter shelters to motel vouchers
 
-Freeways were unusually quiet Tuesday morning after the mayor asked people to work remotely, and every city meeting was called off. LAUSD kept its campuses open and said about 126,000 students showed up. Studio lots sat mostly empty, and Warner Bros. postponed Tuesday's Los Angeles premiere of Dune Part 3.
+A day after the storm, the council voted to shift $1.5 million away from this winter's shelter programs and into motel vouchers for people living outside. Last winter the homeless services authority offered 249 seasonal shelter beds in the city, and this year it has none. During the storm, the county's 211 line handed out 415 motel vouchers.
 
-Sources: [Yahoo News](https://www.yahoo.com/news/us/live/southern-california-storm-live-updates-los-angeles-braces-for-life-threatening-flash-floods-heavy-rains-and-winds-prompting-evacuation-warnings-150201295.html), [Deadline](https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/)
+Sources: [LAist](https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds)
 
-Real estate
+Renting
 
-### Luxury contracts slow over Thanksgiving week
+### A $7.65 million verdict against a Koreatown landlord
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
+A Los Angeles jury awarded $7.65 million to a couple who said their landlord shut off their utilities to push them out of a Koreatown apartment. It is believed to be the largest verdict yet against a landlord for retaliation and tenant harassment.
 
-Only five high-end LA homes went into contract during the holiday week, with combined asking prices of $32.3 million, about half the total from the same week a year ago. The Palisades and Brentwood led the list, topped by a Pacific Palisades home on Alma Real Drive asking $8.8 million. Agents described buyers and sellers still far apart on price, with deals going to homes priced realistically.
-
-Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/la-signed-contracts-cool-during-holiday-week/)
+Sources: [The Cool Down](https://www.thecooldown.com/green-home/los-angeles-tenants-utility-cut-verdict/)
 
 Real estate
 
-### A $12 million Beverly Hills sale leads the Westside's week
+### Two celebrity homes sell, one fast and one after a long slide
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
 
-The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
+Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
 
-Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
-
-Housing
-
-### Apartment buyers come back as new construction slows
-
-Investors traded about $2.4 billion in Greater LA apartment buildings in the first nine months of 2026, up 6.3 percent from last year by Yardi Matrix's count, while Northmarq put LA County deal volume up about 30 percent with a median of $350,000 per unit. Builders finished 7,758 apartments through September, 28 percent of them fully affordable, and about 23,100 more are under construction.
-
-Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/los-angeles-multifamily-investment-up-as-construction-drops/), [Connect CRE](https://www.connectcre.com/stories/l-a-multifamily-investment-activity-climbs-30-as-rents-and-vacancy-hold-steady/)
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
 
 Sports
 
-### The Clippers try to stop a seven-game skid in Phoenix
+### The Clippers end their skid with their first road win
 
-The Clippers play the Suns in Phoenix tonight at 6 p.m. at 4-15, with seven straight losses and several close games that got away late. The Lakers sit at 16-5, first in the Pacific Division.
+Darius Garland scored 28 and hit two late threes as the Clippers beat the Suns 104-94 in Phoenix, ending a seven-game losing streak and winning away from home for the first time this season. They are now 5-15. The Lakers play in New Orleans on Thursday.
 
-Sources: [NBA.com](https://www.nba.com/clippers/schedule), [ESPN](https://www.espn.com/nba/team/_/name/sac/sacramento-kings), [Yahoo Sports](https://sports.yahoo.com/nba/teams/la-clippers/schedule/)
+Sources: [ESPN](https://www.espn.com/nba/recap/_/gameId/401910073), [CBS Sports](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_LAC@PHO/), [theScore](https://beta.thescore.com/nba/event/2462972)
 
-This week
+Next week
 
-### Holiday shows and a makers market this weekend
+### The Marina del Rey boat parade lights up the harbor on Dec. 12
 
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey)
 
-John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.
+The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.
 
-Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
-
-## New openings Just opened around town
-
-**Birdie G's**
-
-Jeremy Fox's restaurant, which left Santa Monica at the end of 2025, is back as an all-day spot at the Fairmont Century Plaza, from morning coffee through dinner with weekend brunch. 2025 Avenue of the Stars.
-
-[Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · [Haute Living](https://hauteliving.com/2026/10/best-new-restaurants-los-angeles-fall-2026/799113/)
+Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade)
 
 ## Also this month November 2026
 
@@ -193,7 +167,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## Previous editions Every day, archived
 
-[November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

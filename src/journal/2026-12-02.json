@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-02",
+ "title": "Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales",
+ "dek": "The burn-scar orders are lifted and the rain totals are in, the City Council shifts winter money to motel vouchers, and two well-known homes change hands.",
+ "items": [
+  {
+   "tag": "Storm",
+   "h": "Orders lifted, totals in, and two more weak storms on the way",
+   "t": "Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.",
+   "hoods": ["bel-air", "pacific-palisades"],
+   "src": [
+    ["MyNewsLA", "https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/"],
+    ["FOX 11 Los Angeles", "https://www.foxla.com/news/la-flood-advisories-lift-winter-storm"]
+   ]
+  },
+  {
+   "tag": "City",
+   "h": "The City Council moves $1.5 million from winter shelters to motel vouchers",
+   "t": "A day after the storm, the council voted to shift $1.5 million away from this winter's shelter programs and into motel vouchers for people living outside. Last winter the homeless services authority offered 249 seasonal shelter beds in the city, and this year it has none. During the storm, the county's 211 line handed out 415 motel vouchers.",
+   "hoods": [],
+   "src": [
+    ["LAist", "https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds"]
+   ]
+  },
+  {
+   "tag": "Renting",
+   "h": "A $7.65 million verdict against a Koreatown landlord",
+   "t": "A Los Angeles jury awarded $7.65 million to a couple who said their landlord shut off their utilities to push them out of a Koreatown apartment. It is believed to be the largest verdict yet against a landlord for retaliation and tenant harassment.",
+   "hoods": [],
+   "src": [
+    ["The Cool Down", "https://www.thecooldown.com/green-home/los-angeles-tenants-utility-cut-verdict/"]
+   ]
+  },
+  {
+   "tag": "Real estate",
+   "h": "Two celebrity homes sell, one fast and one after a long slide",
+   "t": "Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.",
+   "hoods": ["hollywood-hills", "pacific-palisades"],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/"],
+    ["Yahoo", "https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html"]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "The Clippers end their skid with their first road win",
+   "t": "Darius Garland scored 28 and hit two late threes as the Clippers beat the Suns 104-94 in Phoenix, ending a seven-game losing streak and winning away from home for the first time this season. They are now 5-15. The Lakers play in New Orleans on Thursday.",
+   "hoods": [],
+   "src": [
+    ["ESPN", "https://www.espn.com/nba/recap/_/gameId/401910073"],
+    ["CBS Sports", "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_LAC@PHO/"],
+    ["theScore", "https://beta.thescore.com/nba/event/2462972"]
+   ]
+  },
+  {
+   "tag": "Next week",
+   "h": "The Marina del Rey boat parade lights up the harbor on Dec. 12",
+   "t": "The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.",
+   "hoods": ["marina-del-rey"],
+   "src": [
+    ["Discover Los Angeles", "https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade"]
+   ]
+  }
+ ],
+ "openings": []
+}

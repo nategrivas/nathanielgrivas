@@ -552,6 +552,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Next week
+
+### The Marina del Rey boat parade lights up the harbor on Dec. 12
+
+The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.
+
+[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade)
+
 This week
 
 ### Holiday lights to plan around the rain
