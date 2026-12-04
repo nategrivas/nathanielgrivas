@@ -675,6 +675,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Tree lightings, a holiday market and a clam bake
+
+Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
+
+[December 3, 2026](https://www.nathanielgrivas.com/journal/2026-12-03) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
+
 City
 
 ### Mayor asks Angelenos to work from home Tuesday as Malibu schools close
@@ -698,14 +706,6 @@ Weather
 A light system brings scattered showers Monday, mostly under a quarter inch. The bigger storm arrives Tuesday, Dec. 1, when forecasters put Los Angeles under a Level 3 of 4 flash flood risk, with more than 3 inches of rain possible in spots. The Palisades and Eaton burn scars sit inside the higher-risk area, and people living nearby are being told to prepare for debris flows.
 
 [November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Patch](https://patch.com/california/los-angeles/parade-storms-targets-southern-ca-residents-urged-prepare-possible), [FOX Weather](https://foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december), [The Weather Channel](https://weather.com/2026/11/28/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week)
-
-Beaches
-
-### King tides ease and the Manhattan Beach Pier is open again
-
-The Manhattan Beach Pier reopened Thursday afternoon after high surf forced it closed. A coastal flood advisory for the LA County coast ran until noon Friday, and a high surf advisory stays in effect until 9 p.m. Saturday, so expect strong currents if you head to the sand this weekend.
-
-[November 27, 2026](https://www.nathanielgrivas.com/journal/2026-11-27) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [KTLA](https://ktla.com/news/local-news/manhattan-beach-pier-closed-high-surf-king-tides/), [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
 
 Questions
 

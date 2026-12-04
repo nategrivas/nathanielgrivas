@@ -94,6 +94,7 @@ src/journal/2026-11-29.json
 src/journal/2026-11-30.json
 src/journal/2026-12-01.json
 src/journal/2026-12-02.json
+src/journal/2026-12-03.json
 src/lamap.py
 src/market/history.json
 src/market/latest.json

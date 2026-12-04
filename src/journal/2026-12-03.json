@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-03",
+ "title": "A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi",
+ "dek": "The state steps in to pay for storm repairs, the world's biggest wildlife crossing opens in Agoura Hills, and the NFL maps out a Super Bowl week that reaches Santa Monica and Venice.",
+ "items": [
+  {
+   "tag": "Storm",
+   "h": "Newsom declares a state of emergency for LA and Ventura counties",
+   "t": "Gov. Gavin Newsom proclaimed a state of emergency on Wednesday for Los Angeles and Ventura counties after Tuesday's storm caused flash flooding, debris flows and damaged homes. The order lets the state help local governments pay for recovery and repairs, and opens the door for Caltrans to ask for federal money to fix highways. There is no official damage estimate yet.",
+   "hoods": [],
+   "src": [
+    ["Office of Governor Gavin Newsom", "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/"],
+    ["NBC Los Angeles", "https://www.nbclosangeles.com/news/local/newsom-state-of-emergency-storm-la-ventura-counties/3977910/"],
+    ["AOL / The Center Square", "https://www.aol.com/articles/state-emergency-declared-two-california-000000000.html"]
+   ]
+  },
+  {
+   "tag": "City",
+   "h": "The Wallis Annenberg Wildlife Crossing opens over the 101",
+   "t": "After four years of construction, the wildlife bridge at Liberty Canyon in Agoura Hills officially opened Wednesday. Believed to be the largest crossing of its kind in the world, it spans all 10 lanes of the 101 with a planted span about 210 feet long and 174 feet wide, plus a second bridge over Agoura Road. Roughly 300,000 cars a day pass underneath.",
+   "hoods": [],
+   "src": [
+    ["KTLA", "https://ktla.com/news/california/wallis-annenberg-wildlife-crossing-opens-2/"],
+    ["LAist", "https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills"]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "The Rams host the Chiefs on Thursday Night Football",
+   "t": "The Rams, 7-4 and winners of five straight after beating Green Bay 26-13, host the 8-3 Chiefs at SoFi tonight at 5:15 p.m. on Prime Video. It is the first Thursday night meeting between the two since their 54-51 shootout in 2018.",
+   "hoods": [],
+   "src": [
+    ["ESPN", "https://www.espn.com/nfl/preview/_/gameId/401873096"],
+    ["Los Angeles Rams", "https://www.therams.com/news/los-angeles-rams-vs-kansas-city-chiefs-how-to-watch-listen-to-and-live-stream-thursday-night-football-week-13-2026"],
+    ["Yahoo Sports", "https://sports.yahoo.com/nfl/articles/chiefs-vs-rams-live-updates-222252564.html"]
+   ]
+  },
+  {
+   "tag": "City",
+   "h": "Super Bowl week will spread from SoFi to Santa Monica and Venice Beach",
+   "t": "The NFL laid out a week of public events for Super Bowl LXI that will run from SoFi Stadium to downtown, Santa Monica and Venice Beach, aimed at fans without game tickets. The game itself is Feb. 14, 2027 in Inglewood.",
+   "hoods": ["santa-monica", "venice"],
+   "src": [
+    ["NBC Los Angeles / AP", "https://www.nbclosangeles.com/news/local/public-events-super-bowl-week-los-angeles/3978337/"],
+    ["Santa Monica Travel & Tourism", "https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium"]
+   ]
+  },
+  {
+   "tag": "Commercial",
+   "h": "A $275 million loan on the Northridge mall comes due",
+   "t": "Brookfield's $275 million loan on Northridge Fashion Center matures this month after the owner used every extension option, making it one of the largest loans coming due in December. Brookfield has not disclosed its plans for the mall.",
+   "hoods": [],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/"]
+   ]
+  },
+  {
+   "tag": "Brokerage",
+   "h": "Agents and executives keep switching brokerages",
+   "t": "Douglas Elliman hired Matthew Clayman away from Coldwell Banker as longtime Western region COO Bill Begert prepares to leave. A day earlier, the 15-person Don Heller group moved from Christie's International Real Estate SoCal to Carolwood Estates.",
+   "hoods": [],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/"]
+   ]
+  },
+  {
+   "tag": "This weekend",
+   "h": "Tree lightings, a holiday market and a clam bake",
+   "t": "Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.",
+   "hoods": ["miracle-mile", "pacific-palisades", "malibu"],
+   "src": [
+    ["Los Angeles Magazine", "https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/"]
+   ]
+  }
+ ],
+ "openings": []
+}

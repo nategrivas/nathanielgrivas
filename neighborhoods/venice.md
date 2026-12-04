@@ -902,6 +902,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+City
+
+### Super Bowl week will spread from SoFi to Santa Monica and Venice Beach
+
+The NFL laid out a week of public events for Super Bowl LXI that will run from SoFi Stadium to downtown, Santa Monica and Venice Beach, aimed at fans without game tickets. The game itself is Feb. 14, 2027 in Inglewood.
+
+[December 3, 2026](https://www.nathanielgrivas.com/journal/2026-12-03) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [NBC Los Angeles / AP](https://www.nbclosangeles.com/news/local/public-events-super-bowl-week-los-angeles/3978337/), [Santa Monica Travel & Tourism](https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium)
+
 Real estate
 
 ### Coastal Commission clears a 20-unit building on Venice's Main Street

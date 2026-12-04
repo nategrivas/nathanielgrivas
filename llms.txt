@@ -192,6 +192,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) (2026-12-03): The state steps in to pay for storm repairs, the world's biggest wildlife crossing opens in Agoura Hills, and the NFL maps out a Super Bowl week that reaches Santa Monica and Venice.
 - [Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) (2026-12-02): The burn-scar orders are lifted and the rain totals are in, the City Council shifts winter money to motel vouchers, and two well-known homes change hands.
 - [Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) (2026-12-01): The storm hit hardest on the western side of the county, flash flood warnings covered much of the Valley and the Palisades burn scar, and most of LA stayed off the roads.
 - [A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) (2026-11-30): Forecasters gave LA a rare top-level flash flood rating for Tuesday, the city ordered about 215 burn-scar properties to evacuate, and the mayor asked people to stay home and off the roads.

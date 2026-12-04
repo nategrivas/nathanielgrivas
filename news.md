@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Wednesday Updated daily
+**Late edition** Thursday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 7 Los Angeles, Wednesday, December 2, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 8 Los Angeles, Thursday, December 3, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,76 +58,81 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales
+A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi
 
-- StormOrders lifted, totals in, and two more weak storms on the way
-- CityThe City Council moves $1.5 million from winter shelters to motel vouchers
-- RentingA $7.65 million verdict against a Koreatown landlord
-- Real estateTwo celebrity homes sell, one fast and one after a long slide
-- SportsThe Clippers end their skid with their first road win
-- Next weekThe Marina del Rey boat parade lights up the harbor on Dec. 12
+- StormNewsom declares a state of emergency for LA and Ventura counties
+- CityThe Wallis Annenberg Wildlife Crossing opens over the 101
+- SportsThe Rams host the Chiefs on Thursday Night Football
+- CitySuper Bowl week will spread from SoFi to Santa Monica and Venice Beach
+- CommercialA $275 million loan on the Northridge mall comes due
+- BrokerageAgents and executives keep switching brokerages
+- This weekendTree lightings, a holiday market and a clam bake
 
 Read today’s edition ↓
 
-## Today Wednesday, December 2, 2026
+## Today Thursday, December 3, 2026
 
-The burn-scar orders are lifted and the rain totals are in, the City Council shifts winter money to motel vouchers, and two well-known homes change hands.
-
-Pacific Palisades view over Santa Monica Bay. File photo of Pacific Palisades via Unsplash, not of the news event.
+The state steps in to pay for storm repairs, the world's biggest wildlife crossing opens in Agoura Hills, and the NFL maps out a Super Bowl week that reaches Santa Monica and Venice.
 
 Storm
 
-### Orders lifted, totals in, and two more weak storms on the way
+### Newsom declares a state of emergency for LA and Ventura counties
 
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+Gov. Gavin Newsom proclaimed a state of emergency on Wednesday for Los Angeles and Ventura counties after Tuesday's storm caused flash flooding, debris flows and damaged homes. The order lets the state help local governments pay for recovery and repairs, and opens the door for Caltrans to ask for federal money to fix highways. There is no official damage estimate yet.
 
-Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
-
-Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
+Sources: [Office of Governor Gavin Newsom](https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/), [NBC Los Angeles](https://www.nbclosangeles.com/news/local/newsom-state-of-emergency-storm-la-ventura-counties/3977910/), [AOL / The Center Square](https://www.aol.com/articles/state-emergency-declared-two-california-000000000.html)
 
 City
 
-### The City Council moves $1.5 million from winter shelters to motel vouchers
+### The Wallis Annenberg Wildlife Crossing opens over the 101
 
-A day after the storm, the council voted to shift $1.5 million away from this winter's shelter programs and into motel vouchers for people living outside. Last winter the homeless services authority offered 249 seasonal shelter beds in the city, and this year it has none. During the storm, the county's 211 line handed out 415 motel vouchers.
+After four years of construction, the wildlife bridge at Liberty Canyon in Agoura Hills officially opened Wednesday. Believed to be the largest crossing of its kind in the world, it spans all 10 lanes of the 101 with a planted span about 210 feet long and 174 feet wide, plus a second bridge over Agoura Road. Roughly 300,000 cars a day pass underneath.
 
-Sources: [LAist](https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds)
-
-Renting
-
-### A $7.65 million verdict against a Koreatown landlord
-
-A Los Angeles jury awarded $7.65 million to a couple who said their landlord shut off their utilities to push them out of a Koreatown apartment. It is believed to be the largest verdict yet against a landlord for retaliation and tenant harassment.
-
-Sources: [The Cool Down](https://www.thecooldown.com/green-home/los-angeles-tenants-utility-cut-verdict/)
-
-Real estate
-
-### Two celebrity homes sell, one fast and one after a long slide
-
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
-
-Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
-
-Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
+Sources: [KTLA](https://ktla.com/news/california/wallis-annenberg-wildlife-crossing-opens-2/), [LAist](https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills)
 
 Sports
 
-### The Clippers end their skid with their first road win
+### The Rams host the Chiefs on Thursday Night Football
 
-Darius Garland scored 28 and hit two late threes as the Clippers beat the Suns 104-94 in Phoenix, ending a seven-game losing streak and winning away from home for the first time this season. They are now 5-15. The Lakers play in New Orleans on Thursday.
+The Rams, 7-4 and winners of five straight after beating Green Bay 26-13, host the 8-3 Chiefs at SoFi tonight at 5:15 p.m. on Prime Video. It is the first Thursday night meeting between the two since their 54-51 shootout in 2018.
 
-Sources: [ESPN](https://www.espn.com/nba/recap/_/gameId/401910073), [CBS Sports](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_LAC@PHO/), [theScore](https://beta.thescore.com/nba/event/2462972)
+Sources: [ESPN](https://www.espn.com/nfl/preview/_/gameId/401873096), [Los Angeles Rams](https://www.therams.com/news/los-angeles-rams-vs-kansas-city-chiefs-how-to-watch-listen-to-and-live-stream-thursday-night-football-week-13-2026), [Yahoo Sports](https://sports.yahoo.com/nfl/articles/chiefs-vs-rams-live-updates-222252564.html)
 
-Next week
+City
 
-### The Marina del Rey boat parade lights up the harbor on Dec. 12
+### Super Bowl week will spread from SoFi to Santa Monica and Venice Beach
 
-[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey)
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice)
 
-The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.
+The NFL laid out a week of public events for Super Bowl LXI that will run from SoFi Stadium to downtown, Santa Monica and Venice Beach, aimed at fans without game tickets. The game itself is Feb. 14, 2027 in Inglewood.
 
-Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade)
+Sources: [NBC Los Angeles / AP](https://www.nbclosangeles.com/news/local/public-events-super-bowl-week-los-angeles/3978337/), [Santa Monica Travel & Tourism](https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium)
+
+Commercial
+
+### A $275 million loan on the Northridge mall comes due
+
+Brookfield's $275 million loan on Northridge Fashion Center matures this month after the owner used every extension option, making it one of the largest loans coming due in December. Brookfield has not disclosed its plans for the mall.
+
+Sources: [The Real Deal](https://therealdeal.com/la/)
+
+Brokerage
+
+### Agents and executives keep switching brokerages
+
+Douglas Elliman hired Matthew Clayman away from Coldwell Banker as longtime Western region COO Bill Begert prepares to leave. A day earlier, the 15-person Don Heller group moved from Christie's International Real Estate SoCal to Carolwood Estates.
+
+Sources: [The Real Deal](https://therealdeal.com/la/)
+
+This weekend
+
+### Tree lightings, a holiday market and a clam bake
+
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+
+Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
+
+Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
 
 ## Also this month November 2026
 
@@ -163,11 +168,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Culver City Where was Gone with the Wind filmed? At the old Thomas Ince studio on Washington Boulevard, now The Culver Studios, with its famous colonial mansion facade. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history) [Fairfax District Where did Canter's start? In Boyle Heights in 1931. It moved to Fairfax Avenue in 1948 and into its current building in 1953. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/fairfax#history) [Hollywood Hills What did it cost to sponsor a letter in 1978? About $27,700. Nine donors paid to replace the sign with steel letters that still stand on Mount Lee. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history)
+[Echo Park Where were Keystone Kops movies made? At Mack Sennett's studio on what is now Glendale Boulevard in Edendale. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/echo-park#history) [Hollywood Hills Why does the sign only say HOLLYWOOD? It went up in 1923 as HOLLYWOODLAND, an ad for a housing tract. When the Chamber of Commerce took over repairs in 1949, it kept the first nine letters to stand for the whole district and removed LAND. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history) [Los Feliz Where did Walt Disney start his studio? On Kingswell Avenue in Los Feliz, in 1923. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/los-feliz#history)
 
 ## Previous editions Every day, archived
 
-[December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
