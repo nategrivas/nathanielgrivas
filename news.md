@@ -168,7 +168,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Echo Park Where were Keystone Kops movies made? At Mack Sennett's studio on what is now Glendale Boulevard in Edendale. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/echo-park#history) [Hollywood Hills Why does the sign only say HOLLYWOOD? It went up in 1923 as HOLLYWOODLAND, an ad for a housing tract. When the Chamber of Commerce took over repairs in 1949, it kept the first nine letters to stand for the whole district and removed LAND. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history) [Los Feliz Where did Walt Disney start his studio? On Kingswell Avenue in Los Feliz, in 1923. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/los-feliz#history)
+[Hancock Park & Larchmont Why is the tar pits park called Hancock Park too? G. Allan Hancock donated the land around the tar pits to LA County in 1924. The neighborhood he developed nearby carries the same family name. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hancock-park#history) [Hollywood What does the light on top of the Capitol Records Tower spell? Hollywood, in Morse code. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood#history) [Mar Vista What makes the Mar Vista Tract special? It is a 1948 neighborhood of 52 modern homes by Gregory Ain, protected since 2003 as a historic district. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/mar-vista#history)
 
 ## Previous editions Every day, archived
 

@@ -34,5 +34,41 @@
     "cut": 259
    }
   ]
+ },
+ {
+  "week": "2026-12-04",
+  "rate": 7.21,
+  "regions": [
+   {
+    "r": "Westside",
+    "active": 647,
+    "cut": 114
+   },
+   {
+    "r": "Coast",
+    "active": 857,
+    "cut": 113
+   },
+   {
+    "r": "Beverly Hills & the Hills",
+    "active": 662,
+    "cut": 78
+   },
+   {
+    "r": "Central",
+    "active": 532,
+    "cut": 75
+   },
+   {
+    "r": "Eastside",
+    "active": 176,
+    "cut": 25
+   },
+   {
+    "r": "Valley",
+    "active": 1289,
+    "cut": 256
+   }
+  ]
  }
 ]

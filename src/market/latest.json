@@ -1,16 +1,16 @@
 {
- "week": "2026-11-27",
+ "week": "2026-12-04",
  "take": [
-  "Mortgage rates rose this week and sit about a full point above where they were a year ago.",
-  "Price cuts are most common in the Valley and least common in Beverly Hills and the Hills. Every region is in the table.",
-  "In October, closed sales in Los Angeles County ran well below last year while the county price stayed close to flat year over year.",
-  "This is the first weekly reading. Week-over-week changes start with the next update."
+  "The 30-year rate held flat in this week's survey after easing in the one before, and remains well above where it was a year ago.",
+  "Homes for sale fell in all six regions, with the largest drop on the Westside and the smallest in Central.",
+  "The share of listings with a price cut edged up, rising most in Central and on the Eastside and dipping on the Westside and the Coast.",
+  "C.A.R. has not released November county figures yet, so the county cards still show October."
  ],
  "rate": {
-  "v": 7.28,
-  "prev": 7.11,
-  "yago": 6.26,
-  "asof": "2026-11-19",
+  "v": 7.21,
+  "prev": 7.21,
+  "yago": 6.19,
+  "asof": "2026-12-03",
   "src": "Freddie Mac PMMS",
   "url": "https://www.freddiemac.com/pmms"
  },
@@ -27,34 +27,34 @@
  "regions": [
   {
    "r": "Westside",
-   "active": 693,
-   "cut": 124
+   "active": 647,
+   "cut": 114
   },
   {
    "r": "Coast",
-   "active": 899,
-   "cut": 122
+   "active": 857,
+   "cut": 113
   },
   {
    "r": "Beverly Hills & the Hills",
-   "active": 696,
-   "cut": 81
+   "active": 662,
+   "cut": 78
   },
   {
    "r": "Central",
-   "active": 542,
-   "cut": 71
+   "active": 532,
+   "cut": 75
   },
   {
    "r": "Eastside",
-   "active": 187,
+   "active": 176,
    "cut": 25
   },
   {
    "r": "Valley",
-   "active": 1331,
-   "cut": 259
+   "active": 1289,
+   "cut": 256
   }
  ],
- "listings_src": "Zillow, active for-sale listings (houses, condos and townhomes), pulled November 27, 2026"
+ "listings_src": "Zillow, active for-sale listings (houses, condos and townhomes), pulled December 4, 2026"
 }

@@ -1,18 +1,18 @@
-# Market Temperature: Los Angeles Housing Market This Week (November 27, 2026) | Nathaniel Grivas
+# Market Temperature: Los Angeles Housing Market This Week (December 4, 2026) | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/market-temperature
 
-Week of November 27, 2026 · Updated weekly
+Week of December 4, 2026 · Updated weekly
 
 # Market Temperature
 
 The Los Angeles market, measured every week. Just the numbers.
 
-30-year fixed rate **7.28%** Up 0.17 pts on the week · 6.26% a year ago
+30-year fixed rate **7.21%** Flat 0.00 pts on the week · 6.19% a year ago
 
-Homes for sale **4,348** Across the 40 neighborhoods covered here
+Homes for sale **4,163** Across the 40 neighborhoods covered here
 
-Listings with a price cut **15.7%** 682 of 4,348 active listings
+Listings with a price cut **15.9%** 661 of 4,163 active listings
 
 LA County price, October **$955,090** -0.6% year over year
 
@@ -22,10 +22,12 @@ This week
 
 ## What the data shows
 
-- Mortgage rates rose this week and sit about a full point above where they were a year ago.
-- Price cuts are most common in the Valley and least common in Beverly Hills and the Hills. Every region is in the table.
-- In October, closed sales in Los Angeles County ran well below last year while the county price stayed close to flat year over year.
-- This is the first weekly reading. Week-over-week changes start with the next update.
+- The 30-year rate held flat in this week's survey after easing in the one before, and remains well above where it was a year ago.
+- Homes for sale fell in all six regions, with the largest drop on the Westside and the smallest in Central.
+- The share of listings with a price cut edged up, rising most in Central and on the Eastside and dipping on the Westside and the Coast.
+- C.A.R. has not released November county figures yet, so the county cards still show October.
+
+Week over week: homes for sale down 185 from 4,348 on 2026-11-27.
 
 By area
 
@@ -35,25 +37,33 @@ Active listings and the share showing a price reduction. A lower share means sel
 
 RegionFor saleReducedShare reduced
 
-[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)69681 **11.6%**
+[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)66278 **11.8%**
 
-[Central](https://www.nathanielgrivas.com/neighborhoods#central)54271 **13.1%**
+[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)857113 **13.2%**
 
-[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)18725 **13.4%**
+[Central](https://www.nathanielgrivas.com/neighborhoods#central)53275 **14.1%**
 
-[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)899122 **13.6%**
+[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)17625 **14.2%**
 
-[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)693124 **17.9%**
+[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)647114 **17.6%**
 
-[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,331259 **19.5%**
+[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,289256 **19.9%**
+
+Week by week
+
+## Earlier weeks
+
+Week30-year rateFor saleShare reduced
+
+2026-11-277.28%4,34815.7%
 
 How it is measured
 
 ## Sources and method
 
-**Listings:** Zillow, active for-sale listings (houses, condos and townhomes), pulled November 27, 2026, counted by region across the 40 neighborhoods on this site. "Reduced" counts active listings Zillow flags as price reduced.
+**Listings:** Zillow, active for-sale listings (houses, condos and townhomes), pulled December 4, 2026, counted by region across the 40 neighborhoods on this site. "Reduced" counts active listings Zillow flags as price reduced.
 
-**Mortgage rates:** [Freddie Mac PMMS](https://www.freddiemac.com/pmms), latest weekly survey as of 2026-11-19.
+**Mortgage rates:** [Freddie Mac PMMS](https://www.freddiemac.com/pmms), latest weekly survey as of 2026-12-03.
 
 **County prices and sales:** [C.A.R., as reported by NBC Los Angeles](https://www.nbclosangeles.com/news/local/southern-california-home-sales-dive-in-october/3972010/), October 2026, existing single-family homes.
 
