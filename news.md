@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Thursday Updated daily
+**Late edition** Friday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 8 Los Angeles, Thursday, December 3, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 9 Los Angeles, Friday, December 4, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,81 +58,122 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi
+Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends
 
-- StormNewsom declares a state of emergency for LA and Ventura counties
-- CityThe Wallis Annenberg Wildlife Crossing opens over the 101
-- SportsThe Rams host the Chiefs on Thursday Night Football
-- CitySuper Bowl week will spread from SoFi to Santa Monica and Venice Beach
-- CommercialA $275 million loan on the Northridge mall comes due
-- BrokerageAgents and executives keep switching brokerages
-- This weekendTree lightings, a holiday market and a clam bake
+- TransitMetro adds $300 million to finish the subway to Century City
+- WeatherThe showers fade and a dry, chilly weekend sets in
+- BeachesSewage spills close Malibu beaches from Leo Carrillo to Las Tunas
+- HousingThe city floats a five-year Measure ULA break for new housing
+- TransitThe LAX people mover gets two more months to pass its final test
+- CityThe Dodger Stadium gondola clears a state parks vote
+- SportsThe Chiefs end the Rams' five-game win streak, 17-10
+- This weekendHanukkah begins, plus a makers market and a John Waters Christmas
 
 Read today’s edition ↓
 
-## Today Thursday, December 3, 2026
+## Today Friday, December 4, 2026
 
-The state steps in to pay for storm repairs, the world's biggest wildlife crossing opens in Agoura Hills, and the NFL maps out a Super Bowl week that reaches Santa Monica and Venice.
+Metro approves $300 million more for the D Line, sewage spills close Malibu beaches, and a dry, chilly weekend follows the last of the showers.
 
-Storm
+The Beverly Hills sign in Beverly Gardens Park. File photo of Beverly Hills via Unsplash, not of the news event.
 
-### Newsom declares a state of emergency for LA and Ventura counties
+Transit
 
-Gov. Gavin Newsom proclaimed a state of emergency on Wednesday for Los Angeles and Ventura counties after Tuesday's storm caused flash flooding, debris flows and damaged homes. The order lets the state help local governments pay for recovery and repairs, and opens the door for Caltrans to ask for federal money to fix highways. There is no official damage estimate yet.
+### Metro adds $300 million to finish the subway to Century City
 
-Sources: [Office of Governor Gavin Newsom](https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/), [NBC Los Angeles](https://www.nbclosangeles.com/news/local/newsom-state-of-emergency-storm-la-ventura-counties/3977910/), [AOL / The Center Square](https://www.aol.com/articles/state-emergency-declared-two-california-000000000.html)
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city)
+
+The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.
+
+Sources: [Streetsblog Los Angeles](https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis), [Streetsblog Los Angeles (Nov. 23)](https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027)
+
+Weather
+
+### The showers fade and a dry, chilly weekend sets in
+
+Friday's leftover showers were expected to add only a few hundredths of an inch, and the weekend looks clear with highs in the 60s. Nights turn cold, with lows in the mid 40s near the coast and in the valleys, some 30s in cold spots like the western San Fernando Valley, and a freeze watch for the Antelope Valley. Another very weak system could bring a little light rain Sunday night into Monday before a warming trend.
+
+Sources: [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [ABC7 Los Angeles](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
+
+Beaches
+
+### Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas
+
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+
+That stretch of Malibu is closed to swimmers after about 4.79 million gallons of wastewater and stormwater were released into Malibu Lagoon from the Tapia reclamation plant in Calabasas. Long Beach also closed its swimming areas west of Belmont Pier after a separate spill, and every Ventura County beach is shut. No reopening date has been set, and forecasters warn of strong rip currents on LA County beaches through Saturday afternoon.
+
+Sources: [LAist](https://laist.com/news/climate-environment/sewage-spills-close-some-socal-beaches-in-storms-aftermath), [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD)
+
+Housing
+
+### The city floats a five-year Measure ULA break for new housing
+
+The Los Angeles Housing Department outlined a pilot that would lower the Measure ULA transfer tax on the first sale of qualifying new buildings, in three tiers set by the project and the sale price. Projects would need at least five new homes, affordable units at the city's usual incentive levels and permits issued after the program starts, and buildings taller than 85 feet would need union or prevailing wage labor. The department expects ULA revenue to dip by less than 1% a year, and the City Council has not voted.
+
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/04/housing-department-outlines-measure-ula-exemption-plan/), [Urbanize LA](https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments)
+
+Transit
+
+### The LAX people mover gets two more months to pass its final test
+
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
+
+Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.
+
+Sources: [LAist](https://laist.com/news/transportation/lax-people-mover-deadline), [KTLA](https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/), [Daily News](https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/)
 
 City
 
-### The Wallis Annenberg Wildlife Crossing opens over the 101
+### The Dodger Stadium gondola clears a state parks vote
 
-After four years of construction, the wildlife bridge at Liberty Canyon in Agoura Hills officially opened Wednesday. Believed to be the largest crossing of its kind in the world, it spans all 10 lanes of the 101 with a planted span about 210 feet long and 174 feet wide, plus a second bridge over Agoura Road. Roughly 300,000 cars a day pass underneath.
+On a 4-3 vote, the state's park commission amended the plan for Los Angeles State Historic Park so the proposed gondola can pass above it. The privately backed $500 million line would run about 1.2 miles from Union Station by way of Chinatown to the stadium, a ride of roughly seven minutes. It still faces a City Council resolution against it, a hold on city permits and a court-ordered environmental study.
 
-Sources: [KTLA](https://ktla.com/news/california/wallis-annenberg-wildlife-crossing-opens-2/), [LAist](https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills)
+Sources: [Urbanize LA](https://la.urbanize.city/post/state-parks-commission-signs-dodger-stadium-gondola)
 
 Sports
 
-### The Rams host the Chiefs on Thursday Night Football
+### The Chiefs end the Rams' five-game win streak, 17-10
 
-The Rams, 7-4 and winners of five straight after beating Green Bay 26-13, host the 8-3 Chiefs at SoFi tonight at 5:15 p.m. on Prime Video. It is the first Thursday night meeting between the two since their 54-51 shootout in 2018.
+Kansas City went ahead for good on a fourth-quarter touchdown run and held on at SoFi on Thursday night, dropping the Rams to 7-5. Matthew Stafford found rookie tight end Max Klare for the Rams' only touchdown, and Blake Corum ran for 107 yards, his third straight 100-yard game. Linebacker Myles Garrett left in the second half with a hamstring injury.
 
-Sources: [ESPN](https://www.espn.com/nfl/preview/_/gameId/401873096), [Los Angeles Rams](https://www.therams.com/news/los-angeles-rams-vs-kansas-city-chiefs-how-to-watch-listen-to-and-live-stream-thursday-night-football-week-13-2026), [Yahoo Sports](https://sports.yahoo.com/nfl/articles/chiefs-vs-rams-live-updates-222252564.html)
-
-City
-
-### Super Bowl week will spread from SoFi to Santa Monica and Venice Beach
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice)
-
-The NFL laid out a week of public events for Super Bowl LXI that will run from SoFi Stadium to downtown, Santa Monica and Venice Beach, aimed at fans without game tickets. The game itself is Feb. 14, 2027 in Inglewood.
-
-Sources: [NBC Los Angeles / AP](https://www.nbclosangeles.com/news/local/public-events-super-bowl-week-los-angeles/3978337/), [Santa Monica Travel & Tourism](https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium)
-
-Commercial
-
-### A $275 million loan on the Northridge mall comes due
-
-Brookfield's $275 million loan on Northridge Fashion Center matures this month after the owner used every extension option, making it one of the largest loans coming due in December. Brookfield has not disclosed its plans for the mall.
-
-Sources: [The Real Deal](https://therealdeal.com/la/)
-
-Brokerage
-
-### Agents and executives keep switching brokerages
-
-Douglas Elliman hired Matthew Clayman away from Coldwell Banker as longtime Western region COO Bill Begert prepares to leave. A day earlier, the 15-person Don Heller group moved from Christie's International Real Estate SoCal to Carolwood Estates.
-
-Sources: [The Real Deal](https://therealdeal.com/la/)
+Sources: [Los Angeles Rams](https://www.therams.com/news/game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football), [ESPN](https://www.espn.com/nfl/recap?gameId=401873096)
 
 This weekend
 
-### Tree lightings, a holiday market and a clam bake
+### Hanukkah begins, plus a makers market and a John Waters Christmas
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood)
 
-Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
+The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
 
-Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
+Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
+## New openings Just opened around town
+
+**Sonico**
+
+A restaurant, martini bar and listening lounge from the team behind Community Goods and Casaléna, with robata skewers, steak au poivre and a late-night snack menu once the music turns up after midnight. 8279 Santa Monica Blvd.
+
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Pool Bar at Public**
+
+A poolside sit-down restaurant at the Public Hotel on the Sunset Strip, with food from the Gjelina team and mezcal cocktails. 8300 Sunset Blvd.
+
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Heisei**
+
+Chef Chris Ono, who grew up in Culver City and ran the Hansei pop-up in Little Tokyo, opened a relaxed Japanese spot with rice bowls such as obon chicken and a crab and uni kaisen don. 1028 Washington Blvd.
+
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/heisei)
+
+**Laya Cafe**
+
+An all-day Lebanese cafe from the chef behind Ladyhawk and Laya, with mezze, shawarma wraps, fresh manoushe and Middle Eastern coffee drinks. 1401 Ocean Ave.
+
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
 ## Also this month November 2026
 
@@ -172,7 +213,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## Previous editions Every day, archived
 
-[December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
