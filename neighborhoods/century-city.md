@@ -464,6 +464,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### Metro adds $300 million to finish the subway to Century City
+
+The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.
+
+[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · Sources: [Streetsblog Los Angeles](https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis), [Streetsblog Los Angeles (Nov. 23)](https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027)
+
 This week
 
 ### Holiday lights to plan around the rain

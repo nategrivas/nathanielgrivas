@@ -753,6 +753,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Hanukkah begins, plus a makers market and a John Waters Christmas
+
+The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
+
+[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
 Storm
 
 ### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
@@ -776,14 +784,6 @@ This week
 John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
-
-Storm
-
-### About 215 properties ordered to evacuate near burn scars
-
-Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.
-
-[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/)
 
 Questions
 

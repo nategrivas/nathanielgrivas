@@ -836,6 +836,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### Metro adds $300 million to finish the subway to Century City
+
+The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.
+
+[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · Sources: [Streetsblog Los Angeles](https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis), [Streetsblog Los Angeles (Nov. 23)](https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027)
+
 Real estate
 
 ### A $12 million Beverly Hills sale leads the Westside's week
@@ -859,14 +867,6 @@ Food
 Kogen Omakase has opened at 109 Santa Monica Blvd., where chef Yasu Iwai serves 14 or more courses to up to 10 guests per seating for $295 a person. In Beverly Hills, The Brothers Sushi has added a 14-seat counter on South Beverly Drive, an offshoot of its Woodland Hills original, with a $160 omakase. Both made Time Out's November update of the city's best new restaurants.
 
 [November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/restaurants/best-new-restaurants-los-angeles)
-
-Real estate
-
-### A $13 million West Hollywood condo goes into contract
-
-A unit at 8899 Beverly Blvd. in West Hollywood asking $13 million is in contract, The Real Deal reported. It follows a $21 million condo sale at the Rosewood Residences Beverly Hills a week earlier.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/)
 
 Questions
 
