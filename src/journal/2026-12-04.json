@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-04",
+ "title": "Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends",
+ "dek": "Metro approves $300 million more for the D Line, sewage spills close Malibu beaches, and a dry, chilly weekend follows the last of the showers.",
+ "items": [
+  {
+   "tag": "Transit",
+   "h": "Metro adds $300 million to finish the subway to Century City",
+   "t": "The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.",
+   "hoods": ["beverly-hills", "century-city"],
+   "src": [
+    ["Streetsblog Los Angeles", "https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis"],
+    ["Streetsblog Los Angeles (Nov. 23)", "https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027"]
+   ]
+  },
+  {
+   "tag": "Weather",
+   "h": "The showers fade and a dry, chilly weekend sets in",
+   "t": "Friday's leftover showers were expected to add only a few hundredths of an inch, and the weekend looks clear with highs in the 60s. Nights turn cold, with lows in the mid 40s near the coast and in the valleys, some 30s in cold spots like the western San Fernando Valley, and a freeze watch for the Antelope Valley. Another very weak system could bring a little light rain Sunday night into Monday before a warming trend.",
+   "hoods": [],
+   "src": [
+    ["National Weather Service Los Angeles", "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"],
+    ["ABC7 Los Angeles", "https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/"]
+   ]
+  },
+  {
+   "tag": "Beaches",
+   "h": "Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas",
+   "t": "That stretch of Malibu is closed to swimmers after about 4.79 million gallons of wastewater and stormwater were released into Malibu Lagoon from the Tapia reclamation plant in Calabasas. Long Beach also closed its swimming areas west of Belmont Pier after a separate spill, and every Ventura County beach is shut. No reopening date has been set, and forecasters warn of strong rip currents on LA County beaches through Saturday afternoon.",
+   "hoods": ["malibu"],
+   "src": [
+    ["LAist", "https://laist.com/news/climate-environment/sewage-spills-close-some-socal-beaches-in-storms-aftermath"],
+    ["National Weather Service Los Angeles", "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"]
+   ]
+  },
+  {
+   "tag": "Housing",
+   "h": "The city floats a five-year Measure ULA break for new housing",
+   "t": "The Los Angeles Housing Department outlined a pilot that would lower the Measure ULA transfer tax on the first sale of qualifying new buildings, in three tiers set by the project and the sale price. Projects would need at least five new homes, affordable units at the city's usual incentive levels and permits issued after the program starts, and buildings taller than 85 feet would need union or prevailing wage labor. The department expects ULA revenue to dip by less than 1% a year, and the City Council has not voted.",
+   "hoods": [],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/2026/12/04/housing-department-outlines-measure-ula-exemption-plan/"],
+    ["Urbanize LA", "https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments"]
+   ]
+  },
+  {
+   "tag": "Transit",
+   "h": "The LAX people mover gets two more months to pass its final test",
+   "t": "Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.",
+   "hoods": ["westchester"],
+   "src": [
+    ["LAist", "https://laist.com/news/transportation/lax-people-mover-deadline"],
+    ["KTLA", "https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/"],
+    ["Daily News", "https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/"]
+   ]
+  },
+  {
+   "tag": "City",
+   "h": "The Dodger Stadium gondola clears a state parks vote",
+   "t": "On a 4-3 vote, the state's park commission amended the plan for Los Angeles State Historic Park so the proposed gondola can pass above it. The privately backed $500 million line would run about 1.2 miles from Union Station by way of Chinatown to the stadium, a ride of roughly seven minutes. It still faces a City Council resolution against it, a hold on city permits and a court-ordered environmental study.",
+   "hoods": [],
+   "src": [
+    ["Urbanize LA", "https://la.urbanize.city/post/state-parks-commission-signs-dodger-stadium-gondola"]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "The Chiefs end the Rams' five-game win streak, 17-10",
+   "t": "Kansas City went ahead for good on a fourth-quarter touchdown run and held on at SoFi on Thursday night, dropping the Rams to 7-5. Matthew Stafford found rookie tight end Max Klare for the Rams' only touchdown, and Blake Corum ran for 107 yards, his third straight 100-yard game. Linebacker Myles Garrett left in the second half with a hamstring injury.",
+   "hoods": [],
+   "src": [
+    ["Los Angeles Rams", "https://www.therams.com/news/game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football"],
+    ["ESPN", "https://www.espn.com/nfl/recap?gameId=401873096"]
+   ]
+  },
+  {
+   "tag": "This weekend",
+   "h": "Hanukkah begins, plus a makers market and a John Waters Christmas",
+   "t": "The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.",
+   "hoods": ["pacific-palisades", "brentwood", "miracle-mile", "north-hollywood"],
+   "src": [
+    ["Los Angeles Magazine", "https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/"],
+    ["Discover Los Angeles", "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend"]
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "n": "Sonico",
+   "hood": "west-hollywood",
+   "w": "A restaurant, martini bar and listening lounge from the team behind Community Goods and Casaléna, with robata skewers, steak au poivre and a late-night snack menu once the music turns up after midnight. 8279 Santa Monica Blvd.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+  },
+  {
+   "n": "Pool Bar at Public",
+   "hood": "west-hollywood",
+   "w": "A poolside sit-down restaurant at the Public Hotel on the Sunset Strip, with food from the Gjelina team and mezcal cocktails. 8300 Sunset Blvd.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+  },
+  {
+   "n": "Heisei",
+   "hood": "culver-city",
+   "w": "Chef Chris Ono, who grew up in Culver City and ran the Hansei pop-up in Little Tokyo, opened a relaxed Japanese spot with rice bowls such as obon chicken and a crab and uni kaisen don. 1028 Washington Blvd.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/reviews/heisei"]
+  },
+  {
+   "n": "Laya Cafe",
+   "hood": "santa-monica",
+   "w": "An all-day Lebanese cafe from the chef behind Ladyhawk and Laya, with mezze, shawarma wraps, fresh manoushe and Middle Eastern coffee drinks. 1401 Ocean Ave.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+  }
+ ]
+}
