@@ -646,6 +646,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Next weekend
+
+### Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
+
+Los Angeles Ballet brings The Nutcracker to Royce Hall at UCLA from Dec. 11 to 13. On Sunday, Dec. 13, Manhattan Beach holds its holiday fireworks festival from 3 to 8 p.m. with the show at 7, and the Master Chorale performs Las Posadas with mariachi at the Cathedral of Our Lady of the Angels downtown. Jackalope's free holiday arts festival brings more than 170 artisans to San Fernando Boulevard in Burbank on both days.
+
+[December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) · Sources: [Fun With Kids in LA](https://www.funwithkidsinla.com/post/la-family-advent-calendar-holiday-outings-2026), [Los Angeles Christmas Guide](https://los-angeles-christmas.com/), [Amy Suto](https://www.amysuto.com/desk-of-amy-suto/christmas-in-los-angeles)
+
 Sports
 
 ### USC routs UCLA 45-10 at the Rose Bowl

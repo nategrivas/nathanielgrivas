@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-05",
+ "title": "Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans",
+ "dek": "Aftershocks off Manhattan Beach are tapering, LA County gas is down 56 cents in a month, and LACMA and the Skirball are free all weekend.",
+ "items": [
+  {
+   "tag": "Earthquakes",
+   "h": "Two small quakes off Manhattan Beach wake the South Bay",
+   "t": "A magnitude 3.3 quake hit about six miles west-southwest of Manhattan Beach at about 7:15 a.m. Saturday, followed by a 2.8 at 8:50 a.m. in nearly the same spot. No damage or injuries were reported. Seismologists have logged close to 200 aftershocks since the magnitude 5.0 quake on Nov. 28, and they are coming less often. The largest since then was a 4.0 just after noon Thursday, centered about 5 miles offshore at a depth of about 7.5 miles.",
+   "hoods": [],
+   "src": [
+    ["MyNewsLA", "https://mynewsla.com/crime/2026/12/05/manhattan-beach-shaking-continues-small-quakes-wake-up-south-bay/"],
+    ["FOX 11 Los Angeles", "https://www.foxla.com/news/earthquake-manhattan-beach-los-angeles-california-dec-3-2026.amp"]
+   ]
+  },
+  {
+   "tag": "Gas",
+   "h": "Gas is down 56 cents in a month",
+   "t": "The LA County average for self-serve regular is $5.356 a gallon, about a penny lower than Friday, 6 cents lower than a week ago and 56 cents lower than a month ago. It is still roughly 71 cents higher than at this time last year.",
+   "hoods": [],
+   "src": [
+    ["MyNewsLA", "https://mynewsla.com/orange-county/2026/12/05/la-orange-county-gas-prices-drop-slightly-9/"]
+   ]
+  },
+  {
+   "tag": "Real estate",
+   "h": "Paris Hilton tests a hotel brand at her Beverly Park estate",
+   "t": "The Real Deal reports that Paris Hilton is using her $63 million Beverly Park mansion, the former Mark Wahlberg estate she bought in 2025, as a proving ground for a new hotel company with four brands. The company, Human In Kind, was co-founded with Oliver Ripley and hotel veteran Chris Newman and is backed by her husband Carter Reum's venture firm M13. Its signature brand, the Paris, is expected to open in 2028, with hotels built around public spaces and wellness.",
+   "hoods": ["beverly-hills"],
+   "src": [
+    ["The Real Deal", "https://therealdeal.com/la/"],
+    ["Bisnow", "https://www.bisnow.com/news/national/hotel/paris-hilton-is-launching-a-new-hotel-company"]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "Doncic and the Lakers head to Oklahoma City on Sunday",
+   "t": "Luka Doncic scored 45 points with seven threes and his first triple-double of the season as the Lakers won 129-123 in New Orleans on Wednesday. The Lakers lead the Pacific Division at 17-5 and play the Thunder in Oklahoma City on Sunday at 4 p.m. The Clippers are 5-16.",
+   "hoods": [],
+   "src": [
+    ["ABC7 Los Angeles", "https://abc7.com/post/luka-doncic-scores-45-lift-lakers-pelicans-129-123/20112425/"],
+    ["ESPN", "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"]
+   ]
+  },
+  {
+   "tag": "This weekend",
+   "h": "Free museums all weekend, and a full Saturday night",
+   "t": "LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.",
+   "hoods": ["miracle-mile", "brentwood", "hollywood"],
+   "src": [
+    ["Patch", "https://patch.com/california/los-angeles/calendar"],
+    ["Discover Los Angeles", "https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend"],
+    ["DoLA", "https://dolosangeles.com/events/2026/12/5"]
+   ]
+  },
+  {
+   "tag": "Next weekend",
+   "h": "Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach",
+   "t": "Los Angeles Ballet brings The Nutcracker to Royce Hall at UCLA from Dec. 11 to 13. On Sunday, Dec. 13, Manhattan Beach holds its holiday fireworks festival from 3 to 8 p.m. with the show at 7, and the Master Chorale performs Las Posadas with mariachi at the Cathedral of Our Lady of the Angels downtown. Jackalope's free holiday arts festival brings more than 170 artisans to San Fernando Boulevard in Burbank on both days.",
+   "hoods": ["westwood"],
+   "src": [
+    ["Fun With Kids in LA", "https://www.funwithkidsinla.com/post/la-family-advent-calendar-holiday-outings-2026"],
+    ["Los Angeles Christmas Guide", "https://los-angeles-christmas.com/"],
+    ["Amy Suto", "https://www.amysuto.com/desk-of-amy-suto/christmas-in-los-angeles"]
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "n": "Kōzo",
+   "hood": "west-hollywood",
+   "w": "An Afro-Asian restaurant from Accra and Kigali makes its first U.S. stop on the Sunset Strip, pairing West African flavors such as suya with Japanese technique. A cocktail lounge led by Julian Cox is still to come. 8500 Sunset Blvd.",
+   "src": ["Los Angeles Magazine", "https://lamag.com/food/kozo-african-asian-restaurant-opens-west-hollywood/"]
+  },
+  {
+   "n": "Yoonjen",
+   "hood": "culver-city",
+   "w": "Chef Yoonjin Hwang, who ran the Korean fusion spot Spoon by H, opened a casual walk-up window for breakfast and lunch. 6960 S. Centinela Ave.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+  },
+  {
+   "n": "Yogurt All Day",
+   "hood": "santa-monica",
+   "w": "A frozen yogurt shop with two base flavors and a long list of toppings. 601 Wilshire Blvd.",
+   "src": ["The Infatuation", "https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings"]
+  }
+ ]
+}

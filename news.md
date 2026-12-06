@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Friday Updated daily
+**Late edition** Saturday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 9 Los Angeles, Friday, December 4, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 10 Los Angeles, Saturday, December 5, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,120 +58,92 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends
+Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans
 
-- TransitMetro adds $300 million to finish the subway to Century City
-- WeatherThe showers fade and a dry, chilly weekend sets in
-- BeachesSewage spills close Malibu beaches from Leo Carrillo to Las Tunas
-- HousingThe city floats a five-year Measure ULA break for new housing
-- TransitThe LAX people mover gets two more months to pass its final test
-- CityThe Dodger Stadium gondola clears a state parks vote
-- SportsThe Chiefs end the Rams' five-game win streak, 17-10
-- This weekendHanukkah begins, plus a makers market and a John Waters Christmas
+- EarthquakesTwo small quakes off Manhattan Beach wake the South Bay
+- GasGas is down 56 cents in a month
+- Real estateParis Hilton tests a hotel brand at her Beverly Park estate
+- SportsDoncic and the Lakers head to Oklahoma City on Sunday
+- This weekendFree museums all weekend, and a full Saturday night
+- Next weekendNext weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
 
 Read today’s edition ↓
 
-## Today Friday, December 4, 2026
+## Today Saturday, December 5, 2026
 
-Metro approves $300 million more for the D Line, sewage spills close Malibu beaches, and a dry, chilly weekend follows the last of the showers.
+Aftershocks off Manhattan Beach are tapering, LA County gas is down 56 cents in a month, and LACMA and the Skirball are free all weekend.
 
-The Beverly Hills sign in Beverly Gardens Park. File photo of Beverly Hills via Unsplash, not of the news event.
+Earthquakes
 
-Transit
+### Two small quakes off Manhattan Beach wake the South Bay
 
-### Metro adds $300 million to finish the subway to Century City
+A magnitude 3.3 quake hit about six miles west-southwest of Manhattan Beach at about 7:15 a.m. Saturday, followed by a 2.8 at 8:50 a.m. in nearly the same spot. No damage or injuries were reported. Seismologists have logged close to 200 aftershocks since the magnitude 5.0 quake on Nov. 28, and they are coming less often. The largest since then was a 4.0 just after noon Thursday, centered about 5 miles offshore at a depth of about 7.5 miles.
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city)
+Sources: [MyNewsLA](https://mynewsla.com/crime/2026/12/05/manhattan-beach-shaking-continues-small-quakes-wake-up-south-bay/), [FOX 11 Los Angeles](https://www.foxla.com/news/earthquake-manhattan-beach-los-angeles-california-dec-3-2026.amp)
 
-The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.
+Gas
 
-Sources: [Streetsblog Los Angeles](https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis), [Streetsblog Los Angeles (Nov. 23)](https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027)
+### Gas is down 56 cents in a month
 
-Weather
+The LA County average for self-serve regular is $5.356 a gallon, about a penny lower than Friday, 6 cents lower than a week ago and 56 cents lower than a month ago. It is still roughly 71 cents higher than at this time last year.
 
-### The showers fade and a dry, chilly weekend sets in
+Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/05/la-orange-county-gas-prices-drop-slightly-9/)
 
-Friday's leftover showers were expected to add only a few hundredths of an inch, and the weekend looks clear with highs in the 60s. Nights turn cold, with lows in the mid 40s near the coast and in the valleys, some 30s in cold spots like the western San Fernando Valley, and a freeze watch for the Antelope Valley. Another very weak system could bring a little light rain Sunday night into Monday before a warming trend.
+Real estate
 
-Sources: [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [ABC7 Los Angeles](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
+### Paris Hilton tests a hotel brand at her Beverly Park estate
 
-Beaches
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
 
-### Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas
+The Real Deal reports that Paris Hilton is using her $63 million Beverly Park mansion, the former Mark Wahlberg estate she bought in 2025, as a proving ground for a new hotel company with four brands. The company, Human In Kind, was co-founded with Oliver Ripley and hotel veteran Chris Newman and is backed by her husband Carter Reum's venture firm M13. Its signature brand, the Paris, is expected to open in 2028, with hotels built around public spaces and wellness.
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
-
-That stretch of Malibu is closed to swimmers after about 4.79 million gallons of wastewater and stormwater were released into Malibu Lagoon from the Tapia reclamation plant in Calabasas. Long Beach also closed its swimming areas west of Belmont Pier after a separate spill, and every Ventura County beach is shut. No reopening date has been set, and forecasters warn of strong rip currents on LA County beaches through Saturday afternoon.
-
-Sources: [LAist](https://laist.com/news/climate-environment/sewage-spills-close-some-socal-beaches-in-storms-aftermath), [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD)
-
-Housing
-
-### The city floats a five-year Measure ULA break for new housing
-
-The Los Angeles Housing Department outlined a pilot that would lower the Measure ULA transfer tax on the first sale of qualifying new buildings, in three tiers set by the project and the sale price. Projects would need at least five new homes, affordable units at the city's usual incentive levels and permits issued after the program starts, and buildings taller than 85 feet would need union or prevailing wage labor. The department expects ULA revenue to dip by less than 1% a year, and the City Council has not voted.
-
-Sources: [The Real Deal](https://therealdeal.com/la/2026/12/04/housing-department-outlines-measure-ula-exemption-plan/), [Urbanize LA](https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments)
-
-Transit
-
-### The LAX people mover gets two more months to pass its final test
-
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
-
-Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.
-
-Sources: [LAist](https://laist.com/news/transportation/lax-people-mover-deadline), [KTLA](https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/), [Daily News](https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/)
-
-City
-
-### The Dodger Stadium gondola clears a state parks vote
-
-On a 4-3 vote, the state's park commission amended the plan for Los Angeles State Historic Park so the proposed gondola can pass above it. The privately backed $500 million line would run about 1.2 miles from Union Station by way of Chinatown to the stadium, a ride of roughly seven minutes. It still faces a City Council resolution against it, a hold on city permits and a court-ordered environmental study.
-
-Sources: [Urbanize LA](https://la.urbanize.city/post/state-parks-commission-signs-dodger-stadium-gondola)
+Sources: [The Real Deal](https://therealdeal.com/la/), [Bisnow](https://www.bisnow.com/news/national/hotel/paris-hilton-is-launching-a-new-hotel-company)
 
 Sports
 
-### The Chiefs end the Rams' five-game win streak, 17-10
+### Doncic and the Lakers head to Oklahoma City on Sunday
 
-Kansas City went ahead for good on a fourth-quarter touchdown run and held on at SoFi on Thursday night, dropping the Rams to 7-5. Matthew Stafford found rookie tight end Max Klare for the Rams' only touchdown, and Blake Corum ran for 107 yards, his third straight 100-yard game. Linebacker Myles Garrett left in the second half with a hamstring injury.
+Luka Doncic scored 45 points with seven threes and his first triple-double of the season as the Lakers won 129-123 in New Orleans on Wednesday. The Lakers lead the Pacific Division at 17-5 and play the Thunder in Oklahoma City on Sunday at 4 p.m. The Clippers are 5-16.
 
-Sources: [Los Angeles Rams](https://www.therams.com/news/game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football), [ESPN](https://www.espn.com/nfl/recap?gameId=401873096)
+Sources: [ABC7 Los Angeles](https://abc7.com/post/luka-doncic-scores-45-lift-lakers-pelicans-129-123/20112425/), [ESPN](https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers)
 
 This weekend
 
-### Hanukkah begins, plus a makers market and a John Waters Christmas
+### Free museums all weekend, and a full Saturday night
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood)
+[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood)
 
-The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
+LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
 
-Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
+
+Next weekend
+
+### Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
+
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood)
+
+Los Angeles Ballet brings The Nutcracker to Royce Hall at UCLA from Dec. 11 to 13. On Sunday, Dec. 13, Manhattan Beach holds its holiday fireworks festival from 3 to 8 p.m. with the show at 7, and the Master Chorale performs Las Posadas with mariachi at the Cathedral of Our Lady of the Angels downtown. Jackalope's free holiday arts festival brings more than 170 artisans to San Fernando Boulevard in Burbank on both days.
+
+Sources: [Fun With Kids in LA](https://www.funwithkidsinla.com/post/la-family-advent-calendar-holiday-outings-2026), [Los Angeles Christmas Guide](https://los-angeles-christmas.com/), [Amy Suto](https://www.amysuto.com/desk-of-amy-suto/christmas-in-los-angeles)
 
 ## New openings Just opened around town
 
-**Sonico**
+**Kōzo**
 
-A restaurant, martini bar and listening lounge from the team behind Community Goods and Casaléna, with robata skewers, steak au poivre and a late-night snack menu once the music turns up after midnight. 8279 Santa Monica Blvd.
+An Afro-Asian restaurant from Accra and Kigali makes its first U.S. stop on the Sunset Strip, pairing West African flavors such as suya with Japanese technique. A cocktail lounge led by Julian Cox is still to come. 8500 Sunset Blvd.
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [Los Angeles Magazine](https://lamag.com/food/kozo-african-asian-restaurant-opens-west-hollywood/)
 
-**Pool Bar at Public**
+**Yoonjen**
 
-A poolside sit-down restaurant at the Public Hotel on the Sunset Strip, with food from the Gjelina team and mezcal cocktails. 8300 Sunset Blvd.
+Chef Yoonjin Hwang, who ran the Korean fusion spot Spoon by H, opened a casual walk-up window for breakfast and lunch. 6960 S. Centinela Ave.
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
-**Heisei**
+**Yogurt All Day**
 
-Chef Chris Ono, who grew up in Culver City and ran the Hansei pop-up in Little Tokyo, opened a relaxed Japanese spot with rice bowls such as obon chicken and a crab and uni kaisen don. 1028 Washington Blvd.
-
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/heisei)
-
-**Laya Cafe**
-
-An all-day Lebanese cafe from the chef behind Ladyhawk and Laya, with mezze, shawarma wraps, fresh manoushe and Middle Eastern coffee drinks. 1401 Ocean Ave.
+A frozen yogurt shop with two base flavors and a long list of toppings. 601 Wilshire Blvd.
 
 [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
@@ -209,11 +181,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Hancock Park & Larchmont Why is the tar pits park called Hancock Park too? G. Allan Hancock donated the land around the tar pits to LA County in 1924. The neighborhood he developed nearby carries the same family name. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hancock-park#history) [Hollywood What does the light on top of the Capitol Records Tower spell? Hollywood, in Morse code. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood#history) [Mar Vista What makes the Mar Vista Tract special? It is a 1948 neighborhood of 52 modern homes by Gregory Ain, protected since 2003 as a historic district. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/mar-vista#history)
+[Hollywood Hills Which Beatles song is named for a street up here? Blue Jay Way, one of the Bird Streets above the Sunset Strip. George Harrison wrote it there in August 1967. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history) [Malibu Who tried to keep the public out of Malibu? May Rindge, who fought a highway through her ranch all the way to the U.S. Supreme Court and lost in 1923. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/malibu#history) [North Hollywood What was North Hollywood called first? Toluca, then Lankershim. It became North Hollywood in 1927. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#history)
 
 ## Previous editions Every day, archived
 
-[December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
