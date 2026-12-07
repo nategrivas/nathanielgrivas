@@ -2201,4 +2201,4 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 .cmp-full a{font:600 14px var(--sans);color:var(--cu2);text-decoration:none}
 @media (max-width:700px){.vs-tiles,.vs-fit,.vs-know,.vs-row{grid-template-columns:minmax(0,1fr)}}
 .tile .aer-g img{position:static;inset:auto;width:var(--ts);height:var(--ts)}
-.vs-tiles .tile{max-height:360px}
+.vs-tiles .tile{aspect-ratio:16/9}

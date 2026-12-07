@@ -516,12 +516,12 @@ def ph_img(pid, alt, w=800, ratio=None, sizes="(max-width:700px) 92vw, 33vw", ea
 
 
 
-def photo_tile(h, cls="", sizes="(max-width:700px) 92vw, 30vw"):
+def photo_tile(h, cls="", sizes="(max-width:700px) 92vw, 30vw", cols=3, rows=3):
     p = PHOTOS.get(h["slug"])
     if p:
         media = ph_img(p[0][0], p[0][1], 900, None, sizes)
     else:
-        media = aerial(*h["ll"], z=15, cols=3, rows=3, ts=230)
+        media = aerial(*h["ll"], z=15, cols=cols, rows=rows, ts=230)
     tier = TIER[h["tier"]]
     return (f'<a class="tile{" maptile" if not p else ""}{" " + cls if cls else ""}" href="/neighborhoods/{h["slug"]}/" data-tags="{" ".join(h["tags"])}">'
             f'{media}<div class="tile-txt"><span class="tile-k">{e(h["region"])} &middot; {tier}</span><h3>{e(h["name"])}</h3><p>{e(h["line"])}</p></div></a>')
@@ -1536,7 +1536,7 @@ def page_vs(sa, sb):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/neighborhoods/">Local LA</a> / <a href="/compare/">Compare neighborhoods</a></nav>
 <h1 class="h1">{e(a)} vs {e(b)}</h1>
 <p class="lede vs-lede">{e(lede)}</p>
-<div class="vs-tiles">{photo_tile(A, sizes="(max-width:700px) 92vw, 45vw")}{photo_tile(B, sizes="(max-width:700px) 92vw, 45vw")}</div>
+<div class="vs-tiles">{photo_tile(A, sizes="(max-width:700px) 92vw, 45vw", cols=5, rows=3)}{photo_tile(B, sizes="(max-width:700px) 92vw, 45vw", cols=5, rows=3)}</div>
 <p class="vs-dist">Center to center, they are {e(f['dist'])} apart.</p>
 </div></section>
 <section class="band" id="fit"><div class="wrap">
