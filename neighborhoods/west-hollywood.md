@@ -105,7 +105,7 @@ You want to walk to dinner and stay out late.
 
 You want a yard or a quiet Saturday night.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-hollywood&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [West Hollywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
 
 The rules here
 
@@ -1199,6 +1199,10 @@ Next door
 ###
 
 [Central · $$HollywoodStudios, nightlife and the B Line. Live a few blocks off the boulevard.](https://www.nathanielgrivas.com/neighborhoods/hollywood)
+
+**Compare West Hollywood with**
+
+[Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood) [Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-west-hollywood) [Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-west-hollywood) [Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-west-hollywood) [Hollywood](https://www.nathanielgrivas.com/compare/hollywood-vs-west-hollywood) [Silver Lake](https://www.nathanielgrivas.com/compare/silver-lake-vs-west-hollywood)
 
 LA News
 

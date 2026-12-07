@@ -87,7 +87,7 @@ You want space, a pool and trails.
 
 You commute to Santa Monica every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=woodland-hills&b=tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Woodland Hills vs Tarzana](https://www.nathanielgrivas.com/compare/tarzana-vs-woodland-hills)
 
 The rules here
 
@@ -303,6 +303,10 @@ Next door
 ###
 
 [Valley · $ResedaBig flat lots and some of the most attainable houses in the City of LA.](https://www.nathanielgrivas.com/neighborhoods/reseda)
+
+**Compare Woodland Hills with**
+
+[Encino](https://www.nathanielgrivas.com/compare/encino-vs-woodland-hills) [Reseda](https://www.nathanielgrivas.com/compare/reseda-vs-woodland-hills) [Tarzana](https://www.nathanielgrivas.com/compare/tarzana-vs-woodland-hills)
 
 LA News
 

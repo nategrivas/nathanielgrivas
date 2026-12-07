@@ -179,6 +179,13 @@
       ];
       $('#ctable').innerHTML = '<table><tbody>' + r.map(([l, fn]) => '<tr><th>' + l + '</th><td>' + fn(a, ca) + '</td><td>' + fn(b, cb) + '</td></tr>').join('') + '</tbody></table>';
       history.replaceState(null, '', '?a=' + a.slug + '&b=' + b.slug);
+      const full = $('#cfull'), key = [a.slug, b.slug].sort().join('-vs-');
+      if (full) {
+        const has = a.slug !== b.slug && (window.CMP || []).includes(key);
+        const [x, y] = [a, b].sort((p, q) => (p.slug < q.slug ? -1 : 1));
+        full.hidden = !has;
+        full.innerHTML = has ? '<a href="/compare/' + key + '">Read the full ' + esc(x.name) + ' vs ' + esc(y.name) + ' breakdown &rarr;</a>' : '';
+      }
     };
     A.addEventListener('change', run); B.addEventListener('change', run); run();
   }

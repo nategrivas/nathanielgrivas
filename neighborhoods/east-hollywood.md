@@ -81,7 +81,7 @@ You want value next to the Eastside's best neighborhoods.
 
 You want quiet, leafy streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=east-hollywood&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [East Hollywood vs Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz)
 
 The rules here
 
@@ -570,6 +570,10 @@ Next door
 ###
 
 [Eastside · $$Echo ParkThe lake, Dodger Stadium and hillside homes close to Downtown.](https://www.nathanielgrivas.com/neighborhoods/echo-park)
+
+**Compare East Hollywood with**
+
+[Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-hollywood) [Echo Park](https://www.nathanielgrivas.com/compare/east-hollywood-vs-echo-park) [Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz) [Silver Lake](https://www.nathanielgrivas.com/compare/east-hollywood-vs-silver-lake)
 
 Questions
 

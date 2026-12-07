@@ -93,7 +93,7 @@ You want character close to Downtown.
 
 Game-day traffic would drive you crazy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=echo-park&b=silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Echo Park vs Silver Lake](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake)
 
 The rules here
 
@@ -692,6 +692,10 @@ Next door
 ###
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
+
+**Compare Echo Park with**
+
+[East Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-echo-park) [Los Feliz](https://www.nathanielgrivas.com/compare/echo-park-vs-los-feliz) [Silver Lake](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake)
 
 LA News
 

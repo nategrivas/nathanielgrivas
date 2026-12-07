@@ -224,7 +224,7 @@ You want maximum privacy and land close to the Westside.
 
 You want a neighborhood you can walk.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=bel-air&b=bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Bel Air vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo)
 
 The rules here
 
@@ -440,6 +440,10 @@ Next door
 ###
 
 [Valley · $$$$EncinoBig lots south of Ventura, condos north of it, and the Sepulveda Basin.](https://www.nathanielgrivas.com/neighborhoods/encino)
+
+**Compare Bel Air with**
+
+[Brentwood](https://www.nathanielgrivas.com/compare/bel-air-vs-brentwood) [Westwood](https://www.nathanielgrivas.com/compare/bel-air-vs-westwood) [Beverly Hills](https://www.nathanielgrivas.com/compare/bel-air-vs-beverly-hills) [Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo) [Encino](https://www.nathanielgrivas.com/compare/bel-air-vs-encino) [Sherman Oaks](https://www.nathanielgrivas.com/compare/bel-air-vs-sherman-oaks)
 
 LA News
 

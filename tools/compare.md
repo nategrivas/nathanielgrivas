@@ -10,6 +10,10 @@ Side by side: rules, schools, price level and what daily life is like.
 
 vs
 
+**Popular matchups**
+
+[Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice) [Sherman Oaks vs Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city) [Beverly Hills vs West Hollywood](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood) [Brentwood vs Pacific Palisades](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades) [Los Feliz vs Silver Lake](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake) [Culver City vs Mar Vista](https://www.nathanielgrivas.com/compare/culver-city-vs-mar-vista) [Encino vs Tarzana](https://www.nathanielgrivas.com/compare/encino-vs-tarzana) [Bel Air vs Beverly Hills](https://www.nathanielgrivas.com/compare/bel-air-vs-beverly-hills) [Culver City vs Santa Monica](https://www.nathanielgrivas.com/compare/culver-city-vs-santa-monica) [Hollywood Hills vs Studio City](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-studio-city) [Echo Park vs Silver Lake](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake) [Brentwood vs Westwood](https://www.nathanielgrivas.com/compare/brentwood-vs-westwood) [All 93 →](https://www.nathanielgrivas.com/compare)
+
 **Want the real number for a real property?** Estimates are a start. Send the address and Nathaniel will run it with current comps and the exact taxes, free.
 
 What's my home worth? Find me a home

@@ -219,7 +219,7 @@ You want an old-LA house on a quiet, walkable street.
 
 You want a modern build with no review process.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hancock-park&b=miracle-mile)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hancock Park & Larchmont vs Miracle Mile](https://www.nathanielgrivas.com/compare/hancock-park-vs-miracle-mile)
 
 The rules here
 
@@ -527,6 +527,10 @@ Next door
 ###
 
 [Central · $$HollywoodStudios, nightlife and the B Line. Live a few blocks off the boulevard.](https://www.nathanielgrivas.com/neighborhoods/hollywood)
+
+**Compare Hancock Park & Larchmont with**
+
+[Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-hancock-park) [Hollywood](https://www.nathanielgrivas.com/compare/hancock-park-vs-hollywood) [Miracle Mile](https://www.nathanielgrivas.com/compare/hancock-park-vs-miracle-mile)
 
 Questions
 

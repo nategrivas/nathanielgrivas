@@ -84,7 +84,7 @@ You want your first house in LA, or a lot with room to add a unit.
 
 You want a trendy main street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=van-nuys&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Van Nuys vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
 
 The rules here
 
@@ -337,6 +337,10 @@ Next door
 ###
 
 [Valley · $$North HollywoodThe NoHo Arts District and the end of the B Line.](https://www.nathanielgrivas.com/neighborhoods/north-hollywood)
+
+**Compare Van Nuys with**
+
+[Encino](https://www.nathanielgrivas.com/compare/encino-vs-van-nuys) [North Hollywood](https://www.nathanielgrivas.com/compare/north-hollywood-vs-van-nuys) [Reseda](https://www.nathanielgrivas.com/compare/reseda-vs-van-nuys) [Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
 
 LA News
 

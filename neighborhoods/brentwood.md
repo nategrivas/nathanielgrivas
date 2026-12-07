@@ -275,7 +275,7 @@ You want space, trees and a quiet street close to the beach.
 
 You want a bargain.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=brentwood&b=pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Brentwood vs Pacific Palisades](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
 
 The rules here
 
@@ -746,6 +746,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Bel AirGated entrances, estate lots and the biggest houses in LA.](https://www.nathanielgrivas.com/neighborhoods/bel-air)
+
+**Compare Brentwood with**
+
+[Pacific Palisades](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades) [Santa Monica](https://www.nathanielgrivas.com/compare/brentwood-vs-santa-monica) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/brentwood-vs-west-la) [Westwood](https://www.nathanielgrivas.com/compare/brentwood-vs-westwood) [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-brentwood) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-brentwood)
 
 LA News
 

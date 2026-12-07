@@ -96,7 +96,7 @@ You want land and privacy in the Valley, or an easy condo near Ventura.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=encino&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Encino vs Sherman Oaks](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks)
 
 The rules here
 
@@ -388,6 +388,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Bel AirGated entrances, estate lots and the biggest houses in LA.](https://www.nathanielgrivas.com/neighborhoods/bel-air)
+
+**Compare Encino with**
+
+[Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-encino) [Reseda](https://www.nathanielgrivas.com/compare/encino-vs-reseda) [Sherman Oaks](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks) [Tarzana](https://www.nathanielgrivas.com/compare/encino-vs-tarzana) [Van Nuys](https://www.nathanielgrivas.com/compare/encino-vs-van-nuys) [Woodland Hills](https://www.nathanielgrivas.com/compare/encino-vs-woodland-hills)
 
 LA News
 

@@ -93,7 +93,7 @@ You work on the Westside and want a Valley house.
 
 You can't stand the 405.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=sherman-oaks&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Sherman Oaks vs Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
 
 The rules here
 
@@ -410,6 +410,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Beverly Hills Post OfficeA 90210 address in the City of LA. Canyons, views and privacy.](https://www.nathanielgrivas.com/neighborhoods/bhpo)
+
+**Compare Sherman Oaks with**
+
+[Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-sherman-oaks) [Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bhpo-vs-sherman-oaks) [Encino](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks) [Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city) [Valley Village](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-valley-village) [Van Nuys](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
 
 Questions
 

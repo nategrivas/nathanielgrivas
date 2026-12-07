@@ -78,7 +78,7 @@ You want to walk to everything and be minutes from Beverly Hills.
 
 You want big lots.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=pico-robertson&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Pico-Robertson & Beverlywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-pico-robertson)
 
 The rules here
 
@@ -406,6 +406,10 @@ Next door
 ###
 
 [Central · $$$Miracle MileMuseum Row on Wilshire and the subway underneath it.](https://www.nathanielgrivas.com/neighborhoods/miracle-mile)
+
+**Compare Pico-Robertson & Beverlywood with**
+
+[Century City](https://www.nathanielgrivas.com/compare/century-city-vs-pico-robertson) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-pico-robertson) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-pico-robertson) [Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-pico-robertson) [Miracle Mile](https://www.nathanielgrivas.com/compare/miracle-mile-vs-pico-robertson)
 
 Questions
 

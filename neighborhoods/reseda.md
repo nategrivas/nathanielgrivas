@@ -78,7 +78,7 @@ You want a real yard and the most house for the money inside the City of LA.
 
 You want walkability.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=reseda&b=tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Reseda vs Tarzana](https://www.nathanielgrivas.com/compare/reseda-vs-tarzana)
 
 The rules here
 
@@ -329,6 +329,10 @@ Next door
 ###
 
 [Valley · $$$Woodland HillsWarner Center, Topanga trails and the Valley's west end.](https://www.nathanielgrivas.com/neighborhoods/woodland-hills)
+
+**Compare Reseda with**
+
+[Encino](https://www.nathanielgrivas.com/compare/encino-vs-reseda) [Tarzana](https://www.nathanielgrivas.com/compare/reseda-vs-tarzana) [Van Nuys](https://www.nathanielgrivas.com/compare/reseda-vs-van-nuys) [Woodland Hills](https://www.nathanielgrivas.com/compare/reseda-vs-woodland-hills)
 
 Questions
 

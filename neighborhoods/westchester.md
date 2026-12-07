@@ -87,7 +87,7 @@ You want a house and a yard on the Westside for less, and you fly a lot.
 
 Plane noise bothers you.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=westchester&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Westchester vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-westchester)
 
 The rules here
 
@@ -358,6 +358,10 @@ Next door
 ###
 
 [Westside · $$$Culver CityIts own city, its own schools, and a downtown that works.](https://www.nathanielgrivas.com/neighborhoods/culver-city)
+
+**Compare Westchester with**
+
+[Playa Vista](https://www.nathanielgrivas.com/compare/playa-vista-vs-westchester) [Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-westchester) [Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-westchester)
 
 LA News
 

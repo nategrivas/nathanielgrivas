@@ -75,7 +75,7 @@ You want new construction, parks and a short walk to work.
 
 You want character, older architecture or no HOA.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-vista&b=playa-del-rey)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Playa Vista vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
 
 The rules here
 
@@ -501,6 +501,10 @@ Next door
 ###
 
 [Westside · $$$Culver CityIts own city, its own schools, and a downtown that works.](https://www.nathanielgrivas.com/neighborhoods/culver-city)
+
+**Compare Playa Vista with**
+
+[Marina del Rey](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-playa-vista) [Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista) [Venice](https://www.nathanielgrivas.com/compare/playa-vista-vs-venice) [Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-playa-vista) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-playa-vista) [Westchester](https://www.nathanielgrivas.com/compare/playa-vista-vs-westchester)
 
 LA News
 

@@ -117,7 +117,7 @@ You want the beach, walkability and a train line, and you're fine paying for all
 
 You want the most space for the money, or you don't want summer beach traffic near your street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare](https://www.nathanielgrivas.com/tools/compare?a=santa-monica&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
 
 The rules here
 
@@ -860,6 +860,10 @@ Next door
 ###
 
 [Westside · $$$West LA & SawtelleSawtelle Japantown and the Westside's best casual food.](https://www.nathanielgrivas.com/neighborhoods/west-la)
+
+**Compare Santa Monica with**
+
+[Malibu](https://www.nathanielgrivas.com/compare/malibu-vs-santa-monica) [Pacific Palisades](https://www.nathanielgrivas.com/compare/pacific-palisades-vs-santa-monica) [Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice) [Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-santa-monica) [Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-santa-monica) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-santa-monica) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/santa-monica-vs-west-la)
 
 LA News
 

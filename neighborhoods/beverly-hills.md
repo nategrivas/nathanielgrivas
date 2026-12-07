@@ -251,7 +251,7 @@ You want city services, walkable shopping and a famous address.
 
 You assume every 90210 address is in Beverly Hills. Many aren't.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-hills&b=bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Beverly Hills vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
 
 The rules here
 
@@ -829,6 +829,10 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
+
+**Compare Beverly Hills with**
+
+[Brentwood](https://www.nathanielgrivas.com/compare/beverly-hills-vs-brentwood) [Century City](https://www.nathanielgrivas.com/compare/beverly-hills-vs-century-city) [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/beverly-hills-vs-pico-robertson) [Westwood](https://www.nathanielgrivas.com/compare/beverly-hills-vs-westwood) [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-beverly-hills) [Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo) [Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-beverly-hills) [West Hollywood](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
 
 LA News
 

@@ -75,7 +75,7 @@ You rent or want a first condo in a central Westside spot with a train.
 
 You want quiet streets and a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=palms&b=culver-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Palms vs Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
 
 The rules here
 
@@ -429,6 +429,10 @@ Next door
 ###
 
 [Westside · $$$West LA & SawtelleSawtelle Japantown and the Westside's best casual food.](https://www.nathanielgrivas.com/neighborhoods/west-la)
+
+**Compare Palms with**
+
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-palms) [Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-palms) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-palms) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/palms-vs-west-la)
 
 Questions
 

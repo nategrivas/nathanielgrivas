@@ -75,7 +75,7 @@ You want Studio City access at a lower price.
 
 You want a walkable main street right outside.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=valley-village&b=studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Valley Village vs Studio City](https://www.nathanielgrivas.com/compare/studio-city-vs-valley-village)
 
 The rules here
 
@@ -396,6 +396,10 @@ Next door
 ###
 
 [Valley · $$$Sherman OaksVentura Boulevard, the Galleria and the 405/101 interchange.](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks)
+
+**Compare Valley Village with**
+
+[North Hollywood](https://www.nathanielgrivas.com/compare/north-hollywood-vs-valley-village) [Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-valley-village) [Studio City](https://www.nathanielgrivas.com/compare/studio-city-vs-valley-village)
 
 Questions
 

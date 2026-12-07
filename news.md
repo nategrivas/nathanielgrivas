@@ -181,7 +181,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Hollywood Hills Which Beatles song is named for a street up here? Blue Jay Way, one of the Bird Streets above the Sunset Strip. George Harrison wrote it there in August 1967. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history) [Malibu Who tried to keep the public out of Malibu? May Rindge, who fought a highway through her ranch all the way to the U.S. Supreme Court and lost in 1923. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/malibu#history) [North Hollywood What was North Hollywood called first? Toluca, then Lankershim. It became North Hollywood in 1927. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/north-hollywood#history)
+[Mar Vista Did a circus really run its own city here? Yes. Barnes City, home to the Al G. Barnes circus, incorporated in 1926 and joined Los Angeles about seven months later. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/mar-vista#history) [Pacific Palisades Who founded Pacific Palisades? A Methodist association led by the Rev. Charles H. Scott, which bought the land in 1922 for a Chautauqua-style community of churches and lecture halls. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#history) [Playa del Rey What lives in the LAX dunes now? The endangered El Segundo blue butterfly, which depends on seacliff buckwheat growing in the restored dunes. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#history)
 
 ## Previous editions Every day, archived
 

@@ -81,7 +81,7 @@ You want a train, a scene and Valley prices.
 
 You want leafy, quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=north-hollywood&b=valley-village)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [North Hollywood vs Valley Village](https://www.nathanielgrivas.com/compare/north-hollywood-vs-valley-village)
 
 The rules here
 
@@ -455,6 +455,10 @@ Next door
 ###
 
 [Valley · $Van NuysEntry-level houses, real lots and room for an ADU.](https://www.nathanielgrivas.com/neighborhoods/van-nuys)
+
+**Compare North Hollywood with**
+
+[Studio City](https://www.nathanielgrivas.com/compare/north-hollywood-vs-studio-city) [Valley Village](https://www.nathanielgrivas.com/compare/north-hollywood-vs-valley-village) [Van Nuys](https://www.nathanielgrivas.com/compare/north-hollywood-vs-van-nuys)
 
 LA News
 

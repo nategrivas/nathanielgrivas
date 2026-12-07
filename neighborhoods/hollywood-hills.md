@@ -300,7 +300,7 @@ You want views and nightlife close by.
 
 You hate stairs, hairpin turns or street parking.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood-hills&b=west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hollywood Hills vs West Hollywood](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-west-hollywood)
 
 The rules here
 
@@ -655,6 +655,10 @@ Next door
 ###
 
 [Eastside · $$$$Los FelizGriffith Park as a backyard and Vermont Avenue for dinner.](https://www.nathanielgrivas.com/neighborhoods/los-feliz)
+
+**Compare Hollywood Hills with**
+
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bhpo-vs-hollywood-hills) [Hollywood](https://www.nathanielgrivas.com/compare/hollywood-vs-hollywood-hills) [West Hollywood](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-west-hollywood) [Los Feliz](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-los-feliz) [Studio City](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-studio-city)
 
 LA News
 

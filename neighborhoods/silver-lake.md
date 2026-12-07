@@ -100,7 +100,7 @@ You want design, walkability and an Eastside creative crowd.
 
 You want a flat lot and a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=silver-lake&b=los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Silver Lake vs Los Feliz](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 The rules here
 
@@ -714,6 +714,10 @@ Next door
 ###
 
 [Eastside · $$East HollywoodThai Town, Little Armenia and Barnsdall Park, right on the B Line.](https://www.nathanielgrivas.com/neighborhoods/east-hollywood)
+
+**Compare Silver Lake with**
+
+[West Hollywood](https://www.nathanielgrivas.com/compare/silver-lake-vs-west-hollywood) [East Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-silver-lake) [Echo Park](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake) [Los Feliz](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 LA News
 

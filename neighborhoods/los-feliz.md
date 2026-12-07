@@ -100,7 +100,7 @@ You want a walkable village and a huge park at your door.
 
 You need to be on the Westside every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=los-feliz&b=silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Los Feliz vs Silver Lake](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 The rules here
 
@@ -823,6 +823,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Hollywood HillsCity views five minutes from Sunset.](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+
+**Compare Los Feliz with**
+
+[Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-los-feliz) [Hollywood](https://www.nathanielgrivas.com/compare/hollywood-vs-los-feliz) [East Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz) [Echo Park](https://www.nathanielgrivas.com/compare/echo-park-vs-los-feliz) [Silver Lake](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 LA News
 

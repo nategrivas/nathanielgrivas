@@ -81,7 +81,7 @@ You want more house and yard for the money than Encino.
 
 You need to be over the hill fast every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=tarzana&b=encino)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Tarzana vs Encino](https://www.nathanielgrivas.com/compare/encino-vs-tarzana)
 
 The rules here
 
@@ -330,6 +330,10 @@ Next door
 ###
 
 [Valley · $ResedaBig flat lots and some of the most attainable houses in the City of LA.](https://www.nathanielgrivas.com/neighborhoods/reseda)
+
+**Compare Tarzana with**
+
+[Encino](https://www.nathanielgrivas.com/compare/encino-vs-tarzana) [Reseda](https://www.nathanielgrivas.com/compare/reseda-vs-tarzana) [Woodland Hills](https://www.nathanielgrivas.com/compare/tarzana-vs-woodland-hills)
 
 Questions
 

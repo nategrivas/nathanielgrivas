@@ -75,7 +75,7 @@ You want the beach without the crowds and don't mind plane noise near the south 
 
 You want a big dining scene at your door.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=playa-del-rey&b=playa-vista)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Playa del Rey vs Playa Vista](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
 
 The rules here
 
@@ -414,6 +414,10 @@ Next door
 ###
 
 [Coast · $$$Marina del ReyBoats, high-rises and the bike path, run by the county.](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey)
+
+**Compare Playa del Rey with**
+
+[Marina del Rey](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-playa-del-rey) [Playa Vista](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista) [Westchester](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-westchester)
 
 LA News
 

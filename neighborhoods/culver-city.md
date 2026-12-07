@@ -123,7 +123,7 @@ You want a small-city feel, walkable dinners and a train.
 
 You're selling above $1.5M and want to avoid an extra transfer tax.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare](https://www.nathanielgrivas.com/tools/compare?a=culver-city&b=palms)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Culver City vs Palms](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
 
 The rules here
 
@@ -816,6 +816,10 @@ Next door
 ###
 
 [Westside · $$WestchesterPost-war houses, real yards, and LMU on the bluff.](https://www.nathanielgrivas.com/neighborhoods/westchester)
+
+**Compare Culver City with**
+
+[Playa Vista](https://www.nathanielgrivas.com/compare/culver-city-vs-playa-vista) [Santa Monica](https://www.nathanielgrivas.com/compare/culver-city-vs-santa-monica) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-culver-city) [Mar Vista](https://www.nathanielgrivas.com/compare/culver-city-vs-mar-vista) [Palms](https://www.nathanielgrivas.com/compare/culver-city-vs-palms) [Westchester](https://www.nathanielgrivas.com/compare/culver-city-vs-westchester)
 
 Questions
 

@@ -81,7 +81,7 @@ You want a house with a yard on the Westside and quick freeway access.
 
 You want to walk to most of what you need.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=mar-vista&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mar Vista vs Venice](https://www.nathanielgrivas.com/compare/mar-vista-vs-venice)
 
 The rules here
 
@@ -582,6 +582,10 @@ Next door
 ###
 
 [Westside · $$$West LA & SawtelleSawtelle Japantown and the Westside's best casual food.](https://www.nathanielgrivas.com/neighborhoods/west-la)
+
+**Compare Mar Vista with**
+
+[Marina del Rey](https://www.nathanielgrivas.com/compare/mar-vista-vs-marina-del-rey) [Playa Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-playa-vista) [Santa Monica](https://www.nathanielgrivas.com/compare/mar-vista-vs-santa-monica) [Venice](https://www.nathanielgrivas.com/compare/mar-vista-vs-venice) [Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-mar-vista) [Palms](https://www.nathanielgrivas.com/compare/mar-vista-vs-palms) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/mar-vista-vs-west-la)
 
 LA News
 

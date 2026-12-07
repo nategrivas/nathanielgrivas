@@ -81,7 +81,7 @@ You want a doorman building in the middle of the Westside.
 
 You want character or a garden.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=century-city&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Century City vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-century-city)
 
 The rules here
 
@@ -457,6 +457,10 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
+
+**Compare Century City with**
+
+[Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills) [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/century-city-vs-pico-robertson) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/century-city-vs-west-la) [Westwood](https://www.nathanielgrivas.com/compare/century-city-vs-westwood) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-century-city)
 
 LA News
 

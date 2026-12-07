@@ -81,7 +81,7 @@ You want a condo in the middle of the Westside with food you can walk to.
 
 You want a house with space.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=west-la&b=westwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [West LA & Sawtelle vs Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
 
 The rules here
 
@@ -649,6 +649,10 @@ Next door
 ###
 
 [Westside · $$$Century CityHigh-rise living on the old 20th Century Fox backlot.](https://www.nathanielgrivas.com/neighborhoods/century-city)
+
+**Compare West LA & Sawtelle with**
+
+[Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-west-la) [Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-west-la) [Century City](https://www.nathanielgrivas.com/compare/century-city-vs-west-la) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-west-la) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-west-la) [Palms](https://www.nathanielgrivas.com/compare/palms-vs-west-la) [Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
 
 Questions
 

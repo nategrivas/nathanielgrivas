@@ -82,7 +82,7 @@ You want to walk to the market and live in a classic LA building.
 
 You want new construction.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=fairfax&b=beverly-grove)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Fairfax District vs Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
 
 The rules here
 
@@ -599,6 +599,10 @@ Next door
 ###
 
 [Central · $$$West HollywoodThe Sunset Strip, Santa Monica Boulevard and the Design District in under two square miles.](https://www.nathanielgrivas.com/neighborhoods/west-hollywood)
+
+**Compare Fairfax District with**
+
+[Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax) [Hancock Park & Larchmont](https://www.nathanielgrivas.com/compare/fairfax-vs-hancock-park) [Miracle Mile](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile) [West Hollywood](https://www.nathanielgrivas.com/compare/fairfax-vs-west-hollywood)
 
 Questions
 

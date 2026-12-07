@@ -176,7 +176,7 @@ You want a quiet residential street with a big public park in walking distance.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=cheviot-hills&b=century-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Cheviot Hills & Rancho Park vs Century City](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills)
 
 The rules here
 
@@ -430,6 +430,10 @@ Next door
 ###
 
 [Westside · $$$Culver CityIts own city, its own schools, and a downtown that works.](https://www.nathanielgrivas.com/neighborhoods/culver-city)
+
+**Compare Cheviot Hills & Rancho Park with**
+
+[Century City](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills) [Culver City](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-culver-city) [Palms](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-palms) [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-pico-robertson) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-west-la)
 
 Questions
 

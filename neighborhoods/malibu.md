@@ -147,7 +147,7 @@ You want privacy, ocean and space, and the drive into town doesn't bother you.
 
 You want walkability or a short commute anywhere.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare](https://www.nathanielgrivas.com/tools/compare?a=malibu&b=pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Malibu vs Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades)
 
 The rules here
 
@@ -668,6 +668,10 @@ Next door
 ###
 
 [Coast · $$$$Pacific PalisadesA beach town in the hills, rebuilding after the January 2025 fire.](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+
+**Compare Malibu with**
+
+[Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades) [Santa Monica](https://www.nathanielgrivas.com/compare/malibu-vs-santa-monica)
 
 LA News
 

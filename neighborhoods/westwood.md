@@ -99,7 +99,7 @@ You want a condo with service, or a classic house close to UCLA.
 
 You want parking to be easy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=westwood&b=bel-air)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Westwood vs Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-westwood)
 
 The rules here
 
@@ -639,6 +639,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Beverly HillsIts own city, its own schools, its own police, and the Flats.](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
+
+**Compare Westwood with**
+
+[Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-westwood) [Century City](https://www.nathanielgrivas.com/compare/century-city-vs-westwood) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/west-la-vs-westwood) [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-westwood) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-westwood)
 
 LA News
 

@@ -81,7 +81,7 @@ You want Valley space with a 15-minute drive to Hollywood.
 
 You need to be on the Westside every morning.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=studio-city&b=sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Studio City vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
 
 The rules here
 
@@ -621,6 +621,10 @@ Next door
 ###
 
 [Beverly Hills & the Hills · $$$$Beverly Hills Post OfficeA 90210 address in the City of LA. Canyons, views and privacy.](https://www.nathanielgrivas.com/neighborhoods/bhpo)
+
+**Compare Studio City with**
+
+[Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bhpo-vs-studio-city) [Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-studio-city) [North Hollywood](https://www.nathanielgrivas.com/compare/north-hollywood-vs-studio-city) [Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city) [Valley Village](https://www.nathanielgrivas.com/compare/studio-city-vs-valley-village)
 
 LA News
 

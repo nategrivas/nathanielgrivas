@@ -1181,7 +1181,7 @@ def page_hood(h, posts):
 <div class="nb-live-l">
 <h3>The housing</h3><p>{e(h['housing'])}</p>
 <div class="fitgrid"><div class="fit yes"><b>Good fit if</b><p>{e(h['fit'])}</p></div><div class="fit no"><b>Think twice if</b><p>{e(h['skip'])}</p></div></div>
-<div class="toolchips"><span>Run the numbers</span><a href="/tools/mortgage/">{ICONS['home']}Mortgage</a><a href="/tools/rent-vs-buy/">{ICONS['scale']}Rent vs buy</a><a href="/tools/transfer-tax/?city={slug(h['city'])}">{ICONS['tax']}Transfer tax</a><a href="/tools/compare/?a={h['slug']}&amp;b={h['near'][0]}">{ICONS['split']}Compare</a></div>
+<div class="toolchips"><span>Run the numbers</span><a href="/tools/mortgage/">{ICONS['home']}Mortgage</a><a href="/tools/rent-vs-buy/">{ICONS['scale']}Rent vs buy</a><a href="/tools/transfer-tax/?city={slug(h['city'])}">{ICONS['tax']}Transfer tax</a><a href="{vs_path(h['slug'], h['near'][0])}">{ICONS['split']}{e(n)} vs {e(BY_SLUG[h['near'][0]]['name'])}</a></div>
 </div>
 {rules_box(h, r)}
 </div>
@@ -1195,6 +1195,7 @@ def page_hood(h, posts):
 <section class="band" id="nearby"><div class="wrap">
 <div class="sec-head"><div><p class="kick">Next door</p><h2>Neighborhoods nearby</h2></div><a href="/neighborhoods/">All 40 neighborhoods &rarr;</a></div>
 <div class="tilerow">{near}</div>
+<div class="vs-more"><b>Compare {e(n)} with</b><div class="taglinks">{"".join(f'<a href="{vs_path(h["slug"], x)}">{e(BY_SLUG[x]["name"])}</a>' for x in vs_with(h["slug"]))}</div></div>
 </div></section>
 {journal_band(h['slug'], n)}
 {v8.faq_html(qa, f"{n}: common questions")}
@@ -1250,7 +1251,7 @@ def tool_shell(slug_, title, desc, inner, scripts=("tools.js",), preset="", msg=
                                                             city=h["city"], tier=h["tier"], tags=h["tags"], zips=h["zips"],
                                                             feel=h["feel"], housing=h["housing"], fit=h["fit"], skip=h["skip"],
                                                             ll=h["ll"], golf=hood_flags(h)[0], trails=hood_flags(h)[1])
-                                                       for h in ORDER]) + ";window.CITIES=" + json.dumps(CITIES) + ";window.TAGS=" + json.dumps(TAGS) + "</script>"
+                                                       for h in ORDER]) + ";window.CITIES=" + json.dumps(CITIES) + ";window.TAGS=" + json.dumps(TAGS) + ";window.CMP=" + json.dumps([f"{x}-vs-{y}" for x, y in VS]) + "</script>"
     extra = f"""<section class="band" style="padding-top:0"><div class="wrap">
 <div class="head"><div><p class="eyebrow">Keep going</p><h2 class="h2">More tools</h2></div></div>
 <div class="tools">{others}</div></div></section>
@@ -1396,10 +1397,218 @@ def page_compare():
     inner = f"""<div class="cmp">
 <div class="cmp-pick"><label class="fld"><span>Neighborhood A</span><select id="ca">{opts}</select></label><span class="vs">vs</span><label class="fld"><span>Neighborhood B</span><select id="cb">{opts}</select></label></div>
 <div class="cmp-table" id="ctable"></div>
+<p class="cmp-full" id="cfull" hidden></p>
+<div class="vs-more"><b>Popular matchups</b><div class="taglinks">{"".join(f'<a href="{vs_path(x, y)}">{e(BY_SLUG[x]["name"])} vs {e(BY_SLUG[y]["name"])}</a>' for x, y in VS_POPULAR)}<a href="/compare/">All {len(VS)} &rarr;</a></div></div>
 </div><div id="pool" hidden>{"".join(hood_card(h, "/") for h in ORDER)}</div>"""
     return tool_shell("compare", "Compare Two LA Neighborhoods Side by Side",
                       "Compare two Los Angeles neighborhoods side by side: city rules, schools, Measure ULA, rent control, price level and daily life.",
                       inner, preset="buy")
+
+
+# ------------------------------------------------------------------ Neighborhood vs neighborhood pages (/compare/a-vs-b/)
+# Every "near" pair from hoods.py, plus a few cross-town matchups people search for.
+VS_EXTRA = [("culver-city", "santa-monica"), ("beverly-hills", "brentwood"), ("malibu", "santa-monica"), ("silver-lake", "west-hollywood")]
+VS = sorted({tuple(sorted((h["slug"], x))) for h in HOODS for x in h["near"] if x in BY_SLUG} |
+            {tuple(sorted(p)) for p in VS_EXTRA if p[0] in BY_SLUG and p[1] in BY_SLUG})
+VS_SET = set(VS)
+VS_POPULAR = [p for p in [("santa-monica", "venice"), ("sherman-oaks", "studio-city"), ("beverly-hills", "west-hollywood"), ("brentwood", "pacific-palisades"),
+                          ("los-feliz", "silver-lake"), ("culver-city", "mar-vista"), ("encino", "tarzana"), ("bel-air", "beverly-hills"),
+                          ("culver-city", "santa-monica"), ("hollywood-hills", "studio-city"), ("echo-park", "silver-lake"), ("brentwood", "westwood")] if p in VS_SET]
+
+
+def vs_path(a, b):
+    a, b = sorted((a, b))
+    return f"/compare/{a}-vs-{b}/"
+
+
+def vs_with(s_):
+    """Every comparison page that includes this neighborhood, other side first in map order."""
+    others = [b if a == s_ else a for a, b in VS if s_ in (a, b)]
+    return sorted(others, key=lambda x: ORDER.index(BY_SLUG[x]))
+
+
+def where(c):
+    return ("the " + c["label"]) if c["label"].startswith(("City", "Unincorporated")) else c["label"]
+
+
+def and_list(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
+
+TAG_NOUN = {"beach": "the beach", "walkable": "walkability", "views": "hills and views", "family": "residential streets", "nightlife": "nightlife",
+            "value": "more home for the money", "luxury": "luxury homes", "creative": "an arts and design scene", "transit": "Metro rail access",
+            "yard": "yards and space", "condo": "condo options", "quiet": "a quiet pace"}
+
+
+def tag_word(t):
+    return TAG_NOUN.get(t) or TAGS[t].lower().replace(" & ", " and ")
+
+
+def vs_facts(A, B):
+    """Plain-language comparison sentences built only from the neighborhood data."""
+    ca, cb = CITIES[A["city"]], CITIES[B["city"]]
+    a, b = A["name"], B["name"]
+    d = miles(A["ll"], B["ll"])
+    dist = f"about {d:.1f} miles" if d < 3 else f"about {round(d)} miles"
+    if A["city"] == B["city"]:
+        rules = f"{a} and {b} are both in {where(ca)}, so the transfer tax, rent control and public school district are the same in each."
+    else:
+        rules = f"{a} is in {where(ca)} and {b} is in {where(cb)}, so the transfer tax, rent control and public schools change when you cross from one to the other."
+    if A["tier"] == B["tier"]:
+        price = f"Both sit at the same price level for a typical single-family home."
+    else:
+        hi, lo = (A, B) if A["tier"] > B["tier"] else (B, A)
+        price = f"{hi['name']} usually costs {'a lot ' if abs(A['tier'] - B['tier']) >= 2 else ''}more than {lo['name']} for a typical single-family home."
+    shared = [t for t in A["tags"] if t in B["tags"]]
+    oa = [t for t in A["tags"] if t not in B["tags"]]
+    ob = [t for t in B["tags"] if t not in A["tags"]]
+    tags = []
+    if shared:
+        tags.append(f"Both are known for {and_list(tag_word(t) for t in shared)}.")
+    if oa and ob:
+        tags.append(f"{a} adds {and_list(tag_word(t) for t in oa)}, while {b} adds {and_list(tag_word(t) for t in ob)}.")
+    elif oa or ob:
+        x, o = (a, oa) if oa else (b, ob)
+        tags.append(f"{x} also adds {and_list(tag_word(t) for t in o)}.")
+    return dict(rules=rules, price=price, tags=" ".join(tags), dist=dist, shared=shared, oa=oa, ob=ob)
+
+
+def vs_faq(A, B, f):
+    a, b = A["name"], B["name"]
+    qa = [(f"What is the difference between {a} and {b}?", f"{f['rules']} {f['price']} {a}: {A['line']} {b}: {B['line']}"),
+          (f"Is {a} or {b} more expensive?",
+           f"{f['price']} Prices still change street by street, so for a specific home Nathaniel Grivas runs current sales in both. Call or text {PHONE}."),
+          (f"Are {a} and {b} in the same city?", f["rules"]),
+          (f"How far apart are {a} and {b}?", f"Their centers are {f['dist']} apart.")]
+    for t, word in (("walkable", "more walkable"), ("beach", "closer to the beach"), ("quiet", "quieter"), ("yard", "better for a yard and space")):
+        if (t in A["tags"]) != (t in B["tags"]):
+            x, y = (A, B) if t in A["tags"] else (B, A)
+            qa.append((f"Is {a} or {b} {word}?", f"{x['name']} is the one known for {tag_word(t)}. {x['feel']}"))
+            break
+    qa.append((f"Who is a real estate agent who works in both {a} and {b}?",
+               f"Nathaniel Grivas, REALTOR® (DRE #{DRE}) with The Brodsky Group at Compass Beverly Hills, helps people buy, sell, lease and invest in {a}, {b} "
+               f"and across West LA, Beverly Hills and the San Fernando Valley. Call or text {PHONE}."))
+    return qa
+
+
+def page_vs(sa, sb):
+    A, B = BY_SLUG[sa], BY_SLUG[sb]
+    a, b = A["name"], B["name"]
+    ca, cb = CITIES[A["city"]], CITIES[B["city"]]
+    path = vs_path(sa, sb)
+    f = vs_facts(A, B)
+    same = A["city"] == B["city"]
+
+    def row(label, fn, raw=False):
+        return f"<tr><th>{label}</th><td>{fn(A) if raw else e(fn(A))}</td><td>{fn(B) if raw else e(fn(B))}</td></tr>"
+
+    head_row = f'<tr><th></th><td><a href="/neighborhoods/{sa}/"><b>{e(a)}</b></a></td><td><a href="/neighborhoods/{sb}/"><b>{e(b)}</b></a></td></tr>'
+    tags = lambda h: " ".join(f'<span class="tg">{e(TAGS[t])}</span>' for t in h["tags"])
+    side = (head_row + row("Region", lambda h: h["region"]) + row("ZIP codes", lambda h: h["zips"]) +
+            row("Price level", lambda h: f"{TIER[h['tier']]} · {TIER_WORD[h['tier']]}") + row("Known for", tags, raw=True) +
+            row("What it&rsquo;s like", lambda h: h["feel"]) + row("The housing", lambda h: h["housing"]))
+    if same:
+        rules = f"""<div class="vs-same"><p>One city, one set of rules for both:</p>
+<dl><dt>Jurisdiction</dt><dd>{e(ca['label'])}</dd><dt>Transfer tax</dt><dd>{e(ca['transfer'])}</dd><dt>Measure ULA</dt><dd>{e(ca['ula'])}</dd>
+<dt>Rent control</dt><dd>{e(ca['rent'])}</dd><dt>Public schools</dt><dd>{e(ca['schools'])}</dd></dl></div>"""
+    else:
+        cr = lambda label, k: f"<tr><th>{label}</th><td>{e(ca[k])}</td><td>{e(cb[k])}</td></tr>"
+        rules = (f'<p class="vs-note">Two cities, two sets of rules:</p><div class="cmp-table"><table><tbody>'
+                 f'<tr><th></th><td><b>{e(a)}</b></td><td><b>{e(b)}</b></td></tr>'
+                 + cr("Jurisdiction", "label") + cr("Transfer tax", "transfer") + cr("Measure ULA", "ula") + cr("Rent control", "rent") + cr("Public schools", "schools")
+                 + "</tbody></table></div>")
+    taxlinks = "".join(f'<a href="/tools/transfer-tax/?city={slug(c)}">{ICONS["tax"]}Transfer tax in {e(CITIES[c]["short"])}</a>' for c in dict.fromkeys([A["city"], B["city"]]))
+    fit = "".join(f"""<div><h3><a href="/neighborhoods/{h['slug']}/">{e(h['name'])}</a></h3><div class="fitgrid">
+<div class="fit yes"><b>Good fit if</b><p>{e(h['fit'])}</p></div><div class="fit no"><b>Think twice if</b><p>{e(h['skip'])}</p></div></div></div>""" for h in (A, B))
+    know = "".join(f"""<div><h3>In {e(h['name'])}</h3><dl>{"".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in h['know'][:4])}</dl></div>""" for h in (A, B))
+    more = []
+    for h in (A, B):
+        o = [x for x in vs_with(h["slug"]) if x not in (sa, sb)]
+        if o:
+            more.append(f'<div class="vs-more"><b>Compare {e(h["name"])} with</b><div class="taglinks">'
+                        + "".join(f'<a href="{vs_path(h["slug"], x)}">{e(BY_SLUG[x]["name"])}</a>' for x in o) + "</div></div>")
+    qa = vs_faq(A, B, f)
+    lede = f"{f['rules']} {f['price']} {f['tags']}".strip()
+    body = f"""{nav(path, "explore")}
+<main class="vs">
+<section class="band tight"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/neighborhoods/">Local LA</a> / <a href="/compare/">Compare neighborhoods</a></nav>
+<h1 class="h1">{e(a)} vs {e(b)}</h1>
+<p class="lede vs-lede">{e(lede)}</p>
+<div class="vs-tiles">{photo_tile(A, sizes="(max-width:700px) 92vw, 45vw")}{photo_tile(B, sizes="(max-width:700px) 92vw, 45vw")}</div>
+<p class="vs-dist">Center to center, they are {e(f['dist'])} apart.</p>
+</div></section>
+<section class="band" id="fit"><div class="wrap">
+<div class="sec-head"><div><p class="kick">The short answer</p><h2>Which one fits you</h2></div></div>
+<div class="vs-fit">{fit}</div>
+</div></section>
+<section class="band" id="side"><div class="wrap">
+<div class="sec-head"><div><p class="kick">Side by side</p><h2>The streets, the homes and the price</h2></div><a href="/tools/compare/?a={sa}&amp;b={sb}">Swap in another neighborhood &rarr;</a></div>
+<div class="cmp-table"><table><tbody>{side}</tbody></table></div>
+</div></section>
+{cta_strip(f"Deciding between {a} and {b}?", "Nathaniel works in both. Tell him what you want and he'll show you the streets that fit, with current sales.")}
+<section class="band" id="rules"><div class="wrap">
+<div class="sec-head"><div><p class="kick">The rules</p><h2>Taxes, rent control and schools</h2></div><a href="/tools/la-rules/">Every city's rules &rarr;</a></div>
+{rules}
+<div class="toolchips"><span>Run the numbers</span>{taxlinks}<a href="/tools/mortgage/">{ICONS['home']}Mortgage</a><a href="/tools/rent-vs-buy/">{ICONS['scale']}Rent vs buy</a></div>
+<p class="fine">Rules have exemptions. Confirm for a specific address.</p>
+</div></section>
+<section class="band" id="know"><div class="wrap">
+<div class="sec-head"><div><p class="kick">Before you tour</p><h2>What to know in each</h2></div></div>
+<div class="vs-know">{know}</div>
+</div></section>
+<section class="band" id="more"><div class="wrap">
+<div class="sec-head"><div><p class="kick">Keep comparing</p><h2>More matchups</h2></div><a href="/compare/">All {len(VS)} comparisons &rarr;</a></div>
+{"".join(more)}
+</div></section>
+{v8.faq_html(qa, f"{a} vs {b}: common questions")}
+{lead_band(f"Buying or selling in {a} or {b}?", "First look at new listings in both, or a free number on your home.", first="buy", area=f"{a} or {b}", addr_ph="Your address", rating=True)}
+</main>
+{foot(path, (), "explore")}"""
+    title = next((t for t in (f"{a} vs {b}: Which LA Neighborhood Fits You? | Nathaniel Grivas", f"{a} vs {b}: Which LA Neighborhood Fits You?",
+                              f"{a} vs {b}: LA Neighborhoods Compared") if len(t) <= 72), f"{a} vs {b}")
+    desc = next((x for x in (f"{a} vs {b} side by side: price level, transfer tax, rent control, schools, the housing and what daily life is like in each.",
+                             f"{a} vs {b}: price level, city rules, schools, the housing and daily life, side by side.",
+                             f"{a} vs {b}, side by side: price, rules, schools and daily life.") if len(x) <= 158), f"{a} vs {b}, side by side.")
+    place = lambda h: {"@type": "Place", "name": f"{h['name']}, Los Angeles", "url": f"{SITE}/neighborhoods/{h['slug']}/",
+                       "geo": {"@type": "GeoCoordinates", "latitude": h["ll"][0], "longitude": h["ll"][1]}}
+    webpage = {"@context": "https://schema.org", "@type": "WebPage", "url": SITE + path, "name": title, "description": desc,
+               "dateModified": datetime.date.today().isoformat(), "about": [place(A), place(B)],
+               "author": {"@id": SITE + "/#nathaniel"}, "inLanguage": "en-US"}
+    crumbs = crumbs_ld([("Home", "/"), ("Local LA", "/neighborhoods/"), ("Compare neighborhoods", "/compare/"), (f"{a} vs {b}", path)])
+    return head(title, desc, path, ld(webpage) + ld(crumbs) + ld(v8.faq_ld(qa))) + body
+
+
+def page_vs_index():
+    path = "/compare/"
+    groups = ""
+    for reg in REGIONS:
+        rows = ""
+        for h in [x for x in ORDER if x["region"] == reg]:
+            o = vs_with(h["slug"])
+            if o:
+                rows += (f'<div class="vs-row"><a class="vs-row-h" href="/neighborhoods/{h["slug"]}/">{e(h["name"])}</a><div class="taglinks">'
+                         + "".join(f'<a href="{vs_path(h["slug"], x)}">vs {e(BY_SLUG[x]["name"])}</a>' for x in o) + "</div></div>")
+        if rows:
+            groups += f'<section class="band" id="{slug(reg)}"><div class="wrap"><div class="sec-head"><div><p class="kick">Region</p><h2>{e(reg)}</h2></div></div>{rows}</div></section>'
+    body = f"""{nav(path, "explore")}
+<main class="vs">
+<section class="band tight"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/neighborhoods/">Local LA</a> / Compare neighborhoods</nav>
+<h1 class="h1">Compare LA neighborhoods</h1>
+<p class="lede" style="margin-top:14px">{len(VS)} side-by-side matchups between neighbors and the places people weigh against each other. Each one covers price level, city rules, schools, the housing and what daily life is like.</p>
+<div class="toolchips"><span>Or pick any two</span><a href="/tools/compare/">{ICONS['split']}Compare tool</a><a href="/tools/neighborhood-quiz/">{ICONS['home']}Neighborhood quiz</a></div>
+</div></section>
+{groups}
+{lead_band("Still deciding?", "Tell Nathaniel what you want. He'll narrow it down to the streets that fit.", first="buy")}
+</main>
+{foot(path, (), "explore")}"""
+    desc = f"{len(VS)} Los Angeles neighborhood matchups side by side, from Santa Monica vs Venice to Studio City vs Sherman Oaks: price, city rules, schools and daily life."
+    items = [{"@type": "ListItem", "position": k + 1, "name": f"{BY_SLUG[x]['name']} vs {BY_SLUG[y]['name']}", "url": SITE + vs_path(x, y)} for k, (x, y) in enumerate(VS)]
+    il = {"@context": "https://schema.org", "@type": "ItemList", "name": "Los Angeles neighborhood comparisons", "itemListElement": items}
+    return head("Compare LA Neighborhoods Side by Side | Nathaniel Grivas", desc, path,
+                ld(crumbs_ld([("Home", "/"), ("Local LA", "/neighborhoods/"), ("Compare neighborhoods", path)])) + ld(il)) + body
 
 
 def page_rules():
@@ -2618,6 +2827,9 @@ def main():
     (DIST / "assets" / "areas.json").write_text(json.dumps(areas_json(), separators=(",", ":")))
     for h in HOODS:
         pages[f"/neighborhoods/{h['slug']}/"] = page_hood(h, posts)
+    pages["/compare/"] = page_vs_index()
+    for a_, b_ in VS:
+        pages[vs_path(a_, b_)] = page_vs(a_, b_)
     for p in posts:
         pages[f"/guide/{p['slug']}/"] = page_post(p, posts)
     for k, n in guide_counts().items():
@@ -2912,6 +3124,9 @@ def llms_txt(posts):
         lines.append(f"- [{p_['addr']}, {p_['area']}]({SITE + p_['page'] if p_.get('page') else p_.get('site') or p_['url']}): {p_['tag']}, {p_['price']}{p_.get('per', '')}{rep_}" + (" (video tour on the page)" if k in FEATURED else (f". {DEAL_PAGES[k]['ai']}" if k in DEAL_PAGES else "")))
     lines += ["", "## Neighborhoods he works in (each page: satellite map, photos, places, rules, FAQ)", ""]
     lines += [f"- [{h['name']}]({SITE}/neighborhoods/{h['slug']}/): {h['line']} {CITIES[h['city']]['label']}, ZIP {h['zips']}." for h in ORDER]
+    lines += ["", f"## Neighborhood comparisons ({len(VS)} side-by-side pages: price level, city rules, schools, housing, daily life)", "",
+              f"- [All comparisons]({SITE}/compare/)"]
+    lines += [f"- [{BY_SLUG[x]['name']} vs {BY_SLUG[y]['name']}]({SITE}{vs_path(x, y)}): {vs_facts(BY_SLUG[x], BY_SLUG[y])['rules']}" for x, y in VS]
     lines += ["", "## Local LA: where to eat, drink and go (on each neighborhood page, with a map of every pick)", ""]
     lines += [f"- [{BY_SLUG[k]['name']}: restaurants, bars and things to do]({SITE}/neighborhoods/{k}/): {len(d['places'])} hand-picked places" for k, d in GUIDES.items() if k in BY_SLUG]
     lines += ["", "## Local LA: best of LA by category", ""]

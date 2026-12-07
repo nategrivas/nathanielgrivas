@@ -223,7 +223,7 @@ You want privacy and views 10 minutes from Beverly Hills.
 
 You want to walk anywhere, or you assumed 90210 means Beverly Hills schools.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=bhpo&b=beverly-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Beverly Hills Post Office vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
 
 The rules here
 
@@ -481,6 +481,10 @@ Next door
 ###
 
 [Valley · $$$Sherman OaksVentura Boulevard, the Galleria and the 405/101 interchange.](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks)
+
+**Compare Beverly Hills Post Office with**
+
+[Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo) [Hollywood Hills](https://www.nathanielgrivas.com/compare/bhpo-vs-hollywood-hills) [Sherman Oaks](https://www.nathanielgrivas.com/compare/bhpo-vs-sherman-oaks) [Studio City](https://www.nathanielgrivas.com/compare/bhpo-vs-studio-city)
 
 Questions
 

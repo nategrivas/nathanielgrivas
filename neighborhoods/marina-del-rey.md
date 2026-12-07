@@ -81,7 +81,7 @@ You want water views, the bike path and an easy condo lifestyle.
 
 You want to own your land outright or have a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare](https://www.nathanielgrivas.com/tools/compare?a=marina-del-rey&b=venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Marina del Rey vs Venice](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-venice)
 
 The rules here
 
@@ -545,6 +545,10 @@ Next door
 ###
 
 [Westside · $$$Mar VistaWestside residential streets and mid-century homes, minutes from the beach.](https://www.nathanielgrivas.com/neighborhoods/mar-vista)
+
+**Compare Marina del Rey with**
+
+[Playa Vista](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-playa-vista) [Playa del Rey](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-playa-del-rey) [Venice](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-venice) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-marina-del-rey)
 
 LA News
 

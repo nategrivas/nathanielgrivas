@@ -99,7 +99,7 @@ You want energy, a train and to be close to the studios.
 
 You want quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=hollywood&b=hollywood-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hollywood vs Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-vs-hollywood-hills)
 
 The rules here
 
@@ -820,6 +820,10 @@ Next door
 ###
 
 [Central · $$$$Hancock Park & LarchmontOld LA mansions, Larchmont Village and the Wilshire Country Club.](https://www.nathanielgrivas.com/neighborhoods/hancock-park)
+
+**Compare Hollywood with**
+
+[Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-vs-hollywood-hills) [Hancock Park & Larchmont](https://www.nathanielgrivas.com/compare/hancock-park-vs-hollywood) [West Hollywood](https://www.nathanielgrivas.com/compare/hollywood-vs-west-hollywood) [East Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-hollywood) [Los Feliz](https://www.nathanielgrivas.com/compare/hollywood-vs-los-feliz)
 
 LA News
 

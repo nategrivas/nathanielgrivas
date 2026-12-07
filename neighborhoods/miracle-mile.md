@@ -75,7 +75,7 @@ You want culture and a subway stop in walking distance.
 
 You want to change a historic facade.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=miracle-mile&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Miracle Mile vs Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile)
 
 The rules here
 
@@ -516,6 +516,10 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
+
+**Compare Miracle Mile with**
+
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/miracle-mile-vs-pico-robertson) [Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-miracle-mile) [Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile) [Hancock Park & Larchmont](https://www.nathanielgrivas.com/compare/hancock-park-vs-miracle-mile)
 
 LA News
 

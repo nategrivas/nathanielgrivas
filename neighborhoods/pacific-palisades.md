@@ -283,7 +283,7 @@ You want space, the coast and a long-term hold, and you're comfortable buying in
 
 You need a finished neighborhood and everyday services right now.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=pacific-palisades&b=brentwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Pacific Palisades vs Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
 
 The rules here
 
@@ -615,6 +615,10 @@ Next door
 ###
 
 [Coast · $$$$MalibuTwenty-one miles of coast, its own city, and septic tanks.](https://www.nathanielgrivas.com/neighborhoods/malibu)
+
+**Compare Pacific Palisades with**
+
+[Malibu](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades) [Santa Monica](https://www.nathanielgrivas.com/compare/pacific-palisades-vs-santa-monica) [Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
 
 LA News
 

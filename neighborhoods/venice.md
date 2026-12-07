@@ -111,7 +111,7 @@ You want to walk to the beach and to dinner, and you like energy around you.
 
 You want quiet weekends or a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=venice&b=santa-monica)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Venice vs Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
 
 The rules here
 
@@ -895,6 +895,10 @@ Next door
 ###
 
 [Coast · $$$Playa VistaA planned neighborhood with a park every few blocks.](https://www.nathanielgrivas.com/neighborhoods/playa-vista)
+
+**Compare Venice with**
+
+[Marina del Rey](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-venice) [Playa Vista](https://www.nathanielgrivas.com/compare/playa-vista-vs-venice) [Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-venice)
 
 LA News
 

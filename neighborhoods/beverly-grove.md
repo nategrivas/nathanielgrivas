@@ -93,7 +93,7 @@ You want a central, walkable spot, or a duplex to live in and rent out.
 
 You want a big backyard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare](https://www.nathanielgrivas.com/tools/compare?a=beverly-grove&b=fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Beverly Grove vs Fairfax District](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
 
 The rules here
 
@@ -539,6 +539,10 @@ Next door
 ###
 
 [Westside · $$$Pico-Robertson & BeverlywoodWalkable, next to Beverly Hills, anchored by Pico Boulevard.](https://www.nathanielgrivas.com/neighborhoods/pico-robertson)
+
+**Compare Beverly Grove with**
+
+[Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/beverly-grove-vs-pico-robertson) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-grove-vs-beverly-hills) [Fairfax District](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax) [Miracle Mile](https://www.nathanielgrivas.com/compare/beverly-grove-vs-miracle-mile) [West Hollywood](https://www.nathanielgrivas.com/compare/beverly-grove-vs-west-hollywood)
 
 Questions
 
