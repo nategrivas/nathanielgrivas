@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Saturday Updated daily
+**Late edition** Tuesday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 10 Los Angeles, Saturday, December 5, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 11 Los Angeles, Tuesday, December 8, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,94 +58,100 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans
+Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing
 
-- EarthquakesTwo small quakes off Manhattan Beach wake the South Bay
-- GasGas is down 56 cents in a month
-- Real estateParis Hilton tests a hotel brand at her Beverly Park estate
-- SportsDoncic and the Lakers head to Oklahoma City on Sunday
-- This weekendFree museums all weekend, and a full Saturday night
-- Next weekendNext weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
+- WeatherSanta Ana winds peak today, then a warm, dry stretch
+- EarthquakesTwo more small quakes off the South Bay
+- Real estateAbbe Lane's 1933 Bel Air estate lists for $26 million
+- PalisadesGelson's aims to reopen in the Palisades by mid-2028
+- HousingThe Measure ULA break for new apartments clears a council committee
+- SportsThe Lakers win in Oklahoma City and come home Thursday
+- HollywoodThe Odyssey leads the Golden Globe nominations
+- This weekA rink in WeHo, boats in the Marina and Krampus in Los Feliz
 
 Read today’s edition ↓
 
-## Today Saturday, December 5, 2026
+## Today Tuesday, December 8, 2026
 
-Aftershocks off Manhattan Beach are tapering, LA County gas is down 56 cents in a month, and LACMA and the Skirball are free all weekend.
+Gusty winds top out today ahead of a warm, dry week, two more small quakes rattle the coast, and Gelson's sets a target for its Palisades return.
+
+Weather
+
+### Santa Ana winds peak today, then a warm, dry stretch
+
+A wind advisory runs until 4 p.m. Wednesday for Malibu, Calabasas, the western San Fernando Valley and the Santa Clarita Valley, with northeast winds of 15 to 25 mph and gusts near 40 mph, and gusts of 50 to 60 mph in the mountains. Forecasters say ground still soaked from last week's storm makes trees easier to topple, so watch for falling limbs and scattered outages. Highs sit in the low to mid 70s and peak Thursday at 5 to 10 degrees above normal, with no rain expected until Dec. 17 or later. LA County beaches are under a hazards statement for rip currents and rough surf through Wednesday.
+
+Sources: [MyNewsLA](https://mynewsla.com/weather/2026/12/08/gusty-winds-peak-tuesday-across-la-orange-counties/), [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [ABC7 Los Angeles](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
 
 Earthquakes
 
-### Two small quakes off Manhattan Beach wake the South Bay
+### Two more small quakes off the South Bay
 
-A magnitude 3.3 quake hit about six miles west-southwest of Manhattan Beach at about 7:15 a.m. Saturday, followed by a 2.8 at 8:50 a.m. in nearly the same spot. No damage or injuries were reported. Seismologists have logged close to 200 aftershocks since the magnitude 5.0 quake on Nov. 28, and they are coming less often. The largest since then was a 4.0 just after noon Thursday, centered about 5 miles offshore at a depth of about 7.5 miles.
+A magnitude 3.7 quake struck offshore at 2:58 p.m. Monday about 6.5 miles deep, and the USGS later moved its location from off Manhattan Beach to off Hermosa Beach. A smaller quake followed about two hours later, and a 3.0 hit about 5 miles off Manhattan Beach at 6:28 a.m. Tuesday, felt from Playa del Rey to Hermosa Beach. No damage was reported. Seismologist Lucy Jones said bursts like these are normal as aftershocks of the Nov. 28 magnitude 5.0 wind down.
 
-Sources: [MyNewsLA](https://mynewsla.com/crime/2026/12/05/manhattan-beach-shaking-continues-small-quakes-wake-up-south-bay/), [FOX 11 Los Angeles](https://www.foxla.com/news/earthquake-manhattan-beach-los-angeles-california-dec-3-2026.amp)
-
-Gas
-
-### Gas is down 56 cents in a month
-
-The LA County average for self-serve regular is $5.356 a gallon, about a penny lower than Friday, 6 cents lower than a week ago and 56 cents lower than a month ago. It is still roughly 71 cents higher than at this time last year.
-
-Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/05/la-orange-county-gas-prices-drop-slightly-9/)
+Sources: [NBC Los Angeles](https://www.nbclosangeles.com/news/local/preliminary-magnitude-3-7-earthquake-rattles-the-manhattan-beach-area/3979860/), [NBC Los Angeles](https://www.nbclosangeles.com/news/earthquakes/preliminary-magnitude-3-0-earthquake-shakes-manhattan-beach/3980058/)
 
 Real estate
 
-### Paris Hilton tests a hotel brand at her Beverly Park estate
+### Abbe Lane's 1933 Bel Air estate lists for $26 million
 
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air)
 
-The Real Deal reports that Paris Hilton is using her $63 million Beverly Park mansion, the former Mark Wahlberg estate she bought in 2025, as a proving ground for a new hotel company with four brands. The company, Human In Kind, was co-founded with Oliver Ripley and hotel veteran Chris Newman and is backed by her husband Carter Reum's venture firm M13. Its signature brand, the Paris, is expected to open in 2028, with hotels built around public spaces and wellness.
+The longtime home of the late singer and actress Abbe Lane at 500 Bel Air Road is on the market for $26 million. Designed by architect Robert Finkelhor, the property pairs a six-bedroom main house with a two-bedroom guesthouse, about 15,000 square feet in all on more than an acre. Lane and her husband, agent Perry Leff, bought it in 2004, and her son is now selling.
 
-Sources: [The Real Deal](https://therealdeal.com/la/), [Bisnow](https://www.bisnow.com/news/national/hotel/paris-hilton-is-launching-a-new-hotel-company)
+Sources: [California Post via Yahoo](https://www.yahoo.com/lifestyle/family-relationships/articles/bel-air-estate-old-hollywood-160000139.html)
+
+Palisades
+
+### Gelson's aims to reopen in the Palisades by mid-2028
+
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+
+Gelson's says it is targeting mid-2028 to reopen its store at 15424 Sunset Blvd., which burned in the Palisades Fire, though no groundbreaking date is set while permits and plans move ahead. The grocer plans to gather input from returning residents and to invite back former Palisades staff. For anyone planning a rebuild, the U.S. Green Building Council's California chapter holds a free workshop on fire-resistant materials, home hardening and defensible space Saturday from 9:30 a.m. to 12:30 p.m. at the Palisades Recovery Coalition Community Center.
+
+Sources: [Palisadian-Post](https://palipost.com/gelsons-commits-to-rebuilding-in-pacific-palisades-targets-mid-2028-for-reopening/), [WestsideToday](https://westsidetoday.com/2026/12/06/pacific-palisades-wildfire-rebuilding-community-workshop-dec-12/)
+
+Housing
+
+### The Measure ULA break for new apartments clears a council committee
+
+The City Council's housing committee voted 2-1 last week to advance a five-year pilot that would cut the Measure ULA transfer tax on the first sale of qualifying new apartment buildings. Relief comes in three tiers tied to affordable units, labor standards and replacement of demolished homes; in one example, a $30 million sale of a 40-unit building would owe about $900,000 instead of $1.65 million. The full council votes next on drafting an ordinance, which would go to the ULA oversight committee early next year before a final vote. Some housing groups say the cut is too small and are pushing for a full exemption for new construction.
+
+Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/council-to-take-up-ula/)
 
 Sports
 
-### Doncic and the Lakers head to Oklahoma City on Sunday
+### The Lakers win in Oklahoma City and come home Thursday
 
-Luka Doncic scored 45 points with seven threes and his first triple-double of the season as the Lakers won 129-123 in New Orleans on Wednesday. The Lakers lead the Pacific Division at 17-5 and play the Thunder in Oklahoma City on Sunday at 4 p.m. The Clippers are 5-16.
+Austin Reaves scored 12 of his 26 points in the fourth quarter and Walker Kessler broke a tie with 29 seconds left as the Lakers beat the Thunder 117-113 on Sunday to reach 18-5; they host Utah on Thursday at Crypto.com Arena. The Chargers fell to 1-11 with a 20-12 loss in Tampa, and the 7-5 Rams visit the 11-1 49ers on Sunday. The NFL also named the Super Bowl singers for Feb. 14 at SoFi: Mariah Carey has the national anthem, John Legend sings Lift Every Voice and Sing, and Lainey Wilson performs America the Beautiful.
 
-Sources: [ABC7 Los Angeles](https://abc7.com/post/luka-doncic-scores-45-lift-lakers-pelicans-129-123/20112425/), [ESPN](https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers)
+Sources: [Yahoo Sports](https://sports.yahoo.com/nba/articles/lakers-close-road-trip-gritty-042116381.html), [Chargers.com](https://www.chargers.com/news/game-recap-buccaneers-week-13-2026), [NBC Los Angeles](https://www.nbclosangeles.com/super-bowl/mariah-carey-john-legend-lainey-wilson-performers/3979947/)
 
-This weekend
+Hollywood
 
-### Free museums all weekend, and a full Saturday night
+### The Odyssey leads the Golden Globe nominations
 
-[Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood)
+Christopher Nolan's The Odyssey drew nine nominations Monday morning, the most of any film, with The Invite and La Bola Negra next at seven each. On the TV side, the Netflix series Beef earned the most nods. The show airs Jan. 10 on CBS and Paramount+, with Nikki Glaser hosting for a third straight year.
 
-LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
+Sources: [LAist](https://laist.com/news/arts-and-entertainment/2027-golden-globe-nominations-the-full-list), [Forbes](https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/)
 
-Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
+This week
 
-Next weekend
+### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
 
-### Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile)
 
-[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood)
+The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
 
-Los Angeles Ballet brings The Nutcracker to Royce Hall at UCLA from Dec. 11 to 13. On Sunday, Dec. 13, Manhattan Beach holds its holiday fireworks festival from 3 to 8 p.m. with the show at 7, and the Master Chorale performs Las Posadas with mariachi at the Cathedral of Our Lady of the Angels downtown. Jackalope's free holiday arts festival brings more than 170 artisans to San Fernando Boulevard in Burbank on both days.
-
-Sources: [Fun With Kids in LA](https://www.funwithkidsinla.com/post/la-family-advent-calendar-holiday-outings-2026), [Los Angeles Christmas Guide](https://los-angeles-christmas.com/), [Amy Suto](https://www.amysuto.com/desk-of-amy-suto/christmas-in-los-angeles)
+Sources: [The Pride LA](https://thepridela.com/2026/12/weho-winter-ice-rink-returns-to-west-hollywood-park-dec-11/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 ## New openings Just opened around town
 
-**Kōzo**
+**House Coffee**
 
-An Afro-Asian restaurant from Accra and Kigali makes its first U.S. stop on the Sunset Strip, pairing West African flavors such as suya with Japanese technique. A cocktail lounge led by Julian Cox is still to come. 8500 Sunset Blvd.
+A weekend-only cafe set in a mid-century house in Beachwood Canyon, pouring iced aerated espresso plus matcha and black sesame lattes. 2516 Glen Green St.
 
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [Los Angeles Magazine](https://lamag.com/food/kozo-african-asian-restaurant-opens-west-hollywood/)
-
-**Yoonjen**
-
-Chef Yoonjin Hwang, who ran the Korean fusion spot Spoon by H, opened a casual walk-up window for breakfast and lunch. 6960 S. Centinela Ave.
-
-[Culver City](https://www.nathanielgrivas.com/neighborhoods/culver-city) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Yogurt All Day**
-
-A frozen yogurt shop with two base flavors and a long list of toppings. 601 Wilshire Blvd.
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
 ## Also this month November 2026
 
@@ -181,11 +187,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Mar Vista Did a circus really run its own city here? Yes. Barnes City, home to the Al G. Barnes circus, incorporated in 1926 and joined Los Angeles about seven months later. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/mar-vista#history) [Pacific Palisades Who founded Pacific Palisades? A Methodist association led by the Rev. Charles H. Scott, which bought the land in 1922 for a Chautauqua-style community of churches and lecture halls. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#history) [Playa del Rey What lives in the LAX dunes now? The endangered El Segundo blue butterfly, which depends on seacliff buckwheat growing in the restored dunes. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#history)
+[Miracle Mile Are scientists still digging at the tar pits? Yes. La Brea is an active excavation site in the middle of the city. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#history) [Pico-Robertson & Beverlywood Who is Pico Boulevard named for? Pio Pico, the last governor of California under Mexican rule. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#history) [Reseda What was Reseda called first? Marian, after Marian Otis Chandler, daughter of the Los Angeles Times publisher. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/reseda#history)
 
 ## Previous editions Every day, archived
 
-[December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
