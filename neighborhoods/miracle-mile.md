@@ -527,6 +527,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
+
+The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
+
+[December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [The Pride LA](https://thepridela.com/2026/12/weho-winter-ice-rink-returns-to-west-hollywood-park-dec-11/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
 This weekend
 
 ### Free museums all weekend, and a full Saturday night
@@ -550,14 +558,6 @@ This weekend
 Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
 
 [December 3, 2026](https://www.nathanielgrivas.com/journal/2026-12-03) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
-
-This week
-
-### Holiday shows and a makers market this weekend
-
-John Waters brings his yearly Christmas show to the El Portal Theatre in North Hollywood on Friday. The Makers Market fills Craft Contemporary on Wilshire from Friday through Sunday, and the Skirball Cultural Center holds its Hanukkah Festival on Sunday.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 

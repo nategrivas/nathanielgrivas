@@ -626,6 +626,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Palisades
+
+### Gelson's aims to reopen in the Palisades by mid-2028
+
+Gelson's says it is targeting mid-2028 to reopen its store at 15424 Sunset Blvd., which burned in the Palisades Fire, though no groundbreaking date is set while permits and plans move ahead. The grocer plans to gather input from returning residents and to invite back former Palisades staff. For anyone planning a rebuild, the U.S. Green Building Council's California chapter holds a free workshop on fire-resistant materials, home hardening and defensible space Saturday from 9:30 a.m. to 12:30 p.m. at the Palisades Recovery Coalition Community Center.
+
+[December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/gelsons-commits-to-rebuilding-in-pacific-palisades-targets-mid-2028-for-reopening/), [WestsideToday](https://westsidetoday.com/2026/12/06/pacific-palisades-wildfire-rebuilding-community-workshop-dec-12/)
+
 This weekend
 
 ### Hanukkah begins, plus a makers market and a John Waters Christmas
@@ -649,14 +657,6 @@ Storm
 Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
 
 [December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
-
-Real estate
-
-### Two celebrity homes sell, one fast and one after a long slide
-
-Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
-
-[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
 
 Questions
 

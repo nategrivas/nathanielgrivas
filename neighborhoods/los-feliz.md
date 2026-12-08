@@ -836,6 +836,14 @@ LA News
 
 This week
 
+### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
+
+The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
+
+[December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [The Pride LA](https://thepridela.com/2026/12/weho-winter-ice-rink-returns-to-west-hollywood-park-dec-11/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
+This week
+
 ### Holiday lights to plan around the rain
 
 Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.

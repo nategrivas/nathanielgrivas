@@ -451,6 +451,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### Abbe Lane's 1933 Bel Air estate lists for $26 million
+
+The longtime home of the late singer and actress Abbe Lane at 500 Bel Air Road is on the market for $26 million. Designed by architect Robert Finkelhor, the property pairs a six-bedroom main house with a two-bedroom guesthouse, about 15,000 square feet in all on more than an acre. Lane and her husband, agent Perry Leff, bought it in 2004, and her son is now selling.
+
+[December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air) · Sources: [California Post via Yahoo](https://www.yahoo.com/lifestyle/family-relationships/articles/bel-air-estate-old-hollywood-160000139.html)
+
 Storm
 
 ### Orders lifted, totals in, and two more weak storms on the way
