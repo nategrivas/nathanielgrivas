@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Tuesday Updated daily
+**Late edition** Wednesday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 11 Los Angeles, Tuesday, December 8, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 12 Los Angeles, Wednesday, December 9, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,100 +58,102 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing
+Rates rise, winds ease and LA gets a new mayor Sunday
 
-- WeatherSanta Ana winds peak today, then a warm, dry stretch
-- EarthquakesTwo more small quakes off the South Bay
-- Real estateAbbe Lane's 1933 Bel Air estate lists for $26 million
-- PalisadesGelson's aims to reopen in the Palisades by mid-2028
-- HousingThe Measure ULA break for new apartments clears a council committee
-- SportsThe Lakers win in Oklahoma City and come home Thursday
-- HollywoodThe Odyssey leads the Golden Globe nominations
-- This weekA rink in WeHo, boats in the Marina and Krampus in Los Feliz
+- WeatherSanta Anas fade, and a cooler, breezy weekend follows
+- RatesThe Fed raises rates for the second time this year
+- HousingThe council orders a draft of the Measure ULA break, then hunts for winter shelter sites
+- City HallLA swears in a new mayor Sunday, and Santa Monica already has one
+- Real estateSam Raimi sells his Palisades Riviera home for just under $14 million
+- Coming upMeow Wolf's Space Oasis opens Jan. 30 by the 405
+- This weekendSnow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
+- SportsDoncic sits Thursday as the Lakers host Utah
 
 Read today’s edition ↓
 
-## Today Tuesday, December 8, 2026
+## Today Wednesday, December 9, 2026
 
-Gusty winds top out today ahead of a warm, dry week, two more small quakes rattle the coast, and Gelson's sets a target for its Palisades return.
+The Fed lifts its key rate again, the Santa Anas give way to a cooler weekend, and the City Council moves a Measure ULA break toward a vote.
 
 Weather
 
-### Santa Ana winds peak today, then a warm, dry stretch
+### Santa Anas fade, and a cooler, breezy weekend follows
 
-A wind advisory runs until 4 p.m. Wednesday for Malibu, Calabasas, the western San Fernando Valley and the Santa Clarita Valley, with northeast winds of 15 to 25 mph and gusts near 40 mph, and gusts of 50 to 60 mph in the mountains. Forecasters say ground still soaked from last week's storm makes trees easier to topple, so watch for falling limbs and scattered outages. Highs sit in the low to mid 70s and peak Thursday at 5 to 10 degrees above normal, with no rain expected until Dec. 17 or later. LA County beaches are under a hazards statement for rip currents and rough surf through Wednesday.
+The wind advisory for parts of LA County ran until 4 p.m. Wednesday, and forecasters put even odds on stretching it into Thursday morning. Thursday stays 5 to 10 degrees warmer than normal before onshore flow cools things Friday, when highs slip to the low 60s to low 70s and gusty north winds pick up into the night. The weekend stays dry and near normal, with no rain expected before Dec. 17 at the earliest and a possible storm around Dec. 20 to 22.
 
-Sources: [MyNewsLA](https://mynewsla.com/weather/2026/12/08/gusty-winds-peak-tuesday-across-la-orange-counties/), [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [ABC7 Los Angeles](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
+Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD), [KTLA](https://ktla.com/weather/santa-ana-winds-to-ease-as-southern-california-temperatures-climb-into-the-80s/)
 
-Earthquakes
+Rates
 
-### Two more small quakes off the South Bay
+### The Fed raises rates for the second time this year
 
-A magnitude 3.7 quake struck offshore at 2:58 p.m. Monday about 6.5 miles deep, and the USGS later moved its location from off Manhattan Beach to off Hermosa Beach. A smaller quake followed about two hours later, and a 3.0 hit about 5 miles off Manhattan Beach at 6:28 a.m. Tuesday, felt from Playa del Rey to Hermosa Beach. No damage was reported. Seismologist Lucy Jones said bursts like these are normal as aftershocks of the Nov. 28 magnitude 5.0 wind down.
+Federal Reserve officials voted 12-0 on Wednesday to lift the benchmark rate a quarter point, to a range of 4% to 4.25%, after a similar hike in September. Their projections point to more increases in 2027. Credit cards and other loans tied to the prime rate, including most home equity lines, get pricier right away, while 30-year fixed mortgage rates follow longer-term bond yields and do not move in step with the Fed.
 
-Sources: [NBC Los Angeles](https://www.nbclosangeles.com/news/local/preliminary-magnitude-3-7-earthquake-rattles-the-manhattan-beach-area/3979860/), [NBC Los Angeles](https://www.nbclosangeles.com/news/earthquakes/preliminary-magnitude-3-0-earthquake-shakes-manhattan-beach/3980058/)
-
-Real estate
-
-### Abbe Lane's 1933 Bel Air estate lists for $26 million
-
-[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air)
-
-The longtime home of the late singer and actress Abbe Lane at 500 Bel Air Road is on the market for $26 million. Designed by architect Robert Finkelhor, the property pairs a six-bedroom main house with a two-bedroom guesthouse, about 15,000 square feet in all on more than an acre. Lane and her husband, agent Perry Leff, bought it in 2004, and her son is now selling.
-
-Sources: [California Post via Yahoo](https://www.yahoo.com/lifestyle/family-relationships/articles/bel-air-estate-old-hollywood-160000139.html)
-
-Palisades
-
-### Gelson's aims to reopen in the Palisades by mid-2028
-
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
-
-Gelson's says it is targeting mid-2028 to reopen its store at 15424 Sunset Blvd., which burned in the Palisades Fire, though no groundbreaking date is set while permits and plans move ahead. The grocer plans to gather input from returning residents and to invite back former Palisades staff. For anyone planning a rebuild, the U.S. Green Building Council's California chapter holds a free workshop on fire-resistant materials, home hardening and defensible space Saturday from 9:30 a.m. to 12:30 p.m. at the Palisades Recovery Coalition Community Center.
-
-Sources: [Palisadian-Post](https://palipost.com/gelsons-commits-to-rebuilding-in-pacific-palisades-targets-mid-2028-for-reopening/), [WestsideToday](https://westsidetoday.com/2026/12/06/pacific-palisades-wildfire-rebuilding-community-workshop-dec-12/)
+Sources: [Al Jazeera](https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year), [The Washington Post](https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/), [Forbes](https://www.forbes.com/sites/zacharyfolk/2026/12/09/fed-unanimously-votes-to-raise-interest-rates-even-after-trumps-appeal/)
 
 Housing
 
-### The Measure ULA break for new apartments clears a council committee
+### The council orders a draft of the Measure ULA break, then hunts for winter shelter sites
 
-The City Council's housing committee voted 2-1 last week to advance a five-year pilot that would cut the Measure ULA transfer tax on the first sale of qualifying new apartment buildings. Relief comes in three tiers tied to affordable units, labor standards and replacement of demolished homes; in one example, a $30 million sale of a 40-unit building would owe about $900,000 instead of $1.65 million. The full council votes next on drafting an ordinance, which would go to the ULA oversight committee early next year before a final vote. Some housing groups say the cut is too small and are pushing for a full exemption for new construction.
+The City Council voted 13-0 Tuesday to have the city attorney write a five-year pilot that trims the ULA transfer tax on the first sale of qualifying new apartment and mixed-use buildings. The cut runs about 45% or 75% depending on the tier and disappears for projects that meet the top tier, which requires at least half the units to be affordable plus prevailing wages; the draft goes to the ULA oversight committee early next year before a final vote. On Wednesday, a 14-0 vote gave city departments a week to list facilities, recreation centers among them, that could serve as winter shelters this El Niño season.
 
-Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/council-to-take-up-ula/)
+Sources: [MyNewsLA](https://mynewsla.com/government/2026/12/08/la-council-advances-pilot-program-to-reduce-measure-ula-tax-2/), [Los Angeles Business Journal](https://labusinessjournal.com/featured/council-to-take-up-ula/), [MyNewsLA](https://mynewsla.com/business/2026/12/09/la-looks-to-use-recreation-centers-as-winter-shelters-amid-el-nino-season/)
+
+City Hall
+
+### LA swears in a new mayor Sunday, and Santa Monica already has one
+
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood)
+
+Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
+
+Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
+
+Real estate
+
+### Sam Raimi sells his Palisades Riviera home for just under $14 million
+
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+
+The director's six-bedroom traditional at 773 Amalfi Drive, in the Lower Riviera section of Pacific Palisades, closed Monday for just under $14 million, about $1,860 a square foot. It was last listed at $15.5 million after first asking roughly $17.5 million earlier this year. The buyer has not been identified.
+
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/09/spider-man-director-sam-raimi-lands-buyer-for-palisades-home/)
+
+Coming up
+
+### Meow Wolf's Space Oasis opens Jan. 30 by the 405
+
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
+
+Meow Wolf set Jan. 30 for the debut of Space Oasis, its sixth permanent venue, which takes over part of the Cinemark complex at HHLA, the former Howard Hughes Center in Westchester. Guests walk through a movie screen into a story world built by more than 40 LA artists, with animation from the LA studio Titmouse. Tickets went on sale Wednesday, with general admission starting under $60, and Portal Pass holders hear first if earlier dates open up.
+
+Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/meow-wolf-los-angeles-an-offbeat-art-wonderland-unveils-its-opening-date/3980455/), [BroadwayWorld](https://www.broadwayworld.com/bwwtv/article/Meow-Wolf-Los-Angeles-Sets-Space-Oasis-Immersive-Experience-to-Open-at-HHLA-Tickets-Now-on-Sale-20261209)
+
+This weekend
+
+### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
+
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+
+NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.
+
+Sources: [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Sports
 
-### The Lakers win in Oklahoma City and come home Thursday
+### Doncic sits Thursday as the Lakers host Utah
 
-Austin Reaves scored 12 of his 26 points in the fourth quarter and Walker Kessler broke a tie with 29 seconds left as the Lakers beat the Thunder 117-113 on Sunday to reach 18-5; they host Utah on Thursday at Crypto.com Arena. The Chargers fell to 1-11 with a 20-12 loss in Tampa, and the 7-5 Rams visit the 11-1 49ers on Sunday. The NFL also named the Super Bowl singers for Feb. 14 at SoFi: Mariah Carey has the national anthem, John Legend sings Lift Every Voice and Sing, and Lainey Wilson performs America the Beautiful.
+The 18-5 Lakers ruled out Luka Doncic for Thursday's home game against the Jazz after he bruised his right calf in Sunday's win at Oklahoma City, giving him five days off before Monday's game with New Orleans. Austin Reaves practiced Wednesday after a sore left heel kept him out Tuesday, and he carries no injury tag. The Kings host Vancouver on Saturday for Elf Night at Crypto.com Arena.
 
-Sources: [Yahoo Sports](https://sports.yahoo.com/nba/articles/lakers-close-road-trip-gritty-042116381.html), [Chargers.com](https://www.chargers.com/news/game-recap-buccaneers-week-13-2026), [NBC Los Angeles](https://www.nbclosangeles.com/super-bowl/mariah-carey-john-legend-lainey-wilson-performers/3979947/)
-
-Hollywood
-
-### The Odyssey leads the Golden Globe nominations
-
-Christopher Nolan's The Odyssey drew nine nominations Monday morning, the most of any film, with The Invite and La Bola Negra next at seven each. On the TV side, the Netflix series Beef earned the most nods. The show airs Jan. 10 on CBS and Paramount+, with Nikki Glaser hosting for a third straight year.
-
-Sources: [LAist](https://laist.com/news/arts-and-entertainment/2027-golden-globe-nominations-the-full-list), [Forbes](https://www.forbes.com/sites/conormurray/2026/12/07/the-odyssey-leads-golden-globe-nominations-full-list/)
-
-This week
-
-### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
-
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile)
-
-The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
-
-Sources: [The Pride LA](https://thepridela.com/2026/12/weho-winter-ice-rink-returns-to-west-hollywood-park-dec-11/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+Sources: [ESPN](https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion), [Heavy](https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-injury-update-jazz-2/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 ## New openings Just opened around town
 
-**House Coffee**
+**Saade**
 
-A weekend-only cafe set in a mid-century house in Beachwood Canyon, pouring iced aerated espresso plus matcha and black sesame lattes. 2516 Glen Green St.
+A Lebanese and Persian rooftop restaurant and bar above Wasteland on Sunset, from the team behind Seco and Santo, with olive trees, wicker lamps, meze, kebabs and spiced cocktails. 3828 Sunset Blvd.
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · [The Infatuation](https://www.theinfatuation.com/los-angeles/reviews/saade)
 
 ## Also this month November 2026
 
@@ -191,7 +193,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## Previous editions Every day, archived
 
-[December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 
