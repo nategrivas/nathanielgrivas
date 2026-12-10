@@ -871,6 +871,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+City Hall
+
+### LA swears in a new mayor Sunday, and Santa Monica already has one
+
+Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
+
+[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
+
 City
 
 ### Super Bowl week will spread from SoFi to Santa Monica and Venice Beach
@@ -894,14 +902,6 @@ Beaches
 The Manhattan Beach Pier reopened Thursday afternoon after high surf forced it closed. A coastal flood advisory for the LA County coast ran until noon Friday, and a high surf advisory stays in effect until 9 p.m. Saturday, so expect strong currents if you head to the sand this weekend.
 
 [November 27, 2026](https://www.nathanielgrivas.com/journal/2026-11-27) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [KTLA](https://ktla.com/news/local-news/manhattan-beach-pier-closed-high-surf-king-tides/), [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
-
-Weather
-
-### Record king tides and big surf hit the coast on Thanksgiving morning
-
-An extreme high tide of about 8 feet arrived Thursday morning, with a coastal flood advisory for the Malibu coast and LA County beaches through noon and a high surf warning until 9 p.m. Forecasters expect waves of roughly 6 to 11 feet with strong rip currents, and the LA Harbor tied its all-time high-water mark. If you're heading to the beach this weekend, check tide times before parking in beach lots and stay off the rocks and jetties.
-
-[November 26, 2026](https://www.nathanielgrivas.com/journal/2026-11-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [ABC7 live updates](https://abc7.com/live-updates/king-tides-live-updates-socal-coastal-communities-brace-possible-record-breaking-high-surf-flooding-heres-timeline/20070299/), [Yahoo News / ABC7](https://www.yahoo.com/news/weather-news/articles/amtrak-pacific-surfliner-train-suspended-191750201.html)
 
 Questions
 

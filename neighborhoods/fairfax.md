@@ -604,6 +604,20 @@ Next door
 
 [Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax) [Hancock Park & Larchmont](https://www.nathanielgrivas.com/compare/fairfax-vs-hancock-park) [Miracle Mile](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile) [West Hollywood](https://www.nathanielgrivas.com/compare/fairfax-vs-west-hollywood)
 
+LA News
+
+## Fairfax District in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+This weekend
+
+### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
+
+NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.
+
+[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
 Questions
 
 ## Fairfax District: common questions

@@ -369,6 +369,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Coming up
+
+### Meow Wolf's Space Oasis opens Jan. 30 by the 405
+
+Meow Wolf set Jan. 30 for the debut of Space Oasis, its sixth permanent venue, which takes over part of the Cinemark complex at HHLA, the former Howard Hughes Center in Westchester. Guests walk through a movie screen into a story world built by more than 40 LA artists, with animation from the LA studio Titmouse. Tickets went on sale Wednesday, with general admission starting under $60, and Portal Pass holders hear first if earlier dates open up.
+
+[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/meow-wolf-los-angeles-an-offbeat-art-wonderland-unveils-its-opening-date/3980455/), [BroadwayWorld](https://www.broadwayworld.com/bwwtv/article/Meow-Wolf-Los-Angeles-Sets-Space-Oasis-Immersive-Experience-to-Open-at-HHLA-Tickets-Now-on-Sale-20261209)
+
 Transit
 
 ### The LAX people mover gets two more months to pass its final test

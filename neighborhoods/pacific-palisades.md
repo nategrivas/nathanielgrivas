@@ -626,6 +626,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### Sam Raimi sells his Palisades Riviera home for just under $14 million
+
+The director's six-bedroom traditional at 773 Amalfi Drive, in the Lower Riviera section of Pacific Palisades, closed Monday for just under $14 million, about $1,860 a square foot. It was last listed at $15.5 million after first asking roughly $17.5 million earlier this year. The buyer has not been identified.
+
+[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/09/spider-man-director-sam-raimi-lands-buyer-for-palisades-home/)
+
+This weekend
+
+### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
+
+NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.
+
+[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
+
 Palisades
 
 ### Gelson's aims to reopen in the Palisades by mid-2028
@@ -641,22 +657,6 @@ This weekend
 The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
 
 [December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
-
-This weekend
-
-### Tree lightings, a holiday market and a clam bake
-
-Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
-
-[December 3, 2026](https://www.nathanielgrivas.com/journal/2026-12-03) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
-
-Storm
-
-### Orders lifted, totals in, and two more weak storms on the way
-
-Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
-
-[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
 
 Questions
 
