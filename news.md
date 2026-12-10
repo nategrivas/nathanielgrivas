@@ -189,7 +189,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Pacific Palisades Where will golf be played at the 2028 Olympics? At the Riviera Country Club in the Palisades, where Ben Hogan won the 1948 U.S. Open. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#history) [Playa Vista Where is the Spruce Goose now? At the Evergreen Aviation and Space Museum in Oregon. Its original hangar still stands in Playa Vista. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/playa-vista#history) [Sherman Oaks Who is Hazeltine Avenue named after? Moses Sherman's daughter. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#history)
+[Playa del Rey What happened to Surfridge? The airport bought and cleared its roughly 800 homes because of jet noise. The empty streets are still visible behind fences west of LAX. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey#history) [Santa Monica Could Santa Monica have been LA's port? It tried. Its Long Wharf competed with San Pedro in the 1890s, but federal harbor money went to San Pedro in 1897. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/santa-monica#history) [Tarzana Is Tarzana really named after Tarzan? Yes. Edgar Rice Burroughs named his ranch Tarzana after his famous character, and the town kept the name. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/tarzana#history)
 
 ## Previous editions Every day, archived
 

@@ -113,6 +113,15 @@
     }));
   });
 
+  // Ads can open a lead-card tab directly, e.g. /lease/?tab=l opens "What will my place lease for?"
+  (function () {
+    const t = new URLSearchParams(location.search).get('tab');
+    const card = document.getElementById('lead');
+    if (!t || !card) return;
+    const b = card.querySelector('[data-tab="' + t.replace(/[^a-z]/gi, '') + '"]');
+    if (b) b.click();
+  })();
+
   // Buttons that open a tab in the lead card: [data-tabgo="v"] (home value) or "b" (find a home)
   document.querySelectorAll('[data-tabgo]').forEach((a) => a.addEventListener('click', (ev) => {
     const card = document.getElementById('lead');
