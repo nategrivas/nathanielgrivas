@@ -78,7 +78,7 @@ One city, one set of rules for both:
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-Run the numbers [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

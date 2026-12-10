@@ -84,7 +84,7 @@ Rent controlCulver City rent control covers most apartments built before Februar
 
 Public schoolsCulver City Unified (CCUSD)Los Angeles Unified (LAUSD)
 
-Run the numbers [Transfer tax in Culver City](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in Culver City](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

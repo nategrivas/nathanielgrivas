@@ -309,6 +309,13 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Rent vs. buy](https://www.nathanielgrivas.com/tools/rent-vs-buy): Run your real numbers and see the year buying pulls ahead, if it does.
 - [Compare two neighborhoods](https://www.nathanielgrivas.com/tools/compare): Side by side: rules, schools, price level and what daily life is like.
 - [LA isn't one city](https://www.nathanielgrivas.com/tools/la-rules): Transfer taxes, rent control and schools change at every city line. Here's the map.
+- [City of Los Angeles Transfer Tax & Measure ULA Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles): The City of Los Angeles charges 0.45% on every sale. On top of that, Measure ULA charges 4% of the full price on sales above $5.4 million and 5.5% at $10.9 million and up, for sales closing July 1, 2026 or later. The thresholds adjust every July 1. LA County adds 0.11%.
+- [Santa Monica Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica): Santa Monica charges one city rate on the full sale price: 0.3% under $5 million, 0.6% from $5 million, and 5.6% at $8 million and up. LA County adds 0.11%.
+- [Culver City Transfer Tax Calculator (Measure RE, 2026)](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city): Culver City's Measure RE works in brackets, like income tax. Each rate applies only to the part of the price inside its bracket: 0.45% up to $1.5 million, 1.5% from $1.5 to $3 million, 3% from $3 to $10 million, and 4% above $10 million. LA County adds 0.11%.
+- [Beverly Hills Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills): The City of Beverly Hills has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [West Hollywood Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood): West Hollywood has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [Malibu Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/malibu): The City of Malibu has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [Unincorporated LA County Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/la-county): Areas that belong to no city, like Marina del Rey, Ladera Heights and most of Topanga, pay only LA County's transfer tax of $1.10 per $1,000 (0.11%). No city tax and no Measure ULA.
 
 ## Articles
 
@@ -418,6 +425,13 @@ Raised between New York and Seattle, Nathaniel studied Marketing and Business La
 - [Rent vs. buy](https://www.nathanielgrivas.com/tools/rent-vs-buy): Run your real numbers and see the year buying pulls ahead, if it does.
 - [Compare two neighborhoods](https://www.nathanielgrivas.com/tools/compare): Side by side: rules, schools, price level and what daily life is like.
 - [LA isn't one city](https://www.nathanielgrivas.com/tools/la-rules): Transfer taxes, rent control and schools change at every city line. Here's the map.
+- [City of Los Angeles Transfer Tax & Measure ULA Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles): What a sale in the City of LA pays: 0.45% city tax, 0.11% county tax, and Measure ULA of 4% or 5.5% above $5.4 million.
+- [Santa Monica Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica): What a sale in Santa Monica pays: a city tax of 0.3%, 0.6% or 5.6% of the full price, plus 0.11% county tax.
+- [Culver City Transfer Tax Calculator (Measure RE, 2026)](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city): What a sale in Culver City pays under Measure RE's brackets, from 0.45% to 4%, plus 0.11% county tax.
+- [Beverly Hills Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills): What a sale in the City of Beverly Hills pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [West Hollywood Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood): What a sale in West Hollywood pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [Malibu Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/malibu): What a sale in Malibu pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [Unincorporated LA County Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/la-county): What a sale in unincorporated LA County pays, from Marina del Rey to Topanga: only the county's 0.11%.
 
 ## Articles
 
@@ -1801,7 +1815,7 @@ You want privacy, ocean and space, and the drive into town doesn't bother you.
 
 You want walkability or a short commute anywhere.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Malibu vs Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Malibu vs Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades)
 
 The rules here
 
@@ -1811,7 +1825,7 @@ The rules here
 - **Rent control:** No local rent control. California's statewide cap (AB 1482) covers eligible rentals
 - **Public schools:** Santa Monica-Malibu Unified, with a separate Malibu Unified in the works
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -2509,7 +2523,7 @@ You want water views, the bike path and an easy condo lifestyle.
 
 You want to own your land outright or have a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Marina del Rey vs Venice](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/la-county) [Marina del Rey vs Venice](https://www.nathanielgrivas.com/compare/marina-del-rey-vs-venice)
 
 The rules here
 
@@ -2519,7 +2533,7 @@ The rules here
 - **Rent control:** LA County's rent stabilization ordinance covers most apartments built before February 1, 1995
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/la-county) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -3362,7 +3376,7 @@ You want space, the coast and a long-term hold, and you're comfortable buying in
 
 You need a finished neighborhood and everyday services right now.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Pacific Palisades vs Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Pacific Palisades vs Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
 
 The rules here
 
@@ -3372,7 +3386,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -3875,7 +3889,7 @@ You want new construction, parks and a short walk to work.
 
 You want character, older architecture or no HOA.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Playa Vista vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Playa Vista vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
 
 The rules here
 
@@ -3885,7 +3899,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -4458,7 +4472,7 @@ You want the beach without the crowds and don't mind plane noise near the south 
 
 You want a big dining scene at your door.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Playa del Rey vs Playa Vista](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Playa del Rey vs Playa Vista](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-playa-vista)
 
 The rules here
 
@@ -4468,7 +4482,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -5012,7 +5026,7 @@ You want the beach, walkability and a train line, and you're fine paying for all
 
 You want the most space for the money, or you don't want summer beach traffic near your street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
 
 The rules here
 
@@ -5022,7 +5036,7 @@ The rules here
 - **Rent control:** Santa Monica rent control covers most apartments built before April 10, 1979
 - **Public schools:** Santa Monica-Malibu Unified (SMMUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -5972,7 +5986,7 @@ You want to walk to the beach and to dinner, and you like energy around you.
 
 You want quiet weekends or a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Venice vs Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Venice vs Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
 
 The rules here
 
@@ -5982,7 +5996,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -7137,7 +7151,7 @@ You want space, trees and a quiet street close to the beach.
 
 You want a bargain.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Brentwood vs Pacific Palisades](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Brentwood vs Pacific Palisades](https://www.nathanielgrivas.com/compare/brentwood-vs-pacific-palisades)
 
 The rules here
 
@@ -7147,7 +7161,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -7795,7 +7809,7 @@ You want a doorman building in the middle of the Westside.
 
 You want character or a garden.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Century City vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-century-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Century City vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-century-city)
 
 The rules here
 
@@ -7805,7 +7819,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -8437,7 +8451,7 @@ You want a quiet residential street with a big public park in walking distance.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Cheviot Hills & Rancho Park vs Century City](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Cheviot Hills & Rancho Park vs Century City](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills)
 
 The rules here
 
@@ -8447,7 +8461,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -8882,7 +8896,7 @@ You want a small-city feel, walkable dinners and a train.
 
 You're selling above $1.5M and want to avoid an extra transfer tax.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Culver City vs Palms](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city) [Culver City vs Palms](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
 
 The rules here
 
@@ -8892,7 +8906,7 @@ The rules here
 - **Rent control:** Culver City rent control covers most apartments built before February 1, 1995
 - **Public schools:** Culver City Unified (CCUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -9724,7 +9738,7 @@ You want a house with a yard on the Westside and quick freeway access.
 
 You want to walk to most of what you need.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mar Vista vs Venice](https://www.nathanielgrivas.com/compare/mar-vista-vs-venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Mar Vista vs Venice](https://www.nathanielgrivas.com/compare/mar-vista-vs-venice)
 
 The rules here
 
@@ -9734,7 +9748,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -10390,7 +10404,7 @@ You rent or want a first condo in a central Westside spot with a train.
 
 You want quiet streets and a yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Palms vs Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Palms vs Culver City](https://www.nathanielgrivas.com/compare/culver-city-vs-palms)
 
 The rules here
 
@@ -10400,7 +10414,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -10890,7 +10904,7 @@ You want to walk to everything and be minutes from Beverly Hills.
 
 You want big lots.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Pico-Robertson & Beverlywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-pico-robertson)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Pico-Robertson & Beverlywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-pico-robertson)
 
 The rules here
 
@@ -10900,7 +10914,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -11367,7 +11381,7 @@ You want a condo in the middle of the Westside with food you can walk to.
 
 You want a house with space.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [West LA & Sawtelle vs Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [West LA & Sawtelle vs Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
 
 The rules here
 
@@ -11377,7 +11391,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -12090,7 +12104,7 @@ You want a house and a yard on the Westside for less, and you fly a lot.
 
 Plane noise bothers you.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Westchester vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-westchester)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Westchester vs Playa del Rey](https://www.nathanielgrivas.com/compare/playa-del-rey-vs-westchester)
 
 The rules here
 
@@ -12100,7 +12114,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -12558,7 +12572,7 @@ You want a condo with service, or a classic house close to UCLA.
 
 You want parking to be easy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Westwood vs Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-westwood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Westwood vs Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-westwood)
 
 The rules here
 
@@ -12568,7 +12582,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -13412,7 +13426,7 @@ You want maximum privacy and land close to the Westside.
 
 You want a neighborhood you can walk.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Bel Air vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Bel Air vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo)
 
 The rules here
 
@@ -13422,7 +13436,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -13977,7 +13991,7 @@ You want city services, walkable shopping and a famous address.
 
 You assume every 90210 address is in Beverly Hills. Many aren't.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Beverly Hills vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills) [Beverly Hills vs Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
 
 The rules here
 
@@ -13987,7 +14001,7 @@ The rules here
 - **Rent control:** Beverly Hills rent stabilization covers most multi-family rentals
 - **Public schools:** Beverly Hills Unified (BHUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -14884,7 +14898,7 @@ You want privacy and views 10 minutes from Beverly Hills.
 
 You want to walk anywhere, or you assumed 90210 means Beverly Hills schools.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Beverly Hills Post Office vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Beverly Hills Post Office vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo)
 
 The rules here
 
@@ -14894,7 +14908,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -15510,7 +15524,7 @@ You want views and nightlife close by.
 
 You hate stairs, hairpin turns or street parking.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hollywood Hills vs West Hollywood](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Hollywood Hills vs West Hollywood](https://www.nathanielgrivas.com/compare/hollywood-hills-vs-west-hollywood)
 
 The rules here
 
@@ -15520,7 +15534,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -16064,7 +16078,7 @@ You want a central, walkable spot, or a duplex to live in and rent out.
 
 You want a big backyard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Beverly Grove vs Fairfax District](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Beverly Grove vs Fairfax District](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
 
 The rules here
 
@@ -16074,7 +16088,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -16660,7 +16674,7 @@ You want to walk to the market and live in a classic LA building.
 
 You want new construction.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Fairfax District vs Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Fairfax District vs Beverly Grove](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax)
 
 The rules here
 
@@ -16670,7 +16684,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -17464,7 +17478,7 @@ You want an old-LA house on a quiet, walkable street.
 
 You want a modern build with no review process.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hancock Park & Larchmont vs Miracle Mile](https://www.nathanielgrivas.com/compare/hancock-park-vs-miracle-mile)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Hancock Park & Larchmont vs Miracle Mile](https://www.nathanielgrivas.com/compare/hancock-park-vs-miracle-mile)
 
 The rules here
 
@@ -17474,7 +17488,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -17939,7 +17953,7 @@ You want energy, a train and to be close to the studios.
 
 You want quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Hollywood vs Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-vs-hollywood-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Hollywood vs Hollywood Hills](https://www.nathanielgrivas.com/compare/hollywood-vs-hollywood-hills)
 
 The rules here
 
@@ -17949,7 +17963,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -18841,7 +18855,7 @@ You want culture and a subway stop in walking distance.
 
 You want to change a historic facade.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Miracle Mile vs Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Miracle Mile vs Fairfax District](https://www.nathanielgrivas.com/compare/fairfax-vs-miracle-mile)
 
 The rules here
 
@@ -18851,7 +18865,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -19493,7 +19507,7 @@ You want to walk to dinner and stay out late.
 
 You want a yard or a quiet Saturday night.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [West Hollywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [West Hollywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
 
 The rules here
 
@@ -19503,7 +19517,7 @@ The rules here
 - **Rent control:** West Hollywood rent stabilization covers most apartments built before July 1, 1979
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -20758,7 +20772,7 @@ You want value next to the Eastside's best neighborhoods.
 
 You want quiet, leafy streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [East Hollywood vs Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [East Hollywood vs Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz)
 
 The rules here
 
@@ -20768,7 +20782,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -21408,7 +21422,7 @@ You want character close to Downtown.
 
 Game-day traffic would drive you crazy.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Echo Park vs Silver Lake](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Echo Park vs Silver Lake](https://www.nathanielgrivas.com/compare/echo-park-vs-silver-lake)
 
 The rules here
 
@@ -21418,7 +21432,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -22189,7 +22203,7 @@ You want a walkable village and a huge park at your door.
 
 You need to be on the Westside every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Los Feliz vs Silver Lake](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Los Feliz vs Silver Lake](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 The rules here
 
@@ -22199,7 +22213,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -23110,7 +23124,7 @@ You want design, walkability and an Eastside creative crowd.
 
 You want a flat lot and a big yard.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Silver Lake vs Los Feliz](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Silver Lake vs Los Feliz](https://www.nathanielgrivas.com/compare/los-feliz-vs-silver-lake)
 
 The rules here
 
@@ -23120,7 +23134,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -23902,7 +23916,7 @@ You want land and privacy in the Valley, or an easy condo near Ventura.
 
 You want nightlife.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Encino vs Sherman Oaks](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Encino vs Sherman Oaks](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks)
 
 The rules here
 
@@ -23912,7 +23926,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -24357,7 +24371,7 @@ You want a train, a scene and Valley prices.
 
 You want leafy, quiet streets.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [North Hollywood vs Valley Village](https://www.nathanielgrivas.com/compare/north-hollywood-vs-valley-village)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [North Hollywood vs Valley Village](https://www.nathanielgrivas.com/compare/north-hollywood-vs-valley-village)
 
 The rules here
 
@@ -24367,7 +24381,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -24907,7 +24921,7 @@ You want a real yard and the most house for the money inside the City of LA.
 
 You want walkability.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Reseda vs Tarzana](https://www.nathanielgrivas.com/compare/reseda-vs-tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Reseda vs Tarzana](https://www.nathanielgrivas.com/compare/reseda-vs-tarzana)
 
 The rules here
 
@@ -24917,7 +24931,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -25319,7 +25333,7 @@ You work on the Westside and want a Valley house.
 
 You can't stand the 405.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Sherman Oaks vs Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Sherman Oaks vs Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
 
 The rules here
 
@@ -25329,7 +25343,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -25785,7 +25799,7 @@ You want Valley space with a 15-minute drive to Hollywood.
 
 You need to be on the Westside every morning.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Studio City vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Studio City vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city)
 
 The rules here
 
@@ -25795,7 +25809,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -26496,7 +26510,7 @@ You want more house and yard for the money than Encino.
 
 You need to be over the hill fast every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Tarzana vs Encino](https://www.nathanielgrivas.com/compare/encino-vs-tarzana)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Tarzana vs Encino](https://www.nathanielgrivas.com/compare/encino-vs-tarzana)
 
 The rules here
 
@@ -26506,7 +26520,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -26888,7 +26902,7 @@ You want Studio City access at a lower price.
 
 You want a walkable main street right outside.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Valley Village vs Studio City](https://www.nathanielgrivas.com/compare/studio-city-vs-valley-village)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Valley Village vs Studio City](https://www.nathanielgrivas.com/compare/studio-city-vs-valley-village)
 
 The rules here
 
@@ -26898,7 +26912,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -27361,7 +27375,7 @@ You want your first house in LA, or a lot with room to add a unit.
 
 You want a trendy main street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Van Nuys vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Van Nuys vs Sherman Oaks](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
 
 The rules here
 
@@ -27371,7 +27385,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 
@@ -27783,7 +27797,7 @@ You want space, a pool and trails.
 
 You commute to Santa Monica every day.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Woodland Hills vs Tarzana](https://www.nathanielgrivas.com/compare/tarzana-vs-woodland-hills)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Woodland Hills vs Tarzana](https://www.nathanielgrivas.com/compare/tarzana-vs-woodland-hills)
 
 The rules here
 
@@ -27793,7 +27807,7 @@ The rules here
 - **Rent control:** LA's Rent Stabilization Ordinance covers most apartments in buildings built before October 1, 1978
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

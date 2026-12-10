@@ -20,6 +20,10 @@ Sale price minus transfer taxes **$0**
 - **Beverly Hills, West Hollywood, Malibu and unincorporated areas like Marina del Rey:** no city transfer tax. Only the county's 0.11%.
 - **Everyone:** LA County charges $1.10 per $1,000 (0.11%).
 
+## Calculator by city
+
+[City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Culver City](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city) [Beverly Hills](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills) [West Hollywood](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [Malibu](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Unincorporated LA County](https://www.nathanielgrivas.com/tools/transfer-tax/la-county)
+
 Who pays is negotiable. In LA the seller customarily pays transfer taxes, but it's a term in the contract. This calculator estimates taxes only. It skips exemptions, escrow, title and commission. Read more in [Measure ULA in 2026](https://www.nathanielgrivas.com/guide/measure-ula-mansion-tax-2026).
 
 Sources: [LA Office of Finance](https://finance.lacity.gov/faq/measure-ula), [City of Santa Monica](https://santamonica.gov/documentary-transfer-tax-real-property-transfer-tax), [City of Culver City](https://www.culvercity.gov/Services/Make-a-Payment/Real-Property-Transfer-Tax), [City of West Hollywood](https://weho.org/city-government/city-departments/finance-and-technology-services/taxes/property-taxes), [LA County Registrar-Recorder](https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes).

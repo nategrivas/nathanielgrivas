@@ -187,7 +187,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Miracle Mile Are scientists still digging at the tar pits? Yes. La Brea is an active excavation site in the middle of the city. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#history) [Pico-Robertson & Beverlywood Who is Pico Boulevard named for? Pio Pico, the last governor of California under Mexican rule. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pico-robertson#history) [Reseda What was Reseda called first? Marian, after Marian Otis Chandler, daughter of the Los Angeles Times publisher. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/reseda#history)
+[Pacific Palisades Where will golf be played at the 2028 Olympics? At the Riviera Country Club in the Palisades, where Ben Hogan won the 1948 U.S. Open. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#history) [Playa Vista Where is the Spruce Goose now? At the Evergreen Aviation and Space Museum in Oregon. Its original hangar still stands in Playa Vista. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/playa-vista#history) [Sherman Oaks Who is Hazeltine Avenue named after? Moses Sherman's daughter. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks#history)
 
 ## Previous editions Every day, archived
 

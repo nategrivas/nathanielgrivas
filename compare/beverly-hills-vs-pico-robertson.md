@@ -84,7 +84,7 @@ Rent controlBeverly Hills rent stabilization covers most multi-family rentalsLA'
 
 Public schoolsBeverly Hills Unified (BHUSD)Los Angeles Unified (LAUSD)
 
-Run the numbers [Transfer tax in Beverly Hills](https://www.nathanielgrivas.com/tools/transfer-tax?city=beverly-hills) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in Beverly Hills](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

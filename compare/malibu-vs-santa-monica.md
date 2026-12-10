@@ -84,7 +84,7 @@ Rent controlNo local rent control. California's statewide cap (AB 1482) covers e
 
 Public schoolsSanta Monica-Malibu Unified, with a separate Malibu Unified in the worksSanta Monica-Malibu Unified (SMMUSD)
 
-Run the numbers [Transfer tax in Malibu](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in Malibu](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

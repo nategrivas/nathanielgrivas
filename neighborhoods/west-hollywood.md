@@ -105,7 +105,7 @@ You want to walk to dinner and stay out late.
 
 You want a yard or a quiet Saturday night.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [West Hollywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [West Hollywood vs Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-west-hollywood)
 
 The rules here
 
@@ -115,7 +115,7 @@ The rules here
 - **Rent control:** West Hollywood rent stabilization covers most apartments built before July 1, 1979
 - **Public schools:** Los Angeles Unified (LAUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

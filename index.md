@@ -94,6 +94,13 @@ Raised between New York and Seattle, Nathaniel studied Marketing and Business La
 - [Rent vs. buy](https://www.nathanielgrivas.com/tools/rent-vs-buy): Run your real numbers and see the year buying pulls ahead, if it does.
 - [Compare two neighborhoods](https://www.nathanielgrivas.com/tools/compare): Side by side: rules, schools, price level and what daily life is like.
 - [LA isn't one city](https://www.nathanielgrivas.com/tools/la-rules): Transfer taxes, rent control and schools change at every city line. Here's the map.
+- [City of Los Angeles Transfer Tax & Measure ULA Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles): What a sale in the City of LA pays: 0.45% city tax, 0.11% county tax, and Measure ULA of 4% or 5.5% above $5.4 million.
+- [Santa Monica Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica): What a sale in Santa Monica pays: a city tax of 0.3%, 0.6% or 5.6% of the full price, plus 0.11% county tax.
+- [Culver City Transfer Tax Calculator (Measure RE, 2026)](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city): What a sale in Culver City pays under Measure RE's brackets, from 0.45% to 4%, plus 0.11% county tax.
+- [Beverly Hills Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills): What a sale in the City of Beverly Hills pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [West Hollywood Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood): What a sale in West Hollywood pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [Malibu Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/malibu): What a sale in Malibu pays: no city transfer tax and no Measure ULA, only the county's 0.11%.
+- [Unincorporated LA County Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/la-county): What a sale in unincorporated LA County pays, from Marina del Rey to Topanga: only the county's 0.11%.
 
 ## Articles
 

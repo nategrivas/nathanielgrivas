@@ -84,7 +84,7 @@ Rent controlSanta Monica rent control covers most apartments built before April 
 
 Public schoolsSanta Monica-Malibu Unified (SMMUSD)Los Angeles Unified (LAUSD)
 
-Run the numbers [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

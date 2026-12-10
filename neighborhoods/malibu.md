@@ -147,7 +147,7 @@ You want privacy, ocean and space, and the drive into town doesn't bother you.
 
 You want walkability or a short commute anywhere.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Malibu vs Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Malibu vs Pacific Palisades](https://www.nathanielgrivas.com/compare/malibu-vs-pacific-palisades)
 
 The rules here
 
@@ -157,7 +157,7 @@ The rules here
 - **Rent control:** No local rent control. California's statewide cap (AB 1482) covers eligible rentals
 - **Public schools:** Santa Monica-Malibu Unified, with a separate Malibu Unified in the works
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/malibu) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

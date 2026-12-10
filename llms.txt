@@ -309,6 +309,13 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Rent vs. buy](https://www.nathanielgrivas.com/tools/rent-vs-buy): Run your real numbers and see the year buying pulls ahead, if it does.
 - [Compare two neighborhoods](https://www.nathanielgrivas.com/tools/compare): Side by side: rules, schools, price level and what daily life is like.
 - [LA isn't one city](https://www.nathanielgrivas.com/tools/la-rules): Transfer taxes, rent control and schools change at every city line. Here's the map.
+- [City of Los Angeles Transfer Tax & Measure ULA Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles): The City of Los Angeles charges 0.45% on every sale. On top of that, Measure ULA charges 4% of the full price on sales above $5.4 million and 5.5% at $10.9 million and up, for sales closing July 1, 2026 or later. The thresholds adjust every July 1. LA County adds 0.11%.
+- [Santa Monica Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica): Santa Monica charges one city rate on the full sale price: 0.3% under $5 million, 0.6% from $5 million, and 5.6% at $8 million and up. LA County adds 0.11%.
+- [Culver City Transfer Tax Calculator (Measure RE, 2026)](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city): Culver City's Measure RE works in brackets, like income tax. Each rate applies only to the part of the price inside its bracket: 0.45% up to $1.5 million, 1.5% from $1.5 to $3 million, 3% from $3 to $10 million, and 4% above $10 million. LA County adds 0.11%.
+- [Beverly Hills Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills): The City of Beverly Hills has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [West Hollywood Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood): West Hollywood has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [Malibu Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/malibu): The City of Malibu has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).
+- [Unincorporated LA County Transfer Tax Calculator (2026)](https://www.nathanielgrivas.com/tools/transfer-tax/la-county): Areas that belong to no city, like Marina del Rey, Ladera Heights and most of Topanga, pay only LA County's transfer tax of $1.10 per $1,000 (0.11%). No city tax and no Measure ULA.
 
 ## Articles
 

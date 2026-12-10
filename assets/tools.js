@@ -34,7 +34,7 @@
     };
     const CLIFFS = { 'los-angeles': [5400000, 10899999], 'santa-monica': [4999999, 7999999] };
     const sel = f.elements.city;
-    if (params.get('city')) sel.value = params.get('city');
+    if (params.get('city')) sel.value = params.get('city'); else if (taxEl.dataset.city) sel.value = taxEl.dataset.city;
     if (params.get('price')) f.elements.price.value = num(params.get('price')).toLocaleString('en-US');
     const run = () => {
       const p = val(f, 'price'), city = sel.value;

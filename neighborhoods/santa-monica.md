@@ -117,7 +117,7 @@ You want the beach, walkability and a train line, and you're fine paying for all
 
 You want the most space for the money, or you don't want summer beach traffic near your street.
 
-Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
+Run the numbers [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy) [Transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Santa Monica vs Venice](https://www.nathanielgrivas.com/compare/santa-monica-vs-venice)
 
 The rules here
 
@@ -127,7 +127,7 @@ The rules here
 - **Rent control:** Santa Monica rent control covers most apartments built before April 10, 1979
 - **Public schools:** Santa Monica-Malibu Unified (SMMUSD)
 
-[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
+[Run the transfer tax](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Compare cities](https://www.nathanielgrivas.com/tools/la-rules)
 
 Rules have exemptions. Confirm for a specific address.
 

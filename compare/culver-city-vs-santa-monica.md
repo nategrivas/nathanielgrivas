@@ -84,7 +84,7 @@ Rent controlCulver City rent control covers most apartments built before Februar
 
 Public schoolsCulver City Unified (CCUSD)Santa Monica-Malibu Unified (SMMUSD)
 
-Run the numbers [Transfer tax in Culver City](https://www.nathanielgrivas.com/tools/transfer-tax?city=culver-city) [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax?city=santa-monica) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in Culver City](https://www.nathanielgrivas.com/tools/transfer-tax/culver-city) [Transfer tax in Santa Monica](https://www.nathanielgrivas.com/tools/transfer-tax/santa-monica) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

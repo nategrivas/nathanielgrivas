@@ -84,7 +84,7 @@ Rent controlLA's Rent Stabilization Ordinance covers most apartments in building
 
 Public schoolsLos Angeles Unified (LAUSD)Los Angeles Unified (LAUSD)
 
-Run the numbers [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax?city=los-angeles) [Transfer tax in West Hollywood](https://www.nathanielgrivas.com/tools/transfer-tax?city=west-hollywood) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
+Run the numbers [Transfer tax in City of LA](https://www.nathanielgrivas.com/tools/transfer-tax/los-angeles) [Transfer tax in West Hollywood](https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood) [Mortgage](https://www.nathanielgrivas.com/tools/mortgage) [Rent vs buy](https://www.nathanielgrivas.com/tools/rent-vs-buy)
 
 Rules have exemptions. Confirm for a specific address.
 

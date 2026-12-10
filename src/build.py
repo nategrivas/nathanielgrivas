@@ -846,7 +846,7 @@ def rules_box(h, r):
 <dt>Rent control</dt><dd>{e(c['rent'])}</dd>
 <dt>Public schools</dt><dd>{e(c['schools'])}</dd>
 </dl>
-<div class="cta-row" style="margin-top:14px"><a class="btn small" href="/tools/transfer-tax/?city={slug(h['city'])}">Run the transfer tax</a><a class="btn small" href="/tools/la-rules/">Compare cities</a></div>
+<div class="cta-row" style="margin-top:14px"><a class="btn small" href="{tax_city_path(slug(h['city']))}">Run the transfer tax</a><a class="btn small" href="/tools/la-rules/">Compare cities</a></div>
 <p class="fine">Rules have exemptions. Confirm for a specific address.</p></aside>"""
 
 
@@ -1181,7 +1181,7 @@ def page_hood(h, posts):
 <div class="nb-live-l">
 <h3>The housing</h3><p>{e(h['housing'])}</p>
 <div class="fitgrid"><div class="fit yes"><b>Good fit if</b><p>{e(h['fit'])}</p></div><div class="fit no"><b>Think twice if</b><p>{e(h['skip'])}</p></div></div>
-<div class="toolchips"><span>Run the numbers</span><a href="/tools/mortgage/">{ICONS['home']}Mortgage</a><a href="/tools/rent-vs-buy/">{ICONS['scale']}Rent vs buy</a><a href="/tools/transfer-tax/?city={slug(h['city'])}">{ICONS['tax']}Transfer tax</a><a href="{vs_path(h['slug'], h['near'][0])}">{ICONS['split']}{e(n)} vs {e(BY_SLUG[h['near'][0]]['name'])}</a></div>
+<div class="toolchips"><span>Run the numbers</span><a href="/tools/mortgage/">{ICONS['home']}Mortgage</a><a href="/tools/rent-vs-buy/">{ICONS['scale']}Rent vs buy</a><a href="{tax_city_path(slug(h['city']))}">{ICONS['tax']}Transfer tax</a><a href="{vs_path(h['slug'], h['near'][0])}">{ICONS['split']}{e(n)} vs {e(BY_SLUG[h['near'][0]]['name'])}</a></div>
 </div>
 {rules_box(h, r)}
 </div>
@@ -1240,10 +1240,11 @@ def page_tools():
     return head("Free LA Real Estate Tools | Nathaniel Grivas", desc, path) + body
 
 
-def tool_shell(slug_, title, desc, inner, scripts=("tools.js",), preset="", msg="", lean=False):
-    path = f"/tools/{slug_}/"
+def tool_shell(slug_, title, desc, inner, scripts=("tools.js",), preset="", msg="", lean=False, path=None, t=None, d=None, crumbs=None, extra_ld=""):
+    path = path or f"/tools/{slug_}/"
     r = rel(path)
-    _, t, d, ic = next(x for x in TOOLS if x[0] == slug_)
+    _, t0, d0, ic = next(x for x in TOOLS if x[0] == slug_)
+    t, d = t or t0, d or d0
     others = "".join(tool_card(s, r) for s, *_ in TOOLS if s != slug_)
     data = ""
     if slug_ in ("neighborhood-quiz", "compare"):
@@ -1260,7 +1261,7 @@ def tool_shell(slug_, title, desc, inner, scripts=("tools.js",), preset="", msg=
     body = f"""{nav(path, "tools")}
 <main class="toolpage" data-tool="{slug_}">
 <section class="band tight"><div class="wrap">
-<div class="crumbs"><a href="{r}tools/">Tools</a> / {e(t)}</div>
+<div class="crumbs"><a href="{r}tools/">Tools</a> / {crumbs or e(t)}</div>
 <h1 class="h1">{e(t)}</h1>
 <p class="lede" style="margin-top:14px">{e(d)}</p>
 </div></section>
@@ -1270,7 +1271,8 @@ def tool_shell(slug_, title, desc, inner, scripts=("tools.js",), preset="", msg=
 </main>
 {data}
 {foot(path, scripts)}"""
-    return head(f"{title} | Nathaniel Grivas", desc, path, ld(crumbs_ld([("Home", "/"), ("Tools", "/tools/"), (t, path)]))) + body
+    trail = [("Home", "/"), ("Tools", "/tools/")] + ([("Transfer tax calculator", "/tools/transfer-tax/")] if path != f"/tools/{slug_}/" else []) + [(t, path)]
+    return head(f"{title} | Nathaniel Grivas", desc, path, ld(crumbs_ld(trail)) + extra_ld) + body
 
 
 def field(label, name, value, kind="number", attrs="", hint=""):
@@ -1328,12 +1330,183 @@ def page_tax():
 <li><b>Beverly Hills, West Hollywood, Malibu and unincorporated areas like Marina del Rey:</b> no city transfer tax. Only the county's 0.11%.</li>
 <li><b>Everyone:</b> LA County charges $1.10 per $1,000 (0.11%).</li>
 </ul>
+<h2>Calculator by city</h2>
+<div class="toolchips">{"".join(f'<a href="{tax_city_path(x)}">{ICONS["tax"]}{e(TAX_CITY[x]["short"])}</a>' for x in TAX_CITY)}</div>
 <p>Who pays is negotiable. In LA the seller customarily pays transfer taxes, but it's a term in the contract. This calculator estimates taxes only. It skips exemptions, escrow, title and commission. Read more in <a href="/guide/measure-ula-mansion-tax-2026/">Measure ULA in 2026</a>.</p>
 <p class="sources">Sources: <a href="https://finance.lacity.gov/faq/measure-ula">LA Office of Finance</a>, <a href="https://santamonica.gov/documentary-transfer-tax-real-property-transfer-tax">City of Santa Monica</a>, <a href="https://www.culvercity.gov/Services/Make-a-Payment/Real-Property-Transfer-Tax">City of Culver City</a>, <a href="https://weho.org/city-government/city-departments/finance-and-technology-services/taxes/property-taxes">City of West Hollywood</a>, <a href="https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes">LA County Registrar-Recorder</a>.</p>
 </div>"""
     return tool_shell("transfer-tax", "LA Transfer Tax & Measure ULA Calculator (2026)",
                       "Estimate transfer taxes on a sale in the City of LA, Santa Monica, Culver City, Beverly Hills, WeHo or Malibu, including the Measure ULA mansion tax cliff.",
                       inner, preset="sell", msg="Can you run my net proceeds for a sale at ")
+
+
+# ------------------------------------------------------------------ transfer tax, one page per city
+def tax_calc(p, c):
+    """Mirror of the calculator in assets/tools.js. Returns (county, city, ula, total)."""
+    county = math.ceil(p / 500) * 0.55
+    city = ula = 0.0
+    if c == "los-angeles":
+        city = math.ceil(p / 500) * 2.25
+        ula = p * 0.055 if p >= 10900000 else p * 0.04 if p > 5400000 else 0
+    elif c == "santa-monica":
+        city = p * (0.056 if p >= 8000000 else 0.006 if p >= 5000000 else 0.003)
+    elif c == "culver-city":
+        lo = 0
+        for hi, r in [(1500000, 0.0045), (3000000, 0.015), (10000000, 0.03), (float("inf"), 0.04)]:
+            if p > lo:
+                city += (min(p, hi) - lo) * r
+            lo = hi
+    return county, city, ula, county + city + ula
+
+
+TAX_CITY = {
+    "los-angeles": dict(
+        lede="What a sale in the City of LA pays: 0.45% city tax, 0.11% county tax, and Measure ULA of 4% or 5.5% above $5.4 million.",
+        h1="City of Los Angeles Transfer Tax & Measure ULA Calculator (2026)",
+        name="the City of Los Angeles", short="City of LA", price="3500000",
+        examples=[1500000, 3000000, 5400000, 5500000, 10900000],
+        rule="The City of Los Angeles charges 0.45% on every sale. On top of that, Measure ULA charges 4% of the full price on sales above $5.4 million and 5.5% at $10.9 million and up, for sales closing July 1, 2026 or later. The thresholds adjust every July 1. LA County adds 0.11%.",
+        cliff="Because Measure ULA applies to the whole price, a sale just over $5.4 million can net the seller less than a sale just under it. The calculator flags that zone.",
+        extra="Pacific Palisades homes lost in the January 2025 fire can be exempt from Measure ULA when the owner at the time of the fire sells (Prop TE). Check the box in the calculator to see the difference.",
+        ula_a="Yes. Measure ULA applies to sales in the City of Los Angeles: 4% of the full price above $5.4 million and 5.5% at $10.9 million and up (thresholds for sales closing July 1, 2026 or later).",
+        where="Brentwood, Bel Air, Pacific Palisades, Venice, Westwood, Mar Vista, Hollywood, the Hollywood Hills, Silver Lake and most of the San Fernando Valley are all inside the City of Los Angeles, even where the mailing address says something else.",
+        src=[("LA Office of Finance", "https://finance.lacity.gov/faq/measure-ula")],
+    ),
+    "santa-monica": dict(
+        lede="What a sale in Santa Monica pays: a city tax of 0.3%, 0.6% or 5.6% of the full price, plus 0.11% county tax.",
+        h1="Santa Monica Transfer Tax Calculator (2026)",
+        name="Santa Monica", short="Santa Monica", price="3000000",
+        examples=[2000000, 4900000, 5200000, 7900000, 8500000],
+        rule="Santa Monica charges one city rate on the full sale price: 0.3% under $5 million, 0.6% from $5 million, and 5.6% at $8 million and up. LA County adds 0.11%.",
+        cliff="Because each rate applies to the whole price, crossing $5 million or $8 million raises the tax on every dollar. A sale just over $8 million can net the seller less than one just under it. The calculator flags that zone.",
+        extra="",
+        ula_a="No. Measure ULA is a City of Los Angeles tax. Santa Monica has its own top tier instead: 5.6% of the full price at $8 million and up.",
+        where="Santa Monica is its own city with its own transfer tax, rent control and school district (Santa Monica-Malibu Unified). Brentwood and Pacific Palisades next door are in the City of LA.",
+        src=[("City of Santa Monica", "https://santamonica.gov/documentary-transfer-tax-real-property-transfer-tax")],
+    ),
+    "culver-city": dict(
+        lede="What a sale in Culver City pays under Measure RE's brackets, from 0.45% to 4%, plus 0.11% county tax.",
+        h1="Culver City Transfer Tax Calculator (Measure RE, 2026)",
+        name="Culver City", short="Culver City", price="2000000",
+        examples=[1200000, 2000000, 3000000, 5000000, 12000000],
+        rule="Culver City's Measure RE works in brackets, like income tax. Each rate applies only to the part of the price inside its bracket: 0.45% up to $1.5 million, 1.5% from $1.5 to $3 million, 3% from $3 to $10 million, and 4% above $10 million. LA County adds 0.11%.",
+        cliff="Brackets mean there is no cliff in Culver City. Crossing a bracket line only raises the rate on the dollars above it. The city can adjust the bracket lines for inflation, so confirm the current lines with Culver City before closing.",
+        extra="",
+        ula_a="No. Measure ULA is a City of Los Angeles tax. Culver City has its own bracketed tax, Measure RE.",
+        where="Culver City is its own city. Neighbors like Mar Vista, Palms and the Fox Hills area around it are partly City of LA, so check the exact address.",
+        src=[("City of Culver City", "https://www.culvercity.gov/Services/Make-a-Payment/Real-Property-Transfer-Tax")],
+    ),
+    "beverly-hills": dict(
+        lede="What a sale in the City of Beverly Hills pays: no city transfer tax and no Measure ULA, only the county's 0.11%.",
+        h1="Beverly Hills Transfer Tax Calculator (2026)",
+        name="Beverly Hills", short="Beverly Hills", price="6000000",
+        examples=[3000000, 6000000, 12000000, 25000000],
+        rule="The City of Beverly Hills has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).",
+        cliff="",
+        extra="Many 90210 addresses above Sunset, in the Beverly Hills Post Office area, are in the City of Los Angeles, not the City of Beverly Hills. Those sales pay the City of LA's 0.45% plus Measure ULA. On a $10 million sale that difference is more than $500,000, so confirm the city before pricing.",
+        ula_a="No. Measure ULA only applies inside the City of Los Angeles. Homes in the City of Beverly Hills pay only the county's 0.11%. Beverly Hills Post Office addresses with a 90210 ZIP are often City of LA and do pay it.",
+        where="The City of Beverly Hills covers the flats and the area just north of Sunset. The hills above it with 90210 addresses (Beverly Hills Post Office) are mostly City of Los Angeles.",
+        src=[("LA County Registrar-Recorder", "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes")],
+    ),
+    "west-hollywood": dict(
+        lede="What a sale in West Hollywood pays: no city transfer tax and no Measure ULA, only the county's 0.11%.",
+        h1="West Hollywood Transfer Tax Calculator (2026)",
+        name="West Hollywood", short="West Hollywood", price="2000000",
+        examples=[1200000, 2000000, 4000000, 8000000],
+        rule="West Hollywood has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).",
+        cliff="",
+        extra="The Hollywood Hills above West Hollywood and the streets on its edges are City of Los Angeles, which charges 0.45% plus Measure ULA. Confirm the city for the exact address.",
+        ula_a="No. Measure ULA only applies inside the City of Los Angeles. West Hollywood sales pay only the county's 0.11%.",
+        where="West Hollywood is its own city with its own rent stabilization. The Hollywood Hills, Hollywood and Beverly Grove around it are City of LA.",
+        src=[("City of West Hollywood", "https://weho.org/city-government/city-departments/finance-and-technology-services/taxes/property-taxes"), ("LA County Registrar-Recorder", "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes")],
+    ),
+    "malibu": dict(
+        lede="What a sale in Malibu pays: no city transfer tax and no Measure ULA, only the county's 0.11%.",
+        h1="Malibu Transfer Tax Calculator (2026)",
+        name="Malibu", short="Malibu", price="5000000",
+        examples=[3000000, 6000000, 12000000, 30000000],
+        rule="The City of Malibu has no city transfer tax and no Measure ULA. A sale pays only LA County's tax of $1.10 per $1,000 (0.11%).",
+        cliff="",
+        extra="Pacific Palisades, next door, is in the City of Los Angeles and pays 0.45% plus Measure ULA. Some areas outside Malibu's city limits are unincorporated LA County, which also pays only the 0.11%.",
+        ula_a="No. Measure ULA only applies inside the City of Los Angeles. Malibu sales pay only the county's 0.11%.",
+        where="Malibu is its own city. Pacific Palisades and Topanga are not: the Palisades is City of LA and most of Topanga is unincorporated county.",
+        src=[("LA County Registrar-Recorder", "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes")],
+    ),
+    "la-county": dict(
+        lede="What a sale in unincorporated LA County pays, from Marina del Rey to Topanga: only the county's 0.11%.",
+        h1="Unincorporated LA County Transfer Tax Calculator (2026)",
+        name="unincorporated Los Angeles County", short="Unincorporated LA County", price="2500000",
+        examples=[1500000, 3000000, 6000000],
+        rule="Areas that belong to no city, like Marina del Rey, Ladera Heights and most of Topanga, pay only LA County's transfer tax of $1.10 per $1,000 (0.11%). No city tax and no Measure ULA.",
+        cliff="",
+        extra="",
+        ula_a="No. Measure ULA only applies inside the City of Los Angeles.",
+        where="Marina del Rey sits between Venice and Playa del Rey but belongs to no city. The county runs it directly.",
+        src=[("LA County Registrar-Recorder", "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes")],
+    ),
+}
+TAX_KEY = {slug(k): k for k in CITIES}
+
+
+def tax_city_path(c):
+    return f"/tools/transfer-tax/{c}/"
+
+
+def page_tax_city(c):
+    k, T = TAX_KEY[c], TAX_CITY[c]
+    path = tax_city_path(c)
+    opts = "".join(f'<option value="{slug(x)}"{" selected" if slug(x) == c else ""}>{e(v["label"])}</option>' for x, v in CITIES.items())
+    money = lambda n: f"${n:,.0f}"
+    rows = ""
+    for p in T["examples"]:
+        co, ci, u, tot = tax_calc(p, c)
+        rows += f"<tr><th>{money(p)}</th><td>{money(co + ci)}</td>" + (f"<td>{money(u) if u else 'None'}</td>" if c == "los-angeles" else "") + f"<td><b>{money(tot)}</b></td><td>{tot / p * 100:.2f}%</td></tr>"
+    ula_h = "<th>Measure ULA</th>" if c == "los-angeles" else ""
+    table = f'<div class="cmp-table"><table><thead><tr><th>Sale price</th><th>City and county tax</th>{ula_h}<th>Total</th><th>Share of price</th></tr></thead><tbody>{rows}</tbody></table></div>'
+    hoods = [h for h in ORDER if h["city"] == k]
+    chips = "".join(f'<a href="/neighborhoods/{h["slug"]}/">{e(h["name"])}</a>' for h in hoods)
+    others = "".join(f'<a href="{tax_city_path(x)}">{ICONS["tax"]}{e(TAX_CITY[x]["short"])}</a>' for x in TAX_CITY if x != c)
+    ex = T["examples"][len(T["examples"]) // 2]
+    exco, exci, exu, extot = tax_calc(ex, c)
+    qa = [
+        (f"What is the transfer tax in {T['short']}?", T["rule"]),
+        (f"How much is the transfer tax on a {money(ex)} sale in {T['short']}?", f"About {money(extot)} in total, or {extot / ex * 100:.2f}% of the price" + (f", including {money(exu)} of Measure ULA" if exu else "") + ". It's an estimate before any exemptions."),
+        (f"Does Measure ULA apply in {T['short']}?", T["ula_a"]),
+        (f"Who pays the transfer tax in {T['short']}?", "In LA County the seller customarily pays the city and county transfer taxes, but who pays is a term in the purchase contract and can be negotiated."),
+        (f"Who can run the exact numbers for my sale in {T['short']}?", f"Nathaniel Grivas, REALTOR® (DRE #02410660) with The Brodsky Group at Compass Beverly Hills runs a free net sheet for any address: transfer taxes, Measure ULA where it applies, and typical selling costs. Call or text 310-269-5541."),
+    ]
+    srcs = ", ".join(f'<a href="{u}">{e(n)}</a>' for n, u in T["src"] + ([("LA County Registrar-Recorder", "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes")] if not any("lavote" in u for _, u in T["src"]) else []))
+    paras = "".join(f"<p>{e(x)}</p>" for x in (T["rule"], T["cliff"], T["extra"], T["where"]) if x)
+    hood_block = f'<h2>Neighborhoods in {e(T["short"])}</h2><div class="taglinks">{chips}</div>' if chips else ""
+    inner = f"""<div class="calc" id="taxcalc" data-city="{c}">
+<form class="inputs" onsubmit="return false">
+{field("Sale price", "price", T["price"], "text", 'data-money')}
+<label class="fld"><span>Where is the property?</span><select name="city">{opts}</select><small>Not sure which city an address is in? Check the <a href="/tools/la-rules/">city guide</a>.</small></label>
+<label class="chk" id="teRow"><input type="checkbox" name="te"> Palisades Fire home sold by its January 2025 owner (Prop TE)</label>
+</form>
+<div class="out">
+<div class="bigline"><span>Total transfer taxes</span><b id="tTotal">$0</b><small id="tRate"></small></div>
+<table class="rows"><tbody id="tRows"></tbody></table>
+<div class="bigline net"><span>Sale price minus transfer taxes</span><b id="tNet">$0</b></div>
+<div class="warn" id="tWarn" hidden></div>
+</div>
+</div>
+<div class="body narrow notes">
+<h2>How the transfer tax works in {e(T["short"])}</h2>
+{paras}
+<h2>What a sale costs at common prices</h2>
+{table}
+<p class="fine">Estimates of transfer taxes only, before exemptions. Escrow, title and commission are separate.</p>
+{hood_block}
+<h2>Other cities</h2>
+<div class="toolchips"><a href="/tools/transfer-tax/">{ICONS["tax"]}All cities</a>{others}</div>
+<p class="sources">Sources: {srcs}.</p>
+</div>"""
+    desc = f"Free {T['short']} transfer tax calculator for 2026: what a sale pays in city and county transfer tax" + (" and Measure ULA" if c == "los-angeles" else "") + ", with examples at common prices."
+    return tool_shell("transfer-tax", T["h1"], desc, inner, preset="sell", msg="Can you run my net proceeds for a sale at ",
+                      path=path, t=T["h1"], d=T["lede"],
+                      crumbs=f'<a href="/tools/transfer-tax/">Transfer tax calculator</a> / {e(T["short"])}',
+                      extra_ld=ld(v8.faq_ld(qa))).replace("</main>", v8.faq_html(qa, f"{T['short']} transfer tax: common questions") + "\n</main>", 1)
 
 
 def page_mortgage():
@@ -1518,7 +1691,7 @@ def page_vs(sa, sb):
                  f'<tr><th></th><td><b>{e(a)}</b></td><td><b>{e(b)}</b></td></tr>'
                  + cr("Jurisdiction", "label") + cr("Transfer tax", "transfer") + cr("Measure ULA", "ula") + cr("Rent control", "rent") + cr("Public schools", "schools")
                  + "</tbody></table></div>")
-    taxlinks = "".join(f'<a href="/tools/transfer-tax/?city={slug(c)}">{ICONS["tax"]}Transfer tax in {e(CITIES[c]["short"])}</a>' for c in dict.fromkeys([A["city"], B["city"]]))
+    taxlinks = "".join(f'<a href="{tax_city_path(slug(c))}">{ICONS["tax"]}Transfer tax in {e(CITIES[c]["short"])}</a>' for c in dict.fromkeys([A["city"], B["city"]]))
     fit = "".join(f"""<div><h3><a href="/neighborhoods/{h['slug']}/">{e(h['name'])}</a></h3><div class="fitgrid">
 <div class="fit yes"><b>Good fit if</b><p>{e(h['fit'])}</p></div><div class="fit no"><b>Think twice if</b><p>{e(h['skip'])}</p></div></div></div>""" for h in (A, B))
     know = "".join(f"""<div><h3>In {e(h['name'])}</h3><dl>{"".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in h['know'][:4])}</dl></div>""" for h in (A, B))
@@ -1619,7 +1792,7 @@ def page_rules():
         hs = [h for h in ORDER if h["city"] == k]
         links = "".join(f'<a href="{r}neighborhoods/{h["slug"]}/">{e(h["name"])}</a>' for h in hs)
         dl = "".join(f'<dt>{n}</dt><dd>{e(c[f])}</dd>' for n, f in rows)
-        cards += f'<div class="citycard"><h3>{e(c["label"])}</h3><dl>{dl}</dl><div class="chips">{links}</div><a class="btn small" href="/tools/transfer-tax/?city={slug(k)}">Run a sale here</a></div>'
+        cards += f'<div class="citycard"><h3>{e(c["label"])}</h3><dl>{dl}</dl><div class="chips">{links}</div><a class="btn small" href="{tax_city_path(slug(k))}">Run a sale here</a></div>'
     inner = f"""<div class="body narrow" style="margin-bottom:28px">
 <p>Los Angeles County has 88 cities, and the Westside alone has five of them sitting next to each other. Beverly Hills, Santa Monica, Culver City, West Hollywood and Malibu each set their own transfer taxes, rent control and schools. Brentwood, Bel Air, Venice, Pacific Palisades and the Valley are all inside the City of LA. Marina del Rey belongs to no city at all.</p>
 <p>That's how two homes a block apart can owe very different taxes at sale, follow different rent rules and feed into different school districts. A few that catch people:</p>
@@ -2816,7 +2989,7 @@ def main():
     posts = load_posts()
     pages = {
         "/": page_home(posts), "/neighborhoods/": page_explore(), "/tools/": page_tools(),
-        "/tools/neighborhood-quiz/": page_quiz(), "/tools/transfer-tax/": page_tax(), "/tools/mortgage/": page_mortgage(),
+        "/tools/neighborhood-quiz/": page_quiz(), "/tools/transfer-tax/": page_tax(), **{tax_city_path(c): page_tax_city(c) for c in TAX_CITY}, "/tools/mortgage/": page_mortgage(),
         "/tools/rent-vs-buy/": page_rvb(), "/tools/compare/": page_compare(), "/tools/la-rules/": page_rules(),
         "/listings/": page_listings(), "/market-temperature/": page_market(), "/about/": page_about(), "/news/": page_news(), "/privacy/": page_privacy(),
         "/homes/3721-evans/": page_featured("evans"), "/homes/616-fuller/": page_featured("fuller"),
@@ -3072,7 +3245,7 @@ def home_md(posts):
         "He represents buyers, sellers, landlords and developers with The Brodsky Group at Compass Beverly Hills. "
         "His work covers pricing and listing prep, competitive offers, leasing, new construction, teardown and lot analysis, ADU feasibility and off-market deals.", "",
         "## Neighborhood guides", ""] + [f"- [{h['name']}]({SITE}/neighborhoods/{h['slug']}/): {h['line']}" for h in ORDER] + [
-        "", "## Tools", ""] + [f"- [{t}]({SITE}/tools/{s_}/): {d}" for s_, t, d, _ in TOOLS] + [
+        "", "## Tools", ""] + [f"- [{t}]({SITE}/tools/{s_}/): {d}" for s_, t, d, _ in TOOLS] + [f"- [{TAX_CITY[c]['h1']}]({SITE}{tax_city_path(c)}): {TAX_CITY[c]['lede']}" for c in TAX_CITY] + [
         "", "## Articles", ""] + [f"- [{p['title']}]({SITE}/guide/{p['slug']}/): {p['description']}" for p in posts]
     return "\n".join(out) + "\n"
 
@@ -3137,7 +3310,7 @@ def llms_txt(posts):
     if JOURNAL:
         lines += ["", "## LA News: daily Los Angeles news and openings", "", f"- [Today, this week and this month]({SITE}/news/)"]
         lines += [f"- [{j['title']}]({SITE}/journal/{j['date']}/) ({j['date']}): {j['dek']}" for j in JOURNAL[:30]]
-    lines += ["", "## Tools", ""] + [f"- [{t}]({SITE}/tools/{s}/): {d}" for s, t, d, _ in TOOLS]
+    lines += ["", "## Tools", ""] + [f"- [{t}]({SITE}/tools/{s}/): {d}" for s, t, d, _ in TOOLS] + [f"- [{TAX_CITY[c]['h1']}]({SITE}{tax_city_path(c)}): {TAX_CITY[c]['rule']}" for c in TAX_CITY]
     lines += ["", "## Articles", ""] + [f"- [{p['title']}]({SITE}/guide/{p['slug']}/): {p['description']}" for p in posts]
     return "\n".join(lines) + "\n"
 
