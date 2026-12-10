@@ -3105,6 +3105,9 @@ def export_deploy(pages, today):
     for j in (out / "assets").glob("*.json"):
         j.write_text(flat(j.read_text()))
     shutil.copytree(DIST / "img", out / "img")
+    # unlisted pitch page: static files, kept out of the sitemap and search
+    if (ROOT / "ads-plan").exists():
+        shutil.copytree(ROOT / "ads-plan", out / "ads-plan")
     for u, t in pages.items():
         f = out / ("index.html" if u == "/" else u.strip("/") + ".html")
         f.parent.mkdir(parents=True, exist_ok=True)
@@ -3117,6 +3120,7 @@ def export_deploy(pages, today):
         "headers": [
             {"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
             {"source": "/img/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000"}]},
+            {"source": "/ads-plan(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive"}]},
         ],
         "redirects": [{"source": "/", "has": [{"type": "host", "value": "nathanielgrivas.vercel.app"}], "destination": "/links", "permanent": False}] + redirects(pages),
     }, indent=2))
