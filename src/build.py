@@ -2320,10 +2320,10 @@ def page_listings():
 {featured_section("Featured homes", "Watch the films")}
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="head"><div><p class="eyebrow">Now available</p><h2 class="h2">More for sale and lease</h2></div></div>
-<div class="grid">{"".join(prop_card(k, r) for k in ACTIVE if k not in FEATURED)}</div></div></section>
+<div class="grid">{"".join(prop_card(k, r) for k in ACTIVE if k not in ("evans", "fuller"))}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="head"><div><p class="eyebrow">Track record</p><h2 class="h2">Closed</h2></div></div>
-<div class="grid">{"".join(prop_card(k, r) for k in SOLD if k not in FEATURED)}</div></div></section>
+<div class="grid">{"".join(prop_card(k, r) for k in SOLD if k not in ("evans", "fuller"))}</div></div></section>
 {reviews_band(False, "What sellers say")}
 {lead_band("Be first on the list", "Coming-soon and off-market homes reach his list first.", first="buy")}
 </main>
@@ -3319,7 +3319,7 @@ def llms_txt(posts):
     for k in ACTIVE + SOLD:
         p_ = PROPS[k]
         rep_ = f", represented the {p_['rep'].lower()}" if p_.get("rep") else ""
-        lines.append(f"- [{p_['addr']}, {p_['area']}]({SITE + p_['page'] if p_.get('page') else p_.get('site') or p_['url']}): {p_['tag']}, {p_['price']}{p_.get('per', '')}{rep_}" + (" (video tour on the page)" if k in FEATURED else (f". {DEAL_PAGES[k]['ai']}" if k in DEAL_PAGES else "")))
+        lines.append(f"- [{p_['addr']}, {p_['area']}]({SITE + p_['page'] if p_.get('page') else p_.get('site') or p_['url']}): {p_['tag']}, {p_['price']}{p_.get('per', '')}{rep_}" + (" (video tour on the page)" if k in ("evans", "fuller") else (f". {DEAL_PAGES[k]['ai']}" if k in DEAL_PAGES else "")))
     lines += ["", "## Neighborhoods he works in (each page: satellite map, photos, places, rules, FAQ)", ""]
     lines += [f"- [{h['name']}]({SITE}/neighborhoods/{h['slug']}/): {h['line']} {CITIES[h['city']]['label']}, ZIP {h['zips']}." for h in ORDER]
     lines += ["", f"## Neighborhood comparisons ({len(VS)} side-by-side pages: price level, city rules, schools, housing, daily life)", "",
