@@ -738,7 +738,7 @@ def page_home(posts):
     body = f"""{nav(path, "home")}
 <main>
 <section class="face-hero" aria-label="Nathaniel Grivas, West Los Angeles REALTOR">
-<figure class="fh-me"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 100vw, 42vw" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></figure>
+<figure class="fh-me"><picture><source media="(max-width:860px)" srcset="/img/nate-hero-m-900.jpg 900w, /img/nate-hero-m-1300.jpg 1300w" sizes="100vw"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 100vw, 42vw" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></picture></figure>
 <div class="fh-copy">
 <p class="kick">The Brodsky Group at Compass Beverly Hills</p>
 <h1><span class="lh-name">Nathaniel Grivas</span><span class="lh-sub">West Los Angeles REALTOR&reg;</span></h1>

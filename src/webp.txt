@@ -23,6 +23,8 @@
 /img/lanark.jpg
 /img/nate-about.jpg
 /img/nate-hero-800.jpg
+/img/nate-hero-m-1300.jpg
+/img/nate-hero-m-900.jpg
 /img/nate-hero.jpg
 /img/nate-sm.jpg
 /img/nate.jpg

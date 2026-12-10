@@ -2202,3 +2202,29 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 @media (max-width:700px){.vs-tiles,.vs-fit,.vs-know,.vs-row{grid-template-columns:minmax(0,1fr)}}
 .tile .aer-g img{position:static;inset:auto;width:var(--ts);height:var(--ts)}
 .vs-tiles .tile{aspect-ratio:16/9}
+/* phone hero, Dec 2026: full-bleed portrait with the name, pitch and address box over it */
+@media(max-width:860px){
+  .face-hero{display:block!important;position:relative;min-height:0!important;overflow:hidden}
+  .fh-me{position:absolute!important;left:0;right:0;top:0;height:min(150vw,92svh)!important;max-height:none!important;aspect-ratio:auto!important;margin:0}
+  .fh-me picture{display:block;position:absolute;inset:0}
+  .fh-me img{object-position:50% 0%!important}
+  .fh-me::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,12,11,.22) 0%,rgba(13,12,11,0) 12%,rgba(13,12,11,0) 44%,rgba(13,12,11,.78) 62%,rgba(13,12,11,.95) 80%,#0d0c0b 94%)}
+  .fh-copy{position:relative;z-index:1;padding:calc(min(150vw,92svh) - 290px) max(5vw,18px) 44px!important}
+  .face-hero .fh-copy>.kick{display:none}
+  .face-hero h1{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+  .face-hero .lh-name{font-size:clamp(40px,11.5vw,52px)!important;line-height:.95;margin-top:10px}
+  .face-hero .lh-sub{margin-top:10px;font-size:11px;letter-spacing:.26em;color:rgba(255,255,255,.82)}
+  .fh-lede{font-size:15.5px!important;line-height:1.5;margin-top:12px!important;color:rgba(255,255,255,.86)}
+  .fh-addr{flex-direction:row!important;margin-top:18px!important;border-color:rgba(255,255,255,.7)}
+  .fh-addr input{min-height:52px!important;padding:0 14px;font-size:16px}
+  .fh-addr .btn.lux.solid{min-height:52px!important;padding:0 14px!important;font-size:11px;letter-spacing:.12em;white-space:nowrap}
+  .face-hero .fh-alt{display:none}
+  .fh-trust{margin-top:18px}
+  .fh-team{margin-top:34px}
+}
+@media(max-width:360px){.fh-addr{flex-direction:column!important}}
+@media(max-width:560px){
+  .lp-end-in .lh-cta,.lp-end-in .cta-row{display:grid!important;grid-template-columns:1fr;gap:10px;width:100%}
+  .lp-end-in .btn{width:100%;white-space:nowrap}
+}
+@media(max-width:560px){.btn.lux{white-space:nowrap;letter-spacing:.11em;padding-left:10px;padding-right:10px}}
