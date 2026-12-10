@@ -695,7 +695,7 @@ Track record
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
+[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 Next door
 

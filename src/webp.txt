@@ -1,4 +1,12 @@
 /img/edgecliffe.jpg
+/img/edgecliffe/e01.jpg
+/img/edgecliffe/e02.jpg
+/img/edgecliffe/e03.jpg
+/img/edgecliffe/e04.jpg
+/img/edgecliffe/e05.jpg
+/img/edgecliffe/e06.jpg
+/img/edgecliffe/e07.jpg
+/img/edgecliffe/e08.jpg
 /img/evans.jpg
 /img/evans/loop-800.jpg
 /img/evans/loop.jpg

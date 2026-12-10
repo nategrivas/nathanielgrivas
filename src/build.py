@@ -70,7 +70,7 @@ PROPS = {
     "zelzah": dict(tag="Coming soon", price="$599K", addr="5142 Zelzah Ave #26", area="Encino", spec="2 beds, 3 baths, 1,304 sq ft",
                    img="zelzah.jpg", url="https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/"),
     "edgecliffe": dict(tag="For lease", price="$6,995", per="/mo", addr="1436 Edgecliffe Dr #103", area="Silver Lake", spec="4 beds, 4.5 baths, 2,600 sq ft",
-                       img="edgecliffe.jpg", url="https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/"),
+                       img="edgecliffe.jpg", url="https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/", page="/homes/1436-edgecliffe/"),
     "fuller": dict(tag="Sold", price="$3.275M", addr="616 N Fuller Ave", area="Fairfax District", rep="Buyer & seller", sold=True,
                    img="fuller.jpg", url="https://www.compass.com/homedetails/616-N-Fuller-Ave-Los-Angeles-CA-90036/2072900371372293281_lid/", page="/homes/616-fuller/"),
     "lanark": dict(tag="Sold", price="$1.155M", addr="18748 Lanark St", area="Reseda", rep="Seller", sold=True,
@@ -318,6 +318,14 @@ EVANS_PHOTOS = [
     ("p41", "Main rooftop at dusk with the fire pit lit"), ("p32", "ADU kitchen and living room"), ("p40", "ADU private rooftop deck"),
 ]
 
+EDGE_PHOTOS = [
+    ("e01", "1436 Edgecliffe Dr from the street"), ("e02", "The view toward the Hollywood Sign"),
+    ("e03", "Deck with views over Silver Lake"), ("e04", "The building from Edgecliffe Dr"),
+    ("e05", "Living level with wide-plank floors and an open stair"), ("e06", "Living room (virtually staged)"),
+    ("e07", "Dining area (virtually staged)"), ("e08", "Living and dining with the kitchen beyond (virtually staged)"),
+]
+GALLERIES = {"evans": ("evans", EVANS_PHOTOS), "edgecliffe": ("edgecliffe", EDGE_PHOTOS)}
+
 FEATURED = {
     "evans": dict(
         title="3721 Evans St W", where="Los Feliz, Los Angeles, CA 90027", status="For sale", price="$4,800,000",
@@ -338,6 +346,16 @@ FEATURED = {
         poster="/img/fuller.jpg", vimeo="1180538967", film_len="1:00",
         compass="https://www.compass.com/homedetails/616-N-Fuller-Ave-Los-Angeles-CA-90036/2072900371372293281_lid/",
         credit="Sold by Nathaniel Grivas of The Brodsky Group at Compass"),
+    "edgecliffe": dict(
+        title="1436 Edgecliffe Dr, Unit 103", where="Silver Lake, Los Angeles, CA 90026", status="For lease", price="$6,995/mo",
+        stats=[("4", "Bedrooms"), ("4.5", "Bathrooms"), ("2,600", "Sq ft"), ("3", "Garage spaces")],
+        line="A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Available now.",
+        body=["A brand-new townhome on Edgecliffe Drive in Silver Lake. Four bedrooms and four and a half baths sit across about 2,600 square feet, with wide-plank floors, an open stair and big windows that pull in the light.",
+              "Views run across Silver Lake to the hills and the Hollywood Sign, and a deck takes them in. Three garage spaces come with the home.",
+              "Minutes from Sunset Junction, the Silver Lake Reservoir and Echo Park Lake. Available now at $6,995 a month."],
+        poster="/img/edgecliffe/e01.jpg", ldtype="Accommodation",
+        compass="https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/",
+        credit="Listed by Nathaniel Grivas of The Brodsky Group at Compass"),
 }
 
 
@@ -2119,9 +2137,15 @@ def page_featured(k):
     f = FEATURED[k]
     p_ = PROPS[k]
     path = p_["page"]
-    other = "fuller" if k == "evans" else "evans"
+    other = {"evans": "edgecliffe", "fuller": "evans", "edgecliffe": "evans"}[k]
     o = FEATURED[other]
-    film = film_evans(True) if k == "evans" else film_fuller()
+    if k == "evans":
+        film = film_evans(True)
+    elif k == "fuller":
+        film = film_fuller()
+    else:
+        film = (f'<div class="film" style="aspect-ratio:3/2"><img src="{f["poster"]}" alt="{e(f["title"])} from the street" '
+                f'width="1600" height="1102" fetchpriority="high"></div>')
     stats = "".join(f'<div><b>{e(v)}</b><span>{e(l)}</span></div>' for v, l in f["stats"])
     body_p = "".join(f"<p>{e(x)}</p>" for x in f["body"])
     links = ""
@@ -2129,9 +2153,10 @@ def page_featured(k):
         links += f'<a class="btn lux" href="{f["site"]}" rel="noopener">{f["site"].split("//")[1].strip("/")} &#8599;</a>'
     links += f'<a class="btn lux" href="{f["compass"]}" rel="noopener">View on Compass &#8599;</a>'
     gal = ""
-    if k == "evans":
-        figs = "".join(f'<button type="button" class="g" data-full="/img/evans/{pid}.jpg" data-alt="{e(alt)}" aria-label="View photo: {e(alt)}"><img src="/img/evans/{pid}.jpg" alt="{e(alt)}" loading="lazy" width="1600" height="1067"></button>' for pid, alt in EVANS_PHOTOS)
-        all_ = "".join(f'<i data-full="/img/evans/{pid}.jpg" data-alt="{e(alt)}"></i>' for pid, alt in EVANS_PHOTOS)
+    if k in GALLERIES:
+        gd, gp = GALLERIES[k]
+        figs = "".join(f'<button type="button" class="g" data-full="/img/{gd}/{pid}.jpg" data-alt="{e(alt)}" aria-label="View photo: {e(alt)}"><img src="/img/{gd}/{pid}.jpg" alt="{e(alt)}" loading="lazy" width="1600" height="1067"></button>' for pid, alt in gp)
+        all_ = "".join(f'<i data-full="/img/{gd}/{pid}.jpg" data-alt="{e(alt)}"></i>' for pid, alt in gp)
         gal = f'<section class="band lux-band"><div class="wrap"><div class="lux-head"><p class="kick">Gallery</p><h2>Inside {e(f["title"])}</h2></div><div class="hgal" data-gallery>{figs}<div hidden class="gall">{all_}</div></div></div></section>'
     cta_txt = "Schedule a showing" if f["status"] != "Sold" else "Get a result like this"
     body = f"""{nav(path, "listings")}
@@ -2144,7 +2169,7 @@ def page_featured(k):
 <p class="kick">{e(f["status"])} &middot; {e(f["where"].split(",")[0])}</p>
 <h1>{e(f["title"])}</h1>
 <p class="ht-where">{e(f["where"])}</p>
-<p class="ht-price">{"Sold for " if f["status"] == "Sold" else "Offered at "}{e(f["price"])}</p>
+<p class="ht-price">{"Sold for " if f["status"] == "Sold" else ("For lease at " if f["status"] == "For lease" else "Offered at ")}{e(f["price"])}</p>
 <div class="ht-stats">{stats}</div>
 <p class="ht-line">{e(f["line"])}</p>
 <div class="lh-cta">{f'<a class="btn lux solid" href="#lead" data-tabgo="v">{cta_txt}</a>' if f["status"] == "Sold" else f'<button type="button" class="btn lux solid" data-msg>{cta_txt}</button>'}<a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
@@ -2154,14 +2179,14 @@ def page_featured(k):
 <section class="band lux-band"><div class="wrap narrow ht-body"><p class="kick">The home</p>{body_p}</div></section>
 {gal}
 <section class="band lux-band"><div class="wrap"><div class="lux-head"><p class="kick">Also featured</p><h2><a class="plain" href="{PROPS[other]["page"]}">{e(o["title"])}</a></h2></div>
-<a class="also" href="{PROPS[other]["page"]}"><img src="{o["poster"]}" alt="{e(o["title"])}" loading="lazy"><span><small>{e(o["status"])} &middot; {e(o["price"])}</small><b>{e(o["title"])}</b>{e(o["line"])} <i>Watch the film &rarr;</i></span></a></div></section>
+<a class="also" href="{PROPS[other]["page"]}"><img src="{o["poster"]}" alt="{e(o["title"])}" loading="lazy"><span><small>{e(o["status"])} &middot; {e(o["price"])}</small><b>{e(o["title"])}</b>{e(o["line"])} <i>{"Watch the film" if (o.get("loop") or o.get("vimeo")) else "See the home"} &rarr;</i></span></a></div></section>
 {resources_band("Creative deals, real resources", "A $100M+ annual team behind every deal.")}
 {sale_review(PROPS[k]["page"]) if k == "fuller" else reviews_band(False, "What clients say")}
 {lead_band("Want a result like this?", "Start with what your home is worth.", first="value") if f["status"] == "Sold" else lead_band("Want a home like this?", "Ask about this one, or see what else fits before it goes public.", first="buy")}
 {'<div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" class="lb-x" aria-label="Close">&times;</button><button type="button" class="lb-p" aria-label="Previous photo">&lsaquo;</button><img alt=""><button type="button" class="lb-n" aria-label="Next photo">&rsaquo;</button><p class="lb-c"></p></div>' if gal else ''}
 </main>
 {foot(path)}"""
-    ld_ = {"@context": "https://schema.org", "@type": "SingleFamilyResidence", "name": f["title"], "url": SITE + path,
+    ld_ = {"@context": "https://schema.org", "@type": f.get("ldtype", "SingleFamilyResidence"), "name": f["title"], "url": SITE + path,
            "address": {"@type": "PostalAddress", "streetAddress": f["title"], "addressLocality": "Los Angeles", "addressRegion": "CA", "postalCode": f["where"][-5:]},
            "numberOfRooms": f["stats"][0][0], "floorSize": {"@type": "QuantitativeValue", "value": f["stats"][2][0].replace(",", ""), "unitCode": "FTK"},
            "image": SITE + f["poster"], "description": f["line"]}
@@ -2992,7 +3017,7 @@ def main():
         "/tools/neighborhood-quiz/": page_quiz(), "/tools/transfer-tax/": page_tax(), **{tax_city_path(c): page_tax_city(c) for c in TAX_CITY}, "/tools/mortgage/": page_mortgage(),
         "/tools/rent-vs-buy/": page_rvb(), "/tools/compare/": page_compare(), "/tools/la-rules/": page_rules(),
         "/listings/": page_listings(), "/market-temperature/": page_market(), "/about/": page_about(), "/news/": page_news(), "/privacy/": page_privacy(),
-        "/homes/3721-evans/": page_featured("evans"), "/homes/616-fuller/": page_featured("fuller"),
+        "/homes/3721-evans/": page_featured("evans"), "/homes/616-fuller/": page_featured("fuller"), "/homes/1436-edgecliffe/": page_featured("edgecliffe"),
         "/homes/18748-lanark/": page_deal("lanark"), "/homes/14757-hartland/": page_deal("hartland"),
         VALUE_URL: page_value(), BUY_URL: page_buy(), RENT_URL: page_rent(), "/neighborhoods/map/": page_pocketmap(),
     }
@@ -3180,7 +3205,7 @@ def text_twins(pages, posts):
 
 
 def llms_full(posts, mds):
-    keep = ["/", "/about/", "/home-value/", "/buy/", RENT_URL, MARKET_URL, "/listings/", "/homes/3721-evans/", "/homes/616-fuller/", "/homes/18748-lanark/", "/homes/14757-hartland/", "/neighborhoods/"] + \
+    keep = ["/", "/about/", "/home-value/", "/buy/", RENT_URL, MARKET_URL, "/listings/", "/homes/3721-evans/", "/homes/1436-edgecliffe/", "/homes/616-fuller/", "/homes/18748-lanark/", "/homes/14757-hartland/", "/neighborhoods/"] + \
            [f"/neighborhoods/{h['slug']}/" for h in ORDER] + [f"/guide/{p['slug']}/" for p in posts]
     parts = [llms_txt(posts), "\n\n# Full text of the main pages\n"]
     for u in keep:

@@ -40,9 +40,9 @@ Gallery
 
 Also featured
 
-## [616 N Fuller Ave](https://www.nathanielgrivas.com/homes/616-fuller)
+## [1436 Edgecliffe Dr, Unit 103](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
-[Sold · $3,275,000 616 N Fuller AveA three-level modern home with a pool in the Fairfax District. Nathaniel sold it with seller financing, representing both the sellers and the buyer. Watch the film →](https://www.nathanielgrivas.com/homes/616-fuller)
+[For lease · $6,995/mo 1436 Edgecliffe Dr, Unit 103A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Available now. See the home →](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 What you get
 
