@@ -17,7 +17,7 @@
       const d = new FormData(form);
       const name = (d.get('name') || '').trim();
       const email = (d.get('email') || '').trim();
-      if (!name || !/^\S+@\S+\.\S+$/.test(email)) { say('Add your name and a valid email so Nathaniel can reply.'); return; }
+      if (!name || !/^\S+@\S+\.\S+$/.test(email)) { say('Add your name and a valid email so Nathaniel can reply.'); if (window.NGfx) window.NGfx.shake(form); return; }
       const looking = d.getAll('looking').join(', ') || 'Not specified';
       const payload = { name, email, phone: d.get('phone') || '', looking, message: d.get('message') || '',
         page: location.pathname + location.search, _subject: (form.dataset.subject || 'Website lead') + ': ' + looking + ' (' + name + ')', _template: 'table',
@@ -25,7 +25,7 @@
       if (d.get('lender')) payload.lender_intro = 'Yes';
       const btn = form.querySelector('button[type=submit]');
       const label = btn.textContent;
-      btn.disabled = true; btn.textContent = 'Sending...';
+      btn.disabled = true; if (window.NGfx) window.NGfx.swap(btn, 'Sending...'); else btn.textContent = 'Sending...';
       try {
         const r = await fetch('https://formsubmit.co/ajax/' + form.dataset.to, {
           method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
@@ -35,9 +35,10 @@
         if (window.NG) window.NG.submitted();
         if (window.gtag) window.gtag('event', 'generate_lead', { form: form.dataset.subject || 'message' });
         say(form.dataset.ok ? form.dataset.ok.replace('{name}', name.split(' ')[0]) : 'Got it, ' + name.split(' ')[0] + '. Nathaniel will get back to you within a day.');
+        if (window.NGfx) window.NGfx.sent(form, 'Message sent. Nathaniel will get back to you within a day.');
       } catch (err) {
         say('This message could not be sent from here. Call or text 310-269-5541, or email nate.grivas@compass.com.');
-      } finally { btn.disabled = false; btn.textContent = label; }
+      } finally { btn.disabled = false; if (window.NGfx) window.NGfx.swap(btn, label); else btn.textContent = label; }
     });
   });
 
@@ -50,7 +51,7 @@
       const d = new FormData(form);
       const name = (d.get('name') || '').trim();
       const email = (d.get('email') || '').trim();
-      if (!/^\S+@\S+\.\S+$/.test(email)) { say('Add a valid email.'); return; }
+      if (!/^\S+@\S+\.\S+$/.test(email)) { say('Add a valid email.'); if (window.NGfx) window.NGfx.shake(form); return; }
       const btn = form.querySelector('button[type=submit]');
       btn.disabled = true;
       try {
@@ -63,6 +64,7 @@
         form.reset();
         if (window.gtag) window.gtag('event', 'sign_up', { method: 'newsletter' });
         say("You're on the list" + (name ? ', ' + name.split(' ')[0] : '') + '.');
+        if (window.NGfx) window.NGfx.sent(form, "You're on the list. First email arrives this week.");
       } catch (err) {
         say('That did not go through. Email nate.grivas@compass.com and he will add you.');
       } finally { btn.disabled = false; }
@@ -320,9 +322,9 @@
   }));
   const copy = reach.querySelector('[data-copy]');
   copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(copy.dataset.copy); copy.textContent = 'Copied'; }
+    try { await navigator.clipboard.writeText(copy.dataset.copy); if (window.NGfx) { window.NGfx.swap(copy, 'Copied'); window.NGfx.toast('Number copied'); } else copy.textContent = 'Copied'; }
     catch (e) { copy.textContent = copy.dataset.copy; }
-    setTimeout(() => { copy.textContent = 'Copy number'; }, 1800);
+    setTimeout(() => { if (window.NGfx) window.NGfx.swap(copy, 'Copy number'); else copy.textContent = 'Copy number'; }, 1800);
   });
 })();
 

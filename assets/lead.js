@@ -515,7 +515,7 @@ ${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you 
       const r = root.getBoundingClientRect();
       if (r.top < 60 || r.top > innerHeight * 0.5) root.scrollIntoView({ block: 'start', behavior: 'smooth' });
     };
-    const err = (t) => { const p = root.querySelector('.lf-err'); if (p) p.textContent = t; };
+    const err = (t) => { const p = root.querySelector('.lf-err'); if (p) p.textContent = t; if (t && window.NGfx) window.NGfx.shake(root); };
 
     const sendMain = async () => {
       const first = (A.name || '').split(' ')[0];
@@ -527,6 +527,7 @@ ${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you 
       if (window.NG) window.NG.submitted();
       if (window.gtag) window.gtag('event', 'generate_lead', { form: root.dataset.flow });
       if (window.fbq) window.fbq('track', 'Lead', { content_name: root.dataset.flow });
+      if (window.NGfx) window.NGfx.sent(root, 'Request sent. Nathaniel will reach out today.');
       return first;
     };
     let detailsSent = false;
@@ -596,7 +597,7 @@ ${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you 
           if (!okP && !okE) { err('Add a mobile number or an email so Nathaniel can reach you.'); return; }
           if (A.email && !okE) { err('Check the email, or leave it blank and use your number.'); return; }
           if (A.phone && !okP) { err('Check the number, or leave it blank and use your email.'); return; }
-          t.disabled = true; t.textContent = 'Sending...';
+          t.disabled = true; if (window.NGfx) window.NGfx.swap(t, 'Sending...'); else t.textContent = 'Sending...';
           try { await sendMain(); go(1); } catch (e) {
             t.disabled = false; t.textContent = s.btn;
             err(`That didn't go through from here. Call or text ${PHONE} and Nathaniel will take it from there.`);

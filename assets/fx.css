@@ -1,0 +1,225 @@
+/* Motion layer: micro-interactions added by fx.js. Every rule is scoped to html.fx (set by fx.js), so the site reads the same without it. */
+@property --fxa{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{--fx-ease:cubic-bezier(.2,.8,.2,1);--fx-pop:cubic-bezier(.3,1.6,.45,1);--fx-gold:#c9a45c}
+
+/* 1. 3D tilt with a light glare */
+.fx .fx-tilt{transform-style:preserve-3d;will-change:transform}
+.fx .fx-tilt.fx-on{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)!important;transition:transform .12s linear,box-shadow .3s!important;box-shadow:0 22px 50px rgba(26,22,18,.18)}
+.fx .fx-tilt.fx-off{transition:transform .6s var(--fx-ease),box-shadow .6s!important}
+.fx-glare{display:block;position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,250,240,.22),rgba(255,250,240,0) 55%)}
+.fx-on>.fx-glare{opacity:1}
+.fx .fx-cw{position:relative;display:flex;flex-direction:column}
+.fx .fx-cw>.card{flex:1}
+
+/* 2. Number pop-in */
+.fx-num{display:inline-flex;white-space:nowrap}
+fx-s.sr-only{display:block}
+.fx-num .fx-d{display:inline-block;opacity:0;transform:translateY(.55em) scale(.6);filter:blur(6px)}
+.fx-num.fx-go .fx-d{animation:fxPop .7s var(--fx-pop) both;animation-delay:calc(var(--i)*45ms + 80ms)}
+@keyframes fxPop{0%{opacity:0;transform:translateY(.55em) scale(.6);filter:blur(6px)}60%{opacity:1;filter:blur(0)}100%{opacity:1;transform:none;filter:blur(0)}}
+
+/* 3. Text state swap */
+.fx-sw{display:inline-flex;white-space:pre}
+.fx-sw>fx-c{display:inline-block;animation:fxSwap .42s var(--fx-ease) both;animation-delay:calc(var(--i)*16ms)}
+@keyframes fxSwap{from{opacity:0;transform:translateY(70%) rotateX(-70deg);filter:blur(4px)}to{opacity:1;transform:none;filter:blur(0)}}
+.fx-rot{display:inline-block;transition:opacity .35s,transform .45s var(--fx-ease),filter .35s}
+.fx-rot.fx-out{opacity:0;transform:translateY(-60%);filter:blur(6px)}
+.fx-rot.fx-pre{opacity:0;transform:translateY(60%);filter:blur(6px);transition:none}
+
+/* 4. Confetti canvas */
+.fx-confetti{position:fixed;inset:0;z-index:9998;pointer-events:none;width:100vw;height:100vh}
+
+/* 5. Gooey plus (FAQ) */
+.fx .faq-i summary::after{display:none}
+.fx-plus{position:relative;display:block;flex:none;width:30px;height:30px;margin-top:-3px}
+.fx-plus .fx-goo{display:block;position:absolute;inset:-6px;filter:url(#fx-goo)}
+.fx-plus .fx-goo fx-b{display:block;position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--cu);transform:scale(0);transition:transform .45s var(--fx-pop)}
+.fx-plus .fx-goo fx-b+fx-b{width:12px;height:12px;margin:-6px 0 0 -6px;transform:scale(0);transition:transform .5s var(--fx-ease)}
+.fx-plus>fx-l{display:block;position:absolute;left:50%;top:50%;width:14px;height:1.6px;margin:-.8px 0 0 -7px;background:var(--cu);border-radius:2px;transition:transform .45s var(--fx-pop),background .3s}
+.fx-plus>fx-l+fx-l{transform:rotate(90deg)}
+.faq-i:not([open]) summary:hover .fx-goo fx-b:first-child{transform:scale(.9)}
+.faq-i:not([open]) summary:hover .fx-plus>fx-l{background:#fff;transform:scale(.8)}
+.faq-i:not([open]) summary:hover .fx-plus>fx-l+fx-l{transform:rotate(90deg) scale(.8)}
+.faq-i[open] .fx-goo fx-b:first-child{transform:scale(1)}
+.faq-i[open] .fx-goo fx-b+fx-b{animation:fxDrip .9s var(--fx-ease) .05s both}
+@keyframes fxDrip{0%{transform:translateY(0) scale(.9)}45%{transform:translateY(16px) scale(.85)}100%{transform:translateY(30px) scale(0)}}
+.faq-i[open] .fx-plus>fx-l{background:#fff;transform:rotate(135deg) scale(.8)}
+.faq-i[open] .fx-plus>fx-l+fx-l{transform:rotate(225deg) scale(.8)}
+.fx .faq-i[open] p{animation:fxRise .5s var(--fx-ease) both}
+.fx details.faq-i::details-content{block-size:0;overflow:clip;transition:block-size .4s var(--fx-ease),content-visibility .4s allow-discrete}
+.fx details.faq-i[open]::details-content{block-size:auto}
+:root.fx{interpolate-size:allow-keywords}
+
+/* 6. Icon swap */
+.fx .film-snd{background-image:none!important;display:grid;place-items:center;color:#fff}
+.fx-ic{position:relative;width:18px;height:18px;display:block}
+.fx-ic svg{position:absolute;inset:0;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:opacity .25s,transform .4s var(--fx-pop),filter .25s}
+.fx-ic svg+svg{opacity:0;transform:scale(.4) rotate(-90deg);filter:blur(3px)}
+[aria-pressed=true] .fx-ic svg:first-child,.fx-ic.on svg:first-child{opacity:0;transform:scale(.4) rotate(90deg);filter:blur(3px)}
+[aria-pressed=true] .fx-ic svg+svg,.fx-ic.on svg+svg{opacity:1;transform:none;filter:none}
+
+/* 7. Success check */
+.fx-ok{display:block;width:54px;height:54px;margin:0 0 12px}
+.lf-mini .fx-ok{width:40px;height:40px;margin-bottom:8px}
+.fx-ok circle{fill:none;stroke:var(--cu);stroke-width:2.2;stroke-dasharray:151;stroke-dashoffset:151;animation:fxDraw .7s var(--fx-ease) .05s forwards;transform:rotate(-90deg);transform-origin:center}
+.fx-ok path{fill:none;stroke:var(--cu);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:36;stroke-dashoffset:36;animation:fxDraw .45s var(--fx-ease) .6s forwards}
+.fx-ok .fx-ok-f{fill:var(--cu-bg);stroke:none;transform-origin:center;animation:fxOkF .6s var(--fx-pop) .55s both}
+@keyframes fxDraw{to{stroke-dashoffset:0}}
+@keyframes fxOkF{from{transform:scale(0)}to{transform:scale(1)}}
+.fx .lf-done>*{animation:fxRise .55s var(--fx-ease) both}
+.fx .lf-done>*:nth-child(2){animation-delay:.1s}.fx .lf-done>*:nth-child(3){animation-delay:.18s}.fx .lf-done>*:nth-child(4){animation-delay:.26s}.fx .lf-done>*:nth-child(5){animation-delay:.34s}
+@keyframes fxRise{from{opacity:0;transform:translateY(12px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+
+/* 8. Avatar group */
+.fx-avs{display:inline-flex;align-items:center;padding-left:10px}
+.fx-av{position:relative;display:grid;place-items:center;width:30px;height:30px;margin-left:-10px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 12px/1 var(--sans);border:2px solid #fff;transition:margin .35s var(--fx-ease),transform .35s var(--fx-pop);z-index:calc(10 - var(--i))}
+.fx-av:nth-child(3n+2){background:var(--cu)}.fx-av:nth-child(3n+3){background:#3a332b}
+.fx-av::after{content:attr(data-n);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translate(-50%,4px);white-space:nowrap;padding:5px 9px;background:var(--ink);color:var(--bg);font:600 11px/1 var(--sans);letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .2s,transform .25s var(--fx-ease)}
+.fx-avs:hover .fx-av,a:hover>.fx-avs .fx-av{margin-left:3px}
+.fx-av:hover{transform:translateY(-4px) scale(1.12)}
+.fx-av:hover::after{opacity:1;transform:translate(-50%,0)}
+
+/* 9. Card stack (photo stack in the contact band) */
+.lb-stack{position:relative;flex:none;width:56px;height:70px}
+.lb-me .lb-stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;box-shadow:0 6px 16px rgba(26,22,18,.18);border:2px solid #fff;transition:transform .5s var(--fx-pop)}
+.lb-stack img:nth-child(1){transform:rotate(-7deg)}
+.lb-stack img:nth-child(2){transform:rotate(5deg)}
+.lb-me>div{transition:transform .5s var(--fx-ease)}
+.lb-me:hover .lb-stack img:nth-child(1),.lb-me.fx-fan .lb-stack img:nth-child(1){transform:translate(-26px,4px) rotate(-14deg)}
+.lb-me:hover .lb-stack img:nth-child(2),.lb-me.fx-fan .lb-stack img:nth-child(2){transform:translate(26px,4px) rotate(12deg)}
+.lb-me:hover .lb-stack img:nth-child(3),.lb-me.fx-fan .lb-stack img:nth-child(3){transform:translateY(-6px) scale(1.08)}
+.lb-me:hover>div,.lb-me.fx-fan>div{transform:translateX(26px)}
+.lb-me{cursor:default}
+
+/* 10. Error shake */
+.fx-shake{animation:fxShake .5s cubic-bezier(.36,.07,.19,.97) both}
+@keyframes fxShake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
+.fx .lf-err:not(:empty){animation:fxErr .35s var(--fx-ease) both}
+@keyframes fxErr{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.fx-shake .lf-in:invalid,.fx-shake input:invalid{border-color:#b3261e!important;box-shadow:0 0 0 3px rgba(179,38,30,.12)!important}
+
+/* 11. Input clear with dissolve */
+.fx-x{position:absolute;z-index:4;display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:rgba(26,22,18,.08);color:var(--ink);cursor:pointer;transition:opacity .2s,transform .3s var(--fx-pop),background .2s}
+.fx-x:hover{background:rgba(26,22,18,.16)}
+.fx-x svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+input:placeholder-shown+.fx-x{opacity:0;transform:scale(.5) rotate(-90deg);pointer-events:none}
+.fx-hasx:not(:placeholder-shown){padding-right:44px!important}
+.fx-dis{position:absolute;z-index:5;pointer-events:none;white-space:pre;overflow:visible}
+.fx-dis fx-c{display:inline-block;animation:fxDis .7s cubic-bezier(.3,.6,.4,1) both;animation-delay:calc(var(--i)*14ms)}
+@keyframes fxDis{to{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r)) scale(.4);filter:blur(5px)}}
+
+/* 12. Skeleton loader and reveal */
+.fx .lf-load{flex-direction:column;align-items:stretch;gap:10px;justify-content:center}
+.fx .lf-load p{order:-1;margin:0 0 4px}
+.fx .lf-load i,.fx .lf-load::before,.fx .lf-load::after{content:"";display:block;width:auto;height:64px;border:0;border-radius:3px;background:#ece5db linear-gradient(100deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%) 0 0/220% 100%;animation:fxSk 1.25s linear infinite}
+.fx .lf-load::before{height:14px;width:62%}
+.fx .lf-load::after{height:12px;width:40%}
+@keyframes fxSk{from{background-position:120% 0}to{background-position:-120% 0}}
+.fx .lf-rec>*,.fx .lf-rec-act>*{animation:fxRise .5s var(--fx-ease) both}
+.fx .lf-rec>*:nth-child(2){animation-delay:.07s}.fx .lf-rec>*:nth-child(3){animation-delay:.14s}.fx .lf-rec>*:nth-child(4){animation-delay:.21s}.fx .lf-rec>*:nth-child(5){animation-delay:.28s}
+.fx .lf-rec-act>*:nth-child(1){animation-delay:.3s}.fx .lf-rec-act>*:nth-child(2){animation-delay:.36s}
+.fx-sk{background-color:#ece5db!important;background-image:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%)!important;background-size:220% 100%!important;animation:fxSk 1.25s linear infinite}
+.tile.fx-sk,.fx-dark.fx-sk{background-color:#1b1814!important;background-image:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.07) 50%,transparent 70%)!important}
+img.fx-ld{opacity:0;filter:blur(14px);transform:scale(1.04)}
+img.fx-im{transition:opacity .6s var(--fx-ease),filter .7s var(--fx-ease),transform .9s var(--fx-ease)}
+
+/* 13. Text reveal */
+.fx-w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(8px)}
+.fx-in .fx-w{animation:fxWord .8s var(--fx-ease) both;animation-delay:calc(var(--i)*55ms)}
+@keyframes fxWord{to{opacity:1;transform:none;filter:blur(0)}}
+
+/* 14. Shimmer text */
+.fx-shim{-webkit-text-fill-color:transparent;background:linear-gradient(100deg,currentColor 38%,var(--fx-shc,#e9c79f) 50%,currentColor 62%) 0 0/300% 100%!important;-webkit-background-clip:text!important;background-clip:text!important}
+.fx-shim.fx-loop{animation:fxShim 4.5s ease-in-out infinite}
+.fx-shim.fx-in{animation:fxShim 1.8s ease .25s 1 both}
+.kick.fx-shim{--fx-shc:#f0cfae}
+.fx-shim:hover{animation:fxShim 1.4s ease 1}
+@keyframes fxShim{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+.nav a.fx-shim{--fx-shc:#d9a882}
+
+/* 15. Organic shimmer backgrounds */
+.fx-orgh{position:relative;isolation:isolate}
+.fx-org{display:block;position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fx-org fx-b{display:block;position:absolute;width:46vmax;height:46vmax;border-radius:50%;opacity:.6;will-change:transform}
+.fx-org fx-b:nth-child(1){left:-12%;top:-30%;background:radial-gradient(circle,rgba(217,168,130,.55),rgba(217,168,130,0) 68%);animation:fxOrgA 22s ease-in-out infinite alternate}
+.fx-org fx-b:nth-child(2){right:-14%;bottom:-40%;background:radial-gradient(circle,rgba(201,164,92,.38),rgba(201,164,92,0) 68%);animation:fxOrgB 27s ease-in-out infinite alternate}
+.fx-org fx-b:nth-child(3){left:35%;top:10%;width:30vmax;height:30vmax;background:radial-gradient(circle,rgba(255,252,246,.9),rgba(255,252,246,0) 66%);animation:fxOrgC 18s ease-in-out infinite alternate}
+@keyframes fxOrgA{from{transform:translate(0,0) scale(1)}to{transform:translate(18%,22%) scale(1.25)}}
+@keyframes fxOrgB{from{transform:translate(0,0) scale(1.1)}to{transform:translate(-22%,-18%) scale(.9)}}
+@keyframes fxOrgC{from{transform:translate(-20%,0) scale(.9)}to{transform:translate(25%,30%) scale(1.2)}}
+
+/* 16. Dropdown morph */
+.fx .nav-dd .dd{display:flex;visibility:hidden;opacity:0;transform:translateY(-6px) scale(.97);transform-origin:20px 0;clip-path:inset(0 0 100% 0);transition:opacity .2s,transform .35s var(--fx-ease),clip-path .4s var(--fx-ease),visibility 0s linear .4s;pointer-events:none}
+.fx .nav-dd:hover .dd,.fx .nav-dd:focus-within .dd{visibility:visible;opacity:1;transform:none;clip-path:inset(-10px -10px -10px -10px);transition:opacity .2s,transform .35s var(--fx-ease),clip-path .45s var(--fx-ease),visibility 0s;pointer-events:auto}
+.fx .nav-dd .dd a{position:relative;z-index:1;opacity:0;transform:translateY(-6px);transition:opacity .25s,transform .35s var(--fx-ease),color .2s}
+.fx .nav-dd:hover .dd a,.fx .nav-dd:focus-within .dd a{opacity:1;transform:none;transition-delay:calc(var(--i)*40ms + 60ms)}
+.fx .nav-dd .dd a:hover{background:none}
+.fx-pill{display:block;position:absolute;left:8px;right:8px;top:0;height:0;z-index:0;background:var(--bg2);border-left:2px solid var(--cu);opacity:0;transform:translateY(var(--py,0));transition:transform .35s var(--fx-ease),height .35s var(--fx-ease),opacity .2s;pointer-events:none}
+.dd.fx-hov .fx-pill{opacity:1}
+
+/* 17. Toasts */
+.fx-toasts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:9999;display:flex;flex-direction:column;align-items:center;gap:8px;transform:translateX(-50%);width:min(440px,calc(100vw - 24px));pointer-events:none}
+.fx-toast{position:relative;display:flex;align-items:center;gap:12px;width:100%;padding:13px 12px 13px 14px;overflow:hidden;background:rgba(22,19,15,.94);color:#f6f2ec;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 50px rgba(0,0,0,.35);font:500 14px/1.35 var(--sans);pointer-events:auto;opacity:0;transform:translateY(24px) scale(.94);filter:blur(4px);transition:opacity .35s,transform .5s var(--fx-pop),filter .35s}
+.fx-toast.on{opacity:1;transform:none;filter:none}
+.fx-toast.off{opacity:0;transform:translateY(12px) scale(.96);filter:blur(4px);transition:opacity .25s,transform .3s var(--fx-ease),filter .25s}
+.fx-t-ic{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(217,168,130,.18);color:#d9a882}
+.fx-t-ic svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.fx-t-ic .fx-chk path{stroke-dasharray:30;stroke-dashoffset:30;animation:fxDraw .45s var(--fx-ease) .25s forwards}
+.fx-t-ic .fx-hrt path{fill:currentColor;stroke:none;transform-origin:center;animation:fxHeart .55s var(--fx-pop) .1s}
+.fx-t-m{flex:1}
+.fx-t-a{flex:none;color:#d9a882;font-weight:700;text-decoration:none;white-space:nowrap}
+.fx-t-a:hover{text-decoration:underline}
+.fx-t-x{flex:none;display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;background:none;color:rgba(246,242,236,.6);cursor:pointer}
+.fx-t-x:hover{color:#fff}
+.fx-t-x svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.fx-t-bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,#9b6237,#d9a882);transform-origin:left;animation:fxBar var(--ms,4200ms) linear forwards}
+@keyframes fxBar{to{transform:scaleX(0)}}
+@media (max-width:860px){.fx-toasts{bottom:calc(86px + env(safe-area-inset-bottom))}}
+
+/* 18. Like button */
+.fx-like{position:absolute;top:10px;right:10px;z-index:6;display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:rgba(10,9,8,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;cursor:pointer;transition:transform .3s var(--fx-pop),background .25s}
+.fx-like:hover{transform:scale(1.1);background:rgba(10,9,8,.6)}
+.fx-like svg{width:18px;height:18px;overflow:visible}
+.fx-like svg path{fill:transparent;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;transition:fill .25s,stroke .25s}
+.fx-like[aria-pressed=true] svg path{fill:#e0b48c;stroke:#e0b48c}
+.fx-like.fx-pop svg{animation:fxHeart .55s var(--fx-pop)}
+.fx-like fx-b{display:block;position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#e0b48c;opacity:0;pointer-events:none}
+.fx-like.fx-pop fx-b{animation:fxSpark .6s var(--fx-ease) both}
+.fx-like::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid #e0b48c;opacity:0;pointer-events:none}
+.fx-like.fx-pop::after{animation:fxRing .55s var(--fx-ease)}
+@keyframes fxHeart{0%{transform:scale(1)}25%{transform:scale(.6)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+@keyframes fxSpark{0%{opacity:1;transform:rotate(var(--a)) translateY(0) scale(1)}100%{opacity:0;transform:rotate(var(--a)) translateY(-26px) scale(.3)}}
+@keyframes fxRing{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.7)}}
+
+/* 19. Learn more hover */
+.fx-more{width:fit-content;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .45s var(--fx-ease);text-decoration:none!important}
+a:hover .fx-more,a.fx-more:hover,a:focus-visible .fx-more,a.fx-more:focus-visible{background-size:calc(100% - 1.4em) 1px}
+.fx-arr{position:relative;display:inline-flex;overflow:hidden;vertical-align:bottom}
+.fx-arr>fx-c{display:inline-block;transition:transform .45s var(--fx-ease),opacity .3s}
+.fx-arr>fx-c+fx-c{position:absolute;left:0;top:0;transform:translateX(-110%);opacity:0}
+a:hover .fx-arr>fx-c:first-child,a:focus-visible .fx-arr>fx-c:first-child{transform:translateX(110%);opacity:0}
+a:hover .fx-arr>fx-c+fx-c,a:focus-visible .fx-arr>fx-c+fx-c{transform:none;opacity:1}
+
+/* 20. Checkbox check */
+.fx-cb{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;margin-right:11px;border:1.5px solid var(--line2);border-radius:4px;background:#fff;transition:background .25s,border-color .25s,transform .35s var(--fx-pop)}
+.fx-cb svg{width:12px;height:12px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fx-cb path{stroke-dasharray:16;stroke-dashoffset:16;transition:stroke-dashoffset .3s var(--fx-ease) .05s}
+.on>.fx-cb{background:var(--cu2);border-color:var(--cu2)}
+.on>.fx-cb path{stroke-dashoffset:0}
+.fx-pop>.fx-cb{animation:fxTick .45s var(--fx-pop)}
+@keyframes fxTick{0%{transform:scale(1)}40%{transform:scale(.75)}100%{transform:scale(1)}}
+.lf-h>.fx-cb,.lf-any>.fx-cb{width:0;height:14px;margin-right:0;border:0;opacity:0;overflow:hidden;background:none;transition:width .3s var(--fx-ease),margin .3s var(--fx-ease),opacity .2s}
+.lf-h.on>.fx-cb,.lf-any.on>.fx-cb{width:14px;margin-right:6px;opacity:1;background:none}
+.lf-h>.fx-cb svg,.lf-any>.fx-cb svg{stroke:currentColor}
+.fx input[type=checkbox]{-webkit-appearance:none;appearance:none;display:inline-grid;place-content:center;flex:none;width:18px;height:18px;margin:0 8px 0 0;vertical-align:-4px;border:1.5px solid var(--line2);border-radius:4px;background:#fff;cursor:pointer;transition:background .25s,border-color .25s,transform .35s var(--fx-pop)}
+.fx input[type=checkbox]::before{content:"";width:11px;height:11px;background:#fff;clip-path:polygon(14% 44%,0 65%,50% 100%,100% 16%,80% 0,43% 62%);transform:scale(0) rotate(-20deg);transition:transform .35s var(--fx-pop)}
+.fx input[type=checkbox]:checked{background:var(--cu2);border-color:var(--cu2);animation:fxTick .45s var(--fx-pop)}
+.fx input[type=checkbox]:checked::before{transform:scale(1)}
+.fx input[type=checkbox]:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+
+/* Reduced motion: keep the states, drop the movement */
+@media (prefers-reduced-motion:reduce){
+  .fx *,.fx *::before,.fx *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .fx-org,.fx-glare{display:none}
+  .fx-w,.fx-num .fx-d{opacity:1!important;transform:none!important;filter:none!important}
+}
