@@ -626,6 +626,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Palisades
+
+### The council holds a Friday hearing on a Palisades recovery district
+
+The City Council takes up a resolution of intention Friday at 10 a.m. to form a disaster recovery district for Pacific Palisades, which would steer part of the area's future property tax growth into rebuilding without raising tax rates. City estimates run from a few hundred million dollars to about $2 billion over 25 years, with the city putting in no more than half of its share of the increase and moving ahead only if LA County joins as an equal partner. The money could cover public infrastructure, evacuation routes, hillside repairs and gap loans for commercial and multifamily properties. The resolution has to pass before Jan. 7, and the project list and financing plan come back for later votes, with a final plan possible by August 2027.
+
+[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/city-council-advances-palisades-disaster-recovery-district-to-december-11-vote/), [Los Angeles Times via CPA Practice Advisor](https://www.cpapracticeadvisor.com/2026/12/03/l-a-considers-new-tax-plan-to-rebuild-fire-ravaged-pacific-palisades/195095/)
+
 Real estate
 
 ### Sam Raimi sells his Palisades Riviera home for just under $14 million
@@ -649,14 +657,6 @@ Palisades
 Gelson's says it is targeting mid-2028 to reopen its store at 15424 Sunset Blvd., which burned in the Palisades Fire, though no groundbreaking date is set while permits and plans move ahead. The grocer plans to gather input from returning residents and to invite back former Palisades staff. For anyone planning a rebuild, the U.S. Green Building Council's California chapter holds a free workshop on fire-resistant materials, home hardening and defensible space Saturday from 9:30 a.m. to 12:30 p.m. at the Palisades Recovery Coalition Community Center.
 
 [December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/gelsons-commits-to-rebuilding-in-pacific-palisades-targets-mid-2028-for-reopening/), [WestsideToday](https://westsidetoday.com/2026/12/06/pacific-palisades-wildfire-rebuilding-community-workshop-dec-12/)
-
-This weekend
-
-### Hanukkah begins, plus a makers market and a John Waters Christmas
-
-The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 
