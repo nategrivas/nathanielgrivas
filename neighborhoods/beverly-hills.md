@@ -840,14 +840,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-This weekend
-
-### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
-
-West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
-
 Real estate
 
 ### Paris Hilton tests a hotel brand at her Beverly Park estate
@@ -871,6 +863,14 @@ Real estate
 The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
+
+This week
+
+### After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
+
+The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.
+
+[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/things-to-do/december-events-calendar)
 
 Questions
 

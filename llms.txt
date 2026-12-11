@@ -289,7 +289,6 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
-- [A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) (2026-12-10): The council takes up a Palisades recovery district Friday, Santa Monica weighs housing at Bergamot Station, and one more warm day gives way to a cooler weekend.
 - [Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) (2026-12-09): The Fed lifts its key rate again, the Santa Anas give way to a cooler weekend, and the City Council moves a Measure ULA break toward a vote.
 - [Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) (2026-12-08): Gusty winds top out today ahead of a warm, dry week, two more small quakes rattle the coast, and Gelson's sets a target for its Palisades return.
 - [Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) (2026-12-05): Aftershocks off Manhattan Beach are tapering, LA County gas is down 56 cents in a month, and LACMA and the Skirball are free all weekend.

@@ -831,14 +831,6 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
-Food
-
-### Roscoe's deadline to move out of its six restaurants arrives
-
-Thursday was the court-approved date for the companies running Roscoe's House of Chicken 'N Waffles to leave all six of its Southern California restaurants, including the Hollywood and La Brea locations. The chain suspended operations last weekend after more than 50 years, and bankruptcy trustees now control the buildings and plan to sell them to repay lenders. Roscoe's has said it hopes to welcome diners back but has not said where or when.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/brief/news/food/roscoes-closure-bankruptcy-financial-trouble), [Los Angeles Magazine](https://lamag.com/food/roscoes-has-faced-bankruptcy-fraud-allegations-and-millions-in-debt/)
-
 This weekend
 
 ### Free museums all weekend, and a full Saturday night
@@ -862,6 +854,14 @@ Things to do
 The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
+
+Things to do
+
+### Parade night in Hollywood, plus holiday markets and Zoo Lights
+
+The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
+
+[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
 
 Questions
 

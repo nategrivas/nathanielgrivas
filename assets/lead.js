@@ -26,7 +26,7 @@
 
   const FLOWS = {
     value: {
-      kind: 'Home value request',
+      kind: 'Home value request', addr: true,
       steps: [
         { k: 'address', t: 'text', q: "What's the address?", sub: 'Start typing and pick it from the list. The county record fills in the rest.', ph: 'Street address, city or ZIP', req: true, unit: true },
         { k: 'record', t: 'record', q: "Here's what LA County has on file", sub: 'Pulled from the public assessor record. Confirm it or fix what is off.', when: (A) => !!A._rec },
@@ -51,7 +51,7 @@
       end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. That's everything Nathaniel needs.</h3><p>Want it faster? Call or text and he'll walk you through it today.</p>`,
     },
     buy: {
-      kind: 'Buyer search',
+      kind: 'Buyer search', areasPre: true,
       steps: [
         { k: 'areas', t: 'areas', q: 'Where do you want to live?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
         { k: 'home', t: 'one', q: 'What kind of home?', o: ['House', 'Condo or townhome', 'Duplex to fourplex', 'Land or a teardown', 'Open to anything'] },
@@ -70,7 +70,7 @@
       end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. Your search is set.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
     },
     rent: {
-      kind: 'Lease search',
+      kind: 'Lease search', areasPre: true,
       steps: [
         { k: 'areas', t: 'areas', q: 'Where do you want to lease?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
         { k: 'home', t: 'one', q: 'What kind of place?', o: ['House', 'Condo or townhome', 'Apartment', 'Guest house or ADU', 'Open to anything'] },
@@ -89,7 +89,7 @@
       end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. Your search is set.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
     },
     lease: {
-      kind: 'Lease estimate request',
+      kind: 'Lease estimate request', addr: true,
       steps: [
         { k: 'address', t: 'text', q: "What's the address of the property?", sub: 'Start typing and pick it from the list. The county record fills in the rest.', ph: 'Street address, city or ZIP', req: true, unit: true },
         { k: 'record', t: 'record', q: "Here's what LA County has on file", sub: 'Pulled from the public assessor record. Confirm it or fix what is off.', when: (A) => !!A._rec },
@@ -108,11 +108,153 @@
       after: 'A few more taps make your number sharper. All optional:',
       end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. That's everything Nathaniel needs.</h3><p>Want it faster? Call or text and he'll walk you through it today.</p>`,
     },
+
+    // Ad landing pages: two or three taps, then contact. Everything after the send is optional.
+    lot: {
+      kind: 'Lot value request', addr: true,
+      steps: [
+        { k: 'address', t: 'text', q: "What's the address of the lot or house?", sub: 'Start typing and pick it from the list. The county record fills in lot size and zoning.', ph: 'Street address, city or ZIP', req: true, unit: true },
+        { k: 'record', t: 'record', q: "Here's what LA County has on file", sub: 'Lot size and zoning decide what a builder will pay. Confirm it or fix what is off.', when: (A) => !!A._rec },
+        { k: 'type', t: 'one', q: "What's on the property now?", o: ['A house to tear down', 'A house on a big lot', 'A vacant lot', 'A duplex to fourplex', 'Not sure'], when: (A) => A.recordOK !== 'Confirmed' },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send your lot value?', sub: 'Your lot priced as land from what builders are paying, plus who would buy it. Free, within 24 hours.', btn: 'Get my lot value' },
+        { k: 'timing', t: 'one', post: true, q: 'When might you sell?', o: WHEN.map((w) => w[1]) },
+        { k: 'plans', t: 'one', post: true, q: 'Any plans or permits on it?', o: ['No', 'Plans drawn', 'Permits approved', 'Not sure'] },
+        { k: 'occupancy', t: 'one', post: true, q: 'Who lives there now?', o: ['I do', 'A tenant', 'No one, it is vacant'] },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Slope, access, a trust, more than one owner, a target number.' },
+      ],
+      subject: (A) => 'Lot value request: ' + (A.address || 'no address'),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel is pricing <b>${esc(A.address)}</b> as land now. Your number arrives within 24 hours, usually the same day.</p>`,
+      after: 'A few more taps make your number sharper. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want it faster? Call or text and Nathaniel will walk you through it today.</p>`,
+    },
+    estate: {
+      kind: 'Inherited or trust home', addr: true,
+      steps: [
+        { k: 'address', t: 'text', q: "What's the address of the home?", sub: 'Start typing and pick it from the list. The county record fills in the rest.', ph: 'Street address, city or ZIP', req: true, unit: true },
+        { k: 'situation', t: 'one', q: "What's the situation?", o: ['I inherited it', 'It is in a trust', 'It is going through probate', 'Several owners on title', 'Not sure yet'] },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send the value and a plan?', sub: 'A value from the sales on that street, what each owner would keep, and the next steps. Free, within 24 hours.', btn: 'Get the value and a plan' },
+        { k: 'owners', t: 'one', post: true, q: 'How many owners or heirs?', o: ['Just me', '2', '3 to 4', '5 or more'] },
+        { k: 'occupancy', t: 'one', post: true, q: 'Who lives there now?', o: ['No one, it is vacant', 'A family member', 'A tenant', 'I do'] },
+        { k: 'condition', t: 'one', post: true, q: 'What shape is it in?', o: ['Needs major work', 'Original but well kept', 'Partly updated', 'Fully remodeled'] },
+        { k: 'timing', t: 'one', post: true, q: 'When would you like to sell?', o: WHEN.map((w) => w[1]) },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'An attorney involved, belongings to clear, a buyout between heirs, a deadline.' },
+      ],
+      subject: (A) => 'Inherited or trust home: ' + (A.address || 'no address'),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel is pulling the sales around <b>${esc(A.address)}</b> now. Your value and a plan arrive within 24 hours.</p>`,
+      after: 'A few more taps help Nathaniel plan it. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel today.</p>`,
+    },
+    palisades: {
+      kind: 'Palisades lot value', addr: true,
+      steps: [
+        { k: 'address', t: 'text', q: "What's the address in the Palisades?", sub: 'Start typing and pick it from the list. The county record fills in lot size and zoning.', ph: 'Street address in Pacific Palisades', req: true, unit: true },
+        { k: 'status', t: 'one', q: 'Where does the property stand?', o: ['Lost in the fire, lot cleared', 'Lost in the fire, not cleared yet', 'The home survived', 'A rebuild has started'] },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send your lot value?', sub: 'Your lot priced from recent Palisades lot sales, and what you would keep if you sold versus rebuilt. Free, within 24 hours.', btn: 'Get my lot value' },
+        { k: 'plan', t: 'one', post: true, q: 'Which way are you leaning?', o: ['Selling', 'Rebuilding', 'Not sure yet'] },
+        { k: 'timing', t: 'one', post: true, q: 'When would you want to decide?', o: WHEN.map((w) => w[1]) },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Plans drawn, permits, a builder you have talked to, more than one owner.' },
+      ],
+      subject: (A) => 'Palisades lot value: ' + (A.address || 'no address'),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel is pulling recent Palisades lot sales for <b>${esc(A.address)}</b> now. Your number arrives within 24 hours.</p>`,
+      after: 'A few more taps help sharpen it. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel today.</p>`,
+    },
+    offmarket: {
+      kind: 'Off-market list', areasPre: true,
+      steps: [
+        { k: 'areas', t: 'areas', q: 'Where do you want to buy?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
+        { k: 'budget', t: 'money', q: 'Your price range, and how you are paying', sub: 'Drag both ends to your range. Paying method is optional.' },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send the off-market list?', sub: 'Compass Private Exclusives, coming-soon homes and The Brodsky Group\'s off-market list that fit, sent as they come up.', btn: 'Get the off-market list' },
+        { k: 'home', t: 'one', post: true, q: 'What kind of home?', o: ['House', 'Condo or townhome', 'Duplex to fourplex', 'Land or a teardown', 'Open to anything'] },
+        { k: 'rooms', t: 'rooms', post: true, q: 'How many bedrooms and bathrooms?' },
+        { k: 'timing', t: 'one', post: true, q: 'When do you want to buy?', o: WHEN.map((w) => w[1]).slice(0, 4).concat(['Just looking for now']) },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Must-haves, deal-breakers, a street you love.' },
+      ],
+      subject: (A) => 'Off-market list: ' + [[].concat(A.areas || []).join(', '), A.budget].filter(Boolean).join(', '),
+      done: (A, first) => `<p class="lf-kick">You're on the list</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel will send off-market and coming-soon homes that fit, starting today.</p>`,
+      after: 'A few more so only homes that fit come through. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. You're on the list.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
+    creative: {
+      kind: 'Creative financing buyer',
+      steps: [
+        { k: 'how', t: 'one', q: 'How do you want to finance it?', o: ['Seller financing', 'Bank-statement loan (self-employed)', 'DSCR loan (investor)', '1031 exchange', 'Not sure, show me options'] },
+        { k: 'budget', t: 'money', q: 'Your price range', sub: 'Drag both ends to your range.' },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send what fits?', sub: 'Homes that fit your terms, plus the lender or structure to get there. Free.', btn: 'Show me what fits' },
+        { k: 'down', t: 'one', post: true, q: 'How much do you plan to put down?', o: ['Under 10%', '10 to 20%', '20 to 30%', '30% or more', 'Not sure'] },
+        { k: 'areas', t: 'areas', post: true, q: 'Where do you want to buy?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
+        { k: 'use', t: 'one', post: true, q: 'What is it for?', o: ['To live in', 'A rental', 'Short- or mid-term rental', 'A project'] },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'The terms you need, monthly payment target, how you earn.' },
+      ],
+      subject: (A) => 'Creative financing buyer: ' + [A.how, A.budget].filter(Boolean).join(', '),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel will send homes and a structure that fit your terms. Expect to hear from him today.</p>`,
+      after: 'A few more so he can match the right deal. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
+    invest: {
+      kind: 'Investor buy box',
+      steps: [
+        { k: 'strategy', t: 'one', q: 'What are you buying for?', o: ['Cash-flowing rental', 'Duplex to fourplex', 'Value-add or fixer', 'Room to add ADUs', 'Short- or mid-term rental', '1031 exchange'] },
+        { k: 'budget', t: 'money', q: 'Your price range, and how you are paying', sub: 'Drag both ends to your range. Paying method is optional.' },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send the deal list?', sub: 'Deals that fit your buy box, with rents and rent rules checked first. Off-market when they come up.', btn: 'Get the deal list' },
+        { k: 'areas', t: 'areas', post: true, q: 'Where do you want to buy?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
+        { k: 'target', t: 'one', post: true, q: 'What return are you after?', o: ['Cash flow from day one', 'Appreciation', 'Forced equity', 'A mix'] },
+        { k: 'timing', t: 'one', post: true, q: 'When do you want to buy?', o: ['As soon as possible', 'In 1 to 3 months', 'In 3 to 6 months', 'On a 1031 clock'] },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Cap rate floor, units, rent control limits, a 1031 deadline.' },
+      ],
+      subject: (A) => 'Investor buy box: ' + [A.strategy, A.budget].filter(Boolean).join(', '),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel will send deals that fit your buy box. Expect to hear from him today.</p>`,
+      after: 'A few more so only deals that fit come through. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
+    build: {
+      kind: 'Builder buy box',
+      steps: [
+        { k: 'plan', t: 'one', q: 'What do you want to build?', o: ['A home to live in', 'A home to sell', 'Multi-unit or small lot', 'ADUs or a lot split', 'Open to any good deal'] },
+        { k: 'budget', t: 'money', q: 'Your land budget, and how you are paying', sub: 'Drag both ends to your range. Paying method is optional.' },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send the lots?', sub: 'Lots and teardowns that fit, with zoning, size and ADU room checked, and exit comps. Off-market when they come up.', btn: 'Get the lot list' },
+        { k: 'areas', t: 'areas', post: true, q: 'Where do you want to build?', sub: 'Tap an area, then narrow it to neighborhoods if you like.' },
+        { k: 'lottype', t: 'one', post: true, q: 'What kind of lot?', o: ['Flat only', 'Hillside is fine', 'Either'] },
+        { k: 'experience', t: 'one', post: true, q: 'How many projects have you built?', o: ['This is my first', '1 to 5', 'More than 5'] },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Lot size, zoning, exit price, timeline, your architect or builder.' },
+      ],
+      subject: (A) => 'Builder buy box: ' + [A.plan, A.budget].filter(Boolean).join(', '),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel will send lots and teardowns that fit. Expect to hear from him today.</p>`,
+      after: 'A few more so only lots that fit come through. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
+    move: {
+      kind: 'Moving to LA',
+      steps: [
+        { k: 'goal', t: 'one', q: 'Buying or leasing when you get here?', o: ['Buying', 'Leasing', 'Leasing first, then buying', 'Not sure yet'] },
+        { k: 'timing', t: 'one', q: 'When are you moving?', o: ['In the next month', 'In 1 to 3 months', 'In 3 to 6 months', 'In 6 months or more'] },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send your LA plan?', sub: 'The neighborhoods that fit how you live, what homes cost there, and tours on your schedule. Free.', btn: 'Get my LA plan' },
+        { k: 'areas', t: 'areas', post: true, q: 'Any areas on your list?', sub: 'Tap an area, or skip and Nathaniel will suggest some.' },
+        { k: 'from', t: 'text', post: true, q: 'Where are you moving from?', ph: 'City or state' },
+        { k: 'work', t: 'text', post: true, q: 'Where will you work, if it matters?', ph: 'Like "Santa Monica" or "remote"' },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Budget, schools, commute, pets, a move date.' },
+      ],
+      subject: (A) => 'Moving to LA: ' + [A.goal, A.timing].filter(Boolean).join(', '),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel is putting your LA plan together. Expect to hear from him today.</p>`,
+      after: 'A few more so the plan fits you. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
   };
+
+  // Ask the fewest questions before contact: everything not listed here moves after the send, still optional.
+  const quick = (b, keep) => {
+    const core = b.steps.filter((s) => !s.post && (keep.includes(s.k) || s.t === 'contact'));
+    const moved = b.steps.filter((s) => !s.post && !keep.includes(s.k) && s.t !== 'contact').map((s) => Object.assign({}, s, { post: true }));
+    return Object.assign({}, b, { steps: core.concat(moved, b.steps.filter((s) => s.post)) });
+  };
+  FLOWS.value = quick(FLOWS.value, ['address', 'record']);
+  FLOWS.lease = quick(FLOWS.lease, ['address', 'record']);
+  FLOWS.buy = quick(FLOWS.buy, ['areas', 'budget']);
+  FLOWS.rent = quick(FLOWS.rent, ['areas', 'budget']);
 
   const label = (k) => ({ address: 'Address', unit: 'Unit', type: 'Property type', beds: 'Bedrooms', baths: 'Bathrooms', sqft: 'Interior sq ft', lot: 'Lot sq ft', condition: 'Condition', timing: 'Timing',
     updates: 'Updated', features: 'Features', occupancy: 'Occupied by', lease: 'Lease', reason: 'Reason', next: 'Buying after', mortgage: 'Loan on it', guess: 'Owner thinks it is worth', notes: 'Notes', ain: 'APN', year: 'Year built', zoning: 'Zoning', recordOK: 'County record', units: 'Units on record', county: 'Record link',
-    areas: 'Areas', home: 'Home type', budget: 'Budget', pay: 'Paying with', must: 'Must-haves', sell_first: 'Needs to sell first', now: 'Living now', prefer: 'Best way to reach', pets: 'Pets' }[k] || k);
+    areas: 'Areas', home: 'Home type', situation: 'Situation', owners: 'Owners or heirs', status: 'Property status', plan: 'Plan', plans: 'Plans or permits', how: 'Financing', down: 'Down payment', use: 'Use', strategy: 'Strategy', target: 'Return target', lottype: 'Lot type', experience: 'Projects built', goal: 'Buying or leasing', from: 'Moving from', work: 'Works in', budget: 'Budget', pay: 'Paying with', must: 'Must-haves', sell_first: 'Needs to sell first', now: 'Living now', prefer: 'Best way to reach', pets: 'Pets' }[k] || k);
 
   const post = (payload) => {
     if (!TO) return Promise.reject(new Error('no endpoint'));
@@ -224,8 +366,8 @@
     let A = {};
     try { A = JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) { A = {}; }
     if (A._sent && A._done) A = {};
-    if (q.get('addr') && (root.dataset.flow === 'value' || root.dataset.flow === 'lease')) A.address = q.get('addr');
-    if (root.dataset.flow === 'buy' || root.dataset.flow === 'rent') {
+    if (q.get('addr') && F.addr) A.address = q.get('addr');
+    if (F.areasPre || F.steps.some((x) => x.k === 'areas')) {
       const pre0 = q.get('area') || root.dataset.area;
       if (pre0 && A._preFrom !== pre0) { A._pre = pre0; A._preFrom = pre0; }
     }
@@ -253,7 +395,7 @@
       delete A._pre; save();
     };
     if (A._sent) i = pre().length + Math.min(A._pi || 0, pst().length);
-    else if (q.get('addr') && root.dataset.flow === 'value') i = 1;
+    else if (q.get('addr') && F.addr) i = 1;
 
     const key = () => (A.address || '') + '|' + (A.unit || '');
     const zoneFor = (r) => zoning(r).then((z) => {
@@ -287,7 +429,7 @@
     const fields = () => {
       const o = {};
       rows(Object.keys(A).filter((k) => !k.startsWith('_') && !['name', 'email', 'phone', 'typed'].includes(k))).forEach(([k, v]) => { o[k] = v; });
-      if (A.typed) o[root.dataset.flow === 'buy' || root.dataset.flow === 'rent' ? 'Neighborhoods typed' : 'Typed'] = A.typed;
+      if (A.typed) o[F.steps.some((x) => x.k === 'areas') ? 'Neighborhoods typed' : 'Typed'] = A.typed;
       return o;
     };
 
@@ -450,8 +592,10 @@ ${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you 
         }
         if (s.t === 'contact') {
           if (!A.name) { err('Add your name.'); return; }
-          if (!/\d{3}.*\d{4}/.test(A.phone || '')) { err('Add a mobile number so Nathaniel can reach you.'); return; }
-          if (!/^\S+@\S+\.\S+$/.test(A.email || '')) { err('Add a valid email.'); return; }
+          const okP = /\d{3}.*\d{4}/.test(A.phone || ''), okE = /^\S+@\S+\.\S+$/.test(A.email || '');
+          if (!okP && !okE) { err('Add a mobile number or an email so Nathaniel can reach you.'); return; }
+          if (A.email && !okE) { err('Check the email, or leave it blank and use your number.'); return; }
+          if (A.phone && !okP) { err('Check the number, or leave it blank and use your email.'); return; }
           t.disabled = true; t.textContent = 'Sending...';
           try { await sendMain(); go(1); } catch (e) {
             t.disabled = false; t.textContent = s.btn;
@@ -511,6 +655,6 @@ ${s.t === 'contact' ? `<p class="lf-legal">Free, no obligation. By sending, you 
       if (!A.address) { i = 0; save(); render(); return; }
       loading(); autoRec().then(() => { i = 1; render(); });
     }));
-    if (root.dataset.flow === 'value' && !A._sent && A.address && i === 1 && A._recFor !== key()) { loading(); autoRec().then(render); } else render();
+    if (F.addr && F.steps.some((x) => x.k === 'record') && !A._sent && A.address && i === 1 && A._recFor !== key()) { loading(); autoRec().then(render); } else render();
   });
 })();
