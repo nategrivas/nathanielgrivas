@@ -836,6 +836,14 @@ LA News
 
 This week
 
+### Sandy Cane Lane on the pier, a star party and the county's free holiday show
+
+Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
+
+[December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
+
+This week
+
 ### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
 
 The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
