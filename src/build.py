@@ -764,7 +764,7 @@ def home_hero():
 <div class="hx-copy">
 <p class="kick">The Brodsky Group at Compass Beverly Hills</p>
 <h1><span class="lh-name">Nathaniel Grivas</span><span class="lh-sub">West Los Angeles REALTOR&reg;</span></h1>
-<p class="fh-lede">Early access to the homes that sell quietly. A straight answer on what yours is worth.</p>
+<p class="fh-lede">Cutting-edge AI and relentless effort behind every deal. A straight answer on what your home is worth.</p>
 <form class="fh-addr" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Enter your address" required><button class="btn lux solid" type="submit">What's it worth?</button></form>
 <div class="lh-cta fh-alt"><a class="btn lux" href="/buy/">Find me a home</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <dl class="hx-stats">
@@ -822,6 +822,36 @@ def team_band():
 </div></section>"""
 
 
+AI_ICON = {
+    "comps": '<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/><circle cx="16" cy="9" r="2.2"/></svg>',
+    "reach": '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2 19 19M19 5l-2.8 2.8M7.8 16.2 5 19"/></svg>',
+    "film": '<svg viewBox="0 0 24 24"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg>',
+    "clock": '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+}
+
+
+def ai_band():
+    pts = [("comps", "Pricing from every nearby sale",
+            "AI pulls and sorts every recent sale around your home. Nathaniel checks each comp himself before a number reaches you."),
+           ("reach", "Buyers before the sign goes up",
+            "AI-driven outreach reaches owners, investors and developers across LA, on top of the Compass network and the team's off-market buyers."),
+           ("film", "Marketing on every screen",
+            "Listings get films, dedicated web pages and targeted digital campaigns."),
+           ("clock", "Same-day answers",
+            "Every call, text and request gets a reply the same day.")]
+    cards = "".join(f'<li class="ai-c"><span class="ai-n">0{i + 1}</span><span class="ai-i" aria-hidden="true">{AI_ICON[ic]}</span><h3>{e(t)}</h3><p>{e(d)}</p></li>' for i, (ic, t, d) in enumerate(pts))
+    return f"""<section class="band ai-band" id="how"><div class="wrap ai-grid">
+<div class="ai-head">
+<p class="kick">How Nathaniel works</p>
+<h2>Cutting-edge AI. Relentless follow-through.</h2>
+<p class="ai-lede">Nathaniel builds his own AI tools for pricing, marketing and finding buyers, then works every deal himself, from the first call to the closing table.</p>
+<a class="ai-proof" href="/homes/18748-lanark/"><b>7 offers in 9 days</b><span>18748 Lanark St, Reseda: sold 15.6% over asking</span><i aria-hidden="true">&rarr;</i></a>
+<p class="ai-live"><span class="ai-dot" aria-hidden="true"></span><span>The <a href="/news/">LA Journal</a> on this site is researched and rebuilt every day.</span></p>
+</div>
+<ol class="ai-cards">{cards}</ol>
+</div></section>"""
+
+
 def page_home(posts):
     path = "/"
     r = "/"
@@ -834,6 +864,8 @@ def page_home(posts):
 {home_hero()}
 {review_ticker()}
 {reviews_spot()}
+
+{ai_band()}
 
 {featured_section()}
 
