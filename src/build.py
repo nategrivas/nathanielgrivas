@@ -769,7 +769,7 @@ def home_hero():
 <div class="lh-cta fh-alt"><a class="btn lux" href="/buy/">Find me a home</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <dl class="hx-stats">
 <div><dt>Annual team sales</dt><dd>$100M+</dd></div>
-<div><dt>Closed in 2026</dt><dd>$4.4M+</dd></div>
+<div><dt>Closed in 2026</dt><dd>$8.6M+</dd></div>
 <div><dt>On Google</dt><dd>5.0 {stars()}</dd></div>
 </dl>
 </div>
