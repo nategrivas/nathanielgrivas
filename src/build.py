@@ -15,7 +15,7 @@ import photos  # noqa: E402
 from photos import PHOTOS  # noqa: E402
 import places  # noqa: E402
 import v8  # noqa: E402
-from v8 import aerial, reviews_band, trust_row, GBP_URL, stars  # noqa: E402
+from v8 import aerial, reviews_band, trust_row, GBP_URL, stars, REVIEWS  # noqa: E402
 import guide_build as G  # noqa: E402
 GUIDES = G.load()
 import history as HI  # noqa: E402
@@ -169,6 +169,7 @@ def head(title, desc, path, extra="", og="hero.jpg"):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel(path)}assets/style.css">
+<link rel="stylesheet" href="{rel(path)}assets/fx.css">
 {ad_tags()}{extra}
 </head>
 <body>"""
@@ -229,7 +230,7 @@ def foot(path, scripts=(), active=""):
     extra = "".join(f'<script src="/assets/{s_}" defer></script>' for s_ in scripts)
     def cur(k):
         return ' aria-current="page"' if k == active else ""
-    strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
+    strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
     return f"""{strip}<footer class="foot"><div class="wrap">
 <div class="foot-nl"><div><p class="kick">The weekly newsletter</p><p>One email a week from Nathaniel and The Brodsky Group.</p></div>{nl_form("dark")}</div>
 <div class="foot-top">
@@ -273,7 +274,7 @@ Neighborhood and rules information is general, simplified and subject to change;
 <p class="ngd-note">Something else? Send Nathaniel a note, or call or text <a href="tel:{TEL}">{PHONE}</a>.</p>
 {lead_form("/", title="Message from website", need_first=True, btn="Send message", show_pills=False)}
 </div></dialog>
-<script src="/assets/track.js" defer></script><script src="/assets/site.js" defer></script><script src="/assets/lead.js" defer></script>{extra}
+<script src="/assets/track.js" defer></script><script src="/assets/site.js" defer></script><script src="/assets/lead.js" defer></script><script src="/assets/fx.js" defer></script>{extra}
 </body></html>"""
 
 
@@ -746,6 +747,81 @@ def listings_ld():
     return {"@context": "https://schema.org", "@type": "ItemList", "name": "Listings by Nathaniel Grivas", "itemListElement": items}
 
 
+# Home page v23: smaller portrait, reviews up front. Every snippet is quoted word for word from a Google review (checked below).
+SNIPS = [(1, "Multiple offers within the very first week"), (0, "An absolute pleasure to work with"),
+         (2, "Professional, timely, persistent and patient"), (1, "Handled everything with confidence"),
+         (0, "Reliable and trustworthy"), (1, "He definitely has a bright future ahead of him"),
+         (0, "Excellent communication made the entire process much easier"), (2, "We look forward to working with him again"),
+         (1, "Hardworking, dependable, and capable")]
+for _i, _t in SNIPS:
+    assert _t.lower() in REVIEWS[_i]["text"].lower(), _t
+
+
+def home_hero():
+    w = REVIEWS[1]
+    return f"""<section class="hx" aria-label="Nathaniel Grivas, West Los Angeles REALTOR">
+<div class="wrap hx-grid">
+<div class="hx-copy">
+<p class="kick">The Brodsky Group at Compass Beverly Hills</p>
+<h1><span class="lh-name">Nathaniel Grivas</span><span class="lh-sub">West Los Angeles REALTOR&reg;</span></h1>
+<p class="fh-lede">Early access to the homes that sell quietly. A straight answer on what yours is worth.</p>
+<form class="fh-addr" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Enter your address" required><button class="btn lux solid" type="submit">What's it worth?</button></form>
+<div class="lh-cta fh-alt"><a class="btn lux" href="/buy/">Find me a home</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
+<dl class="hx-stats">
+<div><dt>Annual team sales</dt><dd>$100M+</dd></div>
+<div><dt>Closed in 2026</dt><dd>$4.4M+</dd></div>
+<div><dt>On Google</dt><dd>5.0 {stars()}</dd></div>
+</dl>
+</div>
+<div class="hx-side">
+<figure class="hx-me"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 44vw, 400px" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></figure>
+<a class="hx-quote" href="#reviews"><span class="hx-qs">{stars()}<b>5.0</b>Google</span><q>{e(SNIPS[0][1])}.</q><span class="hx-qw">{e(w["name"])} &middot; {e(w["who"])}</span></a>
+</div>
+</div></section>"""
+
+
+def review_ticker():
+    items = "".join(f'<li>{stars()}<q>{e(t)}</q><span class="tk-n">{e(REVIEWS[i]["name"])}</span></li>' for i, t in SNIPS)
+    return (f'<section class="rv-tick" aria-label="What clients say about Nathaniel"><div class="rv-tick-in">'
+            f'<ul>{items}</ul><ul aria-hidden="true">{items}</ul></div></section>')
+
+
+def reviews_spot():
+    marks = {0: "excellent communication", 1: "multiple offers within the very first week", 2: "persistent and patient"}
+
+    def card(r, big=False):
+        i = REVIEWS.index(r)
+        words = e(r["short"])
+        m = e(marks[i])
+        assert m in words, m
+        words = words.replace(m, f"<mark>{m}</mark>", 1)
+        return (f'<figure class="rs-card{" big" if big else ""}">{stars()}<blockquote><p>&ldquo;{words}&rdquo;</p></blockquote>'
+                f'<figcaption><span class="rv-av" aria-hidden="true">{e(r["name"][0])}</span><span><b>{e(r["name"])}</b>'
+                f'<small>{e(r["who"])} &middot; Google review, {e(r["when"])}</small>'
+                f'<a class="rv-deal" href="{r["url"]}">See the sale: {e(r["deal"])} &rarr;</a></span></figcaption></figure>')
+    avs = "".join(f'<span class="fx-av" style="--i:{i}" data-n="{e(r["name"].split()[0])}">{e(r["name"][0])}</span>' for i, r in enumerate(REVIEWS))
+    return f"""<section class="band rs" id="reviews"><div class="wrap rs-grid">
+<div class="rs-score">
+<p class="kick">Google reviews</p>
+<h2>Five stars, every review</h2>
+<div class="rs-big"><b>5.0</b>{stars()}</div>
+<p class="rs-sub">Every client who has reviewed Nathaniel on Google gave him five stars.</p>
+<span class="fx-avs" aria-hidden="true">{avs}</span>
+<a class="rs-link" href="{GBP_URL}" target="_blank" rel="noopener">Read them on Google &#8599;</a>
+</div>
+<div class="rs-cards">{card(REVIEWS[1], True)}{card(REVIEWS[0])}{card(REVIEWS[2])}</div>
+</div></section>"""
+
+
+def team_band():
+    return f"""<section class="band tb"><div class="wrap tb-grid">
+<figure class="tb-img"><img src="/img/team-1200.jpg" srcset="/img/team-800.jpg 800w, /img/team-1200.jpg 1200w, /img/team.jpg 2000w" sizes="(max-width:860px) 92vw, 56vw" alt="The Brodsky Group team at Compass Beverly Hills" width="1200" height="800" loading="lazy" decoding="async"></figure>
+<div class="tb-copy"><p class="kick">The team behind him</p><h2>The Brodsky Group at Compass Beverly Hills</h2>
+<p>$100M+ in annual team sales, from Westchester to Malibu, across the Westside and the Valley. Every client of Nathaniel's gets the whole team: pricing, marketing, off-market buyers and the Compass network.</p>
+<a class="btn lux" href="/about/">Meet the team</a></div>
+</div></section>"""
+
+
 def page_home(posts):
     path = "/"
     r = "/"
@@ -755,23 +831,13 @@ def page_home(posts):
     helps = "".join(f'<a href="{VALUE_URL if g == "sell" else BUY_URL if g == "buy" else RENT_URL if g == "rent" else intake_url(g)}"><b>{e(t)}</b><span>{e(d)}</span><i aria-hidden="true">&rarr;</i></a>' for g, t, d in HELP)
     body = f"""{nav(path, "home")}
 <main>
-<section class="face-hero" aria-label="Nathaniel Grivas, West Los Angeles REALTOR">
-<figure class="fh-me"><picture><source media="(max-width:860px)" srcset="/img/nate-hero-m-900.jpg 900w, /img/nate-hero-m-1300.jpg 1300w" sizes="100vw"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 100vw, 42vw" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></picture></figure>
-<div class="fh-copy">
-<p class="kick">The Brodsky Group at Compass Beverly Hills</p>
-<h1><span class="lh-name">Nathaniel Grivas</span><span class="lh-sub">West Los Angeles REALTOR&reg;</span></h1>
-<p class="fh-lede">Early access to the homes that sell quietly. A straight answer on what yours is worth.</p>
-<form class="fh-addr" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Enter your address" required><button class="btn lux solid" type="submit">What's it worth?</button></form>
-<div class="lh-cta fh-alt"><a class="btn lux" href="/buy/">Find me a home</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
-{trust_row("fh-trust")}
-<figure class="fh-team"><img src="/img/team-1200.jpg" srcset="/img/team-800.jpg 800w, /img/team-1200.jpg 1200w, /img/team.jpg 2000w" sizes="(max-width:860px) 92vw, 46vw" alt="The Brodsky Group team at Compass Beverly Hills" width="1200" height="800" loading="lazy" decoding="async">
-<figcaption><span><b>The Brodsky Group</b> &middot; Compass Beverly Hills</span><a href="/about/">Meet the team &rarr;</a></figcaption></figure>
-</div>
-</section>
+{home_hero()}
+{review_ticker()}
+{reviews_spot()}
 
 {featured_section()}
 
-{reviews_band(True, "What clients say", "rv-home")}
+{team_band()}
 
 <section class="help" id="help"><div class="wrap">
 <div class="lux-head"><p class="kick">Work with Nathaniel</p><h2>How he can help</h2></div>
@@ -1886,7 +1952,7 @@ def lead_band(heading="Let's get you a number, or a home", sub="You'll hear back
 </div>
 <div class="lb-copy lb-more">
 <ul class="lb-get">{gets}</ul>
-<div class="lb-me"><img src="/img/nate-sm.jpg" alt="Nathaniel Grivas" width="64" height="80" loading="lazy"><div><b>Nathaniel Grivas</b><span>REALTOR&reg; &middot; The Brodsky Group at Compass</span>{(f'<a href="{GBP_URL}" target="_blank" rel="noopener">{stars()} 5.0 on Google</a>') if rating else ''}</div></div>
+<div class="lb-me"><span class="lb-stack"><img src="/img/nate-sm3.jpg" alt="" width="64" height="80" loading="lazy"><img src="/img/nate-sm2.jpg" alt="" width="64" height="80" loading="lazy"><img src="/img/nate-sm.jpg" alt="Nathaniel Grivas" width="64" height="80" loading="lazy"></span><div><b>Nathaniel Grivas</b><span>REALTOR&reg; &middot; The Brodsky Group at Compass</span>{(f'<a href="{GBP_URL}" target="_blank" rel="noopener">{stars()} 5.0 on Google</a>') if rating else ''}</div></div>
 <div class="lb-quick"><a class="btn" href="tel:{TEL}">{ICONS['call']}Call {PHONE}</a><a class="btn" href="sms:{TEL}">{ICONS['text']}Text Nathaniel</a></div>
 </div>
 <div class="lb-card" data-tabs id="lead">
@@ -2080,6 +2146,189 @@ def page_buy():
                     "buy", "hartland", BUY_FAQ, "Buying questions",
                     "Buy a Home in Los Angeles: Off-Market Homes, Lenders & Creative Financing | Nathaniel Grivas",
                     "Off-market and coming-soon homes in West LA, Beverly Hills and the Valley, with lenders for self-employed buyers and creative financing. Nathaniel Grivas.")
+
+
+
+# ---------------------------------------------------------------- ad landing pages
+# One page per Google Search ad group, so every click lands on exactly what the ad promised.
+# The lead card sits right under the headline on phones and asks two or three taps before contact.
+def lp2(path, active, kick, h1, lede, checks, flow, faq, faq_t, title, desc, after_hero="", proof=(), end_btn="Get started", mid=""):
+    li = "".join(f"<li>{e(c)}</li>" for c in checks)
+    skip = tuple(k for k, *_ in PROOF if k not in proof)
+    pb = proof_band("Recent results", "Track record", skip=skip) if proof else ""
+    body = f"""{nav(path, active)}
+<main class="lp">
+<section class="lp-hero"><div class="wrap lp-grid">
+<div class="lp-head">
+<p class="kick">{e(kick)}</p>
+<h1>{e(h1)}</h1>
+<p class="lp-lede">{e(lede)}</p>
+</div>
+<div class="lp-card" id="lead"><div class="lflow" data-flow="{flow}"></div></div>
+<div class="lp-more">
+<ul class="lp-checks">{li}</ul>
+{trust_row("lp-trust")}
+</div>
+</div></section>
+{after_hero}
+{pb}
+{mid}
+{reviews_band(True, "What clients say")}
+{v8.faq_html(faq, faq_t)}
+<section class="band lp-end"><div class="wrap lp-end-in"><h2>Ready when you are</h2><p>One minute here, or one call to {PHONE}.</p>
+<div class="lh-cta"><a class="btn lux solid" href="#lead">{e(end_btn)}</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div></div></section>
+</main>
+{foot(path)}"""
+    svc = {"@context": "https://schema.org", "@type": "Service", "name": title.split(" | ")[0], "provider": {"@id": SITE + "/#nathaniel"},
+           "areaServed": "Los Angeles, CA", "description": desc, "url": SITE + path, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+    return head(title, desc, path, ld(svc) + ld(v8.faq_ld(faq)) + ld(crumbs_ld([("Home", "/"), (h1, path)]))) + body
+
+
+def film_band(kick, heading, sub):
+    f = FEATURED["evans"]
+    return (f'<section class="band lux-band featured"><div class="wrap"><div class="lux-head"><p class="kick">{e(kick)}</p><h2>{e(heading)}</h2><p class="res-sub">{e(sub)}</p></div>'
+            f'<div class="feat-grid" style="grid-template-columns:minmax(0,1fr);max-width:980px;margin:0 auto"><div class="feat-a">{film_evans()}<div class="fh-cap"><span class="fh-st live">{e(f["status"])} &middot; {e(f["price"])}</span>'
+            f'<h3><a href="{PROPS["evans"]["page"]}">{e(f["title"])}</a></h3><p>Los Feliz, with Or Brodsky</p><div class="fh-links"><a href="{PROPS["evans"]["page"]}">See the launch &rarr;</a></div></div></div></div></div></section>')
+
+
+def links_band(kick, heading, items):
+    cards = "".join(f'<a class="res-c" href="{h}" style="text-decoration:none;color:inherit"><span class="res-i" aria-hidden="true">{ICONS.get(ic, ICONS["home"])}</span><h3>{e(t)}</h3><p>{e(d)}</p></a>' for ic, t, d, h in items)
+    return f'<section class="band res-band"><div class="wrap"><div class="lux-head"><p class="kick">{e(kick)}</p><h2>{e(heading)}</h2></div><div class="res-grid">{cards}</div></div></section>'
+
+
+AD_LPS = {
+    "/sell-to-a-builder/": dict(
+        active="value", flow="lot", kick="Sell to a builder", h1="What's your lot worth to a builder?",
+        lede="Your property priced as land: lot size, zoning and ADU room, from what builders are paying now. Free, within 24 hours.",
+        checks=["Priced as land, from recent builder purchases", "Zoning, lot size and ADU room checked", "Marketed to the builders who pay the most"],
+        proof=("lanark",), end_btn="Get my lot value",
+        how=[("Send the address", "The county record fills in lot size and zoning."),
+             ("He prices it as land", "From what builders paid for similar lots nearby, and what can be built."),
+             ("You get a number and a buyer list", "Your lot value, what you would keep, and the builders likely to pay most. Within 24 hours.")],
+        faq=[("Why would a builder pay more than a regular buyer?", "When the house is dated or small for its lot, the land is the value. A builder prices what can be built, not what is there now, so the right lot can sell for more to a builder than to a buyer who wants to move in."),
+             ("Do I need to fix anything before selling to a builder?", "Usually not. Builders buy as is. Nathaniel will tell you if a small step, like clearing the lot or ordering a survey, would raise what you get."),
+             ("How does Nathaniel reach the builders?", "He markets the property to builders and developers directly as a land play, alongside The Brodsky Group's buyer network at Compass. On 18748 Lanark St in Reseda, that brought 7 offers in 9 days and a sale 15.6% over asking."),
+             ("Does it cost anything to get my lot value?", "No. The lot value is free, with no obligation to list.")],
+        faq_t="Selling to a builder",
+        title="Sell Your Lot or Teardown to a Builder in Los Angeles | Nathaniel Grivas",
+        desc="Find out what your lot or teardown is worth to a builder. Priced as land from recent builder sales, with zoning and ADU room checked. Free, within 24 hours."),
+    "/inherited-home/": dict(
+        active="value", flow="estate", kick="Inherited, trust and probate homes", h1="Selling an inherited home in LA",
+        lede="A clear value, what each owner would keep, and one person who keeps every heir informed. Free, within 24 hours.",
+        checks=["A value from the sales on that street", "What each owner would keep after costs", "Attorneys and tax pros brought in when you need them"],
+        proof=("lanark",), end_btn="Get the value and a plan",
+        how=[("Send the address", "Tell Nathaniel whether it is inherited, in a trust or in probate."),
+             ("He builds the numbers", "A value from the sales on that street, and what each owner would keep."),
+             ("Everyone gets the same plan", "Sell as is or prepare it first, with timing that fits the trust or the court.")],
+        faq=[("Can we sell before probate is finished?", "It depends on how the property is held. A home in a living trust can usually be sold by the trustee without probate. A home in probate is sold with the court process in mind. Nathaniel works alongside your attorney so the timing lines up."),
+             ("What if the heirs don't agree?", "Nathaniel gives every owner the same numbers: the value, the costs and what each person keeps. Clear numbers settle most of it. If one heir wants to buy out the others, he can price that too."),
+             ("Do we need to clear out or fix up the house first?", "No. You can sell as is, or fix only what pays off. He'll show you both numbers."),
+             ("How are taxes handled on an inherited home?", "Inherited property often gets a stepped-up tax basis, which can change what you owe when you sell. Nathaniel is not a tax advisor, so he'll connect you with a CPA to confirm it for your situation.")],
+        faq_t="Inherited home questions",
+        title="Sell an Inherited, Trust or Probate Home in Los Angeles | Nathaniel Grivas",
+        desc="Selling an inherited, trust or probate home in Los Angeles. A free value, what each owner would keep, and a clear plan. Nathaniel Grivas at Compass."),
+    "/palisades-lot-value/": dict(
+        active="value", flow="palisades", kick="Pacific Palisades", h1="What's your Palisades lot worth now?",
+        lede="Your lot priced from recent Palisades lot sales, and what you would keep if you sold versus rebuilt. Free, within 24 hours.",
+        checks=["Priced from recent Palisades lot sales", "Selling and rebuilding, side by side", "Sell quietly, off-market, if you prefer"],
+        proof=(), end_btn="Get my lot value",
+        how=[("Send the address", "The county record fills in lot size and zoning."),
+             ("He prices the lot", "From recent Palisades lot sales and who is buying now."),
+             ("You see both paths", "What you would keep if you sold, and where you would stand if you rebuilt. Within 24 hours.")],
+        faq=[("Should I sell my lot or rebuild?", "It depends on your insurance, your rebuild cost and how long you can wait. Nathaniel lays out both: what the lot sells for today, and what you would have after rebuilding, so you decide with real numbers."),
+             ("Who is buying Palisades lots?", "Builders, developers and buyers who want to build their own home. Nathaniel works with all three through The Brodsky Group at Compass."),
+             ("Can I sell without listing it publicly?", "Yes. Compass Private Exclusives lets you offer the lot quietly to qualified buyers first, and still go to the open market later."),
+             ("Does it cost anything?", "No. The lot value is free, with no obligation.")],
+        faq_t="Palisades lot questions",
+        title="Pacific Palisades Lot Value: Sell or Rebuild? | Nathaniel Grivas",
+        desc="What is your Pacific Palisades lot worth now? A free value from recent Palisades lot sales, with selling and rebuilding side by side. Nathaniel Grivas at Compass."),
+    "/luxury/": dict(
+        active="value", flow="value", kick="Beverly Hills to Malibu", h1="Your home, launched like a product",
+        lede="Pricing, film, photography and a launch built around the buyers most likely to pay, with The Brodsky Group at Compass Beverly Hills.",
+        checks=["$100M+ in annual team sales", "A film and photography for every listing", "Compass Private Exclusives when privacy matters"],
+        proof=(), end_btn="Get my home value", film=True,
+        faq=[("How do you market a luxury home?", "Every listing gets pricing from the latest sales, a film, photography and a launch plan aimed at the buyers most likely to pay, through Compass and The Brodsky Group's network."),
+             ("Can I sell privately?", "Yes. Compass Private Exclusives lets you sell quietly to qualified buyers before, or instead of, a public listing."),
+             ("What does it cost to list?", "Compensation is agreed in writing before you list. Nathaniel walks you through it and the full marketing plan up front."),
+             ("Which areas do you cover?", "Beverly Hills, Bel Air, Brentwood, Santa Monica, Malibu, the Hollywood Hills, Los Feliz and the Valley.")],
+        faq_t="Selling a luxury home",
+        title="Luxury Real Estate Agent in Beverly Hills: Sell Your Home | Nathaniel Grivas",
+        desc="Sell your luxury home with Nathaniel Grivas of The Brodsky Group at Compass Beverly Hills: pricing, film, photography and private sales. $100M+ in annual team sales."),
+    "/off-market/": dict(
+        active="buy", flow="offmarket", kick="Off-market homes", h1="The homes that never hit Zillow",
+        lede="Compass Private Exclusives, coming-soon homes and The Brodsky Group's off-market list, sent to you as they come up. Free.",
+        checks=["Private Exclusives and coming-soon homes", "New matches the day they come up", "Strong offers and sharp negotiation"],
+        proof=("hartland",), end_btn="Get the off-market list",
+        faq=[("What are Compass Private Exclusives?", "Homes that Compass agents market privately before, or instead of, a public listing. Buyers working with a Compass agent can see them first."),
+             ("Is it really off-market, or just early?", "Both. Some homes sell privately and never list. Others go public later, and you see them first."),
+             ("How fast will I see new homes?", "The day they come up. Nathaniel sends matches as soon as he hears about them."),
+             ("Does it cost me anything as a buyer?", "Nathaniel's compensation is set in a written buyer agreement before any tour, and it's often paid by the seller. He'll walk you through it first.")],
+        faq_t="Off-market questions",
+        title="Off-Market Homes in Los Angeles: Pocket Listings & Private Exclusives | Nathaniel Grivas",
+        desc="Get Compass Private Exclusives, coming-soon homes and The Brodsky Group's off-market list in Los Angeles, sent to you as they come up. Free."),
+    "/creative-financing/": dict(
+        active="buy", flow="creative", kick="Creative financing", h1="Buy with terms that fit how you earn",
+        lede="Seller financing, bank-statement and DSCR loans, and 1031 exchanges, structured so both sides are protected.",
+        checks=["Closed a $3.275M Fairfax home on seller financing", "Lenders for self-employed buyers and investors", "Structured to protect buyer and seller"],
+        proof=("fuller",), end_btn="Show me what fits",
+        faq=[("What is seller financing?", "The seller carries the loan instead of a bank. You pay the seller monthly, and the loan is secured by a recorded deed of trust, the same way a bank loan is."),
+             ("Will any seller agree to it?", "Not every seller. It fits owners with little or no loan who want monthly income. Nathaniel knows how to find them and how to ask."),
+             ("I'm self-employed. Can I still buy?", "Yes. Nathaniel works with lenders who qualify you on bank statements instead of tax returns."),
+             ("How does a 1031 exchange work?", "You sell an investment property and buy another, deferring the capital gains tax. You have 45 days to identify the replacement and 180 days to close. Nathaniel works with your qualified intermediary to hit both dates.")],
+        faq_t="Creative financing questions",
+        title="Seller Financing & Creative Financing Homes in Los Angeles | Nathaniel Grivas",
+        desc="Buy in Los Angeles with seller financing, bank-statement or DSCR loans, or a 1031 exchange. Nathaniel Grivas closed a $3.275M Fairfax home on seller financing."),
+    "/invest/": dict(
+        active="buy", flow="invest", kick="Investment property", h1="Income property in LA, underwritten first",
+        lede="Duplexes to fourplexes, value-add homes and ADU plays, with rents and rent rules checked before you tour.",
+        checks=["Rents, expenses and rent control checked first", "Off-market deals when they come up", "DSCR lenders and 1031 timelines handled"],
+        proof=("hartland",), end_btn="Get the deal list",
+        faq=[("Is the property rent controlled?", "It depends on the city and the building. In the City of Los Angeles, most apartments built before October 1978 fall under the Rent Stabilization Ordinance, and California's statewide cap covers many other rentals. Nathaniel checks every property before you offer."),
+             ("Can I add ADUs?", "Often, yes. California allows ADUs on most residential lots, and many LA lots fit more than one. Nathaniel checks zoning and lot size before you write an offer."),
+             ("What is a DSCR loan?", "A loan approved on the property's rent instead of your personal income. Common for investors who own several properties."),
+             ("Can you find off-market deals?", "Yes. Owners often sell quietly to investors. Nathaniel sends those first.")],
+        faq_t="Investor questions",
+        title="Investment Property for Sale in Los Angeles: Duplexes, Fourplexes & Value-Add | Nathaniel Grivas",
+        desc="Income property in Los Angeles: duplexes to fourplexes, value-add and ADU plays, with rents and rent control checked first. Off-market deals and DSCR lenders."),
+    "/build/": dict(
+        active="buy", flow="build", kick="Lots and teardowns", h1="Lots and teardowns, checked before you offer",
+        lede="Zoning, lot size, slope and ADU room checked first, with exit comps on every deal. Off-market when they come up.",
+        checks=["Zoning, size and ADU room checked first", "Exit comps on every lot", "Off-market land and builder deals"],
+        proof=("lanark", "hartland"), end_btn="Get the lot list",
+        faq=[("How do you check what can be built?", "Nathaniel pulls zoning, lot size and slope from county and city records, flags hillside and coastal rules, and checks ADU and SB 9 options before you write an offer."),
+             ("What is SB 9?", "A California law that lets many single-family lots add a second home or split into two lots, with limits. Not every lot qualifies, so it's checked lot by lot."),
+             ("Do you have off-market lots?", "Yes. Owners often sell to builders quietly. Nathaniel sends those first."),
+             ("Can you sell what I build?", "Yes. He prices the exit up front and markets the finished homes.")],
+        faq_t="Builder questions",
+        title="Lots and Teardowns for Sale in Los Angeles for Builders | Nathaniel Grivas",
+        desc="Lots and teardowns in Los Angeles for builders, with zoning, size and ADU room checked and exit comps on every deal. Off-market land sent first."),
+    "/moving-to-los-angeles/": dict(
+        active="explore", flow="move", kick="Moving to Los Angeles", h1="Moving to LA? Start with the right neighborhood",
+        lede="The neighborhoods that fit how you live, what homes cost there, and tours on your schedule, in person or on video.",
+        checks=["Guides to 40 LA neighborhoods", "Buy or lease, your call", "Video tours before you fly in"],
+        proof=(), end_btn="Get my LA plan",
+        links=[("map", "40 neighborhood guides", "The market, the streets and the places locals go.", "/neighborhoods/"),
+               ("quiz", "Find your place in LA", "A one-minute quiz that matches you to neighborhoods.", "/tools/neighborhood-quiz/"),
+               ("scale", "Rent vs. buy", "Run your numbers and see when buying pulls ahead.", "/tools/rent-vs-buy/")],
+        faq=[("Which LA neighborhood is right for me?", "It depends on where you will work, how you spend your weekends and your budget. Take the neighborhood quiz, or tell Nathaniel how you live and he'll narrow it to a few."),
+             ("Should I lease first or buy right away?", "Leasing first lets you learn the city. Buying right away can make sense if you know the area. Run your numbers with the rent vs. buy calculator, or ask Nathaniel."),
+             ("Can I tour homes before I move?", "Yes. Nathaniel does live video tours so you can shortlist homes before you fly in."),
+             ("Does it cost anything?", "Getting your LA plan is free. If you buy, Nathaniel's compensation is agreed in writing before any tour.")],
+        faq_t="Moving to LA questions",
+        title="Moving to Los Angeles: Find Your Neighborhood | Nathaniel Grivas",
+        desc="Moving to Los Angeles? Find the neighborhood that fits how you live, see what homes cost, and tour on your schedule with Nathaniel Grivas at Compass."),
+}
+
+
+def page_adlp(path):
+    c = AD_LPS[path]
+    after = how_band(c["how"], "How it works") if c.get("how") else ""
+    if c.get("film"):
+        after = film_band("Watch a launch", "How a listing is launched", "3721 Evans St W in Los Feliz, launched with a film, photography and a broker's preview.") + after
+    if c.get("links"):
+        after = links_band("Plan the move", "Everything to pick your spot", c["links"]) + after
+    return lp2(path, c["active"], c["kick"], c["h1"], c["lede"], c["checks"], c["flow"], c["faq"], c["faq_t"], c["title"], c["desc"],
+               after_hero=after, proof=c.get("proof", ()), end_btn=c["end_btn"])
 
 
 RENT_FAQ = [
@@ -3020,6 +3269,7 @@ def main():
         "/homes/3721-evans/": page_featured("evans"), "/homes/616-fuller/": page_featured("fuller"), "/homes/1436-edgecliffe/": page_featured("edgecliffe"),
         "/homes/18748-lanark/": page_deal("lanark"), "/homes/14757-hartland/": page_deal("hartland"),
         VALUE_URL: page_value(), BUY_URL: page_buy(), RENT_URL: page_rent(), "/neighborhoods/map/": page_pocketmap(),
+        **{u: page_adlp(u) for u in AD_LPS},
     }
     (DIST / "assets" / "pockets.json").write_text(json.dumps(pockets_json(), separators=(",", ":")))
     (DIST / "assets" / "areas.json").write_text(json.dumps(areas_json(), separators=(",", ":")))
@@ -3105,9 +3355,6 @@ def export_deploy(pages, today):
     for j in (out / "assets").glob("*.json"):
         j.write_text(flat(j.read_text()))
     shutil.copytree(DIST / "img", out / "img")
-    # unlisted pitch page: static files, kept out of the sitemap and search
-    if (ROOT / "ads-plan").exists():
-        shutil.copytree(ROOT / "ads-plan", out / "ads-plan")
     for u, t in pages.items():
         f = out / ("index.html" if u == "/" else u.strip("/") + ".html")
         f.parent.mkdir(parents=True, exist_ok=True)
@@ -3120,7 +3367,6 @@ def export_deploy(pages, today):
         "headers": [
             {"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
             {"source": "/img/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000"}]},
-            {"source": "/ads-plan(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive"}]},
         ],
         "redirects": [{"source": "/", "has": [{"type": "host", "value": "nathanielgrivas.vercel.app"}], "destination": "/links", "permanent": False}] + redirects(pages),
     }, indent=2))

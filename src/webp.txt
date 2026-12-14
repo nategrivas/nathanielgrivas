@@ -35,6 +35,8 @@
 /img/nate-hero-m-900.jpg
 /img/nate-hero.jpg
 /img/nate-sm.jpg
+/img/nate-sm2.jpg
+/img/nate-sm3.jpg
 /img/nate.jpg
 /img/team-1200.jpg
 /img/team-2.jpg
