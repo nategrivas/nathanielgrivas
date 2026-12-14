@@ -2589,27 +2589,79 @@ def page_deal(k):
     return head(title, d["line"], path, ld(ld_) + ld(crumbs_ld([("Home", "/"), ("Listings", "/listings/"), (d["title"], path)])), og=d["img"]) + body
 
 
+LX = {
+    "zelzah": dict(price="$599,000", spec="2 beds &middot; 3 baths &middot; 1,304 sq ft", note=None),
+    "edgecliffe": dict(price="$6,995", spec="4 beds &middot; 4.5 baths &middot; 2,600 sq ft &middot; 3-car garage", note="Hollywood Sign views"),
+    "fuller": dict(price="$3,275,000", spec="7 beds &middot; 8 baths &middot; 5,257 sq ft &middot; Pool", note="Seller financed &middot; Represented both sides"),
+    "lanark": dict(price="$1,155,000", spec="21,758 sq ft lot &middot; Represented the sellers", note="7 offers in 9 days &middot; 15.6% over asking"),
+    "hartland": dict(price="$825,000", spec="7,119 sq ft corner lot &middot; Represented the buyer", note="Won in multiple offers &middot; $31K cut in escrow"),
+    "glenville": dict(price="$3,400", spec="Represented the tenant and the landlord", note=None),
+}
+
+
+def lx_card(k, eager=False):
+    p, x = PROPS[k], LX[k]
+    own = p.get("page")
+    href = own or p["url"]
+    ext = "" if own else ' target="_blank" rel="noopener"'
+    per = f"<small>{p['per']}</small>" if p.get("per") else ""
+    live = "" if p.get("sold") else " live"
+    note = f'<span class="lx-note">{x["note"]}</span>' if x.get("note") else ""
+    if own:
+        more = "Watch the film" if k == "fuller" else ("See the sale" if p.get("sold") else "See the home")
+        links = f'<a href="{own}">{more} &rarr;</a>'
+        if p.get("site"):
+            links += f'<a href="{p["site"]}" target="_blank" rel="noopener">{p["site"].split("//")[1].strip("/")} &#8599;</a>'
+    else:
+        links = f'<a href="{p["url"]}" target="_blank" rel="noopener">View on Compass &#8599;</a>'
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return f"""<article class="lx-card">
+<a class="lx-ph" href="{href}"{ext}><img src="/img/{p['img']}" alt="{e(p['addr'])}, {e(p['area'])}" width="960" height="720" {load} decoding="async"><span class="lx-tag{live}">{e(p['tag'])}</span>{note}</a>
+<div class="lx-body"><div class="lx-top"><p class="lx-price">{x['price']}{per}</p><p class="lx-area">{e(p['area'])}</p></div>
+<h3><a href="{href}"{ext}>{e(p['addr'])}</a></h3>
+<p class="lx-spec">{x['spec']}</p>
+<div class="lx-links">{links}</div></div>
+</article>"""
+
+
+def lx_hero():
+    f, p = FEATURED["evans"], PROPS["evans"]
+    return f"""<section class="lx-hero film" data-film data-full="{f['film']}" aria-label="Featured listing: {e(f['title'])}">
+<video data-src="{f['loop']}" poster="/img/evans/loop.jpg" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
+<div class="lx-shade" aria-hidden="true"></div>
+<div class="wrap lx-hero-in">
+<h1 class="lx-h1">Listings <span>Nathaniel Grivas &middot; The Brodsky Group at Compass</span></h1>
+<div class="lx-hero-txt">
+<p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>For sale &middot; Featured listing</p>
+<h2><a href="{p['page']}">{e(f['title'])}</a></h2>
+<p class="lx-where">Los Feliz &middot; 8 beds &middot; 10 baths &middot; 4,989 sq ft &middot; Two rooftop lounges</p>
+<p class="lx-hprice">{f['price']}</p>
+<div class="lx-cta"><a class="btn lux solid" href="{p['page']}">See the home</a><a class="btn lux" href="{p['site']}" target="_blank" rel="noopener">3721evans.com &#8599;</a><a class="btn lux" href="/#contact" data-msg>Request a showing</a></div>
+</div></div>
+<button type="button" class="film-snd lx-snd" aria-label="Turn sound on" aria-pressed="false"></button>
+</section>"""
+
+
 def page_listings():
     path = "/listings/"
-    r = rel(path)
+    avail = "".join(lx_card(k, eager=(i == 0)) for i, k in enumerate(k for k in ACTIVE if k != "evans"))
+    done = "".join(lx_card(k) for k in SOLD)
     body = f"""{nav(path, "listings")}
 <main>
-<section class="band tight"><div class="wrap">
-<p class="eyebrow">Listings</p><h1 class="h1">For sale, for lease and recently closed</h1>
-<p class="lede" style="margin-top:14px">On the market now, and already closed.</p>
+{lx_hero()}
+<section class="band lx-sec"><div class="wrap">
+<div class="lx-head"><div><p class="kick">Available now</p><h2>For sale and for lease</h2></div></div>
+<div class="lx-grid">{avail}</div>
 </div></section>
-{featured_section("Featured homes", "Watch the films")}
-<section class="band" style="padding-top:0"><div class="wrap">
-<div class="head"><div><p class="eyebrow">Now available</p><h2 class="h2">More for sale and lease</h2></div></div>
-<div class="grid">{"".join(prop_card(k, r) for k in ACTIVE if k not in ("evans", "fuller"))}</div></div></section>
-<section class="band" style="padding-top:0"><div class="wrap">
-<div class="head"><div><p class="eyebrow">Track record</p><h2 class="h2">Closed</h2></div></div>
-<div class="grid">{"".join(prop_card(k, r) for k in SOLD if k not in ("evans", "fuller"))}</div></div></section>
+<section class="band lx-sec lx-sold"><div class="wrap">
+<div class="lx-head"><div><p class="kick">Track record</p><h2>Sold and leased</h2></div><p class="lx-stat"><b>$8.6M+</b><span>Closed in 2026</span></p></div>
+<div class="lx-grid">{done}</div>
+</div></section>
 {reviews_band(False, "What sellers say")}
 {lead_band("Be first on the list", "Coming-soon and off-market homes reach his list first.", first="buy")}
 </main>
 {foot(path)}"""
-    return head("Listings | Nathaniel Grivas, Compass", "Active listings and recent transactions by Nathaniel Grivas, REALTOR® at Compass.", path) + body
+    return head("Listings | Nathaniel Grivas, Compass", "Homes for sale and lease, and recent sales, by Nathaniel Grivas, REALTOR® at Compass: 3721 Evans St W in Los Feliz, Encino, Silver Lake and more.", path, og="evans/p01.jpg") + body
 
 
 WHY = [
