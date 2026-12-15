@@ -335,8 +335,8 @@ FEATURED = {
         body=["Architectural sophistication meets warm, organic design in this brand-new modern compound in the heart of Los Feliz. A five-bedroom main residence pairs with a fully independent three-bedroom ADU, and each home is crowned by its own rooftop lounge with panoramic hillside and mountain views.",
               "The great room opens to a view balcony and a chef's kitchen built around a fluted-wood island with Thermador appliances. Upstairs, the primary suite has its own balcony, a sitting area, a custom walk-in closet and a spa-style bath with a freestanding soaking tub. Downstairs, a game room with a wet bar, a theatre and a second primary suite open to a private, hedge-lined backyard.",
               "The rooftop over the main house has a covered outdoor kitchen, a stone fire pit, built-in lounge seating and room to add a spa. The ADU has its own entrance, full kitchen, two balconies and a rooftop deck, so it works for guests, family, an office or rental income. Minutes from Los Feliz Village, Griffith Park, Sunset Junction and Silver Lake."],
-        poster="/img/evans/p01.jpg", loop="/img/evans/loop.mp4", loop_poster="/img/evans/loop-800.jpg",
-        film="https://3721evans.com/media/film.mp4", film_len="1:22",
+        poster="/img/evans/p01.jpg", loop="/img/evans/loop-1080.mp4", loop_poster="/img/evans/loop-1080.jpg",
+        film="/img/evans/film-1080.mp4", film_len="1:22",
         site="https://3721evans.com/", compass="https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/",
         credit="Listed by The Brodsky Group at Compass"),
     "fuller": dict(
@@ -2627,7 +2627,7 @@ def lx_card(k, eager=False):
 def lx_hero():
     f, p = FEATURED["evans"], PROPS["evans"]
     return f"""<section class="lx-hero film" data-film data-full="{f['film']}" aria-label="Featured listing: {e(f['title'])}">
-<video data-src="{f['loop']}" poster="/img/evans/loop.jpg" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
+<video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
 <div class="lx-shade" aria-hidden="true"></div>
 <div class="wrap lx-hero-in">
 <h1 class="lx-h1">Listings <span>Nathaniel Grivas &middot; The Brodsky Group at Compass</span></h1>

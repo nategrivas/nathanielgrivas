@@ -8,7 +8,10 @@
 /img/edgecliffe/e07.jpg
 /img/edgecliffe/e08.jpg
 /img/evans.jpg
+/img/evans/loop-1080-800.jpg
+/img/evans/loop-1080.jpg
 /img/evans/loop-800.jpg
+/img/evans/loop-v.jpg
 /img/evans/loop.jpg
 /img/evans/p01.jpg
 /img/evans/p02.jpg

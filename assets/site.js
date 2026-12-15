@@ -337,6 +337,10 @@
   document.querySelectorAll('[data-film]').forEach((box) => {
     const v = box.querySelector('video'), snd = box.querySelector('.film-snd');
     v.muted = true;
+    // Phones in portrait get the vertical cut when there is one, so a tall hero stays sharp.
+    if (v.dataset.srcM && window.matchMedia('(max-width:860px) and (orientation:portrait)').matches) {
+      v.dataset.src = v.dataset.srcM; if (v.dataset.posterM) v.poster = v.dataset.posterM;
+    }
     const go = () => { if (!v.getAttribute('src')) { v.src = v.dataset.src; v.preload = 'auto'; } const pr = v.play(); if (pr) pr.catch(() => {}); };
     seen(box, go, () => v.pause());
     if (snd) snd.addEventListener('click', () => {
@@ -351,7 +355,7 @@
     seen(box, () => {
       if (done) return; done = true;
       const f = document.createElement('iframe');
-      f.src = 'https://player.vimeo.com/video/' + box.dataset.vimeo + '?autoplay=1&muted=1&loop=1&autopause=0&playsinline=1&background=1&dnt=1&title=0&byline=0&portrait=0';
+      f.src = 'https://player.vimeo.com/video/' + box.dataset.vimeo + '?autoplay=1&muted=1&loop=1&autopause=0&playsinline=1&background=1&dnt=1&title=0&byline=0&portrait=0&quality=1080p';
       f.allow = 'autoplay; fullscreen; picture-in-picture'; f.title = 'Video tour'; f.setAttribute('loading', 'eager');
       box.appendChild(f); box.classList.add('playing');
     });
