@@ -632,6 +632,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Neighborhood
+
+### The Last Bookstore asks for help to keep its Studio City shop open
+
+The Last Bookstore started a $250,000 GoFundMe, warning that its downtown flagship on Spring Street, its Studio City store and Lost Books in Montrose could all close by January if it can't catch up on rent, taxes and debts. Most of the money would go to back rent, with the rest covering short-term loans, overdue taxes and vendor bills so new books and records can arrive again. Founder Josh Spencer says the company is also looking for investors, partners or new operators for some of the stores.
+
+[December 15, 2026](https://www.nathanielgrivas.com/journal/2026-12-15) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526)
+
 Real estate
 
 ### Netflix closes in on Radford Studio Center

@@ -757,6 +757,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
+
+The Getty Center opens Paul R. Williams: Architecture Across the Color Line today, a free look through March 14 at the LA architect's career and archive, from the 28th Street YMCA to Second Baptist Church. It runs alongside LACMA's Paul R. Williams: Architect for Living, on view through May 31. Tickets for Super Bowl Opening Night at SoFi Stadium on Feb. 8 went on sale today at $20, with kids 12 and under free. On Saturday, the Reindeer Run takes over Griffith Park with distances from a 5K to a half marathon.
+
+[December 15, 2026](https://www.nathanielgrivas.com/journal/2026-12-15) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [Getty](https://www.getty.edu/news/paul-r-williams-architecture-across-the-color-line), [FOX 11](https://www.foxla.com/sports/super-bowl-lxi-la-nfl-announces-event-lineup.amp), [Hoopla](https://hooplablog.com/2026/12/the-best-things-to-do-in-los-angeles-12-14-26-12-20-26/)
+
 This weekend
 
 ### Free museums all weekend, and a full Saturday night
@@ -780,14 +788,6 @@ Storm
 The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
-
-Real estate
-
-### Luxury contracts slow over Thanksgiving week
-
-Only five high-end LA homes went into contract during the holiday week, with combined asking prices of $32.3 million, about half the total from the same week a year ago. The Palisades and Brentwood led the list, topped by a Pacific Palisades home on Alma Real Drive asking $8.8 million. Agents described buyers and sellers still far apart on price, with deals going to homes priced realistically.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/01/la-signed-contracts-cool-during-holiday-week/)
 
 Questions
 

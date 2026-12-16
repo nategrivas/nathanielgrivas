@@ -529,6 +529,14 @@ LA News
 
 This week
 
+### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
+
+The Getty Center opens Paul R. Williams: Architecture Across the Color Line today, a free look through March 14 at the LA architect's career and archive, from the 28th Street YMCA to Second Baptist Church. It runs alongside LACMA's Paul R. Williams: Architect for Living, on view through May 31. Tickets for Super Bowl Opening Night at SoFi Stadium on Feb. 8 went on sale today at $20, with kids 12 and under free. On Saturday, the Reindeer Run takes over Griffith Park with distances from a 5K to a half marathon.
+
+[December 15, 2026](https://www.nathanielgrivas.com/journal/2026-12-15) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [Getty](https://www.getty.edu/news/paul-r-williams-architecture-across-the-color-line), [FOX 11](https://www.foxla.com/sports/super-bowl-lxi-la-nfl-announces-event-lineup.amp), [Hoopla](https://hooplablog.com/2026/12/the-best-things-to-do-in-los-angeles-12-14-26-12-20-26/)
+
+This week
+
 ### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
 
 The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
@@ -550,14 +558,6 @@ This weekend
 The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
 
 [December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
-
-This weekend
-
-### Tree lightings, a holiday market and a clam bake
-
-Weekend picks for Dec. 4 to 6 include LACMA's NextGenLA celebration, the tree and menorah lightings at Palisades Village, a Lulu and Georgia holiday market and the Malibu Clam Bake.
-
-[December 3, 2026](https://www.nathanielgrivas.com/journal/2026-12-03) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/)
 
 Questions
 
