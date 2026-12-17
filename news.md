@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Tuesday Updated daily
+**Late edition** Thursday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 15 Los Angeles, Tuesday, December 15, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 16 Los Angeles, Thursday, December 17, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,81 +58,87 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-Raman's homelessness department, Lakers TV in limbo and a Getty debut
+A Westside burglary task force, slower home sales and a cold front Monday
 
-- City HallRaman moves to give LA its own homelessness department
-- Storm prepDay one orders: 5,000 storm drains and a faster path for street trees
-- Real estateThe state spells out what agents owe sellers who skip the open market
-- WeatherClear, dry and in the 70s through Friday
-- NeighborhoodThe Last Bookstore asks for help to keep its Studio City shop open
-- SportsLakers win without Doncic as their TV network says it will stop paying
-- This weekPaul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
+- Public safetyLAPD forms a task force after a wave of Westside and hillside break-ins
+- Real estateLA County's median price slips as California home sales hit their slowest pace since 2020
+- WeatherTwo more warm days, then wind, a little rain and mountain snow
+- NeighborhoodThe Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
+- TransitSlower speed limits are going up along PCH in Malibu
+- SportsDoncic's record quarter, Chargers-49ers tonight and Cowboys-Rams on Sunday
+- This weekA last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
 
 Read today’s edition ↓
 
-## Today Tuesday, December 15, 2026
+## Today Thursday, December 17, 2026
 
-The mayor lays out a plan to pull city homelessness programs out of LAHSA, the state tells agents how it views private listings, and mild, dry weather holds through Friday.
+Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.
 
-City Hall
+The Getty Center gardens above Brentwood. File photo of Brentwood via Unsplash, not of the news event.
 
-### Raman moves to give LA its own homelessness department
+Public safety
 
-Mayor Nithya Raman said Tuesday she wants a city Department of Homelessness Response to oversee the more than $900 million LA spends on homelessness each year. City programs now run through LAHSA, more than $300 million across over 180 contracts, would move to the city in phases starting in 2027, with full control by July 2028. Council members Ysabel Jurado and Katy Yaroslavsky filed a motion asking staff for an ordinance plan within 30 days, and Raman plans to fund the launch in the budget that starts July 1, 2027. City officials estimate the new department needs about 200 more positions and say services and payments to providers should continue without a break.
+### LAPD forms a task force after a wave of Westside and hillside break-ins
 
-Sources: [LAist](https://laist.com/news/housing-homelessness/raman-announces-plans-for-la-city-homelessness-department), [NBC Los Angeles](https://www.nbclosangeles.com/news/local/la-mayor-nithya-raman-moves-to-create-citys-own-homeless-department/3983324/)
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
 
-Storm prep
+LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
 
-### Day one orders: 5,000 storm drains and a faster path for street trees
-
-Raman's first executive directive sends crews to clear about 5,000 storm drains and catch basins in 70 flood-prone areas, including land burned in the Palisades Fire, ahead of an El Niño winter that could bring heavy rain. Department heads have 30 days to review emergency staffing and response plans, and seismologist Lucy Jones joins as the mayor's disaster resilience adviser. A second directive lets qualified nonprofits sign off on their own street tree plantings, with city plans due in 60 days, as Raman works toward her goal of 100,000 new trees before the 2028 Olympics.
-
-Sources: [NBC Los Angeles](https://www.nbclosangeles.com/news/local/nithya-raman-signs-first-executive-directive-on-her-first-full-day-in-office/3982695/), [Patch](https://patch.com/california/los-angeles/raman-taps-lucy-jones-takes-el-nio-first-official-acts-la-mayor), [LAist](https://laist.com/news/climate-environment/la-mayor-nithya-raman-launches-goal-of-planting-100-000-trees-by-2028-olympics)
+Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
 
 Real estate
 
-### The state spells out what agents owe sellers who skip the open market
+### LA County's median price slips as California home sales hit their slowest pace since 2020
 
-The California Department of Real Estate issued guidance Monday on private listings and other limited marketing, saying agents may not steer clients into a strategy that mainly serves their brokerage. Agents who recommend keeping a home off the open market should be able to show it served the client and that the client understood the possible effects on price, competition and time on market. The department says it will review these arrangements case by case, with discipline up to license revocation, and consumers can file complaints online.
+California home sales fell for a third straight month in November to the slowest pace since May 2020, the California Association of Realtors reported Thursday. In Los Angeles County, the median price of an existing single-family home was $931,450, down 2.5% from October and 1.2% from a year earlier, and county sales ran 16.5% below last November. Homes that did sell moved in a median of 32 days. The group tied the slowdown to borrowing costs, with the 30-year fixed rate averaging 7.20% in November, up from 6.24% a year earlier.
 
-Sources: [California Department of Real Estate](https://www.einpresswire.com/article/962567179/press-release-california-warns-real-estate-licensees-against-steering-clients-into-anticompetitive-secret-listings-that-block-access-to-buyers), [HousingWire](https://www.housingwire.com/articles/dre-scrutiny-private-listing-networks/), [Real Estate News](https://www.realestatenews.com/2026/12/14/california-dre-issues-warning-about-limited-marketing-tactics)
+Sources: [California Association of Realtors](https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html)
 
 Weather
 
-### Clear, dry and in the 70s through Friday
+### Two more warm days, then wind, a little rain and mountain snow
 
-The winds have eased, but light offshore breezes keep skies clear and the air dry through at least Friday. Highs run in the 70s across the coast and valleys, a few degrees above normal for mid December. Forecasters see a small chance of light rain around Sunday or Monday, Dec. 20 or 21, though they rate their confidence as low.
+Light offshore winds keep skies clear through Saturday, with highs in the 70s across the coast and valleys, about 8 to 12 degrees above normal. Sunday turns cooler ahead of a weak, fast cold front Monday that should bring a quarter inch of rain or less, followed by strong winds and a sharp drop in temperatures into Tuesday. Snow levels could fall to about 2,500 feet by Tuesday morning, which may slow traffic on the Grapevine and Highway 14. At the beach, rough surf lasts into Sunday, and NOAA flags a chance of high-tide flooding in LA and Santa Monica from Monday through Christmas Day.
 
-Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [NBC Los Angeles](https://www.nbclosangeles.com/video/weather-news/video-weather-news/first-alert-forecast-warm-temperatures-3/3983103/), [KTLA](https://ktla.com/weather/brisk-blustery-weekend-to-be-followed-by-warming-trend-in-southern-california/)
+Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [KTLA](https://ktla.com/weather/warm-dry-conditions-will-turn-to-cold-windy-storm-system-before-christmas-in-southern-california/), [KTLA](https://ktla.com/weather/noaa-warns-of-possible-coastal-flooding-in-southern-california-through-christmas-day/)
 
 Neighborhood
 
-### The Last Bookstore asks for help to keep its Studio City shop open
+### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city)
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
 
-The Last Bookstore started a $250,000 GoFundMe, warning that its downtown flagship on Spring Street, its Studio City store and Lost Books in Montrose could all close by January if it can't catch up on rent, taxes and debts. Most of the money would go to back rent, with the rest covering short-term loans, overdue taxes and vendor bills so new books and records can arrive again. Founder Josh Spencer says the company is also looking for investors, partners or new operators for some of the stores.
+The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
 
-Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526)
+Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
+
+Transit
+
+### Slower speed limits are going up along PCH in Malibu
+
+[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+
+Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.
+
+Sources: [FOX 11](https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know), [Santa Monica Daily Press](https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/)
 
 Sports
 
-### Lakers win without Doncic as their TV network says it will stop paying
+### Doncic's record quarter, Chargers-49ers tonight and Cowboys-Rams on Sunday
 
-Austin Reaves scored 31 points with 10 assists as the Lakers beat New Orleans 111-103 Monday night to reach 19-6, with Luka Doncic out again with a bruised right calf. Doncic is set to practice Tuesday and expects to play on the road trip that opens Wednesday in Minnesota. Earlier Monday, Spectrum SportsNet told the team it does not expect to pay the rights fee due Dec. 31 and plans to wind down, with more than $1 billion left on a deal that runs through 2031-32. The network says it will keep airing games through the end of this regular season, and the Lakers have pushed back on the move.
+Luka Doncic scored 31 points in the first quarter Wednesday in Minneapolis, the most by a Laker in any quarter, and finished with 42 as the Lakers held off the Timberwolves 121-118 to reach 20-6. Austin Reaves added 35 points and 10 rebounds, and the teams meet again Friday at 5 p.m. The 2-11 Chargers host the 12-1 49ers at SoFi Stadium tonight at 5:15 p.m. on Prime Video. On Sunday the 7-6 Rams, chasing a playoff spot, host the 5-8 Cowboys at SoFi at 1:25 p.m. on CBS.
 
-Sources: [ABC News (AP)](https://abcnews.com/Sports/wireStory/austin-reaves-scores-31-lakers-hold-off-pelicans-138932240), [ESPN](https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season)
+Sources: [ESPN](https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves), [Yahoo Sports](https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-combine-060245372.html), [Sports Illustrated](https://www.si.com/betting/cowboys-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026)
 
 This week
 
-### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
+### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
 
-[Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile)
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood)
 
-The Getty Center opens Paul R. Williams: Architecture Across the Color Line today, a free look through March 14 at the LA architect's career and archive, from the 28th Street YMCA to Second Baptist Church. It runs alongside LACMA's Paul R. Williams: Architect for Living, on view through May 31. Tickets for Super Bowl Opening Night at SoFi Stadium on Feb. 8 went on sale today at $20, with kids 12 and under free. On Saturday, the Reindeer Run takes over Griffith Park with distances from a 5K to a half marathon.
+Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
 
-Sources: [Getty](https://www.getty.edu/news/paul-r-williams-architecture-across-the-color-line), [FOX 11](https://www.foxla.com/sports/super-bowl-lxi-la-nfl-announces-event-lineup.amp), [Hoopla](https://hooplablog.com/2026/12/the-best-things-to-do-in-los-angeles-12-14-26-12-20-26/)
+Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
 
 ## Also this month November 2026
 
@@ -168,11 +174,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[West Hollywood What was West Hollywood called before 1925? Sherman, after railroad builder Moses Sherman. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/west-hollywood#history) [Westwood Why do Westwood Village buildings look so alike? The Janss company planned the Village with Mediterranean architecture and rules for every building. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/westwood#history) [Beverly Hills Why is it called Beverly Hills? Burton Green named it after Beverly Farms, Massachusetts, a seaside town he remembered fondly. The Hills part described the land. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#history)
+[Woodland Hills Where was LA County's hottest temperature recorded? At Pierce College in Woodland Hills, 121 degrees on September 6, 2020. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/woodland-hills#history) [Beverly Hills Why do so many streets look different from each other? Planner Wilbur Cook gave different streets different trees, so many blocks have their own signature canopy. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#history) [Century City What was Century City before the towers? The backlot of 20th Century Fox, sold to Alcoa in 1961. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city#history)
 
 ## Previous editions Every day, archived
 
-[December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

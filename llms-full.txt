@@ -289,6 +289,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) (2026-12-17): Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.
 - [Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) (2026-12-15): The mayor lays out a plan to pull city homelessness programs out of LAHSA, the state tells agents how it views private listings, and mild, dry weather holds through Friday.
 - [Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) (2026-12-14): LA's new mayor starts her first full day, a warm and dry week follows this morning's winds, and the council keeps a Palisades recovery district alive.
 - [A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) (2026-12-10): The council takes up a Palisades recovery district Friday, Santa Monica weighs housing at Bergamot Station, and one more warm day gives way to a cooler weekend.
@@ -2516,6 +2517,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### Slower speed limits are going up along PCH in Malibu
+
+Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [FOX 11](https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know), [Santa Monica Daily Press](https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/)
+
 Beaches
 
 ### Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas
@@ -2539,14 +2548,6 @@ City
 Mayor Karen Bass signed a local emergency declaration Monday and asked residents to work remotely and avoid driving on Tuesday, and the City Council canceled its Tuesday meeting. LAUSD is keeping most campuses open, though Palisades Charter High called off Tuesday classes, and Santa Monica-Malibu Unified closed its three Malibu schools and Webster Elementary. Pepperdine, Cal State LA and Cal State Dominguez Hills moved to remote classes. Free sandbags are available at LAFD fire stations, and the city sends storm alerts through NotifyLA.
 
 [November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/)
-
-Storm
-
-### Evacuation warnings for the Palisades burn scar ahead of Tuesday's storm
-
-LA County put areas inside the Palisades Fire burn scar under an evacuation warning that starts at 6 p.m. Monday. Malibu added its own warning for the Palisades and Franklin scars, in effect until 8 a.m. Wednesday, and county Public Works flagged 13 burn areas, including Eaton, Sunset and Hurst, for possible debris flows over the same window. Forecasters expect 1 to 3 inches of rain at the coast and in the valleys from early Tuesday into Wednesday morning, and 3 to 5 inches in the foothills, with light showers possible as soon as Sunday evening.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Santa Monica Daily Press](https://www.smdp.com/evacuation-warning-issued-for-palisades-burn-scar-ahead-of-storm-hours-after-5-0-quake-shakes-westside/), [MyNewsLA](https://mynewsla.com/weather/2026/11/29/debris-flow-forecast-issued-for-13-la-county-burn-areas-ahead-of-storm/), [FOX Weather](https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december)
 
 Questions
 
@@ -3888,6 +3889,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Neighborhood
+
+### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
+
+The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
+
 Rebuilding
 
 ### The council keeps a Palisades recovery tax district on track
@@ -3911,14 +3920,6 @@ Real estate
 The director's six-bedroom traditional at 773 Amalfi Drive, in the Lower Riviera section of Pacific Palisades, closed Monday for just under $14 million, about $1,860 a square foot. It was last listed at $15.5 million after first asking roughly $17.5 million earlier this year. The buyer has not been identified.
 
 [December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/09/spider-man-director-sam-raimi-lands-buyer-for-palisades-home/)
-
-This weekend
-
-### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
-
-NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.
-
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 
@@ -5951,6 +5952,14 @@ LA News
 
 This week
 
+### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
+
+Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
+
+This week
+
 ### Sandy Cane Lane on the pier, a star party and the county's free holiday show
 
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
@@ -5972,14 +5981,6 @@ This weekend
 West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
 
 [December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
-
-City Hall
-
-### LA swears in a new mayor Sunday, and Santa Monica already has one
-
-Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
-
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
 
 Questions
 
@@ -7802,6 +7803,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Public safety
+
+### LAPD forms a task force after a wave of Westside and hillside break-ins
+
+LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
+
 This week
 
 ### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
@@ -7825,14 +7834,6 @@ This weekend
 The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
 
 [December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
-
-Storm
-
-### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
-
-The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
 
 Questions
 
@@ -12123,6 +12124,20 @@ Next door
 
 [Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-west-la) [Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-west-la) [Century City](https://www.nathanielgrivas.com/compare/century-city-vs-west-la) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-west-la) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-west-la) [Palms](https://www.nathanielgrivas.com/compare/palms-vs-west-la) [Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
 
+LA News
+
+## West LA & Sawtelle in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Public safety
+
+### LAPD forms a task force after a wave of Westside and hillside break-ins
+
+LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
+
 Questions
 
 ## West LA & Sawtelle: common questions
@@ -16067,6 +16082,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Public safety
+
+### LAPD forms a task force after a wave of Westside and hillside break-ins
+
+LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
+
 Real estate
 
 ### Two celebrity homes sell, one fast and one after a long slide
@@ -16090,14 +16113,6 @@ Real estate
 The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
-
-Storm
-
-### About 215 properties ordered to evacuate near burn scars
-
-Evacuation orders take effect at 6 p.m. Monday for roughly 215 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and LAPD officers are going door to door. Broader warnings cover the Palisades, Sunset and Hurst burn scars until 8 a.m. Wednesday, and shelters are open at the Stoner, Pan Pacific and Sunland recreation centers. Topanga Canyon Boulevard is closed from 10 p.m. Monday to 4 p.m. Tuesday, and part of Malibu Canyon Road is shut until further notice.
-
-[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://www.forth.news/lists/lamayor/ChZoc8RzXqshuVy8T65Vi), [Palisades News](https://palisadesnews.com/evacuation-orders-hit-pacific-palisades-burn-scars-ahead-of-storm/), [Los Angeles Magazine](https://lamag.com/weather/mayor-bass-urges-residents-to-work-remotely-tuesday/)
 
 Questions
 
@@ -20805,6 +20820,14 @@ LA News
 
 This week
 
+### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
+
+Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
+
+This week
+
 ### Sandy Cane Lane on the pier, a star party and the county's free holiday show
 
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
@@ -20826,14 +20849,6 @@ City Hall
 Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
 
 [December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
-
-This week
-
-### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
-
-The WeHo Winter Ice Rink opens Friday at West Hollywood Park and runs through Jan. 3, with 90-minute sessions and skates included for $15 to $20 for kids and $20 to $25 for ages 15 and up; a free winter market fills the park Friday through Sunday. Saturday brings the Marina del Rey Holiday Boat Parade and Krampus Night at the Philosophical Research Society in Los Feliz, with a market at 6 p.m. and the program at 7. On Sunday, Colman Domingo sits down for a talk and a screening of Sing Sing at the Academy Museum.
-
-[December 8, 2026](https://www.nathanielgrivas.com/journal/2026-12-08) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [The Pride LA](https://thepridela.com/2026/12/weho-winter-ice-rink-returns-to-west-hollywood-park-dec-11/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 
