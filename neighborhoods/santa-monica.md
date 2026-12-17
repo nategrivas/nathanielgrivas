@@ -873,6 +873,14 @@ LA News
 
 This week
 
+### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
+
+Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
+
+This week
+
 ### Sandy Cane Lane on the pier, a star party and the county's free holiday show
 
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
@@ -894,14 +902,6 @@ This weekend
 West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
 
 [December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
-
-City Hall
-
-### LA swears in a new mayor Sunday, and Santa Monica already has one
-
-Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
-
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
 
 Questions
 

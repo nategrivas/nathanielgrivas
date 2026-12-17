@@ -654,6 +654,20 @@ Next door
 
 [Santa Monica](https://www.nathanielgrivas.com/compare/santa-monica-vs-west-la) [Brentwood](https://www.nathanielgrivas.com/compare/brentwood-vs-west-la) [Century City](https://www.nathanielgrivas.com/compare/century-city-vs-west-la) [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-west-la) [Mar Vista](https://www.nathanielgrivas.com/compare/mar-vista-vs-west-la) [Palms](https://www.nathanielgrivas.com/compare/palms-vs-west-la) [Westwood](https://www.nathanielgrivas.com/compare/west-la-vs-westwood)
 
+LA News
+
+## West LA & Sawtelle in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Public safety
+
+### LAPD forms a task force after a wave of Westside and hillside break-ins
+
+LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
+
+[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
+
 Questions
 
 ## West LA & Sawtelle: common questions
