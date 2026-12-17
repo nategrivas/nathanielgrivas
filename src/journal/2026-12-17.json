@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-17",
+  "title": "A Westside burglary task force, slower home sales and a cold front Monday",
+  "dek": "Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.",
+  "items": [
+    {
+      "tag": "Public safety",
+      "h": "LAPD forms a task force after a wave of Westside and hillside break-ins",
+      "t": "LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.",
+      "hoods": [
+        "west-la",
+        "brentwood",
+        "hollywood-hills"
+      ],
+      "src": [
+        [
+          "City News Service via MyNewsLA",
+          "https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/"
+        ],
+        [
+          "Yo! Venice",
+          "https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/"
+        ]
+      ]
+    },
+    {
+      "tag": "Real estate",
+      "h": "LA County's median price slips as California home sales hit their slowest pace since 2020",
+      "t": "California home sales fell for a third straight month in November to the slowest pace since May 2020, the California Association of Realtors reported Thursday. In Los Angeles County, the median price of an existing single-family home was $931,450, down 2.5% from October and 1.2% from a year earlier, and county sales ran 16.5% below last November. Homes that did sell moved in a median of 32 days. The group tied the slowdown to borrowing costs, with the 30-year fixed rate averaging 7.20% in November, up from 6.24% a year earlier.",
+      "hoods": [],
+      "src": [
+        [
+          "California Association of Realtors",
+          "https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html"
+        ]
+      ]
+    },
+    {
+      "tag": "Weather",
+      "h": "Two more warm days, then wind, a little rain and mountain snow",
+      "t": "Light offshore winds keep skies clear through Saturday, with highs in the 70s across the coast and valleys, about 8 to 12 degrees above normal. Sunday turns cooler ahead of a weak, fast cold front Monday that should bring a quarter inch of rain or less, followed by strong winds and a sharp drop in temperatures into Tuesday. Snow levels could fall to about 2,500 feet by Tuesday morning, which may slow traffic on the Grapevine and Highway 14. At the beach, rough surf lasts into Sunday, and NOAA flags a chance of high-tide flooding in LA and Santa Monica from Monday through Christmas Day.",
+      "hoods": [],
+      "src": [
+        [
+          "National Weather Service",
+          "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"
+        ],
+        [
+          "KTLA",
+          "https://ktla.com/weather/warm-dry-conditions-will-turn-to-cold-windy-storm-system-before-christmas-in-southern-california/"
+        ],
+        [
+          "KTLA",
+          "https://ktla.com/weather/noaa-warns-of-possible-coastal-flooding-in-southern-california-through-christmas-day/"
+        ]
+      ]
+    },
+    {
+      "tag": "Neighborhood",
+      "h": "The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild",
+      "t": "The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.",
+      "hoods": [
+        "pacific-palisades"
+      ],
+      "src": [
+        [
+          "Palisadian-Post",
+          "https://palipost.com/santa-ynez-reservoir-back-in-service/"
+        ],
+        [
+          "Yo! Venice",
+          "https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/"
+        ]
+      ]
+    },
+    {
+      "tag": "Transit",
+      "h": "Slower speed limits are going up along PCH in Malibu",
+      "t": "Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.",
+      "hoods": [
+        "malibu"
+      ],
+      "src": [
+        [
+          "FOX 11",
+          "https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know"
+        ],
+        [
+          "Santa Monica Daily Press",
+          "https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/"
+        ]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "Doncic's record quarter, Chargers-49ers tonight and Cowboys-Rams on Sunday",
+      "t": "Luka Doncic scored 31 points in the first quarter Wednesday in Minneapolis, the most by a Laker in any quarter, and finished with 42 as the Lakers held off the Timberwolves 121-118 to reach 20-6. Austin Reaves added 35 points and 10 rebounds, and the teams meet again Friday at 5 p.m. The 2-11 Chargers host the 12-1 49ers at SoFi Stadium tonight at 5:15 p.m. on Prime Video. On Sunday the 7-6 Rams, chasing a playoff spot, host the 5-8 Cowboys at SoFi at 1:25 p.m. on CBS.",
+      "hoods": [],
+      "src": [
+        [
+          "ESPN",
+          "https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
+        ],
+        [
+          "Yahoo Sports",
+          "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-combine-060245372.html"
+        ],
+        [
+          "Sports Illustrated",
+          "https://www.si.com/betting/cowboys-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+        ]
+      ]
+    },
+    {
+      "tag": "This week",
+      "h": "A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday",
+      "t": "Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.",
+      "hoods": [
+        "santa-monica",
+        "west-hollywood"
+      ],
+      "src": [
+        [
+          "Santa Monica Pier",
+          "https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/"
+        ],
+        [
+          "NBC Los Angeles",
+          "https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/"
+        ],
+        [
+          "Beverly Press",
+          "https://beverlypress.com/?p=141130"
+        ]
+      ]
+    }
+  ]
+}
