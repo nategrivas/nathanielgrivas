@@ -174,7 +174,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Woodland Hills Where was LA County's hottest temperature recorded? At Pierce College in Woodland Hills, 121 degrees on September 6, 2020. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/woodland-hills#history) [Beverly Hills Why do so many streets look different from each other? Planner Wilbur Cook gave different streets different trees, so many blocks have their own signature canopy. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-hills#history) [Century City What was Century City before the towers? The backlot of 20th Century Fox, sold to Alcoa in 1961. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/century-city#history)
+[Beverly Grove How did the Farmers Market start? In July 1934, farmers sold produce from their trucks on a Gilmore family lot at Third and Fairfax. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#history) [Brentwood Is the Fresh Prince mansion in Bel Air? No. The house in the opening credits is on North Bristol Avenue in Brentwood. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/brentwood#history) [Culver City Where was Gone with the Wind filmed? At the old Thomas Ince studio on Washington Boulevard, now The Culver Studios, with its famous colonial mansion facade. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history)
 
 ## Previous editions Every day, archived
 
