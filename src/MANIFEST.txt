@@ -103,6 +103,7 @@ src/journal/2026-12-10.json
 src/journal/2026-12-14.json
 src/journal/2026-12-15.json
 src/journal/2026-12-17.json
+src/journal/2026-12-19.json
 src/lamap.py
 src/market/history.json
 src/market/latest.json
