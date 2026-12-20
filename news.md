@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Thursday Updated daily
+**Late edition** Saturday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 16 Los Angeles, Thursday, December 17, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 17 Los Angeles, Saturday, December 19, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,87 +58,130 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A Westside burglary task force, slower home sales and a cold front Monday
+A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965
 
-- Public safetyLAPD forms a task force after a wave of Westside and hillside break-ins
-- Real estateLA County's median price slips as California home sales hit their slowest pace since 2020
-- WeatherTwo more warm days, then wind, a little rain and mountain snow
-- NeighborhoodThe Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
-- TransitSlower speed limits are going up along PCH in Malibu
-- SportsDoncic's record quarter, Chargers-49ers tonight and Cowboys-Rams on Sunday
-- This weekA last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
+- WeatherA cold, windy storm arrives Sunday night, with snow on the Grapevine
+- City HallRaman orders one-trip cleanups for graffiti, trash and weeds
+- Real estateA Mercedes-Benz dealer's Encino tower plan grows to 22 stories
+- HousingSanta Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
+- TransitA radar glitch briefly held some LAX arrivals Friday night
+- NeighborhoodA 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
+- SportsDoncic and Reaves do it again, and the Rams need a win Sunday
+- This weekendA digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
 
 Read today’s edition ↓
 
-## Today Thursday, December 17, 2026
+## Today Saturday, December 19, 2026
 
-Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.
-
-The Getty Center gardens above Brentwood. File photo of Brentwood via Unsplash, not of the news event.
-
-Public safety
-
-### LAPD forms a task force after a wave of Westside and hillside break-ins
-
-[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
-
-LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
-
-Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
-
-Real estate
-
-### LA County's median price slips as California home sales hit their slowest pace since 2020
-
-California home sales fell for a third straight month in November to the slowest pace since May 2020, the California Association of Realtors reported Thursday. In Los Angeles County, the median price of an existing single-family home was $931,450, down 2.5% from October and 1.2% from a year earlier, and county sales ran 16.5% below last November. Homes that did sell moved in a median of 32 days. The group tied the slowdown to borrowing costs, with the 30-year fixed rate averaging 7.20% in November, up from 6.24% a year earlier.
-
-Sources: [California Association of Realtors](https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html)
+Wind, mountain snow and a Grapevine warning arrive Sunday night, Mayor Raman orders block-by-block cleanups, and Santa Monica funds a safe parking lot in Brentwood.
 
 Weather
 
-### Two more warm days, then wind, a little rain and mountain snow
+### A cold, windy storm arrives Sunday night, with snow on the Grapevine
 
-Light offshore winds keep skies clear through Saturday, with highs in the 70s across the coast and valleys, about 8 to 12 degrees above normal. Sunday turns cooler ahead of a weak, fast cold front Monday that should bring a quarter inch of rain or less, followed by strong winds and a sharp drop in temperatures into Tuesday. Snow levels could fall to about 2,500 feet by Tuesday morning, which may slow traffic on the Grapevine and Highway 14. At the beach, rough surf lasts into Sunday, and NOAA flags a chance of high-tide flooding in LA and Santa Monica from Monday through Christmas Day.
+Saturday is the last warm day before a cold front moves in Sunday night, with the strongest winds Monday and Monday night and less than a quarter inch of rain for most of LA County. Highs drop into the 40s and 50s Monday and Tuesday, and snow levels in the county's mountains could fall to around 2,500 feet or lower. A winter storm warning covers the I-5 corridor from midnight Sunday night to 9 a.m. Tuesday, with 1 to 2 inches of snow on Tejon Pass and gusts to 65 mph, so forecasters suggest crossing the Grapevine before Sunday night. A coastal flood advisory runs 4 to 9 a.m. Monday for LA County beaches including Malibu, and Wednesday and Christmas Eve look dry and chilly, with highs in the 50s to mid-60s.
 
-Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [KTLA](https://ktla.com/weather/warm-dry-conditions-will-turn-to-cold-windy-storm-system-before-christmas-in-southern-california/), [KTLA](https://ktla.com/weather/noaa-warns-of-possible-coastal-flooding-in-southern-california-through-christmas-day/)
+Sources: [City News Service via MyNewsLA](https://mynewsla.com/weather/2026/12/19/storm-to-bring-wind-cold-and-coastal-flooding/), [KTLA](https://ktla.com/weather/southern-california-winter-storm-warning-christmas-travel/), [FOX 11](https://www.foxla.com/news/southern-california-christmas-week-storm-winds-snow-king-tides)
 
-Neighborhood
+City Hall
 
-### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
+### Raman orders one-trip cleanups for graffiti, trash and weeds
 
 [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
 
-The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
+Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
 
-Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
+Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
+
+Real estate
+
+### A Mercedes-Benz dealer's Encino tower plan grows to 22 stories
+
+[Encino](https://www.nathanielgrivas.com/neighborhoods/encino)
+
+TADG Real Estate has filed new plans for 16741 Ventura Blvd. in Encino: a 22-story building with 168 apartments above a two-level Mercedes-Benz dealership, with parking for 281 cars. Thirty-four of the units would be set aside for low- and very low-income households, which qualifies the project for density bonus incentives to build larger than zoning normally allows. An earlier 12-story, 130-unit version filed in 2023 made little progress, and the city's planning department closed that application last year. No construction dates have been announced.
+
+Sources: [The Real Deal](https://therealdeal.com/la/2026/12/17/tadg-scales-up-encino-apartment-tower/), [Traded](https://traded.co/blog/tadg-proposes-22-story-apartment-tower-and-mercedes-benz-dealership-in-encino/)
+
+Housing
+
+### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
+
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
+
+The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
+
+Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
 
 Transit
 
-### Slower speed limits are going up along PCH in Malibu
+### A radar glitch briefly held some LAX arrivals Friday night
 
-[Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu)
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
 
-Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.
+A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
 
-Sources: [FOX 11](https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know), [Santa Monica Daily Press](https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/)
+Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/), [Los Angeles Times via Hanford Sentinel](https://hanfordsentinel.com/news/national/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue/article_bb466912-4cd9-5082-980a-841ff2004c8d.html)
+
+Neighborhood
+
+### A 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
+
+[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
+
+CVS has opened a 24-hour, 14,000-square-foot store at 300 N. Canon Drive in Beverly Hills, in the former Rite Aid, with a full pharmacy open evenings and weekends. Starting Dec. 26, expect lane and full street closures on Wilshire and North Santa Monica boulevards as the city gets ready for the Golden Globes at the Beverly Hilton on Jan. 10.
+
+Sources: [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/cvs-pharmacy-opens-24-hour-store-in-beverly-hills/), [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/road-closures-announced-for-golden-globes/)
 
 Sports
 
-### Doncic's record quarter, Chargers-49ers tonight and Cowboys-Rams on Sunday
+### Doncic and Reaves do it again, and the Rams need a win Sunday
 
-Luka Doncic scored 31 points in the first quarter Wednesday in Minneapolis, the most by a Laker in any quarter, and finished with 42 as the Lakers held off the Timberwolves 121-118 to reach 20-6. Austin Reaves added 35 points and 10 rebounds, and the teams meet again Friday at 5 p.m. The 2-11 Chargers host the 12-1 49ers at SoFi Stadium tonight at 5:15 p.m. on Prime Video. On Sunday the 7-6 Rams, chasing a playoff spot, host the 5-8 Cowboys at SoFi at 1:25 p.m. on CBS.
+Luka Doncic had 42 points and 11 assists and Austin Reaves scored 35 as the Lakers beat the Timberwolves 131-116 in Minneapolis on Friday, repeating their totals from Wednesday. That makes them the first Lakers teammates to each score 35 or more in back-to-back games since Jerry West and Elgin Baylor in 1965. The 21-6 Lakers play in Denver tonight at 6 p.m. The 7-6 Rams, a game behind Seattle in the race for a playoff spot, host the Cowboys at SoFi Stadium on Sunday at 1:25 p.m. on CBS.
 
-Sources: [ESPN](https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves), [Yahoo Sports](https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-combine-060245372.html), [Sports Illustrated](https://www.si.com/betting/cowboys-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026)
+Sources: [Associated Press via CBS Minnesota](https://www.cbsnews.com/minnesota/news/los-angeles-lakers-beat-minnesota-timberwolves-131-116/), [AOL](https://www.aol.com/articles/luka-doncic-austin-reaves-something-184025000.html), [Field Level Media](https://fieldlevelmedia.com/latest-stories?storyId=275029)
 
-This week
+This weekend
 
-### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
+### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood)
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice)
 
-Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
+Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
 
-Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
+Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
+
+## New openings Just opened around town
+
+**Ôde by Jônt**
+
+The Washington, D.C. tasting-menu restaurant Jônt brings a 24-seat room to Robertson, pairing French and Japanese technique with seafood and California produce. The Ôde menu is $295 a person. 321 N. Robertson Blvd.
+
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Tenshou Collection**
+
+A Japanese dining hall on the Sunset Strip with omakase counters from restaurants in Tokyo and Kyoto, covering sushi, kaiseki, tempura and yakitori, plus a walk-in cocktail bar from Tokyo's Bar Centifolia. 8497 Sunset Blvd.
+
+[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Mensano**
+
+An aperitivo bar from the team behind Verse, built around a big U-shaped bar, with Italian, French and Spanish plates and cocktails from the Thunderbolt crew. 4200 Lankershim Blvd.
+
+[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Ban Ban Too**
+
+Ban Ban Burger's tiny second shop, next door to sibling Chao Krung, serves Thai-style smashburgers and fries topped with panang curry. 109 N. Fairfax Ave.
+
+[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+
+**Wake & Late**
+
+A breakfast burrito counter near the Third Street Promenade with a classic steak or bacon burrito, Juarez-style birria and chicken verde burritos, and matcha drinks. 411 Santa Monica Blvd.
+
+[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
 
 ## Also this month November 2026
 
@@ -174,11 +217,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Beverly Grove How did the Farmers Market start? In July 1934, farmers sold produce from their trucks on a Gilmore family lot at Third and Fairfax. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#history) [Brentwood Is the Fresh Prince mansion in Bel Air? No. The house in the opening credits is on North Bristol Avenue in Brentwood. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/brentwood#history) [Culver City Where was Gone with the Wind filmed? At the old Thomas Ince studio on Washington Boulevard, now The Culver Studios, with its famous colonial mansion facade. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history)
+[Beverly Hills Post Office Where is Mayberry's fishing hole? Franklin Lake in Franklin Canyon Park, a reservoir started in 1914. It played Myers Lake in the opening of The Andy Griffith Show. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bhpo#history) [Cheviot Hills & Rancho Park Where did Arnold Palmer make a 12? On the par-5 finishing hole at Rancho Park Golf Course during the 1961 Los Angeles Open. A plaque marks the spot. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#history) [Echo Park Where were Keystone Kops movies made? At Mack Sennett's studio on what is now Glendale Boulevard in Edendale. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/echo-park#history)
 
 ## Previous editions Every day, archived
 
-[December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 17, 2026 A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) [December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

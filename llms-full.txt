@@ -289,6 +289,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) (2026-12-19): Wind, mountain snow and a Grapevine warning arrive Sunday night, Mayor Raman orders block-by-block cleanups, and Santa Monica funds a safe parking lot in Brentwood.
 - [A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) (2026-12-17): Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.
 - [Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) (2026-12-15): The mayor lays out a plan to pull city homelessness programs out of LAHSA, the state tells agents how it views private listings, and mild, dry weather holds through Friday.
 - [Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) (2026-12-14): LA's new mayor starts her first full day, a warm and dry week follows this morning's winds, and the council keeps a Palisades recovery district alive.
@@ -3891,6 +3892,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+City Hall
+
+### Raman orders one-trip cleanups for graffiti, trash and weeds
+
+Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
+
 Neighborhood
 
 ### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
@@ -3914,14 +3923,6 @@ Palisades
 The City Council takes up a resolution of intention Friday at 10 a.m. to form a disaster recovery district for Pacific Palisades, which would steer part of the area's future property tax growth into rebuilding without raising tax rates. City estimates run from a few hundred million dollars to about $2 billion over 25 years, with the city putting in no more than half of its share of the increase and moving ahead only if LA County joins as an equal partner. The money could cover public infrastructure, evacuation routes, hillside repairs and gap loans for commercial and multifamily properties. The resolution has to pass before Jan. 7, and the project list and financing plan come back for later votes, with a final plan possible by August 2027.
 
 [December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/city-council-advances-palisades-disaster-recovery-district-to-december-11-vote/), [Los Angeles Times via CPA Practice Advisor](https://www.cpapracticeadvisor.com/2026/12/03/l-a-considers-new-tax-plan-to-rebuild-fire-ravaged-pacific-palisades/195095/)
-
-Real estate
-
-### Sam Raimi sells his Palisades Riviera home for just under $14 million
-
-The director's six-bedroom traditional at 773 Amalfi Drive, in the Lower Riviera section of Pacific Palisades, closed Monday for just under $14 million, about $1,860 a square foot. It was last listed at $15.5 million after first asking roughly $17.5 million earlier this year. The buyer has not been identified.
-
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/09/spider-man-director-sam-raimi-lands-buyer-for-palisades-home/)
 
 Questions
 
@@ -5952,6 +5953,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Housing
+
+### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
+
+The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
+
+This weekend
+
+### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+
+Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
+
 This week
 
 ### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
@@ -5967,22 +5984,6 @@ This week
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
 
 [December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
-
-Housing
-
-### Santa Monica weighs an affordable housing partner for Bergamot Station
-
-The Santa Monica City Council votes Dec. 15 on exclusive talks with the nonprofit West Hollywood Community Housing Corporation over a long-term ground lease at Bergamot Station, the city-owned 5.6-acre arts complex. The talks would cover affordable homes, possible artist housing and support for the galleries and other current tenants, with temporary relocation and a chance to return. The city's housing plan says the site could hold at least 707 homes, and any project would still need community input and formal approvals, with construction years away.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [The Pride LA](https://thepridela.com/2026/12/santa-monica-weighs-affordable-housing-plans-for-bergamot-station/)
-
-This weekend
-
-### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
-
-West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
 
 Questions
 
@@ -6955,6 +6956,14 @@ LA News
 
 This weekend
 
+### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+
+Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
+
+This weekend
+
 ### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
 
 West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
@@ -6976,14 +6985,6 @@ Real estate
 The California Coastal Commission upheld the city's approval of a five-story building at 1410-1422 S. Main St. in Venice, rejecting an appeal from neighbors who raised coastal access, traffic and safety concerns. The project pairs 20 apartments, four of them reserved for very low-income households, with a ground-floor restaurant and 28 parking spaces. Commission staff had recommended approval.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Urbanize LA](https://la.urbanize.city/post/coastal-commission-upholds-approval-project-1410-s-main-st-venice), [The Real Deal](https://therealdeal.com/la/2026/11/25/california-officials-deny-appeal-against-venice-apartments/)
-
-Beaches
-
-### King tides ease and the Manhattan Beach Pier is open again
-
-The Manhattan Beach Pier reopened Thursday afternoon after high surf forced it closed. A coastal flood advisory for the LA County coast ran until noon Friday, and a high surf advisory stays in effect until 9 p.m. Saturday, so expect strong currents if you head to the sand this weekend.
-
-[November 27, 2026](https://www.nathanielgrivas.com/journal/2026-11-27) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [KTLA](https://ktla.com/news/local-news/manhattan-beach-pier-closed-high-surf-king-tides/), [ABC7](https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/)
 
 Questions
 
@@ -7805,6 +7806,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Housing
+
+### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
+
+The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
+
 Public safety
 
 ### LAPD forms a task force after a wave of Westside and hillside break-ins
@@ -7828,14 +7837,6 @@ This weekend
 LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
 
 [December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
-
-This weekend
-
-### Hanukkah begins, plus a makers market and a John Waters Christmas
-
-The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 
@@ -12572,6 +12573,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### A radar glitch briefly held some LAX arrivals Friday night
+
+A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/), [Los Angeles Times via Hanford Sentinel](https://hanfordsentinel.com/news/national/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue/article_bb466912-4cd9-5082-980a-841ff2004c8d.html)
+
 Coming up
 
 ### Meow Wolf's Space Oasis opens Jan. 30 by the 405
@@ -12595,14 +12604,6 @@ Transit
 LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
-
-Earthquake
-
-### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
-
-A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
 
 Questions
 
@@ -14774,6 +14775,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Neighborhood
+
+### A 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
+
+CVS has opened a 24-hour, 14,000-square-foot store at 300 N. Canon Drive in Beverly Hills, in the former Rite Aid, with a full pharmacy open evenings and weekends. Starting Dec. 26, expect lane and full street closures on Wilshire and North Santa Monica boulevards as the city gets ready for the Golden Globes at the Beverly Hilton on Jan. 10.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/cvs-pharmacy-opens-24-hour-store-in-beverly-hills/), [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/road-closures-announced-for-golden-globes/)
+
+This weekend
+
+### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+
+Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
+
 This weekend
 
 ### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
@@ -14789,22 +14806,6 @@ Real estate
 The Real Deal reports that Paris Hilton is using her $63 million Beverly Park mansion, the former Mark Wahlberg estate she bought in 2025, as a proving ground for a new hotel company with four brands. The company, Human In Kind, was co-founded with Oliver Ripley and hotel veteran Chris Newman and is backed by her husband Carter Reum's venture firm M13. Its signature brand, the Paris, is expected to open in 2028, with hotels built around public spaces and wellness.
 
 [December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/), [Bisnow](https://www.bisnow.com/news/national/hotel/paris-hilton-is-launching-a-new-hotel-company)
-
-Transit
-
-### Metro adds $300 million to finish the subway to Century City
-
-The Metro board approved a $300 million increase for the D Line's second section, which runs through Beverly Hills to Century City, bringing its construction budget to $2.87 billion. Metro pointed to costs it did not plan for, such as tunneling around old oil wells under Beverly Hills High School and a sturdier seismic lining. That section is now aimed at an early fall 2027 opening, with the final stretch to Westwood expected around the end of 2027. Thursday was also the last board meeting for Mayor Karen Bass and Supervisor Hilda Solis.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city) · Sources: [Streetsblog Los Angeles](https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis), [Streetsblog Los Angeles (Nov. 23)](https://la.streetsblog.org/2026/11/23/metro-d-line-subway-300m-cost-increase-two-new-extensions-to-open-in-2027)
-
-Real estate
-
-### A $12 million Beverly Hills sale leads the Westside's week
-
-The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
 
 Questions
 
@@ -24450,6 +24451,14 @@ LA News
 ## Encino in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A Mercedes-Benz dealer's Encino tower plan grows to 22 stories
+
+TADG Real Estate has filed new plans for 16741 Ventura Blvd. in Encino: a 22-story building with 168 apartments above a two-level Mercedes-Benz dealership, with parking for 281 cars. Thirty-four of the units would be set aside for low- and very low-income households, which qualifies the project for density bonus incentives to build larger than zoning normally allows. An earlier 12-story, 130-unit version filed in 2023 made little progress, and the city's planning department closed that application last year. No construction dates have been announced.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Encino](https://www.nathanielgrivas.com/neighborhoods/encino) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/17/tadg-scales-up-encino-apartment-tower/), [Traded](https://traded.co/blog/tadg-proposes-22-story-apartment-tower-and-mercedes-benz-dealership-in-encino/)
 
 Storm
 
