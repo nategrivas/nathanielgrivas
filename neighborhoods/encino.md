@@ -399,6 +399,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### A Mercedes-Benz dealer's Encino tower plan grows to 22 stories
+
+TADG Real Estate has filed new plans for 16741 Ventura Blvd. in Encino: a 22-story building with 168 apartments above a two-level Mercedes-Benz dealership, with parking for 281 cars. Thirty-four of the units would be set aside for low- and very low-income households, which qualifies the project for density bonus incentives to build larger than zoning normally allows. An earlier 12-story, 130-unit version filed in 2023 made little progress, and the city's planning department closed that application last year. No construction dates have been announced.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Encino](https://www.nathanielgrivas.com/neighborhoods/encino) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/17/tadg-scales-up-encino-apartment-tower/), [Traded](https://traded.co/blog/tadg-proposes-22-story-apartment-tower-and-mercedes-benz-dealership-in-encino/)
+
 Storm
 
 ### Flash flood warning across the Valley, and 217 burn-scar properties still under orders

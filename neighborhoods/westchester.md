@@ -369,6 +369,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### A radar glitch briefly held some LAX arrivals Friday night
+
+A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/), [Los Angeles Times via Hanford Sentinel](https://hanfordsentinel.com/news/national/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue/article_bb466912-4cd9-5082-980a-841ff2004c8d.html)
+
 Coming up
 
 ### Meow Wolf's Space Oasis opens Jan. 30 by the 405
@@ -392,14 +400,6 @@ Transit
 LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
-
-Earthquake
-
-### A 5.0 quake off Manhattan Beach shakes the Westside and South Bay
-
-A magnitude 5.0 earthquake struck just off Manhattan Beach at about 9:30 a.m. Saturday, the strongest in the LA area since 2014. A 4.5 aftershock followed at 11:41 a.m., and state officials counted more than 40 aftershocks by afternoon. Windows broke inside LAX's Terminal 7, but the LAFD reported no significant structural damage or injuries in the city. Expect more aftershocks, and check chimneys, water heater straps and foundations for new cracks.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey), [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [NBC News](https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686), [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/), [ABC News](https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975)
 
 Questions
 

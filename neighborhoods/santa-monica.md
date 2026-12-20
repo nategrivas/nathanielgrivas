@@ -871,6 +871,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Housing
+
+### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
+
+The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
+
+This weekend
+
+### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+
+Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
+
+[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
+
 This week
 
 ### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
@@ -886,22 +902,6 @@ This week
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
 
 [December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
-
-Housing
-
-### Santa Monica weighs an affordable housing partner for Bergamot Station
-
-The Santa Monica City Council votes Dec. 15 on exclusive talks with the nonprofit West Hollywood Community Housing Corporation over a long-term ground lease at Bergamot Station, the city-owned 5.6-acre arts complex. The talks would cover affordable homes, possible artist housing and support for the galleries and other current tenants, with temporary relocation and a chance to return. The city's housing plan says the site could hold at least 707 homes, and any project would still need community input and formal approvals, with construction years away.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [The Pride LA](https://thepridela.com/2026/12/santa-monica-weighs-affordable-housing-plans-for-bergamot-station/)
-
-This weekend
-
-### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
-
-West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
 
 Questions
 
