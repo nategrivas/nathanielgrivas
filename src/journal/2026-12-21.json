@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-21",
+  "title": "Winter blows in, Raman signs her first ordinance and the Rams stay alive",
+  "dek": "A cold, windy storm hangs on through Christmas, fast-food workers get set schedules, and LA's biggest property deals of the year came out of foreclosure.",
+  "items": [
+    {
+      "tag": "Weather",
+      "h": "The first day of winter brings wind, cold and snow near the Grapevine",
+      "t": "A cold storm with little rain moved in Monday, and most of LA County should see less than a quarter inch. Wind advisories run until 10 p.m. in the Santa Monica Mountains and the San Fernando Valley and until 4 a.m. Tuesday along the South Bay coast, with gusts near 50 mph close to the foothills. Snow could fall as low as 1,500 to 2,500 feet tonight, and Caltrans and the CHP may close I-5 over the Grapevine Monday or Tuesday if ice builds up. Highs stay in the 50s and low 60s all week, while 7 to 8 foot surf and king tides keep the beaches risky through Christmas.",
+      "hoods": [],
+      "src": [
+        [
+          "FOX 11",
+          "https://www.foxla.com/news/weather-winter-southern-california-christmas-2026"
+        ],
+        [
+          "City News Service via KFI",
+          "https://kfiam640.iheart.com/content/2026-12-20-christmas-week-to-see-wind-cold-coastal-flooding-risk-in-southland/"
+        ],
+        [
+          "Caltrans",
+          "https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-i5-tejon-pass-operation-snowflake-dec-2026"
+        ]
+      ]
+    },
+    {
+      "tag": "City Hall",
+      "h": "Raman's first ordinance gives fast-food workers set schedules",
+      "t": "Mayor Nithya Raman signed her first ordinance on Monday, extending the city's Fair Workweek rules, adopted for retail workers in 2023, to about 50,000 fast-food workers. Employers will have to post schedules 14 days ahead, pay extra when they change a shift on short notice, and pay time and a half when a shift starts less than 10 hours after the last one ended. They must also offer open hours to current staff before hiring someone new.",
+      "hoods": [],
+      "src": [
+        [
+          "CBS LA",
+          "https://www.cbsnews.com/losangeles/news/los-angeles-mayor-nithya-raman-first-city-ordinance-protections-fast-food-workers/"
+        ]
+      ]
+    },
+    {
+      "tag": "Real estate",
+      "h": "LA's biggest property deals of 2026 came through foreclosure",
+      "t": "A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.",
+      "hoods": [
+        "bel-air",
+        "studio-city",
+        "beverly-grove",
+        "pacific-palisades"
+      ],
+      "src": [
+        [
+          "Los Angeles Business Journal",
+          "https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/"
+        ]
+      ]
+    },
+    {
+      "tag": "Transit",
+      "h": "LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January",
+      "t": "LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.",
+      "hoods": [
+        "westchester",
+        "santa-monica"
+      ],
+      "src": [
+        [
+          "LAist",
+          "https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know"
+        ],
+        [
+          "Circling the News",
+          "https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/"
+        ]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "The Rams stay in the hunt, and the Lakers win in Denver without Doncic",
+      "t": "Blake Corum ran for 150 yards and Matthew Stafford threw two second-half touchdown passes as the Rams beat Dallas 30-23 at SoFi Stadium on Sunday, ending the Cowboys' playoff hopes. At 8-6, the Rams' own chances likely ride on beating Seattle twice in their last three games, starting Christmas night in Seattle. With Luka Doncic out with a bruised right calf, Austin Reaves scored 27 and Quentin Grimes 25 in a 114-106 Lakers win at Denver on Saturday. The 22-6 Lakers host Indiana tonight and Denver on Wednesday, then Philadelphia and LeBron James on Christmas Day at 2 p.m.",
+      "hoods": [],
+      "src": [
+        [
+          "ESPN",
+          "https://www.espn.com/nfl/recap/_/gameId/401873136"
+        ],
+        [
+          "ESPN",
+          "https://www.espn.com/nba/recap?gameId=401910148"
+        ],
+        [
+          "SportsGrid",
+          "https://www.sportsgrid.com/nba/article/lebron-james-return-to-la-headlines-lakers-christmas-day-game"
+        ]
+      ]
+    },
+    {
+      "tag": "This week",
+      "h": "Meteors, zoo lights and holiday tamales",
+      "t": "The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.",
+      "hoods": [
+        "los-feliz",
+        "santa-monica"
+      ],
+      "src": [
+        [
+          "EarthSky",
+          "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+        ],
+        [
+          "Los Angeles Zoo",
+          "https://lazoo.org/?p=3867"
+        ],
+        [
+          "We Like L.A.",
+          "https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/"
+        ]
+      ]
+    }
+  ]
+}
