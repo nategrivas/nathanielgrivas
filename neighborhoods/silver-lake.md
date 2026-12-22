@@ -725,6 +725,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Dunesday at the movies, a classic car toy drive and a Silver Lake market
+
+Avengers: Doomsday and Dune: Part Three open the same weekend, and the El Capitan in Hollywood added around-the-clock showings, including one at 2:55 a.m. On Saturday, Chez Jay in Santa Monica hosts a free classic car meet and toy drive with the Santa Monica Fire Department from 10 a.m. to 2 p.m. Hotel Lucile in Silver Lake holds a holiday market with Erewhon the same day from 10 a.m. to 3 p.m.
+
+[December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [Reuters via GV Wire](https://gvwire.com/2026/12/18/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle/), [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-spark-of-love-toy-drive-blank-street-beverly-hills-opens-sook-holiday-market/)
+
 Food
 
 ### Silver Lake picks up a cluster of new spots

@@ -757,6 +757,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### Three nights of 405 closures through the Sepulveda Pass start Monday
+
+Caltrans will close lanes on the 405 from 9 p.m. to 6 a.m. Monday through Wednesday nights for repaving, with up to four southbound lanes shut between Mulholland and Wilshire and up to two in each direction near the Valley. Ramps at Burbank and Victory boulevards and three connectors between the 101 and the 405 also close, and speeds drop to 55 mph in work zones. The work is part of a $143.7 million repaving project between Van Nuys and Westwood.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks) · Sources: [Westside Today](https://westsidetoday.com/2026/12/20/caltrans-plans-overnight-405-lane-closures-in-the-sepulveda-pass/), [Palisades News](https://palisadesnews.com/three-nights-of-405-freeway-closures-in-the-sepulveda-pass/)
+
 Housing
 
 ### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
@@ -773,21 +781,13 @@ LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police co
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
 
-This week
+Real estate
 
-### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
+### High-end buyers stick mostly to homes under $10 million
 
-The Getty Center opens Paul R. Williams: Architecture Across the Color Line today, a free look through March 14 at the LA architect's career and archive, from the 28th Street YMCA to Second Baptist Church. It runs alongside LACMA's Paul R. Williams: Architect for Living, on view through May 31. Tickets for Super Bowl Opening Night at SoFi Stadium on Feb. 8 went on sale today at $20, with kids 12 and under free. On Saturday, the Reindeer Run takes over Griffith Park with distances from a 5K to a half marathon.
+Seventeen luxury homes and condos went into contract across LA in the week ending Dec. 13, and only two were listed above $10 million, one in Brentwood and one in Beverly Hills, according to the Eklund weekly luxury report. Total asking volume came to $115.2 million, down nearly 22% from a year earlier. The priciest was a 1951 contemporary at 621 N. Bonhill Road in Brentwood, asking $12.495 million after an October cut from $13.995 million.
 
-[December 15, 2026](https://www.nathanielgrivas.com/journal/2026-12-15) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile) · Sources: [Getty](https://www.getty.edu/news/paul-r-williams-architecture-across-the-color-line), [FOX 11](https://www.foxla.com/sports/super-bowl-lxi-la-nfl-announces-event-lineup.amp), [Hoopla](https://hooplablog.com/2026/12/the-best-things-to-do-in-los-angeles-12-14-26-12-20-26/)
-
-This weekend
-
-### Free museums all weekend, and a full Saturday night
-
-LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
-
-[December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
+[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/), [Douglas Elliman listing](https://www.elliman.com/listing/621-n-bonhill-rd-los-angeles-ca-90049/34366532)
 
 Questions
 

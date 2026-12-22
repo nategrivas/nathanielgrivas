@@ -377,6 +377,14 @@ LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6%
 
 [December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
 
+Neighborhood
+
+### Santa flies into LAX for a Westchester YMCA toy drive
+
+Santa landed at LAX in a small plane on Saturday outside the Flight Path Museum on Imperial Highway, where more than 700 people turned out and donated hundreds of new toys for the Westchester Family YMCA. The free event also had the airport's therapy dogs, crafts, a DJ and story time.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/government/2026/12/20/santa-claus-fly-in-brings-holiday-cheer-to-lax-2/)
+
 Transit
 
 ### A radar glitch briefly held some LAX arrivals Friday night
@@ -385,21 +393,13 @@ A partial outage at the FAA's Southern California radar approach facility in San
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/), [Los Angeles Times via Hanford Sentinel](https://hanfordsentinel.com/news/national/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue/article_bb466912-4cd9-5082-980a-841ff2004c8d.html)
 
-Coming up
+Real estate
 
-### Meow Wolf's Space Oasis opens Jan. 30 by the 405
+### A 12-story building is proposed in Beverly Grove, and a Westchester project gets underway
 
-Meow Wolf set Jan. 30 for the debut of Space Oasis, its sixth permanent venue, which takes over part of the Cinemark complex at HHLA, the former Howard Hughes Center in Westchester. Guests walk through a movie screen into a story world built by more than 40 LA artists, with animation from the LA studio Titmouse. Tickets went on sale Wednesday, with general admission starting under $60, and Portal Pass holders hear first if earlier dates open up.
+Plans filed for 845 N. Alfred St., near the West Hollywood line, call for a 12-story building with 65 apartments, 13 of them for low-income households, using the city's Opportunity Corridor incentives. The same lot was approved in 2024 for a seven-story, all-affordable building with 144 units. In Westchester, construction has started on a six-story building at 7111-7115 W. Manchester Ave. with 29 apartments, three of them for very low-income renters, and a small ground-floor shop.
 
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/meow-wolf-los-angeles-an-offbeat-art-wonderland-unveils-its-opening-date/3980455/), [BroadwayWorld](https://www.broadwayworld.com/bwwtv/article/Meow-Wolf-Los-Angeles-Sets-Space-Oasis-Immersive-Experience-to-Open-at-HHLA-Tickets-Now-on-Sale-20261209)
-
-Transit
-
-### The LAX people mover gets two more months to pass its final test
-
-Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [LAist](https://laist.com/news/transportation/lax-people-mover-deadline), [KTLA](https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/), [Daily News](https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/)
+[December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Urbanize LA](https://la.urbanize.city/post/12-story-housing-complex-proposed-845-n-alfred-st-beverly-grove), [Urbanize LA](https://la.urbanize.city/post/mixed-use-building-underway-7111-w-manchester-ave-westchester)
 
 Questions
 

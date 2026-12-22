@@ -415,6 +415,20 @@ Next door
 
 [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-sherman-oaks) [Beverly Hills Post Office](https://www.nathanielgrivas.com/compare/bhpo-vs-sherman-oaks) [Encino](https://www.nathanielgrivas.com/compare/encino-vs-sherman-oaks) [Studio City](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-studio-city) [Valley Village](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-valley-village) [Van Nuys](https://www.nathanielgrivas.com/compare/sherman-oaks-vs-van-nuys)
 
+LA News
+
+## Sherman Oaks in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Transit
+
+### Three nights of 405 closures through the Sepulveda Pass start Monday
+
+Caltrans will close lanes on the 405 from 9 p.m. to 6 a.m. Monday through Wednesday nights for repaving, with up to four southbound lanes shut between Mulholland and Wilshire and up to two in each direction near the Valley. Ramps at Burbank and Victory boulevards and three connectors between the 101 and the 405 also close, and speeds drop to 55 mph in work zones. The work is part of a $143.7 million repaving project between Van Nuys and Westwood.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks) · Sources: [Westside Today](https://westsidetoday.com/2026/12/20/caltrans-plans-overnight-405-lane-closures-in-the-sepulveda-pass/), [Palisades News](https://palisadesnews.com/three-nights-of-405-freeway-closures-in-the-sepulveda-pass/)
+
 Questions
 
 ## Sherman Oaks: common questions

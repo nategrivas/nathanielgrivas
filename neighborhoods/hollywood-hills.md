@@ -668,6 +668,14 @@ LA News
 
 Public safety
 
+### Raman says police and deputies are teaming up against burglary crews
+
+Mayor Nithya Raman said Sunday that LAPD and the Sheriff's Department are working together to catch the organized crews behind a run of home break-ins, which LAPD puts at about 30 citywide so far this month across West LA, the Hollywood Hills and the Valley. A sheriff's captain urged residents to keep vacation plans off social media, lock every door, including interior ones, and keep in touch with neighbors. In Laurel Canyon, a neighborhood group is asking more residents to join a private patrol that went around the clock in October.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [NBC LA](https://www.nbclosangeles.com/news/local/raman-addresses-string-of-home-burglaries/3984989/), [FOX 11](https://www.foxla.com/news/laurel-canyon-residents-push-more-private-security-amid-wave-la-home-invasions)
+
+Public safety
+
 ### LAPD forms a task force after a wave of Westside and hillside break-ins
 
 LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
@@ -689,14 +697,6 @@ Storm
 The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
 
 [December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
-
-Real estate
-
-### A $12 million Beverly Hills sale leads the Westside's week
-
-The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
 
 Questions
 

@@ -1210,6 +1210,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+West Hollywood
+
+### A rooftop event venue is coming to the old E.P. & L.P. on La Cienega
+
+The One Rooftop, a 16,000-square-foot events space, is set to open in January at 603 N. La Cienega Blvd., the former E.P. & L.P. It is built for private parties, brand events, pop-up dinners and filming rather than walk-in dining, with a garden rooftop that holds up to 400 standing guests. The West Hollywood Chamber of Commerce plans a ribbon cutting on Jan. 14.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [WEHO TIMES](https://wehotimes.com/the-one-rooftop-events-space-set-to-open-in-west-hollywood-at-former-e-p-l-p-location/)
+
 This week
 
 ### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
@@ -1233,14 +1241,6 @@ This weekend
 West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
 
 [December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
-
-City Hall
-
-### LA swears in a new mayor Sunday, and Santa Monica already has one
-
-Nithya Raman takes the oath as LA's 44th mayor Sunday on the Spring Street steps of City Hall and starts the job Monday. The ceremony is free with Eventbrite registration: doors open at noon, the program starts around 2 p.m. and tickets go out by email Friday. In Santa Monica, Dan Hall became mayor Tuesday night in the council's one-year rotating post, with Ellis Raskin as mayor pro tem and Ashley Oelsen as the newest member. West Hollywood swore in three council members Monday and chose Danny Hang to take over as mayor on Jan. 11.
-
-[December 9, 2026](https://www.nathanielgrivas.com/journal/2026-12-09) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Los Angeles Times via Yahoo](https://www.yahoo.com/news/politics/articles/raman-inaugurated-sunday-public-event-110000509.html), [City of Santa Monica](https://www.santamonica.gov/press/2026/12/08/dan-hall-becomes-santa-monica-mayor-ellis-raskin-mayor-pro-tem-ashley-oelsen-joins-council-caroline-torosis-and-lana-negrete-sworn-in-for-new-terms), [The Pride LA](https://thepridela.com/2026/12/west-hollywood-city-council-swears-in-three-members-elects-danny-hang-mayor/)
 
 Questions
 

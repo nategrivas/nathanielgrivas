@@ -558,6 +558,14 @@ A Los Angeles Business Journal year-end review finds that most of the county's l
 
 [December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
+Real estate
+
+### A 12-story building is proposed in Beverly Grove, and a Westchester project gets underway
+
+Plans filed for 845 N. Alfred St., near the West Hollywood line, call for a 12-story building with 65 apartments, 13 of them for low-income households, using the city's Opportunity Corridor incentives. The same lot was approved in 2024 for a seven-story, all-affordable building with 144 units. In Westchester, construction has started on a six-story building at 7111-7115 W. Manchester Ave. with 29 apartments, three of them for very low-income renters, and a small ground-floor shop.
+
+[December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Urbanize LA](https://la.urbanize.city/post/12-story-housing-complex-proposed-845-n-alfred-st-beverly-grove), [Urbanize LA](https://la.urbanize.city/post/mixed-use-building-underway-7111-w-manchester-ave-westchester)
+
 Questions
 
 ## Beverly Grove: common questions

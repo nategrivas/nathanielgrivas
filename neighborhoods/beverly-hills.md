@@ -856,21 +856,21 @@ Arte Museum opened its first California location Thursday on the third floor of 
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
 
-This weekend
+Beverly Hills
 
-### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
+### Beverly Hills looks for ways to bring Robertson back to life
 
-West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
+At a Tuesday study session, the City Council talked through ideas for Robertson Boulevard between Burton Way and Whitworth Drive, where staff pointed to empty storefronts and frequent turnover. Options include zoning that allows more restaurants and boutique fitness, a pedestrian-oriented designation like Rodeo Drive and South Beverly Drive have, and pop-up shops, which a new state law requires cities to allow for up to 120 days starting Jan. 1. No vote was taken.
 
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
+[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Press](https://beverlypress.com/2026/12/beverly-hills-looks-to-revitalize-robertson/)
 
 Real estate
 
-### Paris Hilton tests a hotel brand at her Beverly Park estate
+### High-end buyers stick mostly to homes under $10 million
 
-The Real Deal reports that Paris Hilton is using her $63 million Beverly Park mansion, the former Mark Wahlberg estate she bought in 2025, as a proving ground for a new hotel company with four brands. The company, Human In Kind, was co-founded with Oliver Ripley and hotel veteran Chris Newman and is backed by her husband Carter Reum's venture firm M13. Its signature brand, the Paris, is expected to open in 2028, with hotels built around public spaces and wellness.
+Seventeen luxury homes and condos went into contract across LA in the week ending Dec. 13, and only two were listed above $10 million, one in Brentwood and one in Beverly Hills, according to the Eklund weekly luxury report. Total asking volume came to $115.2 million, down nearly 22% from a year earlier. The priciest was a 1951 contemporary at 621 N. Bonhill Road in Brentwood, asking $12.495 million after an October cut from $13.995 million.
 
-[December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/), [Bisnow](https://www.bisnow.com/news/national/hotel/paris-hilton-is-launching-a-new-hotel-company)
+[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/), [Douglas Elliman listing](https://www.elliman.com/listing/621-n-bonhill-rd-los-angeles-ca-90049/34366532)
 
 Questions
 

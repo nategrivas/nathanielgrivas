@@ -640,6 +640,14 @@ A Los Angeles Business Journal year-end review finds that most of the county's l
 
 [December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
+Public safety
+
+### Raman says police and deputies are teaming up against burglary crews
+
+Mayor Nithya Raman said Sunday that LAPD and the Sheriff's Department are working together to catch the organized crews behind a run of home break-ins, which LAPD puts at about 30 citywide so far this month across West LA, the Hollywood Hills and the Valley. A sheriff's captain urged residents to keep vacation plans off social media, lock every door, including interior ones, and keep in touch with neighbors. In Laurel Canyon, a neighborhood group is asking more residents to join a private patrol that went around the clock in October.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [NBC LA](https://www.nbclosangeles.com/news/local/raman-addresses-string-of-home-burglaries/3984989/), [FOX 11](https://www.foxla.com/news/laurel-canyon-residents-push-more-private-security-amid-wave-la-home-invasions)
+
 Neighborhood
 
 ### The Last Bookstore asks for help to keep its Studio City shop open
@@ -655,14 +663,6 @@ Real estate
 Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
 
 [November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [The Real Deal](https://therealdeal.com/la/)
-
-Real estate
-
-### Netflix buys the Radford Studio Center lot in Studio City for $380 million
-
-The 55-acre, 22-stage lot where Seinfeld and Gunsmoke were filmed drew no bids at Tuesday's foreclosure auction in Pomona, so it went back to the Goldman Sachs-led lenders, and Netflix announced its purchase about an hour later. The price is about a fifth of the $1.85 billion Hackman Capital paid in 2021. ABC7 reports Netflix paid the city's Measure ULA transfer tax on the deal, and the lot will keep running as a working studio.
-
-[November 26, 2026](https://www.nathanielgrivas.com/journal/2026-11-26) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [ABC7](https://abc7.com/post/netflix-buys-storied-radford-studio-center-city-380-million-variety-reports/20079872/), [The Real Deal](https://therealdeal.com/la/2026/11/24/goldman-sachs-officially-takes-over-radford-studio/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-24/netflix-buys-seinfeld-la-studio-lot-after-goldman-forecloses)
 
 Questions
 

@@ -831,6 +831,30 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Housing
+
+### The state sends more than $300 million to LA-area affordable housing
+
+California's Strategic Growth Council awarded nearly $750 million statewide, and LA-area projects won more than $300 million for 943 affordable homes. In North Hollywood, a 160-unit building planned on a parking lot at Fair Avenue and Cumpston Street, near the Metro station, gets nearly $49.8 million. In Hollywood, an eight-story, 69-unit building at 6842-6848 Sunset Blvd. gets $30.3 million, and both are aimed at renters earning 30% to 60% of the area median income.
+
+[December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Urbanize LA](https://la.urbanize.city/post/state-awards-more-300m-la-area-affordable-housing-projects)
+
+This weekend
+
+### Dunesday at the movies, a classic car toy drive and a Silver Lake market
+
+Avengers: Doomsday and Dune: Part Three open the same weekend, and the El Capitan in Hollywood added around-the-clock showings, including one at 2:55 a.m. On Saturday, Chez Jay in Santa Monica hosts a free classic car meet and toy drive with the Santa Monica Fire Department from 10 a.m. to 2 p.m. Hotel Lucile in Silver Lake holds a holiday market with Erewhon the same day from 10 a.m. to 3 p.m.
+
+[December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [Reuters via GV Wire](https://gvwire.com/2026/12/18/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle/), [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-spark-of-love-toy-drive-blank-street-beverly-hills-opens-sook-holiday-market/)
+
+This week
+
+### Stevie Wonder at Intuit Dome, a solstice hike and an El Niño prep class
+
+Stevie Wonder plays Intuit Dome on Friday and Saturday, Kim Petras is at the Hollywood Palladium on Thursday, and Sarah Silverman takes the stage at Largo on Monday. Griffith Park hosts a free winter solstice hike on Monday afternoon. Tonight from 6:30 to 8, the city's Emergency Management Department and LAFD hold a free Zoom class on getting ready for El Niño storms.
+
+[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22), [Yo! Venice](https://yovenice.com/2026/12/15/venice-neighborhood-council-shares-free-el-nino-prep-seminar/)
+
 Food
 
 ### Roscoe's deadline to move out of its six restaurants arrives
@@ -838,30 +862,6 @@ Food
 Thursday was the court-approved date for the companies running Roscoe's House of Chicken 'N Waffles to leave all six of its Southern California restaurants, including the Hollywood and La Brea locations. The chain suspended operations last weekend after more than 50 years, and bankruptcy trustees now control the buildings and plan to sell them to repay lenders. Roscoe's has said it hopes to welcome diners back but has not said where or when.
 
 [December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/brief/news/food/roscoes-closure-bankruptcy-financial-trouble), [Los Angeles Magazine](https://lamag.com/food/roscoes-has-faced-bankruptcy-fraud-allegations-and-millions-in-debt/)
-
-This weekend
-
-### Free museums all weekend, and a full Saturday night
-
-LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
-
-[December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
-
-This week
-
-### After the rain: classic cars in Brentwood, Jingle Ball and rooftop movies
-
-The first Brentwood Concours brings more than 80 classic and exotic cars to San Vicente Boulevard between Darlington and Barrington on Saturday, Dec. 5, and admission is free. KIIS-FM's Jingle Ball takes over Intuit Dome on Friday with Olivia Rodrigo, OneRepublic, RAYE and Hilary Duff. Rooftop Movies at the Montalban in Hollywood screens classics from Dec. 4 to 23, and the Polo Lounge at the Beverly Hills Hotel serves a sufganiyot (jelly doughnut) souffle from Dec. 4 to 11.
-
-[November 30, 2026](https://www.nathanielgrivas.com/journal/2026-11-30) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/december-2026-los-angeles-guide-l/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/things-to-do/december-events-calendar)
-
-Things to do
-
-### Parade night in Hollywood: what closes and when
-
-The 94th Hollywood Christmas Parade steps off at 6 p.m. Sunday, with Toys for Tots as its main charity, and watching from the curb is free (grandstand seats are sold out). Hollywood Boulevard is closed between La Brea and Orange from 6 a.m. to 10 p.m., and closures widen through the afternoon to Sunset, Highland, Vine and Hollywood east to Gower. The 101's Cahuenga exits and the southbound Vine exit close from 3 to 10 p.m., so Metro is the easier way in.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Questions
 

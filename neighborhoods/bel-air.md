@@ -459,6 +459,14 @@ A Los Angeles Business Journal year-end review finds that most of the county's l
 
 [December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
+Transit
+
+### Three nights of 405 closures through the Sepulveda Pass start Monday
+
+Caltrans will close lanes on the 405 from 9 p.m. to 6 a.m. Monday through Wednesday nights for repaving, with up to four southbound lanes shut between Mulholland and Wilshire and up to two in each direction near the Valley. Ramps at Burbank and Victory boulevards and three connectors between the 101 and the 405 also close, and speeds drop to 55 mph in work zones. The work is part of a $143.7 million repaving project between Van Nuys and Westwood.
+
+[December 20, 2026](https://www.nathanielgrivas.com/journal/2026-12-20) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Sherman Oaks](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks) · Sources: [Westside Today](https://westsidetoday.com/2026/12/20/caltrans-plans-overnight-405-lane-closures-in-the-sepulveda-pass/), [Palisades News](https://palisadesnews.com/three-nights-of-405-freeway-closures-in-the-sepulveda-pass/)
+
 Real estate
 
 ### Abbe Lane's 1933 Bel Air estate lists for $26 million
@@ -474,14 +482,6 @@ Storm
 Flood advisories for LA, Orange and Ventura counties were canceled overnight, and fire officials lifted every evacuation order and warning for the Palisades, Hurst and Sunset burn scars. Preliminary National Weather Service totals for the 24 hours ending at 2 a.m. Wednesday showed 3.2 inches downtown, 3.06 inches in Bel Air and 5.12 inches in Canoga Park. Expect dry weather Wednesday and Thursday, with weaker storms likely Friday and Sunday.
 
 [December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [MyNewsLA](https://mynewsla.com/orange-county/2026/12/02/southern-california-cleaning-up-from-powerful-storm-4/), [FOX 11 Los Angeles](https://www.foxla.com/news/la-flood-advisories-lift-winter-storm)
-
-Real estate
-
-### A $12 million Beverly Hills sale leads the Westside's week
-
-The five priciest Westside home sales for the week ending Nov. 29 added up to about $41.6 million, led by a $12 million Beverly Hills house. Next came 11730 Stonehenge Ln in Bel Air at $10.25 million and 1772 N Crescent Heights Blvd in the Hollywood Hills at $8.6 million. A Mar Vista home at 3253 Inglewood Blvd closed at $5.4 million, and a Pacific Palisades house on Camarosa Drive rounded out the list.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Mar Vista](https://www.nathanielgrivas.com/neighborhoods/mar-vista), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [RealtyWire](https://realtywire.com/los-angeles-westside-ca-top-5-home-sales-week-ending-2026-11-29/)
 
 Questions
 
