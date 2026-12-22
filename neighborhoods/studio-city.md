@@ -632,6 +632,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
+
 Neighborhood
 
 ### The Last Bookstore asks for help to keep its Studio City shop open

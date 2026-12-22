@@ -836,6 +836,14 @@ LA News
 
 This week
 
+### Meteors, zoo lights and holiday tamales
+
+The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Los Angeles Zoo](https://lazoo.org/?p=3867), [We Like L.A.](https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/)
+
+This week
+
 ### Sandy Cane Lane on the pier, a star party and the county's free holiday show
 
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
@@ -857,14 +865,6 @@ This week
 Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
-Things to do
-
-### Parade night in Hollywood, plus holiday markets and Zoo Lights
-
-The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
 
 Questions
 

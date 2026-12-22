@@ -371,6 +371,14 @@ LA News
 
 Transit
 
+### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
+
+LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
+
+Transit
+
 ### A radar glitch briefly held some LAX arrivals Friday night
 
 A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
@@ -392,14 +400,6 @@ Transit
 Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.
 
 [December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [LAist](https://laist.com/news/transportation/lax-people-mover-deadline), [KTLA](https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/), [Daily News](https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/)
-
-Transit
-
-### Today is the busiest day of the Thanksgiving rush at LAX
-
-LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
 
 Questions
 

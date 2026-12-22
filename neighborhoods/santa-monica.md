@@ -871,6 +871,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
+
+LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
+
+This week
+
+### Meteors, zoo lights and holiday tamales
+
+The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Los Angeles Zoo](https://lazoo.org/?p=3867), [We Like L.A.](https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/)
+
 Housing
 
 ### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
@@ -886,22 +902,6 @@ This weekend
 Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
-
-This week
-
-### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
-
-Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
-
-This week
-
-### Sandy Cane Lane on the pier, a star party and the county's free holiday show
-
-Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
-
-[December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
 
 Questions
 

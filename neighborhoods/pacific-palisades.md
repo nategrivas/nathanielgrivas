@@ -626,6 +626,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
+
 City Hall
 
 ### Raman orders one-trip cleanups for graffiti, trash and weeds
@@ -649,14 +657,6 @@ Rebuilding
 The City Council voted 13-0 on Friday to adopt a resolution of intention for a Pacific Palisades Disaster Recovery District, getting it done ahead of a Jan. 7 deadline that keeps the option open. The district would steer part of the area's future property tax growth to recovery work such as infrastructure, burying power lines, affordable housing and business recovery, with the city's share capped at half of its tax growth for up to 25 years. The vote does not create the district: a hearing on the financing plan is set for June 11, 2027, adoption must come by August 2027, and the city is still negotiating with LA County, whose participation could double the money.
 
 [December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/palisades-disaster-recovery-district-clears-key-hurdle/)
-
-Palisades
-
-### The council holds a Friday hearing on a Palisades recovery district
-
-The City Council takes up a resolution of intention Friday at 10 a.m. to form a disaster recovery district for Pacific Palisades, which would steer part of the area's future property tax growth into rebuilding without raising tax rates. City estimates run from a few hundred million dollars to about $2 billion over 25 years, with the city putting in no more than half of its share of the increase and moving ahead only if LA County joins as an equal partner. The money could cover public infrastructure, evacuation routes, hillside repairs and gap loans for commercial and multifamily properties. The resolution has to pass before Jan. 7, and the project list and financing plan come back for later votes, with a final plan possible by August 2027.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/city-council-advances-palisades-disaster-recovery-district-to-december-11-vote/), [Los Angeles Times via CPA Practice Advisor](https://www.cpapracticeadvisor.com/2026/12/03/l-a-considers-new-tax-plan-to-rebuild-fire-ravaged-pacific-palisades/195095/)
 
 Questions
 

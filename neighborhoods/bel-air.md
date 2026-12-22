@@ -453,6 +453,14 @@ LA News
 
 Real estate
 
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
+
+Real estate
+
 ### Abbe Lane's 1933 Bel Air estate lists for $26 million
 
 The longtime home of the late singer and actress Abbe Lane at 500 Bel Air Road is on the market for $26 million. Designed by architect Robert Finkelhor, the property pairs a six-bedroom main house with a two-bedroom guesthouse, about 15,000 square feet in all on more than an acre. Lane and her husband, agent Perry Leff, bought it in 2004, and her son is now selling.
