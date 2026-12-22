@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Saturday Updated daily
+**Late edition** Monday Updated daily
 
 TheLocal LA Ledger
 
@@ -10,7 +10,7 @@ TheLocal LA Ledger
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 17 Los Angeles, Saturday, December 19, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 18 Los Angeles, Monday, December 21, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,130 +58,74 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965
+Winter blows in, Raman signs her first ordinance and the Rams stay alive
 
-- WeatherA cold, windy storm arrives Sunday night, with snow on the Grapevine
-- City HallRaman orders one-trip cleanups for graffiti, trash and weeds
-- Real estateA Mercedes-Benz dealer's Encino tower plan grows to 22 stories
-- HousingSanta Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
-- TransitA radar glitch briefly held some LAX arrivals Friday night
-- NeighborhoodA 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
-- SportsDoncic and Reaves do it again, and the Rams need a win Sunday
-- This weekendA digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+- WeatherThe first day of winter brings wind, cold and snow near the Grapevine
+- City HallRaman's first ordinance gives fast-food workers set schedules
+- Real estateLA's biggest property deals of 2026 came through foreclosure
+- TransitLAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
+- SportsThe Rams stay in the hunt, and the Lakers win in Denver without Doncic
+- This weekMeteors, zoo lights and holiday tamales
 
 Read today’s edition ↓
 
-## Today Saturday, December 19, 2026
+## Today Monday, December 21, 2026
 
-Wind, mountain snow and a Grapevine warning arrive Sunday night, Mayor Raman orders block-by-block cleanups, and Santa Monica funds a safe parking lot in Brentwood.
+A cold, windy storm hangs on through Christmas, fast-food workers get set schedules, and LA's biggest property deals of the year came out of foreclosure.
 
 Weather
 
-### A cold, windy storm arrives Sunday night, with snow on the Grapevine
+### The first day of winter brings wind, cold and snow near the Grapevine
 
-Saturday is the last warm day before a cold front moves in Sunday night, with the strongest winds Monday and Monday night and less than a quarter inch of rain for most of LA County. Highs drop into the 40s and 50s Monday and Tuesday, and snow levels in the county's mountains could fall to around 2,500 feet or lower. A winter storm warning covers the I-5 corridor from midnight Sunday night to 9 a.m. Tuesday, with 1 to 2 inches of snow on Tejon Pass and gusts to 65 mph, so forecasters suggest crossing the Grapevine before Sunday night. A coastal flood advisory runs 4 to 9 a.m. Monday for LA County beaches including Malibu, and Wednesday and Christmas Eve look dry and chilly, with highs in the 50s to mid-60s.
+A cold storm with little rain moved in Monday, and most of LA County should see less than a quarter inch. Wind advisories run until 10 p.m. in the Santa Monica Mountains and the San Fernando Valley and until 4 a.m. Tuesday along the South Bay coast, with gusts near 50 mph close to the foothills. Snow could fall as low as 1,500 to 2,500 feet tonight, and Caltrans and the CHP may close I-5 over the Grapevine Monday or Tuesday if ice builds up. Highs stay in the 50s and low 60s all week, while 7 to 8 foot surf and king tides keep the beaches risky through Christmas.
 
-Sources: [City News Service via MyNewsLA](https://mynewsla.com/weather/2026/12/19/storm-to-bring-wind-cold-and-coastal-flooding/), [KTLA](https://ktla.com/weather/southern-california-winter-storm-warning-christmas-travel/), [FOX 11](https://www.foxla.com/news/southern-california-christmas-week-storm-winds-snow-king-tides)
+Sources: [FOX 11](https://www.foxla.com/news/weather-winter-southern-california-christmas-2026), [City News Service via KFI](https://kfiam640.iheart.com/content/2026-12-20-christmas-week-to-see-wind-cold-coastal-flooding-risk-in-southland/), [Caltrans](https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-i5-tejon-pass-operation-snowflake-dec-2026)
 
 City Hall
 
-### Raman orders one-trip cleanups for graffiti, trash and weeds
+### Raman's first ordinance gives fast-food workers set schedules
 
-[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
+Mayor Nithya Raman signed her first ordinance on Monday, extending the city's Fair Workweek rules, adopted for retail workers in 2023, to about 50,000 fast-food workers. Employers will have to post schedules 14 days ahead, pay extra when they change a shift on short notice, and pay time and a half when a shift starts less than 10 hours after the last one ended. They must also offer open hours to current staff before hiring someone new.
 
-Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
-
-Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
+Sources: [CBS LA](https://www.cbsnews.com/losangeles/news/los-angeles-mayor-nithya-raman-first-city-ordinance-protections-fast-food-workers/)
 
 Real estate
 
-### A Mercedes-Benz dealer's Encino tower plan grows to 22 stories
+### LA's biggest property deals of 2026 came through foreclosure
 
-[Encino](https://www.nathanielgrivas.com/neighborhoods/encino)
+[Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades)
 
-TADG Real Estate has filed new plans for 16741 Ventura Blvd. in Encino: a 22-story building with 168 apartments above a two-level Mercedes-Benz dealership, with parking for 281 cars. Thirty-four of the units would be set aside for low- and very low-income households, which qualifies the project for density bonus incentives to build larger than zoning normally allows. An earlier 12-story, 130-unit version filed in 2023 made little progress, and the city's planning department closed that application last year. No construction dates have been announced.
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
 
-Sources: [The Real Deal](https://therealdeal.com/la/2026/12/17/tadg-scales-up-encino-apartment-tower/), [Traded](https://traded.co/blog/tadg-proposes-22-story-apartment-tower-and-mercedes-benz-dealership-in-encino/)
-
-Housing
-
-### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood)
-
-The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
-
-Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
+Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
 Transit
 
-### A radar glitch briefly held some LAX arrivals Friday night
+### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
 
-[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester)
+[Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica)
 
-A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
+LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.
 
-Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/18/radar-outage-prompts-brief-ground-stop-at-lax/), [Los Angeles Times via Hanford Sentinel](https://hanfordsentinel.com/news/national/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue/article_bb466912-4cd9-5082-980a-841ff2004c8d.html)
-
-Neighborhood
-
-### A 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
-
-[Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills)
-
-CVS has opened a 24-hour, 14,000-square-foot store at 300 N. Canon Drive in Beverly Hills, in the former Rite Aid, with a full pharmacy open evenings and weekends. Starting Dec. 26, expect lane and full street closures on Wilshire and North Santa Monica boulevards as the city gets ready for the Golden Globes at the Beverly Hilton on Jan. 10.
-
-Sources: [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/cvs-pharmacy-opens-24-hour-store-in-beverly-hills/), [Beverly Hills Courier](https://beverlyhillscourier.com/2026/12/18/road-closures-announced-for-golden-globes/)
+Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
 
 Sports
 
-### Doncic and Reaves do it again, and the Rams need a win Sunday
+### The Rams stay in the hunt, and the Lakers win in Denver without Doncic
 
-Luka Doncic had 42 points and 11 assists and Austin Reaves scored 35 as the Lakers beat the Timberwolves 131-116 in Minneapolis on Friday, repeating their totals from Wednesday. That makes them the first Lakers teammates to each score 35 or more in back-to-back games since Jerry West and Elgin Baylor in 1965. The 21-6 Lakers play in Denver tonight at 6 p.m. The 7-6 Rams, a game behind Seattle in the race for a playoff spot, host the Cowboys at SoFi Stadium on Sunday at 1:25 p.m. on CBS.
+Blake Corum ran for 150 yards and Matthew Stafford threw two second-half touchdown passes as the Rams beat Dallas 30-23 at SoFi Stadium on Sunday, ending the Cowboys' playoff hopes. At 8-6, the Rams' own chances likely ride on beating Seattle twice in their last three games, starting Christmas night in Seattle. With Luka Doncic out with a bruised right calf, Austin Reaves scored 27 and Quentin Grimes 25 in a 114-106 Lakers win at Denver on Saturday. The 22-6 Lakers host Indiana tonight and Denver on Wednesday, then Philadelphia and LeBron James on Christmas Day at 2 p.m.
 
-Sources: [Associated Press via CBS Minnesota](https://www.cbsnews.com/minnesota/news/los-angeles-lakers-beat-minnesota-timberwolves-131-116/), [AOL](https://www.aol.com/articles/luka-doncic-austin-reaves-something-184025000.html), [Field Level Media](https://fieldlevelmedia.com/latest-stories?storyId=275029)
+Sources: [ESPN](https://www.espn.com/nfl/recap/_/gameId/401873136), [ESPN](https://www.espn.com/nba/recap?gameId=401910148), [SportsGrid](https://www.sportsgrid.com/nba/article/lebron-james-return-to-la-headlines-lakers-christmas-day-game)
 
-This weekend
+This week
 
-### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
+### Meteors, zoo lights and holiday tamales
 
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice)
+[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica)
 
-Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
+The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.
 
-Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
-
-## New openings Just opened around town
-
-**Ôde by Jônt**
-
-The Washington, D.C. tasting-menu restaurant Jônt brings a 24-seat room to Robertson, pairing French and Japanese technique with seafood and California produce. The Ôde menu is $295 a person. 321 N. Robertson Blvd.
-
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Tenshou Collection**
-
-A Japanese dining hall on the Sunset Strip with omakase counters from restaurants in Tokyo and Kyoto, covering sushi, kaiseki, tempura and yakitori, plus a walk-in cocktail bar from Tokyo's Bar Centifolia. 8497 Sunset Blvd.
-
-[West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Mensano**
-
-An aperitivo bar from the team behind Verse, built around a big U-shaped bar, with Italian, French and Spanish plates and cocktails from the Thunderbolt crew. 4200 Lankershim Blvd.
-
-[North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Ban Ban Too**
-
-Ban Ban Burger's tiny second shop, next door to sibling Chao Krung, serves Thai-style smashburgers and fries topped with panang curry. 109 N. Fairfax Ave.
-
-[Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
-
-**Wake & Late**
-
-A breakfast burrito counter near the Third Street Promenade with a classic steak or bacon burrito, Juarez-style birria and chicken verde burritos, and matcha drinks. 411 Santa Monica Blvd.
-
-[Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings)
+Sources: [EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Los Angeles Zoo](https://lazoo.org/?p=3867), [We Like L.A.](https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/)
 
 ## Also this month November 2026
 
@@ -217,11 +161,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Beverly Hills Post Office Where is Mayberry's fishing hole? Franklin Lake in Franklin Canyon Park, a reservoir started in 1914. It played Myers Lake in the opening of The Andy Griffith Show. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/bhpo#history) [Cheviot Hills & Rancho Park Where did Arnold Palmer make a 12? On the par-5 finishing hole at Rancho Park Golf Course during the 1961 Los Angeles Open. A plaque marks the spot. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills#history) [Echo Park Where were Keystone Kops movies made? At Mack Sennett's studio on what is now Glendale Boulevard in Edendale. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/echo-park#history)
+[Culver City What is the Culver City slogan? The Heart of Screenland, earned by the MGM and Ince studios that made it a movie capital. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/culver-city#history) [Encino What is at Los Encinos State Historic Park? An 1849 adobe, an 1872 limestone house, a blacksmith shop and the natural spring. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/encino#history) [Hollywood Hills Which Beatles song is named for a street up here? Blue Jay Way, one of the Bird Streets above the Sunset Strip. George Harrison wrote it there in August 1967. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history)
 
 ## Previous editions Every day, archived
 
-[December 17, 2026 A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) [December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 19, 2026 A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) [December 17, 2026 A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) [December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 The Local LA Ledger is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

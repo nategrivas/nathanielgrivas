@@ -289,6 +289,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [Winter blows in, Raman signs her first ordinance and the Rams stay alive](https://www.nathanielgrivas.com/journal/2026-12-21) (2026-12-21): A cold, windy storm hangs on through Christmas, fast-food workers get set schedules, and LA's biggest property deals of the year came out of foreclosure.
 - [A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) (2026-12-19): Wind, mountain snow and a Grapevine warning arrive Sunday night, Mayor Raman orders block-by-block cleanups, and Santa Monica funds a safe parking lot in Brentwood.
 - [A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) (2026-12-17): Police target a run of break-ins in West LA, Brentwood and the Hollywood Hills, LA County home prices dip in November, and two more warm days give way to wind, light rain and mountain snow.
 - [Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) (2026-12-15): The mayor lays out a plan to pull city homelessness programs out of LAHSA, the state tells agents how it views private listings, and mild, dry weather holds through Friday.
@@ -3892,6 +3893,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
+
 City Hall
 
 ### Raman orders one-trip cleanups for graffiti, trash and weeds
@@ -3915,14 +3924,6 @@ Rebuilding
 The City Council voted 13-0 on Friday to adopt a resolution of intention for a Pacific Palisades Disaster Recovery District, getting it done ahead of a Jan. 7 deadline that keeps the option open. The district would steer part of the area's future property tax growth to recovery work such as infrastructure, burying power lines, affordable housing and business recovery, with the city's share capped at half of its tax growth for up to 25 years. The vote does not create the district: a hearing on the financing plan is set for June 11, 2027, adoption must come by August 2027, and the city is still negotiating with LA County, whose participation could double the money.
 
 [December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/palisades-disaster-recovery-district-clears-key-hurdle/)
-
-Palisades
-
-### The council holds a Friday hearing on a Palisades recovery district
-
-The City Council takes up a resolution of intention Friday at 10 a.m. to form a disaster recovery district for Pacific Palisades, which would steer part of the area's future property tax growth into rebuilding without raising tax rates. City estimates run from a few hundred million dollars to about $2 billion over 25 years, with the city putting in no more than half of its share of the increase and moving ahead only if LA County joins as an equal partner. The money could cover public infrastructure, evacuation routes, hillside repairs and gap loans for commercial and multifamily properties. The resolution has to pass before Jan. 7, and the project list and financing plan come back for later votes, with a final plan possible by August 2027.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/city-council-advances-palisades-disaster-recovery-district-to-december-11-vote/), [Los Angeles Times via CPA Practice Advisor](https://www.cpapracticeadvisor.com/2026/12/03/l-a-considers-new-tax-plan-to-rebuild-fire-ravaged-pacific-palisades/195095/)
 
 Questions
 
@@ -5953,6 +5954,22 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Transit
+
+### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
+
+LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
+
+This week
+
+### Meteors, zoo lights and holiday tamales
+
+The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Los Angeles Zoo](https://lazoo.org/?p=3867), [We Like L.A.](https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/)
+
 Housing
 
 ### Santa Monica funds a safe parking lot in Brentwood and takes a first vote on a car-living ban
@@ -5968,22 +5985,6 @@ This weekend
 Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
-
-This week
-
-### A last night of holiday cheer on the pier, and the county's free holiday show moves to Sunday
-
-Santa Monica Pier wraps its Holiday Cheer series tonight with Sandy Cane Lane, a free locals' night from 4 to 9 p.m. with photos with Santa, live music and a holiday car decorating contest. For the first time in its 67 years, the L.A. County Holiday Celebration skips Christmas Eve and plays the Dorothy Chandler Pavilion on Sunday, with free ticketed shows at 11 a.m. and 3 p.m. and a PBS SoCal broadcast on Dec. 24. The WeHo Winter Ice Rink at West Hollywood Park runs through Jan. 3, with 90-minute sessions from $15 to $25, skates included.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [Santa Monica Pier](https://www.santamonica.com/event/holiday-cheer-on-the-pier-3/2026-12-14/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/tickets-for-the-l-a-county-holiday-celebration-its-still-free-are-a-must/3979888/), [Beverly Press](https://beverlypress.com/?p=141130)
-
-This week
-
-### Sandy Cane Lane on the pier, a star party and the county's free holiday show
-
-Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
-
-[December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
 
 Questions
 
@@ -12575,6 +12576,14 @@ LA News
 
 Transit
 
+### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
+
+LAX expects more than 4.1 million travelers from Dec. 17 to Jan. 3, up nearly 6% from last year, with traffic into the terminals heaviest from 7 p.m. to midnight through Wednesday. Christmas Eve and Christmas Day should be the quietest days, and westbound 98th Street is closed between Vicksburg Avenue and Sepulveda Boulevard for bridge work. In Santa Monica, the Moomat Ahiko Way ramp from Ocean Avenue to PCH is set to close for at least two months starting as early as Jan. 11 so the city can replace a structure that dates to 1939. Northbound drivers can still reach PCH by the California Incline.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [LAist](https://laist.com/brief/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know), [Circling the News](https://www.circlingthenews.com/access-to-pch-from-santa-monica-closed-january-11/)
+
+Transit
+
 ### A radar glitch briefly held some LAX arrivals Friday night
 
 A partial outage at the FAA's Southern California radar approach facility in San Diego led to a short ground stop at LAX on Friday evening, lifted around 7:30 p.m. The airport said scheduled airline flights were not affected, since the hold applied only to private and other general aviation planes that had not arranged to land in advance, and normal operations were back by 8 p.m. It came as the holiday travel rush gets going.
@@ -12596,14 +12605,6 @@ Transit
 Airport officials and contractor LINXS moved a Dec. 8 deadline to Feb. 6 for the train's last testing phase, which calls for about 30 straight days of mostly trouble-free running. The contractor says the line is 99.7% complete, but there is still no public opening date, and a volunteer trial and a state permit come after testing. LINXS also agreed to pause its lawsuit against the city.
 
 [December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [LAist](https://laist.com/news/transportation/lax-people-mover-deadline), [KTLA](https://ktla.com/news/local-news/new-deal-extends-deadline-for-long-delayed-lax-people-mover-but-no-opening-date-set/), [Daily News](https://www.dailynews.com/2026/12/03/lax-people-mover-airport-group-and-contractor-put-litigation-on-hold-to-speed-project-completion/)
-
-Transit
-
-### Today is the busiest day of the Thanksgiving rush at LAX
-
-LAX expects more than 242,000 passengers Sunday, the high point of a 12-day stretch through Monday that should bring close to 2.6 million travelers. Airport officials say the parking structures can fill on days like this, and reserving a spot online is the only sure way to get one. Construction barriers are still up along the lower arrivals level, so drivers picking someone up are asked to wait in the cell phone lots on 96th Street or Century Boulevard until their traveler reaches the curb.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Westchester](https://www.nathanielgrivas.com/neighborhoods/westchester) · Sources: [Los Angeles World Airports](https://www.lawa.org/news-releases/2026/thanksgiving-rush-starts-early-lax-nearly-26-million-travelers-expected-over-12)
 
 Questions
 
@@ -13847,6 +13848,14 @@ LA News
 ## Bel Air in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
 Real estate
 
@@ -16723,6 +16732,20 @@ Next door
 **Compare Beverly Grove with**
 
 [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/beverly-grove-vs-pico-robertson) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-grove-vs-beverly-hills) [Fairfax District](https://www.nathanielgrivas.com/compare/beverly-grove-vs-fairfax) [Miracle Mile](https://www.nathanielgrivas.com/compare/beverly-grove-vs-miracle-mile) [West Hollywood](https://www.nathanielgrivas.com/compare/beverly-grove-vs-west-hollywood)
+
+LA News
+
+## Beverly Grove in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
 Questions
 
@@ -23164,6 +23187,14 @@ LA News
 
 This week
 
+### Meteors, zoo lights and holiday tamales
+
+The Ursid meteor shower peaks overnight into Tuesday morning, though a bright, nearly full moon will wash out all but the brightest of its 5 to 10 meteors an hour. L.A. Zoo Lights in Griffith Park runs on select nights through Jan. 10, with free parking and tickets from $19. Mírate in Los Feliz is selling frozen holiday tamales, six for $28, through Dec. 31, and Crudo e Nudo in Santa Monica has a $95 seven-course Christmas Eve dinner.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Los Angeles Zoo](https://lazoo.org/?p=3867), [We Like L.A.](https://www.welikela.com/things-to-do-this-week-in-los-angeles-12-21-2026-to-12-25-2026/)
+
+This week
+
 ### Sandy Cane Lane on the pier, a star party and the county's free holiday show
 
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
@@ -23185,14 +23216,6 @@ This week
 Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
-Things to do
-
-### Parade night in Hollywood, plus holiday markets and Zoo Lights
-
-The Hollywood Christmas Parade steps off Sunday at 6 p.m. and is free to watch along the route, with Hollywood Boulevard closed from early morning. In Echo Park, the Holiday Zone Arts & Crafts Market runs both days from noon to 6 p.m. at 2115 Sunset Blvd., free to browse. L.A. Zoo Lights is glowing at the zoo in Griffith Park.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026), [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/road-closures-2026/), [Kids Out and About](https://la.kidsoutandabout.com/content/things-do-weekend-and-around-los-angeles)
 
 Questions
 
@@ -26598,6 +26621,14 @@ LA News
 ## Studio City in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### LA's biggest property deals of 2026 came through foreclosure
+
+A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
+
+[December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
 
 Neighborhood
 
