@@ -289,6 +289,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A mild Christmas, a wet New Year's outlook and a Homekey audit](https://www.nathanielgrivas.com/journal/2026-12-23) (2026-12-23): The controller will inspect every Homekey site, LAPD drops most equipment stops, Erewhon sets its Palisades return and Google plans another Playa Vista building.
 - [Winter blows in, Raman signs her first ordinance and the Rams stay alive](https://www.nathanielgrivas.com/journal/2026-12-21) (2026-12-21): A cold, windy storm hangs on through Christmas, fast-food workers get set schedules, and LA's biggest property deals of the year came out of foreclosure.
 - [The storm arrives tonight, the Rams knock out Dallas and the 405 closes overnight](https://www.nathanielgrivas.com/journal/2026-12-20) (2026-12-20): Cross the Grapevine early, Raman says police and deputies are teaming up on burglary crews, and three nights of 405 lane closures start Monday in the Sepulveda Pass.
 - [A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) (2026-12-19): Wind, mountain snow and a Grapevine warning arrive Sunday night, Mayor Raman orders block-by-block cleanups, and Santa Monica funds a safe parking lot in Brentwood.
@@ -3896,6 +3897,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Palisades
+
+### Erewhon sets its Palisades return, and fire survivors get more time on mortgages
+
+Erewhon will reopen at Palisades Village on Jan. 6, the first grocery store back in Pacific Palisades since the January 2025 fire, according to Caruso. The rebuilt market adds a produce department, cafe, tonic bar, pizza oven and patio, with regular hours of 8 a.m. to 8 p.m. Starting Jan. 1, a new state law, AB 1847, lets Palisades and Eaton fire survivors whose homes are still unlivable pause mortgage payments for up to 24 months instead of 12, approved in 90-day steps. Servicers cannot charge late fees during the pause and generally must offer to move missed payments to the end of the loan.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/22/pacific-palisades-erewhon-to-reopen-nearly-two-years-after-fire/), [Palisades News](https://palisadesnews.com/california-extends-mortgage-forbearance-for-fire-survivors-jan-1/), [Office of the Governor](https://www.gov.ca.gov/2026/09/15/governor-newsom-signs-wildfire-recovery-package-to-strengthen-protections-and-focus-on-rebuilding-for-survivors/)
+
 Real estate
 
 ### LA's biggest property deals of 2026 came through foreclosure
@@ -3919,14 +3928,6 @@ Neighborhood
 The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
-
-Rebuilding
-
-### The council keeps a Palisades recovery tax district on track
-
-The City Council voted 13-0 on Friday to adopt a resolution of intention for a Pacific Palisades Disaster Recovery District, getting it done ahead of a Jan. 7 deadline that keeps the option open. The district would steer part of the area's future property tax growth to recovery work such as infrastructure, burying power lines, affordable housing and business recovery, with the city's share capped at half of its tax growth for up to 25 years. The vote does not create the district: a hearing on the financing plan is set for June 11, 2027, adoption must come by August 2027, and the city is still negotiating with LA County, whose participation could double the money.
-
-[December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/palisades-disaster-recovery-district-clears-key-hurdle/)
 
 Questions
 
@@ -4502,6 +4503,14 @@ LA News
 ## Playa Vista in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### Google files for a new Playa Vista building, and two spec homes lead luxury contracts
+
+Google applied to the city this week for a three-story building of about 268,000 square feet, with offices and production support space, on land it has owned in Playa Vista since 2014 at Millennium Drive and Campus Center Drive. Zoning allows up to 900,000 square feet on the 12-acre site, and the plan still needs review under the Playa Vista specific plan, with no construction timeline released. In the luxury market, two new homes from developer Huntington Estate Properties, one on Donhill Drive in the hills above Beverly Hills, led last week's LA County contract signings at a combined $88 million. The Real Deal counted 15 high-end homes going into contract, with dollar volume up 174% from the week before.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista), [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) · Sources: [Urbanize LA](https://la.urbanize.city/post/google-plans-268000sf-development-5905-campus-center-dr-playa-vista), [New York Post via Yahoo Finance](https://finance.yahoo.com/real-estate/articles/tech-giant-files-plans-massive-020410057.html), [The Real Deal](https://therealdeal.com/la/2026/12/22/huntington-estate-properties-88-million-drives-la-luxe-contracts/)
 
 Earthquake
 
@@ -14787,6 +14796,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Fiddler in Beverly Hills, the Marx Brothers on Beverly and a Kwanzaa parade at 50
+
+The Fine Arts Theatre in Beverly Hills screens Fiddler on the Roof on Christmas Day at 1 p.m. for $10, and the New Beverly Cinema runs a Marx Brothers double bill on 35mm that afternoon starting at 2. Micky's in West Hollywood serves a $12 Christmas dinner at 5 p.m., and CONTRA-TIEMPO's dance show plays the Wallis through Dec. 29. On Saturday, the free Kwanzaa Gwaride Parade marks its 50th year, starting at 11 a.m. at Crenshaw and Adams and ending in Leimert Park.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-21-to-27-2026/)
+
 Neighborhood
 
 ### A 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
@@ -14810,14 +14827,6 @@ Beverly Hills
 At a Tuesday study session, the City Council talked through ideas for Robertson Boulevard between Burton Way and Whitworth Drive, where staff pointed to empty storefronts and frequent turnover. Options include zoning that allows more restaurants and boutique fitness, a pedestrian-oriented designation like Rodeo Drive and South Beverly Drive have, and pop-up shops, which a new state law requires cities to allow for up to 120 days starting Jan. 1. No vote was taken.
 
 [December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Press](https://beverlypress.com/2026/12/beverly-hills-looks-to-revitalize-robertson/)
-
-Real estate
-
-### High-end buyers stick mostly to homes under $10 million
-
-Seventeen luxury homes and condos went into contract across LA in the week ending Dec. 13, and only two were listed above $10 million, one in Brentwood and one in Beverly Hills, according to the Eklund weekly luxury report. Total asking volume came to $115.2 million, down nearly 22% from a year earlier. The priciest was a 1951 contemporary at 621 N. Bonhill Road in Brentwood, asking $12.495 million after an October cut from $13.995 million.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/), [Douglas Elliman listing](https://www.elliman.com/listing/621-n-bonhill-rd-los-angeles-ca-90049/34366532)
 
 Questions
 
@@ -15367,6 +15376,20 @@ Next door
 **Compare Beverly Hills Post Office with**
 
 [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo) [Hollywood Hills](https://www.nathanielgrivas.com/compare/bhpo-vs-hollywood-hills) [Sherman Oaks](https://www.nathanielgrivas.com/compare/bhpo-vs-sherman-oaks) [Studio City](https://www.nathanielgrivas.com/compare/bhpo-vs-studio-city)
+
+LA News
+
+## Beverly Hills Post Office in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### Google files for a new Playa Vista building, and two spec homes lead luxury contracts
+
+Google applied to the city this week for a three-story building of about 268,000 square feet, with offices and production support space, on land it has owned in Playa Vista since 2014 at Millennium Drive and Campus Center Drive. Zoning allows up to 900,000 square feet on the 12-acre site, and the plan still needs review under the Playa Vista specific plan, with no construction timeline released. In the luxury market, two new homes from developer Huntington Estate Properties, one on Donhill Drive in the hills above Beverly Hills, led last week's LA County contract signings at a combined $88 million. The Real Deal counted 15 high-end homes going into contract, with dollar volume up 174% from the week before.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista), [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) · Sources: [Urbanize LA](https://la.urbanize.city/post/google-plans-268000sf-development-5905-campus-center-dr-playa-vista), [New York Post via Yahoo Finance](https://finance.yahoo.com/real-estate/articles/tech-giant-files-plans-massive-020410057.html), [The Real Deal](https://therealdeal.com/la/2026/12/22/huntington-estate-properties-88-million-drives-la-luxe-contracts/)
 
 Questions
 
@@ -20855,6 +20878,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Fiddler in Beverly Hills, the Marx Brothers on Beverly and a Kwanzaa parade at 50
+
+The Fine Arts Theatre in Beverly Hills screens Fiddler on the Roof on Christmas Day at 1 p.m. for $10, and the New Beverly Cinema runs a Marx Brothers double bill on 35mm that afternoon starting at 2. Micky's in West Hollywood serves a $12 Christmas dinner at 5 p.m., and CONTRA-TIEMPO's dance show plays the Wallis through Dec. 29. On Saturday, the free Kwanzaa Gwaride Parade marks its 50th year, starting at 11 a.m. at Crenshaw and Adams and ending in Leimert Park.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-21-to-27-2026/)
+
 West Hollywood
 
 ### A rooftop event venue is coming to the old E.P. & L.P. on La Cienega
@@ -20878,14 +20909,6 @@ This week
 Holiday Cheer on the Pier wraps up Thursday with Sandy Cane Lane, a free locals' night on the Santa Monica Pier from 4 to 9 p.m. with Santa photos, live music and a holiday car decorating contest. Griffith Observatory hosts a free public star party Saturday from 2 to 9:45 p.m., and the Los Feliz Flea holiday market sets up at 1030 Alpine St. Friday night and Saturday. Sunday brings the 67th LA County Holiday Celebration at the Dorothy Chandler Pavilion at 11 a.m. and 3 p.m., free but with advance tickets gone, so plan on the standby line; the WeHo Winter Ice Rink in West Hollywood Park stays open through Jan. 3.
 
 [December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/three-merry-thursdays-celebrate-holiday-cheer-on-the-pier-in-santa-monica/3977894/), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-14-to-20-2026/), [Secret Los Angeles](https://secretlosangeles.com/things-to-do-december-la-2026/)
-
-This weekend
-
-### A WeHo winter market, a Dolly Parton holiday show and boats on the Venice canals
-
-West Hollywood's Rainbow District Winter Market fills West Hollywood Park with local makers Friday and Saturday from 4 to 9 p.m. and Sunday from noon to 5. The Gay Men's Chorus of Los Angeles and Kristin Chenoweth bring A Very Dolly Holiday to the Saban Theatre in Beverly Hills Saturday at 7 p.m. and Sunday at 3:30 p.m., with tickets from $49. The Santa Monica-Venice Christmas Run sends costumed runners and walkers along the coast Saturday, and the free Venice Canals Boat Parade sets off from Grand and Carroll canals Sunday at 4 p.m.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [WeHo Times](https://wehotimes.com/holiday-twinkling-lights-return-to-santa-monica-boulevard-in-west-hollywood/), [We Like LA](https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-11-2026-to-12-13-2026/), [Westside Today](https://westsidetoday.com/2026/12/10/santa-monica-venice-christmas-run-set-for-dec-12/)
 
 Questions
 
