@@ -840,6 +840,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Fiddler in Beverly Hills, the Marx Brothers on Beverly and a Kwanzaa parade at 50
+
+The Fine Arts Theatre in Beverly Hills screens Fiddler on the Roof on Christmas Day at 1 p.m. for $10, and the New Beverly Cinema runs a Marx Brothers double bill on 35mm that afternoon starting at 2. Micky's in West Hollywood serves a $12 Christmas dinner at 5 p.m., and CONTRA-TIEMPO's dance show plays the Wallis through Dec. 29. On Saturday, the free Kwanzaa Gwaride Parade marks its 50th year, starting at 11 a.m. at Crenshaw and Adams and ending in Leimert Park.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [West Hollywood](https://www.nathanielgrivas.com/neighborhoods/west-hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles), [The Bold Italic](https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-21-to-27-2026/)
+
 Neighborhood
 
 ### A 24-hour CVS opens on Canon Drive, and Golden Globes closures start Dec. 26
@@ -863,14 +871,6 @@ Beverly Hills
 At a Tuesday study session, the City Council talked through ideas for Robertson Boulevard between Burton Way and Whitworth Drive, where staff pointed to empty storefronts and frequent turnover. Options include zoning that allows more restaurants and boutique fitness, a pedestrian-oriented designation like Rodeo Drive and South Beverly Drive have, and pop-up shops, which a new state law requires cities to allow for up to 120 days starting Jan. 1. No vote was taken.
 
 [December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Press](https://beverlypress.com/2026/12/beverly-hills-looks-to-revitalize-robertson/)
-
-Real estate
-
-### High-end buyers stick mostly to homes under $10 million
-
-Seventeen luxury homes and condos went into contract across LA in the week ending Dec. 13, and only two were listed above $10 million, one in Brentwood and one in Beverly Hills, according to the Eklund weekly luxury report. Total asking volume came to $115.2 million, down nearly 22% from a year earlier. The priciest was a 1951 contemporary at 621 N. Bonhill Road in Brentwood, asking $12.495 million after an October cut from $13.995 million.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/), [Douglas Elliman listing](https://www.elliman.com/listing/621-n-bonhill-rd-los-angeles-ca-90049/34366532)
 
 Questions
 

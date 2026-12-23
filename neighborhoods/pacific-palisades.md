@@ -626,6 +626,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Palisades
+
+### Erewhon sets its Palisades return, and fire survivors get more time on mortgages
+
+Erewhon will reopen at Palisades Village on Jan. 6, the first grocery store back in Pacific Palisades since the January 2025 fire, according to Caruso. The rebuilt market adds a produce department, cafe, tonic bar, pizza oven and patio, with regular hours of 8 a.m. to 8 p.m. Starting Jan. 1, a new state law, AB 1847, lets Palisades and Eaton fire survivors whose homes are still unlivable pause mortgage payments for up to 24 months instead of 12, approved in 90-day steps. Servicers cannot charge late fees during the pause and generally must offer to move missed payments to the end of the loan.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/business/2026/12/22/pacific-palisades-erewhon-to-reopen-nearly-two-years-after-fire/), [Palisades News](https://palisadesnews.com/california-extends-mortgage-forbearance-for-fire-survivors-jan-1/), [Office of the Governor](https://www.gov.ca.gov/2026/09/15/governor-newsom-signs-wildfire-recovery-package-to-strengthen-protections-and-focus-on-rebuilding-for-survivors/)
+
 Real estate
 
 ### LA's biggest property deals of 2026 came through foreclosure
@@ -649,14 +657,6 @@ Neighborhood
 The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
-
-Rebuilding
-
-### The council keeps a Palisades recovery tax district on track
-
-The City Council voted 13-0 on Friday to adopt a resolution of intention for a Pacific Palisades Disaster Recovery District, getting it done ahead of a Jan. 7 deadline that keeps the option open. The district would steer part of the area's future property tax growth to recovery work such as infrastructure, burying power lines, affordable housing and business recovery, with the city's share capped at half of its tax growth for up to 25 years. The vote does not create the district: a hearing on the financing plan is set for June 11, 2027, adoption must come by August 2027, and the city is still negotiating with LA County, whose participation could double the money.
-
-[December 14, 2026](https://www.nathanielgrivas.com/journal/2026-12-14) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/palisades-disaster-recovery-district-clears-key-hurdle/)
 
 Questions
 

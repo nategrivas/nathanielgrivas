@@ -486,6 +486,20 @@ Next door
 
 [Bel Air](https://www.nathanielgrivas.com/compare/bel-air-vs-bhpo) [Beverly Hills](https://www.nathanielgrivas.com/compare/beverly-hills-vs-bhpo) [Hollywood Hills](https://www.nathanielgrivas.com/compare/bhpo-vs-hollywood-hills) [Sherman Oaks](https://www.nathanielgrivas.com/compare/bhpo-vs-sherman-oaks) [Studio City](https://www.nathanielgrivas.com/compare/bhpo-vs-studio-city)
 
+LA News
+
+## Beverly Hills Post Office in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### Google files for a new Playa Vista building, and two spec homes lead luxury contracts
+
+Google applied to the city this week for a three-story building of about 268,000 square feet, with offices and production support space, on land it has owned in Playa Vista since 2014 at Millennium Drive and Campus Center Drive. Zoning allows up to 900,000 square feet on the 12-acre site, and the plan still needs review under the Playa Vista specific plan, with no construction timeline released. In the luxury market, two new homes from developer Huntington Estate Properties, one on Donhill Drive in the hills above Beverly Hills, led last week's LA County contract signings at a combined $88 million. The Real Deal counted 15 high-end homes going into contract, with dollar volume up 174% from the week before.
+
+[December 23, 2026](https://www.nathanielgrivas.com/journal/2026-12-23) · Neighborhoods: [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista), [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) · Sources: [Urbanize LA](https://la.urbanize.city/post/google-plans-268000sf-development-5905-campus-center-dr-playa-vista), [New York Post via Yahoo Finance](https://finance.yahoo.com/real-estate/articles/tech-giant-files-plans-massive-020410057.html), [The Real Deal](https://therealdeal.com/la/2026/12/22/huntington-estate-properties-88-million-drives-la-luxe-contracts/)
+
 Questions
 
 ## Beverly Hills Post Office: common questions
