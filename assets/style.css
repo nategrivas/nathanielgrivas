@@ -2709,3 +2709,5 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 .hm-me img{width:100%!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover;object-position:50% 20%}
 @media(min-width:861px){.hm-me{width:260px}.hm-rv{grid-template-columns:260px minmax(0,1fr)}}
 @media(max-width:860px){.hm-me img{width:112px!important;height:140px!important;aspect-ratio:auto!important}}
+@media(min-width:861px){.hm-me{width:380px;max-width:380px}.hm-rv{grid-template-columns:380px minmax(0,1fr)}}
+@media(max-width:860px){.hm-me{grid-template-columns:150px 1fr}.hm-me img{width:150px!important;height:188px!important}}
