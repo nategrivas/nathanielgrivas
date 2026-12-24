@@ -212,10 +212,8 @@ def nav(path, active, over=False):
                 f'<div class="dd">{dd}</div></div>')
     links = "".join(link(n, h, k) for n, h, k in items)
     cls = "top over" if over else "top"
-    bar = (f'<div class="bbar"><div class="wrap bbar-in">{logos("bbar-lg", link=True)}'
-           f'<span class="bbar-t">$100M+ in annual team sales &middot; Compass Beverly Hills</span></div></div>')
-    return f"""{bar}<header class="{cls}"><div class="wrap">
-<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk"><span class="lg lg-co" role="img" aria-label="Compass"></span></span></a>
+    return f"""<header class="{cls}"><div class="wrap">
+<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk">Compass</span></a>
 <nav class="nav" aria-label="Main">{links}</nav>
 <button class="searchbtn" type="button" data-cmdk aria-label="Search the site">{ICONS['search']}<span>Search</span><kbd>&#8984;K</kbd></button>
 <button class="btn ghost" type="button" data-msg>{ICONS['email']}Message</button>
@@ -836,7 +834,7 @@ def reviews_spot():
 def team_band():
     return f"""<section class="band tb"><div class="wrap tb-grid">
 <figure class="tb-img"><img src="/img/team-1200.jpg" srcset="/img/team-800.jpg 800w, /img/team-1200.jpg 1200w, /img/team.jpg 2000w" sizes="(max-width:860px) 92vw, 56vw" alt="The Brodsky Group team at Compass Beverly Hills" width="1200" height="800" loading="lazy" decoding="async"></figure>
-<div class="tb-copy">{logos("tb-logos", stack=True)}<p class="kick">The team behind him</p><h2>The Brodsky Group at Compass Beverly Hills</h2>
+<div class="tb-copy"><p class="kick">The team behind him</p><h2>The Brodsky Group at Compass Beverly Hills</h2>
 <p>$100M+ in annual team sales, from Westchester to Malibu, across the Westside and the Valley. Every client of Nathaniel's gets the whole team: pricing, marketing, off-market buyers and the Compass network.</p>
 <a class="btn lux" href="/about/">Meet the team</a></div>
 </div></section>"""
