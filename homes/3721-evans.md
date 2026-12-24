@@ -42,7 +42,7 @@ Also featured
 
 ## [1436 Edgecliffe Dr, Unit 103](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
-[For lease · $6,995/mo 1436 Edgecliffe Dr, Unit 103A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Available now. See the home →](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
+[Leased · $6,995/mo 1436 Edgecliffe Dr, Unit 103A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Leased in December 2026 at $6,995 a month. See the home →](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 What you get
 

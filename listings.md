@@ -16,7 +16,7 @@ $4,800,000
 
 Available now
 
-## For sale and for lease
+## For sale
 
 [Coming soon](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 
@@ -30,7 +30,13 @@ Encino
 
 [View on Compass ↗](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 
-[For lease Hollywood Sign views](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
+Track record
+
+## Sold and leased
+
+**$8.6M+** Closed in 2026
+
+[Leased Hollywood Sign views](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 $6,995 /mo
 
@@ -40,13 +46,7 @@ Silver Lake
 
 4 beds · 4.5 baths · 2,600 sq ft · 3-car garage
 
-[See the home →](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
-
-Track record
-
-## Sold and leased
-
-**$8.6M+** Closed in 2026
+[See the sale →](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 [Sold Seller financed · Represented both sides](https://www.nathanielgrivas.com/homes/616-fuller)
 

@@ -12,13 +12,13 @@ Tell Nathaniel what you need. He'll send homes that fit, or price and lease your
 - An application that stands out
 - For owners: the right price and the right tenant
 
-For lease now and recently leased
+Recently leased
 
 ## Nathaniel's leases
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For lease $6,995 /mo1436 Edgecliffe Dr #103 Silver Lake4 beds, 4.5 baths, 2,600 sq ft](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
+[Leased $6,995 /mo1436 Edgecliffe Dr #103 Silver LakeRepresented landlord](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
 
 [Leased $3,400 /mo1127 Glenville Dr #2 Pico-RobertsonRepresented tenant & landlord](https://www.compass.com/homedetails/1127-Glenville-Dr-Unit-2-Los-Angeles-CA-90035/2190057374525691585_lid/)
 

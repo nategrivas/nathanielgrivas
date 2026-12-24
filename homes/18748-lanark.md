@@ -105,6 +105,8 @@ Track record
 
 ## More closed deals
 
+[Leased $6,995 /mo1436 Edgecliffe Dr #103 Silver LakeRepresented landlord](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
+
 [Sold $3.275M616 N Fuller Ave Fairfax DistrictRepresented buyer & seller](https://www.nathanielgrivas.com/homes/616-fuller)
 
 [Sold $825K14757 Hartland St Van NuysRepresented buyer](https://www.nathanielgrivas.com/homes/14757-hartland)

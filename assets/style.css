@@ -2672,3 +2672,32 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 .hm-shade{background:linear-gradient(180deg,rgba(0,0,0,.32) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.42) 62%,rgba(0,0,0,.72) 100%)}
 .hm-kick{color:#fff}
 @media(max-width:860px){.hm-hero .hm-form{flex-direction:column!important}.hm-hero .hm-form input{min-height:54px!important}.hm-hero .hm-form button[type=submit]{min-height:52px!important;width:100%}}
+/* v29: header is the two logos, bigger; photo sits with the reviews */
+.top .brand.brand-lg{flex-direction:row;align-items:center;gap:18px;color:var(--ink)}
+.top .brand-lg .lg-tbg{height:40px}
+.top .brand-lg .lg-co{height:17px}
+.top .brand-lg .bk-x{height:30px;width:1px;background:currentColor;opacity:.35}
+.top.over:not(.scrolled) .brand-lg{color:#fff}
+.mn-open .top.over .brand-lg{color:var(--ink)}
+@media(max-width:1180px){.top .brand-lg .lg-tbg{height:34px}.top .brand-lg .lg-co{height:15px}.top .brand-lg{gap:14px}}
+@media(max-width:940px){.top .brand-lg .lg-tbg{height:32px}.top .brand-lg .lg-co{height:13.5px}.top .brand-lg{gap:13px}.top .brand-lg .bk-x{height:24px}}
+.hm-rv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,110px);align-items:start}
+.hm-rev,.hm-rev .hm-head{text-align:left}
+.hm-me{margin:0;position:sticky;top:calc(var(--hh) + 30px)}
+.hm-me img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.hm-me figcaption{display:flex;flex-direction:column;gap:4px;margin-top:16px;font:500 13px/1.4 var(--sans);color:var(--mute)}
+.hm-me figcaption b{font:400 22px/1.2 var(--serif);color:var(--ink)}
+.hm-rv-r .kick{justify-content:flex-start}
+.hm-rv-r h2{margin-bottom:clamp(30px,4vw,48px)}
+.hm-rev .hm-quotes{grid-template-columns:1fr;gap:0;margin-bottom:36px}
+.hm-rev .hm-quotes figure{padding:28px 0;border-top:1px solid rgba(22,19,15,.14)}
+.hm-rev .hm-quotes figure:last-child{border-bottom:1px solid rgba(22,19,15,.14)}
+.hm-rev .hm-quotes blockquote{font-size:clamp(22px,2vw,28px);margin-bottom:16px}
+.hm-rv-links{display:flex;gap:28px;flex-wrap:wrap}
+@media(max-width:860px){.hm-rv{grid-template-columns:1fr;gap:34px}.hm-me{position:static}.hm-me img{aspect-ratio:1/1}}
+@media(max-width:860px){
+.hm-me{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center}
+.hm-me img{width:112px;height:140px;aspect-ratio:auto}
+.hm-me figcaption{margin-top:0}
+}
+.top:not(.over),.top.over.scrolled,.mn-open .top.over{background:#fbfaf7!important}

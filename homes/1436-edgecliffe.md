@@ -1,14 +1,14 @@
-# 1436 Edgecliffe Dr, Unit 103, Silver Lake | For lease $6,995/mo | Nathaniel Grivas
+# 1436 Edgecliffe Dr, Unit 103, Silver Lake | Leased $6,995/mo | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/homes/1436-edgecliffe
 
-For lease · Silver Lake
+Leased · Silver Lake
 
 # 1436 Edgecliffe Dr, Unit 103
 
 Silver Lake, Los Angeles, CA 90026
 
-For lease at $6,995/mo
+Leased at $6,995/mo
 
 **4** Bedrooms
 
@@ -18,9 +18,9 @@ For lease at $6,995/mo
 
 **3** Garage spaces
 
-A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Available now.
+A new-construction Silver Lake townhome with four bedrooms, four and a half baths, Hollywood Sign views and three garage spaces. Leased in December 2026 at $6,995 a month.
 
-Call 310-269-5541
+Get a result like this Call 310-269-5541
 
 [View on Compass ↗](https://www.compass.com/homedetails/1436-Edgecliffe-Dr-Unit-103-Los-Angeles-CA-90026/2FWSH6_pid/)
 
@@ -30,7 +30,7 @@ A brand-new townhome on Edgecliffe Drive in Silver Lake. Four bedrooms and four 
 
 Views run across Silver Lake to the hills and the Hollywood Sign, and a deck takes them in. Three garage spaces come with the home.
 
-Minutes from Sunset Junction, the Silver Lake Reservoir and Echo Park Lake. Available now at $6,995 a month.
+Minutes from Sunset Junction, the Silver Lake Reservoir and Echo Park Lake. Nathaniel leased it on December 14, 2026 at $6,995 a month.
 
 Gallery
 
@@ -94,9 +94,9 @@ Reviews
 
 Free, no obligation
 
-## Want a home like this?
+## Want a result like this?
 
-Ask about this one, or see what else fits before it goes public.
+Start with what your home is worth.
 
 - What your home would sell for, and what you'd keep
 - Homes before they go public

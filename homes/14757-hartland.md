@@ -105,6 +105,8 @@ Track record
 
 ## More closed deals
 
+[Leased $6,995 /mo1436 Edgecliffe Dr #103 Silver LakeRepresented landlord](https://www.nathanielgrivas.com/homes/1436-edgecliffe)
+
 [Sold $3.275M616 N Fuller Ave Fairfax DistrictRepresented buyer & seller](https://www.nathanielgrivas.com/homes/616-fuller)
 
 [Sold $1.155M18748 Lanark St ResedaRepresented seller](https://www.nathanielgrivas.com/homes/18748-lanark)
