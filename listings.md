@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/listings
 
-# Listings Nathaniel Grivas · The Brodsky Group at Compass
+# Listings
 
 For sale · Featured listing
 

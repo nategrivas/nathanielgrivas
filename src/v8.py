@@ -39,7 +39,8 @@ def stars(n=5):
 def trust_row(cls=""):
     return (f'<div class="trust{(" " + cls) if cls else ""}">'
             f'<a class="trust-g" href="{GBP_URL}" target="_blank" rel="noopener">{stars()}<b>{RATING}</b><span>on Google</span></a>'
-            f'<span class="trust-i">$100M+ in annual team sales</span><span class="trust-i">Compass Beverly Hills</span></div>')
+            f'<span class="trust-i">$100M+ in annual team sales</span><span class="trust-i">Compass Beverly Hills</span>'
+            f'<span class="trust-lg"><span class="lg lg-tbg" role="img" aria-label="The Brodsky Group"></span><span class="lg-x" aria-hidden="true"></span><span class="lg lg-co" role="img" aria-label="Compass"></span></span></div>')
 
 
 def review_card(r, full=True, link=True):

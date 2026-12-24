@@ -139,7 +139,21 @@ ORDER = sorted(HOODS, key=lambda h: (REGIONS.index(h["region"]), h["name"]))
 
 
 # ------------------------------------------------------------------ shell
-def head(title, desc, path, extra="", og="hero.jpg"):
+OG_SIZE = '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'
+CO_URL = "https://www.compass.com/agents/nathaniel-grivas/"
+
+
+def logos(cls="", link=False, stack=False):
+    """The Brodsky Group and Compass logos, drawn in the text color of wherever they sit."""
+    tbg = f'<span class="lg {"lg-tbgs" if stack else "lg-tbg"}" role="img" aria-label="The Brodsky Group"></span>'
+    co = '<span class="lg lg-co" role="img" aria-label="Compass"></span>'
+    if link:
+        tbg = f'<a href="{BG}" target="_blank" rel="noopener">{tbg}</a>'
+        co = f'<a href="{CO_URL}" target="_blank" rel="noopener">{co}</a>'
+    return f'<div class="logos{(" " + cls) if cls else ""}">{tbg}<span class="lg-x" aria-hidden="true"></span>{co}</div>'
+
+
+def head(title, desc, path, extra="", og="og-card.jpg"):
     canon = SITE + path
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -155,7 +169,9 @@ def head(title, desc, path, extra="", og="hero.jpg"):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}/img/{og}">
+<meta property="og:image" content="{SITE}/img/{og}">{OG_SIZE if og == "og-card.jpg" else ""}
+<meta property="og:image:alt" content="Nathaniel Grivas, REALTOR&reg; with The Brodsky Group at Compass">
+<meta name="twitter:image" content="{SITE}/img/{og}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7f4ef">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -196,8 +212,10 @@ def nav(path, active, over=False):
                 f'<div class="dd">{dd}</div></div>')
     links = "".join(link(n, h, k) for n, h, k in items)
     cls = "top over" if over else "top"
-    return f"""<header class="{cls}"><div class="wrap">
-<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk">Compass</span></a>
+    bar = (f'<div class="bbar"><div class="wrap bbar-in">{logos("bbar-lg", link=True)}'
+           f'<span class="bbar-t">$100M+ in annual team sales &middot; Compass Beverly Hills</span></div></div>')
+    return f"""{bar}<header class="{cls}"><div class="wrap">
+<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk"><span class="lg lg-co" role="img" aria-label="Compass"></span></span></a>
 <nav class="nav" aria-label="Main">{links}</nav>
 <button class="searchbtn" type="button" data-cmdk aria-label="Search the site">{ICONS['search']}<span>Search</span><kbd>&#8984;K</kbd></button>
 <button class="btn ghost" type="button" data-msg>{ICONS['email']}Message</button>
@@ -232,6 +250,7 @@ def foot(path, scripts=(), active=""):
         return ' aria-current="page"' if k == active else ""
     strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
     return f"""{strip}<footer class="foot"><div class="wrap">
+<div class="foot-brand">{logos("fb-lg", link=True, stack=True)}<p>Nathaniel Grivas is a REALTOR&reg; with The Brodsky Group at Compass Beverly Hills, a team with $100M+ in annual sales.</p></div>
 <div class="foot-nl"><div><p class="kick">The weekly newsletter</p><p>One email a week from Nathaniel and The Brodsky Group.</p></div>{nl_form("dark")}</div>
 <div class="foot-top">
 <div class="me"><div class="name">Nathaniel Grivas</div>
@@ -772,6 +791,7 @@ def home_hero():
 <div><dt>Closed in 2026</dt><dd>$8.6M+</dd></div>
 <div><dt>On Google</dt><dd>5.0 {stars()}</dd></div>
 </dl>
+{logos("hx-logos")}
 </div>
 <div class="hx-side">
 <figure class="hx-me"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 44vw, 400px" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></figure>
@@ -816,7 +836,7 @@ def reviews_spot():
 def team_band():
     return f"""<section class="band tb"><div class="wrap tb-grid">
 <figure class="tb-img"><img src="/img/team-1200.jpg" srcset="/img/team-800.jpg 800w, /img/team-1200.jpg 1200w, /img/team.jpg 2000w" sizes="(max-width:860px) 92vw, 56vw" alt="The Brodsky Group team at Compass Beverly Hills" width="1200" height="800" loading="lazy" decoding="async"></figure>
-<div class="tb-copy"><p class="kick">The team behind him</p><h2>The Brodsky Group at Compass Beverly Hills</h2>
+<div class="tb-copy">{logos("tb-logos", stack=True)}<p class="kick">The team behind him</p><h2>The Brodsky Group at Compass Beverly Hills</h2>
 <p>$100M+ in annual team sales, from Westchester to Malibu, across the Westside and the Valley. Every client of Nathaniel's gets the whole team: pricing, marketing, off-market buyers and the Compass network.</p>
 <a class="btn lux" href="/about/">Meet the team</a></div>
 </div></section>"""
@@ -888,7 +908,7 @@ def page_home(posts):
 {foot(path, [])}"""
     desc = "Nathaniel Grivas, West LA REALTOR® with The Brodsky Group at Compass Beverly Hills. Buying, selling and investing across West LA, Beverly Hills and the Valley."
     extra = ld(person_ld()) + ld(listings_ld())
-    return head("Nathaniel Grivas | West Los Angeles REALTOR® | The Brodsky Group at Compass", desc, path, extra, og="nate-hero.jpg") + body
+    return head("Nathaniel Grivas | West Los Angeles REALTOR® | The Brodsky Group at Compass", desc, path, extra) + body
 
 
 def page_explore():
@@ -1336,7 +1356,7 @@ def page_hood(h, posts):
         faq_all = faq_all + [(f"What are the neighborhoods inside {n}?", f"{n} breaks into {len(pk_list)} pockets: " + "; ".join(p["n"] + (f" ({p['b']})" if p["b"] else "") for p in pk_list) + ". Values can change from one pocket to the next, sometimes across a single street.")]
     webpage = {"@context": "https://schema.org", "@type": "WebPage", "url": SITE + path, "name": title, "dateModified": datetime.date.today().isoformat(),
                "about": {"@type": "Place", "name": f"{n}, Los Angeles"}, "author": {"@id": SITE + "/#nathaniel"}, "inLanguage": "en-US"}
-    return head(title, desc, path, ld(webpage) + ld(place) + ld(service) + ld(crumbs) + ld(il) + ld(v8.faq_ld(faq_all)) + '\n<link rel="stylesheet" href="/assets/vendor/leaflet.css">', og="hero.jpg") + body
+    return head(title, desc, path, ld(webpage) + ld(place) + ld(service) + ld(crumbs) + ld(il) + ld(v8.faq_ld(faq_all)) + '\n<link rel="stylesheet" href="/assets/vendor/leaflet.css">') + body
 
 
 def page_tools():
@@ -2455,7 +2475,7 @@ def page_featured(k):
 <p class="ht-line">{e(f["line"])}</p>
 <div class="lh-cta">{f'<a class="btn lux solid" href="#lead" data-tabgo="v">{cta_txt}</a>' if f["status"] == "Sold" else f'<button type="button" class="btn lux solid" data-msg>{cta_txt}</button>'}<a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <div class="lh-cta">{links}</div>
-<p class="ht-credit">{e(f["credit"])}</p>
+<div class="ht-credit-row"><p class="ht-credit">{e(f["credit"])}</p>{logos("ht-logos")}</div>
 </div></div></div></section>
 <section class="band lux-band"><div class="wrap narrow ht-body"><p class="kick">The home</p>{body_p}</div></section>
 {gal}
@@ -2560,7 +2580,7 @@ def page_deal(k):
 <p class="ht-line">{e(d["line"])}</p>
 <div class="lh-cta"><a class="btn lux solid" href="#lead" data-tabgo="{"v" if d["cta"][2] == "sell" else "b"}">{"Get a result like this" if d["cta"][2] == "sell" else "Find a deal like this"}</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <div class="lh-cta"><a class="btn lux" href="{PROPS[k]["url"]}" rel="noopener">View on Compass &#8599;</a></div>
-<p class="ht-credit">{e(d["credit"])}</p>
+<div class="ht-credit-row"><p class="ht-credit">{e(d["credit"])}</p>{logos("ht-logos")}</div>
 </div></div></div></section>
 <section class="band lux-band"><div class="wrap deal-grid">
 <div class="ht-body"><p class="kick">How it went</p><h2 class="deal-h">{e(d["h2"])}</h2>{body_p}</div>
@@ -2630,7 +2650,7 @@ def lx_hero():
 <video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
 <div class="lx-shade" aria-hidden="true"></div>
 <div class="wrap lx-hero-in">
-<h1 class="lx-h1">Listings <span>Nathaniel Grivas &middot; The Brodsky Group at Compass</span></h1>
+<div class="lx-top-row"><h1 class="lx-h1">Listings</h1>{logos("lx-logos")}</div>
 <div class="lx-hero-txt">
 <p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>For sale &middot; Featured listing</p>
 <h2><a href="{p['page']}">{e(f['title'])}</a></h2>
