@@ -942,42 +942,54 @@ def home_film():
 
 
 def home_reviews():
-    cards = "".join(f'<figure><blockquote>&ldquo;{e(r["short"])}&rdquo;</blockquote><figcaption><b>{e(r["name"])}</b>{e(r["who"])}</figcaption></figure>' for r in (REVIEWS[1], REVIEWS[0], REVIEWS[2]))
+    qs = "".join(f'<figure class="hm-q{" is-on" if k == 0 else ""}"><blockquote>&ldquo;{e(r["short"])}&rdquo;</blockquote><figcaption><b>{e(r["name"])}</b>{e(r["who"])}</figcaption></figure>'
+                 for k, r in enumerate((REVIEWS[1], REVIEWS[0], REVIEWS[2])))
+    nav = "".join(f'<button type="button" class="hm-qb{" is-on" if k == 0 else ""}" aria-label="Review {k + 1}"><i></i></button>' for k in range(3))
     return f"""<section class="hm-sec hm-rev" id="reviews"><div class="wrap hm-rv">
 <figure class="hm-me"><img src="/img/nate-about.jpg" alt="Nathaniel Grivas, REALTOR&reg; with The Brodsky Group at Compass" width="900" height="990" loading="lazy" decoding="async"><figcaption><b>Nathaniel Grivas</b>REALTOR&reg; &middot; The Brodsky Group at Compass Beverly Hills</figcaption></figure>
 <div class="hm-rv-r">
-<p class="kick">{stars()} 5.0 on Google</p><h2>What clients say</h2>
-<div class="hm-quotes">{cards}</div>
+<p class="kick">{stars()} 5.0 on Google</p>
+<div class="hm-qs" data-qs>{qs}</div>
+<div class="hm-qnav">{nav}</div>
 <div class="hm-rv-links"><a class="hm-more" href="/about/">About Nathaniel &rarr;</a><a class="hm-more" href="{GBP_URL}" target="_blank" rel="noopener">All Google reviews &#8599;</a></div>
 </div>
 </div></section>"""
 
 
+def home_marquee():
+    a = " &#10022; ".join(["Beverly Hills", "West LA", "Santa Monica", "Los Feliz", "Silver Lake"]) + " &#10022; "
+    b = " &#10022; ".join(["Brentwood", "Venice", "Hollywood", "Malibu", "The Valley"]) + " &#10022; "
+    return f"""<section class="hm-mq"><a class="hm-mq-a" href="/neighborhoods/"><span class="sr">Explore Los Angeles neighborhoods</span>
+<span class="hm-mq-row r1" aria-hidden="true"><span>{a}</span><span>{a}</span><span>{a}</span></span>
+<span class="hm-mq-row r2" aria-hidden="true"><span>{b}</span><span>{b}</span><span>{b}</span></span></a></section>"""
+
+
 def home_listings():
-    def card(k, price):
+    def slide(k, price, img=None):
         p = PROPS[k]
-        return (f'<a class="hm-card" href="{p.get("page") or p["url"]}"><span class="hm-ph"><img src="/img/{p["img"]}" alt="{e(p["addr"])}, {e(p["area"])}" width="960" height="720" loading="lazy" decoding="async"></span>'
-                f'<span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></a>')
-    return f"""<section class="hm-sec hm-list"><div class="wrap">
-<div class="hm-head row"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><a class="hm-more" href="/listings/">All listings and sales &rarr;</a></div>
-<div class="hm-cards">{card("evans", "$4,800,000")}{card("edgecliffe", "$6,995 / month")}{card("fuller", "$3,275,000")}</div>
+        src = img or f"/img/{p['img']}"
+        return (f'<a class="hm-slide" href="{p.get("page") or p["url"]}"><span class="hm-sph"><img src="{src}" alt="{e(p["addr"])}, {e(p["area"])}" loading="lazy" decoding="async"></span>'
+                f'<span class="hm-smeta"><span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></span></a>')
+    slides = (slide("evans", "$4,800,000", "/img/evans/p02.jpg") + slide("edgecliffe", "$6,995 / month") + slide("fuller", "$3,275,000")
+              + '<a class="hm-slide hm-end" href="/listings/"><span>All listings<br>and sales</span><i aria-hidden="true">&rarr;</i></a>')
+    return f"""<section class="hm-gal" id="homes"><div class="hm-gal-pin">
+<div class="wrap hm-gal-head"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><span class="hm-gal-count" aria-hidden="true"><b>01</b> / 03</span></div>
+<div class="hm-gal-vp"><div class="hm-gal-track">{slides}</div></div>
+<div class="wrap"><div class="hm-gal-prog" aria-hidden="true"><i></i></div></div>
 </div></section>"""
 
 
-def home_about():
-    return f"""<section class="hm-sec hm-about"><div class="wrap hm-ab">
-<figure><img src="/img/nate-about.jpg" alt="Nathaniel Grivas" width="900" height="990" loading="lazy" decoding="async"></figure>
-<div><p class="kick">About</p><h2>Local knowledge, with a $100M+ team behind it</h2>
-<p>Nathaniel is a REALTOR&reg; with The Brodsky Group at Compass Beverly Hills. He represents buyers, sellers, landlords and investors from the Westside to the Valley.</p>
-<div class="hm-btns"><a class="btn solid" href="tel:{TEL}">{ICONS['call']}Call {PHONE}</a><a class="btn" href="/about/">More about Nathaniel</a></div></div>
-</div></section>"""
+def home_band():
+    return """<section class="hm-band"><div class="hm-band-img"><img src="/img/edgecliffe/e02.jpg" alt="Silver Lake with the Hollywood Sign and Griffith Observatory in the distance" loading="lazy" decoding="async"></div>
+<div class="hm-band-shade" aria-hidden="true"></div>
+<div class="wrap hm-band-in"><p class="kick">Local LA</p><p class="hm-band-t">Westside to the Valley</p><a class="hm-more" href="/neighborhoods/">Explore the map &rarr;</a></div></section>"""
 
 
 def home_news():
     items = ticker_items()[:4]
     if not items:
         return ""
-    rows = "".join(f'<li><a href="/news/#{a}"><span>{e(t)}</span>{e(h)}</a></li>' for t, h, a in items)
+    rows = "".join(f'<li><a href="/news/#{a}"><em>{n + 1:02d}</em><span>{e(t)}</span>{e(h)}</a></li>' for n, (t, h, a) in enumerate(items))
     when = jdate(JOURNAL[0]["date"]) if JOURNAL else "Today"
     return f"""<section class="hm-sec hm-news"><div class="wrap hm-nw">
 <div class="hm-head"><p class="kick">LA News &middot; {when}</p><h2>Today in Los Angeles</h2><a class="hm-more" href="/news/">All LA news &rarr;</a></div>
@@ -991,7 +1003,9 @@ def page_home(posts):
 <main class="hm">
 {home_film()}
 {home_reviews()}
+{home_marquee()}
 {home_listings()}
+{home_band()}
 {home_news()}
 {lead_band("Let's talk", "You'll hear back today.")}
 </main>
