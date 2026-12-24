@@ -76,7 +76,7 @@ From this sale
 
 “My team and I had the opportunity to work with Nate representing us in a sale of a property in Los Angeles. He was professional, timely, persistent and patient in helping get the sale closed. We look forward to working with him again on other transactions.”
 
-**Nathan Agam** Home seller, Fairfax District · Google review, November 2026
+**Nathan Agam** Home seller · Google review, November 2026
 
 Free, no obligation
 

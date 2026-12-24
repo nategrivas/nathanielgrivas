@@ -104,15 +104,15 @@ Reviews
 
 “His professionalism, dedication, and excellent communication made the entire process much easier and less stressful.”
 
-**Roman Gargantiel** Home seller, Reseda · Google review, November 2026 [See the sale: 18748 Lanark St →](https://www.nathanielgrivas.com/homes/18748-lanark)
+**Roman Gargantiel** Home seller · Google review, November 2026
 
 “He did an outstanding job marketing the property, generating multiple offers within the very first week it was on the market.”
 
-**Willy Blasquez** Home seller, Reseda · Google review, November 2026 [See the sale: 18748 Lanark St →](https://www.nathanielgrivas.com/homes/18748-lanark)
+**Willy Blasquez** Home seller · Google review, November 2026
 
 “He was professional, timely, persistent and patient in helping get the sale closed.”
 
-**Nathan Agam** Home seller, Fairfax District · Google review, November 2026 [See the sale: 616 N Fuller Ave →](https://www.nathanielgrivas.com/homes/616-fuller)
+**Nathan Agam** Home seller · Google review, November 2026
 
 Free, no obligation
 

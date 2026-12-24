@@ -2701,3 +2701,11 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 .hm-me figcaption{margin-top:0}
 }
 .top:not(.over),.top.over.scrolled,.mn-open .top.over{background:#fbfaf7!important}
+/* v30: smaller portrait beside the reviews */
+.hm-rv{grid-template-columns:300px minmax(0,1fr);gap:clamp(40px,6vw,96px)}
+.hm-me{max-width:300px}
+.hm-me img{aspect-ratio:4/5}
+@media(max-width:860px){.hm-rv{grid-template-columns:1fr}.hm-me{max-width:none}}
+.hm-me img{width:100%!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover;object-position:50% 20%}
+@media(min-width:861px){.hm-me{width:260px}.hm-rv{grid-template-columns:260px minmax(0,1fr)}}
+@media(max-width:860px){.hm-me img{width:112px!important;height:140px!important;aspect-ratio:auto!important}}

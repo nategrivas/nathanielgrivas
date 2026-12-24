@@ -860,7 +860,7 @@ def reviews_spot():
         return (f'<figure class="rs-card{" big" if big else ""}">{stars()}<blockquote><p>&ldquo;{words}&rdquo;</p></blockquote>'
                 f'<figcaption><span class="rv-av" aria-hidden="true">{e(r["name"][0])}</span><span><b>{e(r["name"])}</b>'
                 f'<small>{e(r["who"])} &middot; Google review, {e(r["when"])}</small>'
-                f'<a class="rv-deal" href="{r["url"]}">See the sale: {e(r["deal"])} &rarr;</a></span></figcaption></figure>')
+                f'</span></figcaption></figure>')
     avs = "".join(f'<span class="fx-av" style="--i:{i}" data-n="{e(r["name"].split()[0])}">{e(r["name"][0])}</span>' for i, r in enumerate(REVIEWS))
     return f"""<section class="band rs" id="reviews"><div class="wrap rs-grid">
 <div class="rs-score">

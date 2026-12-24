@@ -95,11 +95,11 @@ From this sale
 
 “Nate was an absolute pleasure to work with! His professionalism, dedication, and excellent communication made the entire process much easier and less stressful. We truly appreciate his guidance, patience, and hard work. We highly recommend Nate to anyone looking for a reliable and trustworthy realtor!”
 
-**Roman Gargantiel** Home seller, Reseda · Google review, November 2026
+**Roman Gargantiel** Home seller · Google review, November 2026
 
 “We had a great experience working with our realtor, Nate [Grivas] in selling our Reseda property. He did an outstanding job marketing the property, generating multiple offers within the very first week it was on the market. His communication and coordination skills were excellent, keeping us informed throughout the entire process and making sure everything moved smoothly. Selling a property can be stressful, especially when multiple parties are involved, but he handled everything with confidence, responsiveness, and attention to detail. We truly appreciate his hard work and commitment and would gladly recommend him to anyone looking for a hardworking, dependable, and capable real estate agent. He definitely has a bright future ahead of him!”
 
-**Willy Blasquez** Home seller, Reseda · Google review, November 2026
+**Willy Blasquez** Home seller · Google review, November 2026
 
 Track record
 
