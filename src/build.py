@@ -182,6 +182,7 @@ def head(title, desc, path, extra="", og="og-card.jpg"):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{document.documentElement.classList.add('mo');setTimeout(function(){{document.documentElement.classList.add('mo-go')}},2600)}}</script>
 <meta name="google-site-verification" content="v0i-yFNdiWlE7Je_p4i7otiPYUqq3cAZPWjkhuNGM1o">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -336,7 +337,7 @@ Neighborhood and rules information is general, simplified and subject to change;
 <p class="ngd-note">Something else? Send Nathaniel a note, or call or text <a href="tel:{TEL}">{PHONE}</a>.</p>
 {lead_form("/", title="Message from website", need_first=True, btn="Send message", show_pills=False)}
 </div></dialog>
-<script src="/assets/track.js" defer></script><script src="/assets/site.js" defer></script><script src="/assets/lead.js" defer></script><script src="/assets/fx.js" defer></script>{extra}
+<script src="/assets/track.js" defer></script><script src="/assets/site.js" defer></script><script src="/assets/lead.js" defer></script><script src="/assets/fx.js" defer></script><script src="/assets/motion.js" defer></script>{extra}
 </body></html>"""
 
 
@@ -914,19 +915,29 @@ def ai_band():
 </div></section>"""
 
 
+def split_chars(t):
+    """Headline letters in masks so they can rise in one by one."""
+    out, n = [], 0
+    for w in t.split(" "):
+        cs = "".join(f'<span class="mc" style="--i:{(n := n + 1)}">{e(c)}</span>' for c in w)
+        out.append(f'<span class="mw" aria-hidden="true">{cs}</span>')
+    return " ".join(out)
+
+
 def home_film():
     f, p = FEATURED["evans"], PROPS["evans"]
     return f"""<section class="hm-hero film" data-film aria-label="Nathaniel Grivas, Los Angeles REALTOR">
-<video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-hidden="true"></video>
-<div class="hm-shade" aria-hidden="true"></div>
+<div class="hm-vid"><video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-hidden="true"></video></div>
+<div class="hm-shade" aria-hidden="true"></div><div class="hm-grain" aria-hidden="true"></div>
 <div class="wrap hm-in">
 <p class="hm-kick">REALTOR&reg; &middot; Los Angeles</p>
-<h1>Nathaniel Grivas</h1>
+<h1 aria-label="Nathaniel Grivas">{split_chars("Nathaniel Grivas")}</h1>
 <form class="fh-addr hm-form" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Your home address" required><button class="btn solid" type="submit">What's it worth?</button></form>
 <a class="hm-alt" href="/buy/">Or find me a home &rarr;</a>
 <dl class="hm-stats"><div><dd>$100M+</dd><dt>Annual team sales</dt></div><div><dd>$8.6M+</dd><dt>Closed in 2026</dt></div><div><dd>5.0</dd><dt>On Google</dt></div></dl>
 </div>
 <a class="hm-cap" href="{p['page']}">{e(f['title'])}, Los Feliz &rarr;</a>
+<a class="hm-scroll" href="#reviews" aria-label="Scroll to reviews"><span>Scroll</span><i></i></a>
 </section>"""
 
 

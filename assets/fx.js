@@ -149,7 +149,7 @@
       return;
     }
   };
-  if (!RM) $$('.rv-score b, .trust-i, .grid .card .price, .fh-st, .dyk-n, .how > li > span, .pf-t b, main dd, .mt-k b, .stat b').forEach(popNum);
+  if (!RM) $$('.rv-score b, .trust-i, .grid .card .price, .fh-st, .dyk-n, .how > li > span, .pf-t b, main dd:not(.hm-stats dd), .mt-k b, .stat b').forEach(popNum);
 
   // 3b. Rotating place names in the landing-page eyebrow
   const AREAS = ['Los Angeles', 'Beverly Hills', 'Brentwood', 'Santa Monica', 'Venice', 'Mar Vista', 'Silver Lake', 'Los Feliz', 'Sherman Oaks'];

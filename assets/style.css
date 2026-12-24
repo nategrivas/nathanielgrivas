@@ -2711,3 +2711,101 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 @media(max-width:860px){.hm-me img{width:112px!important;height:140px!important;aspect-ratio:auto!important}}
 @media(min-width:861px){.hm-me{width:380px;max-width:380px}.hm-rv{grid-template-columns:380px minmax(0,1fr)}}
 @media(max-width:860px){.hm-me{grid-template-columns:150px 1fr}.hm-me img{width:150px!important;height:188px!important}}
+/* ================================================================
+   v32: motion. Page fades, hero intro, reveals, parallax, cursor.
+   ================================================================ */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:moVtOut .32s cubic-bezier(.4,0,.2,1) both}
+::view-transition-new(root){animation:moVtIn .6s cubic-bezier(.16,1,.3,1) both}
+@keyframes moVtOut{to{opacity:0;transform:translateY(-14px) scale(.995);filter:blur(6px)}}
+@keyframes moVtIn{from{opacity:0;transform:translateY(22px);filter:blur(10px)}}
+.top{view-transition-name:site-head}
+::view-transition-group(site-head){animation-duration:.45s}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+/* progress line */
+.mo-bar{position:fixed;left:0;right:0;top:0;height:2px;z-index:80;background:linear-gradient(90deg,#9b6237,#d9b48c);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+/* header steps aside while scrolling down */
+.top{transition:transform .5s cubic-bezier(.16,1,.3,1),background .35s,border-color .35s}
+.top.mo-hide{transform:translateY(-102%)}
+.mn-open .top.mo-hide{transform:none}
+
+/* hero */
+.hm-vid{position:absolute;inset:-6% 0 0;will-change:transform}
+.hm-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hm-hero::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none}
+.hm-grain{position:absolute;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hm-in{z-index:2;will-change:transform,opacity}
+.hm-hero h1 .mw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .1em;margin-bottom:-.1em}
+.hm-hero h1 .mc{display:inline-block}
+.hm-scroll{position:absolute;left:50%;bottom:26px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.7);text-decoration:none;font:600 9.5px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase}
+.hm-scroll i{position:relative;display:block;width:1px;height:46px;background:rgba(255,255,255,.25);overflow:hidden}
+.hm-scroll i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:#fff;animation:moDrip 2.2s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes moDrip{0%{top:-40%}70%,100%{top:100%}}
+.hm-cap{z-index:3}
+@media(max-width:860px){.hm-scroll{display:none}}
+
+/* intro: only when motion is allowed (html.mo set before paint) */
+.mo .hm-vid video{opacity:0;transform:scale(1.14)}
+.mo .hm-kick{opacity:0;letter-spacing:.6em}
+.mo .hm-hero h1 .mc{transform:translate3d(0,108%,0) rotate(4deg)}
+.mo .hm-form,.mo .hm-alt,.mo .hm-cap,.mo .hm-scroll{opacity:0;transform:translate3d(0,22px,0)}
+.mo .hm-scroll{transform:translate3d(-50%,22px,0)}
+.mo .hm-stats{opacity:0}
+.mo .hm-stats{border-top-color:transparent;position:relative}
+.mo .hm-stats::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:rgba(255,255,255,.25);transform:scaleX(0);transform-origin:0 50%}
+.mo .top.over{opacity:0;transform:translateY(-12px)}
+.mo-go .hm-vid video{opacity:1;transform:scale(1);transition:opacity 1.4s ease,transform 3.2s cubic-bezier(.16,1,.3,1)}
+.mo-go .hm-kick{opacity:1;letter-spacing:.28em;transition:opacity 1.2s ease .2s,letter-spacing 1.6s cubic-bezier(.16,1,.3,1) .2s}
+.mo-go .hm-hero h1 .mc{transform:none;transition:transform 1.15s cubic-bezier(.16,1,.3,1) calc(.3s + var(--i) * 38ms)}
+.mo-go .hm-form{opacity:1;transform:none;transition:opacity .9s ease .95s,transform 1.1s cubic-bezier(.16,1,.3,1) .95s}
+.mo-go .hm-alt{opacity:1;transform:none;transition:opacity .9s ease 1.1s,transform 1.1s cubic-bezier(.16,1,.3,1) 1.1s}
+.mo-go .hm-stats{opacity:1;transition:opacity .8s ease 1.2s}
+.mo-go .hm-stats::before{transform:scaleX(1);transition:transform 1.4s cubic-bezier(.16,1,.3,1) 1.2s}
+.mo-go .hm-cap{opacity:1;transform:none;transition:opacity 1s ease 1.6s,transform 1s ease 1.6s}
+.mo-go .hm-scroll{opacity:1;transform:translate3d(-50%,0,0);transition:opacity 1s ease 1.8s,transform 1s ease 1.8s}
+.mo-go .top.over{opacity:1;transform:none;transition:opacity 1s ease .5s,transform 1s cubic-bezier(.16,1,.3,1) .5s,background .35s}
+.mo-go .top.over.mo-hide{transform:translateY(-102%)}
+
+/* reveals */
+.mo-r{transition:opacity .9s ease var(--d,0ms),transform 1.1s cubic-bezier(.16,1,.3,1) var(--d,0ms),clip-path 1.2s cubic-bezier(.77,0,.18,1) var(--d,0ms),filter .9s ease var(--d,0ms)}
+.mo-up{opacity:0;transform:translate3d(0,34px,0)}
+.mo-left{opacity:0;transform:translate3d(-28px,0,0)}
+.mo-card{opacity:0;transform:translate3d(0,60px,0);clip-path:inset(18% 0 0 0)}
+.mo-wipe{clip-path:inset(0 0 100% 0)}
+.mo-wipe img{transform:scale(1.18);transition:transform 1.8s cubic-bezier(.16,1,.3,1) .1s}
+.mo-r.mo-in{opacity:1;transform:none;clip-path:inset(0 0 0 0);filter:none}
+.mo-wipe.mo-in img{transform:scale(1)}
+.hm-quotes figure.mo-up{filter:blur(6px)}
+.hm-quotes figure.mo-up.mo-in{filter:none}
+
+/* homes: hover */
+.hm-ph{position:relative}
+.hm-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45));opacity:0;transition:opacity .6s}
+.hm-card:hover .hm-ph::after{opacity:1}
+.hm-card b,.hm-addr{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.hm-card:hover b{transform:translateX(6px)}
+.hm-card:hover .hm-addr{transform:translateX(6px)}
+.hm-nw li a{position:relative;padding-right:40px}
+.hm-nw li a::after{content:"\2192";position:absolute;right:6px;top:50%;transform:translate(-10px,-50%);opacity:0;font:400 22px/1 var(--sans);transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .4s}
+.hm-nw li a:hover::after{transform:translate(0,-50%);opacity:1}
+.hm-more{background:linear-gradient(currentColor,currentColor) 0 100%/0% 1px no-repeat;border-bottom-color:rgba(22,19,15,.25);transition:background-size .5s cubic-bezier(.16,1,.3,1),color .2s}
+.hm-more:hover{background-size:100% 1px}
+
+/* magnetic + cursor */
+.mo-mag{transition:transform .45s cubic-bezier(.16,1,.3,1),background .2s,color .2s}
+.mo-cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;width:0;height:0}
+.mo-cur span{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:rgba(251,250,247,.92);color:#16130f;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;box-shadow:0 14px 40px -12px rgba(0,0,0,.45);transform:scale(0);opacity:0;transition:transform .45s cubic-bezier(.16,1,.3,1),opacity .3s;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mo-cur.on span{transform:scale(1);opacity:1}
+.mo-nocur,.mo-nocur *{cursor:none}
+
+@media (prefers-reduced-motion:reduce){
+.mo-r,.mo-wipe img{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important;transition:none!important}
+.hm-scroll i::after{animation:none}
+}
+.mo-wipe{clip-path:none!important}
+.mo-wipe img{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.77,0,.18,1),transform 1.8s cubic-bezier(.16,1,.3,1)!important}
+.mo-wipe.mo-in img{clip-path:inset(0 0 0 0)}
+.mo-wipe figcaption{opacity:0;transform:translate3d(0,14px,0);transition:opacity .8s ease .7s,transform .9s cubic-bezier(.16,1,.3,1) .7s}
+.mo-wipe.mo-in figcaption{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.mo-wipe img{clip-path:none!important}.mo-wipe figcaption{opacity:1!important;transform:none!important}}
