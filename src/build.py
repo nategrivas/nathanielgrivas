@@ -223,26 +223,46 @@ def md_url(path):
 
 
 def nav(path, active, over=False):
-    items = [("Free Home Valuation", "/home-value/", "value"), ("Buy", "/buy/", "buy"), ("Lease", "/lease/", "rent"), ("Listings", "/listings/", "listings"), ("LA News", "/news/", "news"), ("Local LA", "/neighborhoods/", "explore"), ("About", "/about/", "about")]
-    sub = [("Neighborhoods &amp; map", "/neighborhoods/", "explore"), ("Market Temperature", "/market-temperature/", "market"), ("Free tools", "/tools/", "tools")]
-    local_keys = {k for _, _, k in sub}
-    def link(n, h, k):
-        if k != "explore":
-            return f'<a href="{h}"{" aria-current=page" if k == active else ""}>{n}</a>'
-        dd = "".join(f'<a href="{sh}"{" aria-current=page" if sk == active else ""}>{sn}</a>' for sn, sh, sk in sub)
-        return (f'<div class="nav-dd"><a href="{h}"{" aria-current=page" if active in local_keys else ""} aria-haspopup="true">{n}<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>'
-                f'<div class="dd">{dd}</div></div>')
-    links = "".join(link(n, h, k) for n, h, k in items)
+    """One header on every page: name with The Brodsky Group | Compass, five menu items, the phone number."""
+    caret = '<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+    def cur(k):
+        return ' aria-current="page"' if k == active else ""
+    def top(n, h, kids=None):
+        if not kids:
+            return f'<a href="{h}"{cur(MENU_KEYS.get(h, ""))}>{n}</a>'
+        on = ' aria-current="page"' if active in {k for _, _, k in kids} else ""
+        dd = "".join(f'<a href="{kh}"{cur(kk)}>{kn}</a>' for kn, kh, kk in kids)
+        return f'<div class="nav-dd"><a href="{h}"{on} aria-haspopup="true">{n}{caret}</a><div class="dd">{dd}</div></div>'
+    links = "".join(top(n, h, kids) for n, h, kids in MENU)
+    mgroups = ""
+    for n, h, kids in MENU:
+        if kids:
+            mgroups += f'<div class="mn-g"><p>{n}</p>' + "".join(f'<a href="{kh}"{cur(kk)}>{kn}</a>' for kn, kh, kk in kids) + '</div>'
+        else:
+            mgroups += f'<div class="mn-g"><a class="mn-solo" href="{h}"{cur(MENU_KEYS.get(h, ""))}>{n}</a></div>'
     cls = "top over" if over else "top"
-    bar = f'<div class="bbar"><div class="wrap bbar-in">{logos("bbar-lg", link=True)}{soc_icons()}</div></div>'
-    return f"""{bar}<header class="{cls}"><div class="wrap">
-<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk">REALTOR&reg;</span></a>
+    return f"""<header class="{cls}"><div class="wrap hd">
+<a class="brand" href="/" aria-label="Nathaniel Grivas, The Brodsky Group at Compass, home"><span class="wm">Nathaniel Grivas</span><span class="bk"><span class="lg lg-tbgl" role="img" aria-label="The Brodsky Group"></span><span class="bk-x" aria-hidden="true"></span><span class="lg lg-co" role="img" aria-label="Compass"></span></span></a>
 <nav class="nav" aria-label="Main">{links}</nav>
-<button class="searchbtn" type="button" data-cmdk aria-label="Search the site">{ICONS['search']}<span>Search</span><kbd>&#8984;K</kbd></button>
-<button class="btn ghost" type="button" data-msg>{ICONS['email']}Message</button>
-<a class="btn solid" href="tel:{TEL}">{ICONS['call']}{PHONE}</a>
-</div></header>"""
+<a class="hd-tel" href="tel:{TEL}">{ICONS['call']}<span>{PHONE}</span></a>
+<button class="hd-menu" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span></span><span></span></button>
+</div>
+<div class="mnav" id="mnav" hidden><div class="wrap mn-in">
+<nav class="mn-links" aria-label="Menu">{mgroups}</nav>
+<div class="mn-act"><a class="btn solid" href="tel:{TEL}">{ICONS['call']}Call {PHONE}</a><a class="btn" href="sms:{TEL}">{ICONS['text']}Text</a><button class="btn" type="button" data-cmdk>{ICONS['search']}Search</button></div>
+{soc_icons("mn-soc")}
+</div></div>
+</header>"""
 
+
+MENU = [
+    ("Buy", "/buy/", [("Find a home", "/buy/", "buy"), ("Listings", "/listings/", "listings"), ("Lease a home", "/lease/", "rent")]),
+    ("Sell", "/home-value/", [("What's my home worth?", "/home-value/", "value"), ("Market Temperature", "/market-temperature/", "market")]),
+    ("LA News", "/news/", None),
+    ("Local LA", "/neighborhoods/", [("Neighborhoods &amp; map", "/neighborhoods/", "explore"), ("Free tools", "/tools/", "tools"), ("Moving to Los Angeles", "/moving-to-los-angeles/", "guide")]),
+    ("About", "/about/", None),
+]
+MENU_KEYS = {"/news/": "news", "/about/": "about"}
 
 def nl_form(cls=""):
     """Weekly newsletter signup. Goes to Nathaniel through FormSubmit; the daily CRM import tags it ALL."""
@@ -270,22 +290,24 @@ def foot(path, scripts=(), active=""):
     def cur(k):
         return ' aria-current="page"' if k == active else ""
     strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
-    news = "" if path.startswith(("/news", "/journal")) else zipper("/news/")
+    news = "" if (path == "/" or path.startswith(("/news", "/journal"))) else zipper("/news/", quiet=True)
+    def col(t, links):
+        return f'<div><h4>{t}</h4><ul>' + "".join(f'<li><a href="{h}">{n}</a></li>' for n, h in links) + '</ul></div>'
+    cols4 = (col("Buy", [("Find a home", "/buy/"), ("Listings", "/listings/"), ("Lease a home", "/lease/")])
+             + col("Sell", [("What's my home worth?", "/home-value/"), ("Market Temperature", "/market-temperature/")])
+             + col("Local LA", [("LA News", "/news/"), ("Neighborhoods &amp; map", "/neighborhoods/"), ("Free tools", "/tools/"), ("Moving to Los Angeles", "/moving-to-los-angeles/")])
+             + col("Nathaniel", [("About", "/about/"), ("Google reviews", GBP_URL), ("The Brodsky Group", BG), ("Compass profile", CO_URL), ("Privacy", "/privacy/")]))
     return f"""{strip}{news}<footer class="foot"><div class="wrap">
-<div class="foot-nl"><div><p class="kick">The weekly newsletter</p><p>One email a week from Nathaniel and The Brodsky Group.</p></div>{nl_form("dark")}</div>
-<div class="foot-top">
-<div class="me"><div class="name">Nathaniel Grivas</div>
-<p>REALTOR&reg; with <a href="{BG}" rel="noopener">The Brodsky Group</a> at Compass<br>{ADDR}<br>
-<a href="tel:{TEL}">{PHONE}</a> &nbsp; <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-<a class="foot-g" href="{GBP_URL}" rel="noopener">Read the Google reviews</a>
-<p class="soc"><a href="{BG}" rel="noopener">The Brodsky Group</a> <a href="{SAME_AS[0]}">Compass</a> <a href="{SAME_AS[3]}" rel="noopener">Instagram</a> <a href="{SAME_AS[2]}" rel="noopener">LinkedIn</a> <a href="{ND_URL}" rel="noopener">Nextdoor</a> <a href="{GBP_URL}" rel="noopener">Google reviews</a> <a href="{SAME_AS[4]}" rel="noopener">Zillow</a> <a href="{SAME_AS[5]}" rel="noopener">Realtor.com</a></p></div>
-<div><h4>Local LA</h4><ul><li><a href="/neighborhoods/">The map</a></li>{regions}</ul></div>
-<div><h4>Tools</h4><ul>{tools}</ul></div>
-<div><h4>More</h4><ul><li><a href="/lease/">Lease</a></li><li><a href="/neighborhoods/">Local LA</a></li><li><a href="/market-temperature/">Market Temperature</a></li><li><a href="/news/">LA News</a></li><li><a href="/listings/">Listings</a></li><li><a href="/about/">About</a></li><li><a href="/#contact" data-msg>Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a class="ext" href="{BG}" rel="noopener">The Brodsky Group</a></li></ul></div>
+<div class="ft-top">
+<div class="ft-id"><a class="ft-wm" href="/">Nathaniel Grivas</a>
+<p>REALTOR&reg; with <a href="{BG}" rel="noopener">The Brodsky Group</a> at <a href="{CO_URL}" rel="noopener">Compass</a><br>{ADDR}<br><a href="tel:{TEL}">{PHONE}</a> &middot; <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+{soc_icons("ft-soc")}</div>
+<div class="ft-nl"><p class="kick">The weekly newsletter</p><p>One email a week on the LA market, from Nathaniel and The Brodsky Group.</p>{nl_form("dark")}</div>
 </div>
+<div class="ft-cols">{cols4}</div>
 <details><summary>All neighborhoods</summary><div class="foot-hoods">{cols}</div></details>
 <div class="legal">Nathaniel Grivas, REALTOR&reg;, DRE #{DRE}. Compass is a licensed real estate broker, DRE #{CO_DRE}. Equal Housing Opportunity.
-Neighborhood and rules information is general, simplified and subject to change; confirm details for a specific property with the city, county or a professional. Calculators give estimates, not tax or legal advice. Listing information is shown for marketing purposes and may have changed since posting. Neighborhood photos via <a href="https://unsplash.com/" rel="noopener">Unsplash</a>. &copy; {year} Nathaniel Grivas.</div>
+Neighborhood and rules information is general, simplified and subject to change; confirm details for a specific property with the city, county or a professional. Calculators give estimates, not tax or legal advice. Listing information is shown for marketing purposes and may have changed since posting. Neighborhood photos via <a href="https://unsplash.com/" rel="noopener">Unsplash</a>. &copy; {year} Nathaniel Grivas. Also on <a href="{SAME_AS[5]}" rel="noopener">Realtor.com</a>.</div>
 </div></footer>
 <nav class="dock" aria-label="Quick">
 <a href="/home-value/"{cur("value")}>{ICONS['value']}Free Valuation</a>
@@ -892,44 +914,78 @@ def ai_band():
 </div></section>"""
 
 
+def home_film():
+    f, p = FEATURED["evans"], PROPS["evans"]
+    return f"""<section class="hm-hero film" data-film aria-label="Nathaniel Grivas, Los Angeles REALTOR">
+<video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-hidden="true"></video>
+<div class="hm-shade" aria-hidden="true"></div>
+<div class="wrap hm-in">
+<p class="hm-kick">REALTOR&reg; &middot; Los Angeles</p>
+<h1>Nathaniel Grivas</h1>
+<form class="fh-addr hm-form" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Your home address" required><button class="btn solid" type="submit">What's it worth?</button></form>
+<a class="hm-alt" href="/buy/">Or find me a home &rarr;</a>
+<dl class="hm-stats"><div><dd>$100M+</dd><dt>Annual team sales</dt></div><div><dd>$8.6M+</dd><dt>Closed in 2026</dt></div><div><dd>5.0</dd><dt>On Google</dt></div></dl>
+</div>
+<a class="hm-cap" href="{p['page']}">{e(f['title'])}, Los Feliz &rarr;</a>
+</section>"""
+
+
+def home_reviews():
+    cards = "".join(f'<figure><blockquote>&ldquo;{e(r["short"])}&rdquo;</blockquote><figcaption><b>{e(r["name"])}</b>{e(r["who"])}</figcaption></figure>' for r in (REVIEWS[1], REVIEWS[0], REVIEWS[2]))
+    return f"""<section class="hm-sec hm-rev" id="reviews"><div class="wrap">
+<div class="hm-head"><p class="kick">{stars()} 5.0 on Google</p><h2>What clients say</h2></div>
+<div class="hm-quotes">{cards}</div>
+<a class="hm-more" href="{GBP_URL}" target="_blank" rel="noopener">Read the reviews on Google &#8599;</a>
+</div></section>"""
+
+
+def home_listings():
+    def card(k, price):
+        p = PROPS[k]
+        return (f'<a class="hm-card" href="{p.get("page") or p["url"]}"><span class="hm-ph"><img src="/img/{p["img"]}" alt="{e(p["addr"])}, {e(p["area"])}" width="960" height="720" loading="lazy" decoding="async"></span>'
+                f'<span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></a>')
+    return f"""<section class="hm-sec hm-list"><div class="wrap">
+<div class="hm-head row"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><a class="hm-more" href="/listings/">All listings and sales &rarr;</a></div>
+<div class="hm-cards">{card("evans", "$4,800,000")}{card("edgecliffe", "$6,995 / month")}{card("fuller", "$3,275,000")}</div>
+</div></section>"""
+
+
+def home_about():
+    return f"""<section class="hm-sec hm-about"><div class="wrap hm-ab">
+<figure><img src="/img/nate-about.jpg" alt="Nathaniel Grivas" width="900" height="990" loading="lazy" decoding="async"></figure>
+<div><p class="kick">About</p><h2>Local knowledge, with a $100M+ team behind it</h2>
+<p>Nathaniel is a REALTOR&reg; with The Brodsky Group at Compass Beverly Hills. He represents buyers, sellers, landlords and investors from the Westside to the Valley.</p>
+<div class="hm-btns"><a class="btn solid" href="tel:{TEL}">{ICONS['call']}Call {PHONE}</a><a class="btn" href="/about/">More about Nathaniel</a></div></div>
+</div></section>"""
+
+
+def home_news():
+    items = ticker_items()[:4]
+    if not items:
+        return ""
+    rows = "".join(f'<li><a href="/news/#{a}"><span>{e(t)}</span>{e(h)}</a></li>' for t, h, a in items)
+    when = jdate(JOURNAL[0]["date"]) if JOURNAL else "Today"
+    return f"""<section class="hm-sec hm-news"><div class="wrap hm-nw">
+<div class="hm-head"><p class="kick">LA News &middot; {when}</p><h2>Today in Los Angeles</h2><a class="hm-more" href="/news/">All LA news &rarr;</a></div>
+<ul>{rows}</ul>
+</div></section>"""
+
+
 def page_home(posts):
     path = "/"
-    r = "/"
-    tiles = "".join(photo_tile(BY_SLUG[s_], "big" if i == 0 else "") for i, s_ in enumerate(HOME_HOODS))
-    tiles += (f'<a class="tile maptile allmap" href="/neighborhoods/">{aerial(34.06, -118.39, z=12, cols=3, rows=3, ts=260)}'
-              f'<div class="tile-txt"><span class="tile-k">The map</span><h3>Every neighborhood</h3></div></a>')
-    helps = "".join(f'<a href="{VALUE_URL if g == "sell" else BUY_URL if g == "buy" else RENT_URL if g == "rent" else intake_url(g)}"><b>{e(t)}</b><span>{e(d)}</span><i aria-hidden="true">&rarr;</i></a>' for g, t, d in HELP)
-    body = f"""{nav(path, "home")}
-<main>
-{home_hero()}
-{review_ticker()}
-{reviews_spot()}
-
-{ai_band()}
-
-{featured_section()}
-
-{team_band()}
-
-<section class="help" id="help"><div class="wrap">
-<div class="lux-head"><p class="kick">Work with Nathaniel</p><h2>How he can help</h2></div>
-<div class="help-row">{helps}</div>
-</div></section>
-
-{proof_band("Recent results", "Track record")}
-<section class="band lux-band" id="areas"><div class="wrap">
-<div class="lux-head"><p class="kick">Local LA</p><h2>Neighborhoods</h2><a href="/neighborhoods/">Open the map &rarr;</a></div>
-<div class="bento">{tiles}</div>
-</div></section>
-
-{market_teaser()}
+    body = f"""{nav(path, "home", over=True)}
+<main class="hm">
+{home_film()}
+{home_reviews()}
+{home_listings()}
+{home_about()}
+{home_news()}
 {lead_band("Let's talk", "You'll hear back today.")}
 </main>
 {foot(path, [])}"""
-    desc = "Nathaniel Grivas, West LA REALTOR® with The Brodsky Group at Compass Beverly Hills. Buying, selling and investing across West LA, Beverly Hills and the Valley."
+    desc = "Nathaniel Grivas, Los Angeles REALTOR® with The Brodsky Group at Compass Beverly Hills. Buying, selling, leasing and investing from the Westside to the Valley."
     extra = ld(person_ld()) + ld(listings_ld())
-    return head("Nathaniel Grivas | West Los Angeles REALTOR® | The Brodsky Group at Compass", desc, path, extra) + body
-
+    return head("Nathaniel Grivas | Los Angeles REALTOR® | The Brodsky Group at Compass", desc, path, extra) + body
 
 def page_explore():
     path = "/neighborhoods/"
@@ -3183,14 +3239,14 @@ def ticker_items():
     return uniq
 
 
-def zipper(base="", label="LA News"):
+def zipper(base="", label="LA News", quiet=False):
     """The moving headline ticker, styled like the old Times Square news zipper."""
     items = ticker_items()
     if not items:
         return ""
     run = "".join(f'<a href="{base}#{a}"><b>{e(t)}</b>{e(h)}</a>' for t, h, a in items)
     secs = max(40, sum(len(h) for _, h, _ in items) // 5)
-    return (f'<div class="zip" role="region" aria-label="Latest Los Angeles headlines"><a class="zip-l" href="/news/"><i aria-hidden="true"></i>{e(label)}</a>'
+    return (f'<div class="zip{" zip-q" if quiet else ""}" role="region" aria-label="Latest Los Angeles headlines"><a class="zip-l" href="/news/"><i aria-hidden="true"></i>{e(label)}</a>'
             f'<div class="zip-w"><div class="zip-r" style="--zd:{secs}s"><div class="zip-s">{run}</div><div class="zip-s" aria-hidden="true" inert>{run.replace('<a ', '<a tabindex="-1" ')}</div></div></div></div>')
 
 

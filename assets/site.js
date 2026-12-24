@@ -232,6 +232,20 @@
   }
 }
 
+// Phone menu
+(() => {
+  const btn = document.querySelector('.hd-menu'), panel = document.getElementById('mnav');
+  if (!btn || !panel) return;
+  const set = (open) => {
+    panel.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+    document.documentElement.classList.toggle('mn-open', open);
+  };
+  btn.addEventListener('click', () => set(panel.hidden));
+  panel.addEventListener('click', (e) => { if (e.target.closest('a,[data-cmdk]')) set(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) set(false); });
+  window.matchMedia('(min-width:941px)').addEventListener('change', (m) => { if (m.matches) set(false); });
+})();
+
 // Header over the hero: solid once scrolled
 (() => {
   const top = document.querySelector('.top.over');
