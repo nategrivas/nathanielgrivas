@@ -28,7 +28,6 @@
       requestAnimationFrame(step);
     }, delay);
   };
-  $$('.hm-stats dd').forEach((dd, i) => countUp(dd, 1250 + i * 140));
 
   // ---------- scroll reveals ----------
   const io = new IntersectionObserver((ents) => ents.forEach((en) => {
@@ -43,7 +42,8 @@
   reveal('.hm-me', 'mo-wipe');
   reveal('.hm-rv-r > .kick, .hm-head > .kick, .hm-rv-links, .hm-head .hm-more, .hm-nw .hm-more, .hm-qnav, .hm-gal-head', 'mo-up');
   reveal('.hm-nw li', 'mo-left', 90);
-  reveal('main .lx-card', 'mo-card', 0);
+  reveal('.hm-card', 'mo-card', 140);
+  reveal('.hm-band-in', 'mo-up');
   $$('main .lx-grid, main .lx-sold').forEach((g) => $$('.lx-card', g).forEach((c, i) => c.style.setProperty('--d', (i % 3) * 120 + 'ms')));
 
   // ---------- hero parallax, header behaviour, progress line ----------
@@ -86,7 +86,7 @@
   });
 
   // ---------- "View" cursor over homes ----------
-  const cards = $$('.hm-slide:not(.hm-end), main .lx-ph');
+  const cards = $$('.hm-card, main .lx-ph');
   if (!cards.length) return;
   const cur = d.createElement('div'); cur.className = 'mo-cur'; cur.setAttribute('aria-hidden', 'true'); cur.innerHTML = '<span>View</span>';
   d.body.appendChild(cur);
@@ -129,18 +129,8 @@
     seen.observe(qs);
   }
 
-  // big band headline letters
-  const bt = d.querySelector('.hm-band-t');
-  if (bt) {
-    let n = 0;
-    bt.setAttribute('aria-label', bt.textContent);
-    bt.innerHTML = bt.textContent.split(' ').map((w) => '<span class="mw" aria-hidden="true">' + Array.from(w).map((c) => '<span class="mc" style="--i:' + (n++) + '">' + c + '</span>').join('') + '</span>').join(' ');
-    const band = bt.closest('.hm-band');
-    new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { band.classList.add('mo-in'); o.disconnect(); } }), { threshold: 0.35 }).observe(band);
-  }
-
   // scroll-linked pieces
-  const r1 = d.querySelector('.hm-mq-row.r1'), r2 = d.querySelector('.hm-mq-row.r2'), mq = d.querySelector('.hm-mq');
+  const r1 = null, r2 = null, mq = null;
   const gal = d.querySelector('.hm-gal'), track = gal && gal.querySelector('.hm-gal-track'), prog = gal && gal.querySelector('.hm-gal-prog i');
   const count = gal && gal.querySelector('.hm-gal-count b');
   const slides = gal ? $$('.hm-slide:not(.hm-end)', gal) : [];

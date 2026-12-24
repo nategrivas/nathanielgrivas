@@ -931,7 +931,7 @@ def home_film():
 <div class="hm-shade" aria-hidden="true"></div><div class="hm-grain" aria-hidden="true"></div>
 <div class="wrap hm-in">
 <p class="hm-kick">REALTOR&reg; &middot; Los Angeles</p>
-<h1 aria-label="Nathaniel Grivas">{split_chars("Nathaniel Grivas")}</h1>
+<h1>Nathaniel Grivas</h1>
 <form class="fh-addr hm-form" action="/home-value/" method="get" role="search" aria-label="Get your home value"><label class="sr" for="fh-a">Your home address</label><input id="fh-a" name="addr" autocomplete="street-address" placeholder="Your home address" required><button class="btn solid" type="submit">What's it worth?</button></form>
 <a class="hm-alt" href="/buy/">Or find me a home &rarr;</a>
 <dl class="hm-stats"><div><dd>$100M+</dd><dt>Annual team sales</dt></div><div><dd>$8.6M+</dd><dt>Closed in 2026</dt></div><div><dd>5.0</dd><dt>On Google</dt></div></dl>
@@ -957,25 +957,26 @@ def home_reviews():
 
 
 def home_marquee():
-    a = " &#10022; ".join(["Beverly Hills", "West LA", "Santa Monica", "Los Feliz", "Silver Lake"]) + " &#10022; "
-    b = " &#10022; ".join(["Brentwood", "Venice", "Hollywood", "Malibu", "The Valley"]) + " &#10022; "
-    return f"""<section class="hm-mq"><a class="hm-mq-a" href="/neighborhoods/"><span class="sr">Explore Los Angeles neighborhoods</span>
-<span class="hm-mq-row r1" aria-hidden="true"><span>{a}</span><span>{a}</span><span>{a}</span></span>
-<span class="hm-mq-row r2" aria-hidden="true"><span>{b}</span><span>{b}</span><span>{b}</span></span></a></section>"""
+    def row(names):
+        links = "".join(f'<a href="/neighborhoods/{sl}/">{e(n)}</a><i aria-hidden="true">&#10022;</i>' for n, sl in names)
+        return f'<div class="hm-mq-set">{links}</div><div class="hm-mq-set" aria-hidden="true" inert>{links}</div>'
+    r1 = [("Beverly Hills", "beverly-hills"), ("Bel Air", "bel-air"), ("Brentwood", "brentwood"), ("Santa Monica", "santa-monica"), ("Pacific Palisades", "pacific-palisades"), ("Malibu", "malibu"), ("Venice", "venice"), ("Mar Vista", "mar-vista")]
+    r2 = [("Los Feliz", "los-feliz"), ("Silver Lake", "silver-lake"), ("Hollywood", "hollywood"), ("West Hollywood", "west-hollywood"), ("Westwood", "westwood"), ("Culver City", "culver-city"), ("Encino", "encino"), ("Sherman Oaks", "sherman-oaks"), ("Studio City", "studio-city")]
+    return f"""<section class="hm-mq" aria-label="Neighborhoods">
+<div class="wrap hm-mq-head"><p class="kick">Local LA</p><a class="hm-more" href="/neighborhoods/">Every neighborhood on the map &rarr;</a></div>
+<div class="hm-mq-row r1">{row(r1)}</div>
+<div class="hm-mq-row r2">{row(r2)}</div>
+</section>"""
 
 
 def home_listings():
-    def slide(k, price, img=None):
+    def card(k, price):
         p = PROPS[k]
-        src = img or f"/img/{p['img']}"
-        return (f'<a class="hm-slide" href="{p.get("page") or p["url"]}"><span class="hm-sph"><img src="{src}" alt="{e(p["addr"])}, {e(p["area"])}" loading="lazy" decoding="async"></span>'
-                f'<span class="hm-smeta"><span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></span></a>')
-    slides = (slide("evans", "$4,800,000", "/img/evans/p02.jpg") + slide("edgecliffe", "$6,995 / month") + slide("fuller", "$3,275,000")
-              + '<a class="hm-slide hm-end" href="/listings/"><span>All listings<br>and sales</span><i aria-hidden="true">&rarr;</i></a>')
-    return f"""<section class="hm-gal" id="homes"><div class="hm-gal-pin">
-<div class="wrap hm-gal-head"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><span class="hm-gal-count" aria-hidden="true"><b>01</b> / 03</span></div>
-<div class="hm-gal-vp"><div class="hm-gal-track">{slides}</div></div>
-<div class="wrap"><div class="hm-gal-prog" aria-hidden="true"><i></i></div></div>
+        return (f'<a class="hm-card" href="{p.get("page") or p["url"]}"><span class="hm-ph"><img src="/img/{p["img"]}" alt="{e(p["addr"])}, {e(p["area"])}" width="960" height="720" loading="lazy" decoding="async"></span>'
+                f'<span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></a>')
+    return f"""<section class="hm-sec hm-list"><div class="wrap">
+<div class="hm-head row"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><a class="hm-more" href="/listings/">All listings and sales &rarr;</a></div>
+<div class="hm-cards">{card("evans", "$4,800,000")}{card("edgecliffe", "$6,995 / month")}{card("fuller", "$3,275,000")}</div>
 </div></section>"""
 
 
@@ -2732,7 +2733,7 @@ def lx_card(k, eager=False):
     live = "" if p.get("sold") else " live"
     note = f'<span class="lx-note">{x["note"]}</span>' if x.get("note") else ""
     if own:
-        more = "Watch the film" if k == "fuller" else ("See the sale" if p.get("sold") else "See the home")
+        more = "Watch the film" if k == "fuller" else ("See the sale" if p.get("sold") and p.get("tag") != "Leased" else "See the home")
         links = f'<a href="{own}">{more} &rarr;</a>'
         if p.get("site"):
             links += f'<a href="{p["site"]}" target="_blank" rel="noopener">{p["site"].split("//")[1].strip("/")} &#8599;</a>'
