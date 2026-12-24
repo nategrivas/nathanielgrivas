@@ -159,7 +159,7 @@
     let data = null, items = [], sel = 0, lastFocus = null;
     const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const load = () => data ? Promise.resolve(data) : fetch('/assets/search.json?v=' + (document.querySelector('meta[name=ng-v]')||{}).content||'').then((r) => r.json()).then((d) => (data = d)).catch(() => (data = []));
-    const QUICK = ["What's my home worth?", 'Find me a home', 'Transfer tax & mansion tax calculator', 'Contact'];
+    const QUICK = ["What's my home worth?", 'Find me a home', 'LA News', 'Contact'];
     const score = (it, words) => {
       const t = it.t.toLowerCase(), hay = (it.t + ' ' + it.s + ' ' + it.k).toLowerCase();
       let sc = 0;
@@ -170,9 +170,7 @@
       const q = input.value.trim().toLowerCase();
       let res;
       if (!q) {
-        const nav = [{ t: 'Explore the map', s: 'All 40 neighborhoods', u: '/neighborhoods', g: 'Jump to' }];
-        res = (data || []).filter((x) => QUICK.includes(x.t)).map((x) => Object.assign({}, x, { g: 'Start here' })).concat(nav)
-          .concat((data || []).filter((x) => x.g === 'Neighborhoods').slice(0, 6));
+        res = QUICK.map((t) => (data || []).find((x) => x.t === t)).filter(Boolean).map((x) => Object.assign({}, x, { g: 'Start here' }));
       } else {
         const words = q.split(/\s+/);
         res = (data || []).map((x) => [score(x, words), x]).filter((x) => x[0] >= 0).sort((a, b) => b[0] - a[0]).slice(0, 14).map((x) => x[1]);

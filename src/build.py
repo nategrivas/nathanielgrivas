@@ -128,6 +128,7 @@ ICONS = {
     "value": '<svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10"/><path d="M12 17v-5M9.5 13.5h4a1.5 1.5 0 0 0 0-3h-3"/></svg>',
     "list": '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>',
     "team": '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19a6 6 0 0 1 12 0M14 19a4.5 4.5 0 0 1 7 0"/></svg>',
+    "news": '<svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2h-1M7 9h7M7 13h7M7 16h4"/></svg>',
     "guide": '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h6"/></svg>',
     "tools": '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>',
 }
@@ -151,6 +152,27 @@ def logos(cls="", link=False, stack=False):
         tbg = f'<a href="{BG}" target="_blank" rel="noopener">{tbg}</a>'
         co = f'<a href="{CO_URL}" target="_blank" rel="noopener">{co}</a>'
     return f'<div class="logos{(" " + cls) if cls else ""}">{tbg}<span class="lg-x" aria-hidden="true"></span>{co}</div>'
+
+
+
+ND_URL = "https://nextdoor.com/page/nathaniel-grivas-realtor-los-angeles-ca/"
+ND_STROKE = ' fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'
+SOC_PATHS = {
+    "ig": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077",
+    "g": "M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z",
+    "zl": "M12.006 0L1.086 8.627v3.868c3.386-2.013 11.219-5.13 14.763-6.015.11-.024.16.005.227.078.372.427 1.586 1.899 1.916 2.301a.128.128 0 0 1-.03.195 43.607 43.607 0 0 0-6.67 6.527c-.03.037-.006.043.012.03 2.642-1.134 8.828-2.94 11.622-3.452V8.627zm-.48 11.177c-2.136.708-8.195 3.307-10.452 4.576V24h21.852v-7.936c-2.99.506-11.902 3.16-15.959 5.246a.183.183 0 0 1-.23-.036l-2.044-2.429c-.055-.061-.062-.098.011-.208 1.574-2.3 4.789-5.899 6.833-7.418.042-.03.031-.06-.012-.042Z",
+    "nd": "M3.5 12.6 9.2 8 M9.2 20.5v-6.8a4.9 4.9 0 0 1 9.8 0v6.8",
+    "li": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+}
+
+
+def soc_icons(cls=""):
+    """Nathaniel's profiles as icons: on every page, in the top bar."""
+    links = [("Instagram", SAME_AS[3], "ig"), ("LinkedIn", SAME_AS[2], "li"), ("Google reviews", GBP_URL, "g"),
+             ("Nextdoor", ND_URL, "nd"), ("Zillow", SAME_AS[4], "zl")]
+    return (f'<nav class="soc-i{(" " + cls) if cls else ""}" aria-label="Nathaniel online">'
+            + "".join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}" title="{n}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SOC_PATHS[k]}"{ND_STROKE if k == "nd" else ""}/></svg></a>' for n, u, k in links)
+            + '</nav>')
 
 
 def head(title, desc, path, extra="", og="og-card.jpg"):
@@ -201,8 +223,8 @@ def md_url(path):
 
 
 def nav(path, active, over=False):
-    items = [("Free Home Valuation", "/home-value/", "value"), ("Buy", "/buy/", "buy"), ("Lease", "/lease/", "rent"), ("Listings", "/listings/", "listings"), ("Local LA", "/neighborhoods/", "explore"), ("About", "/about/", "about")]
-    sub = [("Neighborhoods &amp; map", "/neighborhoods/", "explore"), ("Market Temperature", "/market-temperature/", "market"), ("LA News", "/news/", "news"), ("Free tools", "/tools/", "tools")]
+    items = [("Free Home Valuation", "/home-value/", "value"), ("Buy", "/buy/", "buy"), ("Lease", "/lease/", "rent"), ("Listings", "/listings/", "listings"), ("LA News", "/news/", "news"), ("Local LA", "/neighborhoods/", "explore"), ("About", "/about/", "about")]
+    sub = [("Neighborhoods &amp; map", "/neighborhoods/", "explore"), ("Market Temperature", "/market-temperature/", "market"), ("Free tools", "/tools/", "tools")]
     local_keys = {k for _, _, k in sub}
     def link(n, h, k):
         if k != "explore":
@@ -212,8 +234,9 @@ def nav(path, active, over=False):
                 f'<div class="dd">{dd}</div></div>')
     links = "".join(link(n, h, k) for n, h, k in items)
     cls = "top over" if over else "top"
-    return f"""<header class="{cls}"><div class="wrap">
-<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk">Compass</span></a>
+    bar = f'<div class="bbar"><div class="wrap bbar-in">{logos("bbar-lg", link=True)}{soc_icons()}</div></div>'
+    return f"""{bar}<header class="{cls}"><div class="wrap">
+<a class="brand" href="/" aria-label="Nathaniel Grivas home"><span class="wm">Nathaniel Grivas</span><span class="bk">REALTOR&reg;</span></a>
 <nav class="nav" aria-label="Main">{links}</nav>
 <button class="searchbtn" type="button" data-cmdk aria-label="Search the site">{ICONS['search']}<span>Search</span><kbd>&#8984;K</kbd></button>
 <button class="btn ghost" type="button" data-msg>{ICONS['email']}Message</button>
@@ -247,15 +270,15 @@ def foot(path, scripts=(), active=""):
     def cur(k):
         return ' aria-current="page"' if k == active else ""
     strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
-    return f"""{strip}<footer class="foot"><div class="wrap">
-<div class="foot-brand">{logos("fb-lg", link=True, stack=True)}<p>Nathaniel Grivas is a REALTOR&reg; with The Brodsky Group at Compass Beverly Hills, a team with $100M+ in annual sales.</p></div>
+    news = "" if path.startswith(("/news", "/journal")) else zipper("/news/")
+    return f"""{strip}{news}<footer class="foot"><div class="wrap">
 <div class="foot-nl"><div><p class="kick">The weekly newsletter</p><p>One email a week from Nathaniel and The Brodsky Group.</p></div>{nl_form("dark")}</div>
 <div class="foot-top">
 <div class="me"><div class="name">Nathaniel Grivas</div>
 <p>REALTOR&reg; with <a href="{BG}" rel="noopener">The Brodsky Group</a> at Compass<br>{ADDR}<br>
 <a href="tel:{TEL}">{PHONE}</a> &nbsp; <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 <a class="foot-g" href="{GBP_URL}" rel="noopener">Read the Google reviews</a>
-<p class="soc"><a href="{BG}" rel="noopener">The Brodsky Group</a> <a href="{SAME_AS[0]}">Compass</a> <a href="{SAME_AS[2]}">Instagram</a> <a href="{SAME_AS[1]}">LinkedIn</a> <a href="{SAME_AS[3]}">Zillow</a> <a href="{SAME_AS[4]}">Realtor.com</a></p></div>
+<p class="soc"><a href="{BG}" rel="noopener">The Brodsky Group</a> <a href="{SAME_AS[0]}">Compass</a> <a href="{SAME_AS[3]}" rel="noopener">Instagram</a> <a href="{SAME_AS[2]}" rel="noopener">LinkedIn</a> <a href="{ND_URL}" rel="noopener">Nextdoor</a> <a href="{GBP_URL}" rel="noopener">Google reviews</a> <a href="{SAME_AS[4]}" rel="noopener">Zillow</a> <a href="{SAME_AS[5]}" rel="noopener">Realtor.com</a></p></div>
 <div><h4>Local LA</h4><ul><li><a href="/neighborhoods/">The map</a></li>{regions}</ul></div>
 <div><h4>Tools</h4><ul>{tools}</ul></div>
 <div><h4>More</h4><ul><li><a href="/lease/">Lease</a></li><li><a href="/neighborhoods/">Local LA</a></li><li><a href="/market-temperature/">Market Temperature</a></li><li><a href="/news/">LA News</a></li><li><a href="/listings/">Listings</a></li><li><a href="/about/">About</a></li><li><a href="/#contact" data-msg>Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a class="ext" href="{BG}" rel="noopener">The Brodsky Group</a></li></ul></div>
@@ -267,7 +290,7 @@ Neighborhood and rules information is general, simplified and subject to change;
 <nav class="dock" aria-label="Quick">
 <a href="/home-value/"{cur("value")}>{ICONS['value']}Free Valuation</a>
 <a href="/buy/"{cur("buy")}>{ICONS['home']}Buy</a>
-<a href="/neighborhoods/"{cur("explore")}>{ICONS['pin']}Areas</a>
+<a href="/news/"{cur("news")}>{ICONS['news']}LA News</a>
 <a href="sms:{TEL}">{ICONS['text']}Text</a>
 <a class="call" href="tel:{TEL}">{ICONS['call']}Call</a>
 </nav>
@@ -789,7 +812,6 @@ def home_hero():
 <div><dt>Closed in 2026</dt><dd>$8.6M+</dd></div>
 <div><dt>On Google</dt><dd>5.0 {stars()}</dd></div>
 </dl>
-{logos("hx-logos")}
 </div>
 <div class="hx-side">
 <figure class="hx-me"><img src="/img/nate-hero-800.jpg" srcset="/img/nate-hero-800.jpg 800w, /img/nate-hero.jpg 1200w" sizes="(max-width:860px) 44vw, 400px" alt="Nathaniel Grivas, REALTOR&reg; at Compass Beverly Hills" width="1200" height="1500" fetchpriority="high"></figure>
@@ -2473,7 +2495,7 @@ def page_featured(k):
 <p class="ht-line">{e(f["line"])}</p>
 <div class="lh-cta">{f'<a class="btn lux solid" href="#lead" data-tabgo="v">{cta_txt}</a>' if f["status"] == "Sold" else f'<button type="button" class="btn lux solid" data-msg>{cta_txt}</button>'}<a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <div class="lh-cta">{links}</div>
-<div class="ht-credit-row"><p class="ht-credit">{e(f["credit"])}</p>{logos("ht-logos")}</div>
+<div class="ht-credit-row"><p class="ht-credit">{e(f["credit"])}</p></div>
 </div></div></div></section>
 <section class="band lux-band"><div class="wrap narrow ht-body"><p class="kick">The home</p>{body_p}</div></section>
 {gal}
@@ -2578,7 +2600,7 @@ def page_deal(k):
 <p class="ht-line">{e(d["line"])}</p>
 <div class="lh-cta"><a class="btn lux solid" href="#lead" data-tabgo="{"v" if d["cta"][2] == "sell" else "b"}">{"Get a result like this" if d["cta"][2] == "sell" else "Find a deal like this"}</a><a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
 <div class="lh-cta"><a class="btn lux" href="{PROPS[k]["url"]}" rel="noopener">View on Compass &#8599;</a></div>
-<div class="ht-credit-row"><p class="ht-credit">{e(d["credit"])}</p>{logos("ht-logos")}</div>
+<div class="ht-credit-row"><p class="ht-credit">{e(d["credit"])}</p></div>
 </div></div></div></section>
 <section class="band lux-band"><div class="wrap deal-grid">
 <div class="ht-body"><p class="kick">How it went</p><h2 class="deal-h">{e(d["h2"])}</h2>{body_p}</div>
@@ -2648,7 +2670,7 @@ def lx_hero():
 <video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
 <div class="lx-shade" aria-hidden="true"></div>
 <div class="wrap lx-hero-in">
-<div class="lx-top-row"><h1 class="lx-h1">Listings</h1>{logos("lx-logos")}</div>
+<div class="lx-top-row"><h1 class="lx-h1">Listings</h1></div>
 <div class="lx-hero-txt">
 <p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>For sale &middot; Featured listing</p>
 <h2><a href="{p['page']}">{e(f['title'])}</a></h2>

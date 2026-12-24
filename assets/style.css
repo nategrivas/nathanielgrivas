@@ -2478,3 +2478,14 @@ textarea.lf-in{padding:14px 16px;min-height:110px;resize:vertical;line-height:1.
 .lx-top-row{padding-right:64px}
 .ht-credit-row{margin-top:18px}
 @media(max-width:860px){.lx-top-row{padding-right:52px}}
+/* v27: one logo row per page (top bar) with profile icons; LA News in the nav and dock */
+.bbar{background:#0d0c0b;color:#f6f2ec}
+.bbar-in{height:38px}
+.bbar .lg-tbg{height:21px}
+.bbar .lg-co{height:10px}
+.bbar .lg-x{min-height:18px}
+.soc-i{display:flex;align-items:center;gap:4px}
+.soc-i a{display:flex;align-items:center;justify-content:center;width:30px;height:30px;color:rgba(246,242,236,.72);border-radius:50%;transition:color .2s,background .2s}
+.soc-i a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.soc-i svg{width:15px;height:15px;fill:currentColor}
+@media(max-width:860px){.bbar-in{justify-content:space-between;height:38px}.bbar .lg-tbg{height:19px}.bbar .lg-co{height:9px}.bbar .logos{gap:12px}.soc-i{gap:0}.soc-i a{width:28px;height:28px}.soc-i svg{width:14px;height:14px}}
