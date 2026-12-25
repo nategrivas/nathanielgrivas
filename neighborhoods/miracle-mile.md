@@ -527,6 +527,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 This week
 
 ### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
@@ -550,14 +558,6 @@ This weekend
 LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
 
 [December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
-
-This weekend
-
-### Hanukkah begins, plus a makers market and a John Waters Christmas
-
-The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 

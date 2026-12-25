@@ -575,6 +575,20 @@ Next door
 
 [Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-hollywood) [Echo Park](https://www.nathanielgrivas.com/compare/east-hollywood-vs-echo-park) [Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz) [Silver Lake](https://www.nathanielgrivas.com/compare/east-hollywood-vs-silver-lake)
 
+LA News
+
+## East Hollywood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Health
+
+### Kaiser nurses are back at work after a two-day strike over AI rules
+
+Kaiser Permanente nurses returned to work on Christmas Eve after a two-day strike at more than 20 California facilities, including Kaiser's Los Angeles Medical Center on Sunset. The California Nurses Association wants contract language on how artificial intelligence is used in patient care, including the right to turn down tools nurses consider unsafe, and it called Kaiser's staggered return a lockout. Kaiser denies any lockout, says the phased return was based on patient care needs and says AI does not replace clinical judgment. No contract deal has been reached.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/weather/2026/12/24/kaiser-nurses-back-at-work-following-two-day-strike-union-confirms/)
+
 Questions
 
 ## East Hollywood: common questions

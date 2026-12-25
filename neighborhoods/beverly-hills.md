@@ -840,6 +840,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 This week
 
 ### Fiddler in Beverly Hills, the Marx Brothers on Beverly and a Kwanzaa parade at 50
@@ -863,14 +871,6 @@ This weekend
 Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
-
-Beverly Hills
-
-### Beverly Hills looks for ways to bring Robertson back to life
-
-At a Tuesday study session, the City Council talked through ideas for Robertson Boulevard between Burton Way and Whitworth Drive, where staff pointed to empty storefronts and frequent turnover. Options include zoning that allows more restaurants and boutique fitness, a pedestrian-oriented designation like Rodeo Drive and South Beverly Drive have, and pop-up shops, which a new state law requires cities to allow for up to 120 days starting Jan. 1. No vote was taken.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Press](https://beverlypress.com/2026/12/beverly-hills-looks-to-revitalize-robertson/)
 
 Questions
 

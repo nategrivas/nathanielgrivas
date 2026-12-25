@@ -494,6 +494,14 @@ LA News
 
 Real estate
 
+### A $50 million Laurel Way sale becomes the city's priciest home deal of 2026
+
+Opal, a newly built 19,100-square-foot house at 1360 Laurel Way in the Beverly Hills Post Office area, closed this week for $50 million, about 6% under its $53 million asking price. The Real Deal says that makes it the most expensive home sale in the city of LA this year and the second highest in the county, unless a bigger deal closes before Dec. 31. Developer Ramtin Ray Nosrati, who bought the site in 2022 for $5.75 million, also sold a second new house on nearby Donhill Drive for $32 million. For context, Fidelity National Title found that greater LA homes selling for $10 million or more in November closed an average of 24% below their list prices.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/23/50m-closing-now-las-priciest-sale-of-2026/), [New York Post via Yahoo Finance](https://finance.yahoo.com/real-estate/articles/2-la-mansions-sell-combined-195823674.html)
+
+Real estate
+
 ### Google files for a new Playa Vista building, and two spec homes lead luxury contracts
 
 Google applied to the city this week for a three-story building of about 268,000 square feet, with offices and production support space, on land it has owned in Playa Vista since 2014 at Millennium Drive and Campus Center Drive. Zoning allows up to 900,000 square feet on the 12-acre site, and the plan still needs review under the Playa Vista specific plan, with no construction timeline released. In the luxury market, two new homes from developer Huntington Estate Properties, one on Donhill Drive in the hills above Beverly Hills, led last week's LA County contract signings at a combined $88 million. The Real Deal counted 15 high-end homes going into contract, with dollar volume up 174% from the week before.

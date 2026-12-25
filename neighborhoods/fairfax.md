@@ -612,6 +612,14 @@ LA News
 
 This weekend
 
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
+This weekend
+
 ### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
 
 NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.

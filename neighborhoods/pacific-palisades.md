@@ -626,6 +626,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Fire recovery
+
+### California fines 30 mortgage lenders over fire insurance payouts
+
+State regulators fined 30 mortgage lenders a combined $15.75 million this week for ignoring an October order to explain how they handle insurance money held for Palisades and Eaton fire survivors. That order went to about 800 lenders and servicers after homeowners reported insurance checks sitting with their mortgage company for weeks while they tried to rebuild. These fines are for failing to report, and regulators have said lenders found to be delaying payouts could face more enforcement. Survivors with a payout problem can file a complaint with the state Department of Financial Protection and Innovation at dfpi.ca.gov or 866-275-2677.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Office of the Governor](https://www.gov.ca.gov/2026/12/22/governor-newsoms-administration-fines-30-mortgage-lenders-15-75-million-for-stonewalling-la-fire-survivors/), [Live Insurance News](https://www.liveinsurancenews.com/where-the-money-california-fines/8578883/), [Mortgage Professional America](https://www.mpamag.com/us/mortgage-industry/industry-trends/california-lenders-ordered-to-account-for-wildfire-insurance-payouts/593888)
+
 Palisades
 
 ### Erewhon sets its Palisades return, and fire survivors get more time on mortgages
@@ -649,14 +657,6 @@ City Hall
 Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
-
-Neighborhood
-
-### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
-
-The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
 
 Questions
 

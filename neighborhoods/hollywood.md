@@ -831,6 +831,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 Housing
 
 ### The state sends more than $300 million to LA-area affordable housing
@@ -854,14 +862,6 @@ This week
 Stevie Wonder plays Intuit Dome on Friday and Saturday, Kim Petras is at the Hollywood Palladium on Thursday, and Sarah Silverman takes the stage at Largo on Monday. Griffith Park hosts a free winter solstice hike on Monday afternoon. Tonight from 6:30 to 8, the city's Emergency Management Department and LAFD hold a free Zoom class on getting ready for El Niño storms.
 
 [December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22), [Yo! Venice](https://yovenice.com/2026/12/15/venice-neighborhood-council-shares-free-el-nino-prep-seminar/)
-
-Food
-
-### Roscoe's deadline to move out of its six restaurants arrives
-
-Thursday was the court-approved date for the companies running Roscoe's House of Chicken 'N Waffles to leave all six of its Southern California restaurants, including the Hollywood and La Brea locations. The chain suspended operations last weekend after more than 50 years, and bankruptcy trustees now control the buildings and plan to sell them to repay lenders. Roscoe's has said it hopes to welcome diners back but has not said where or when.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/brief/news/food/roscoes-closure-bankruptcy-financial-trouble), [Los Angeles Magazine](https://lamag.com/food/roscoes-has-faced-bankruptcy-fraud-allegations-and-millions-in-debt/)
 
 Questions
 
