@@ -1,16 +1,16 @@
 {
- "week": "2026-12-18",
+ "week": "2026-12-25",
  "take": [
-  "The 30-year rate fell in this week's survey and is still above its level a year ago.",
-  "Homes for sale fell in all six regions since the last reading two weeks ago, with the steepest drop on the Eastside and the smallest in Beverly Hills and the Hills.",
-  "The share of listings with a price cut also fell in every region, most on the Coast and the Eastside and least on the Westside.",
-  "C.A.R. released its November county report, which shows both the median price and closed sales down from October."
+  "The 30-year rate rose in this week's survey and is still above its level a year ago.",
+  "Homes for sale fell in all six regions from last week, with the steepest drop on the Eastside and the smallest on the Coast.",
+  "The share of listings with a price cut also fell in every region, most in the Valley and least on the Westside.",
+  "The Westside now has the highest share of price cuts, a spot the Valley held last week. The Coast still has the lowest."
  ],
  "rate": {
-  "v": 7.15,
-  "prev": 7.23,
-  "yago": 6.21,
-  "asof": "2026-12-17",
+  "v": 7.21,
+  "prev": 7.15,
+  "yago": 6.18,
+  "asof": "2026-12-24",
   "src": "Freddie Mac PMMS",
   "url": "https://www.freddiemac.com/pmms"
  },
@@ -27,34 +27,34 @@
  "regions": [
   {
    "r": "Westside",
-   "active": 593,
-   "cut": 92
+   "active": 542,
+   "cut": 80
   },
   {
    "r": "Coast",
-   "active": 802,
-   "cut": 69
+   "active": 747,
+   "cut": 58
   },
   {
    "r": "Beverly Hills & the Hills",
-   "active": 623,
-   "cut": 56
+   "active": 574,
+   "cut": 46
   },
   {
    "r": "Central",
-   "active": 498,
-   "cut": 53
+   "active": 451,
+   "cut": 42
   },
   {
    "r": "Eastside",
-   "active": 148,
-   "cut": 15
+   "active": 132,
+   "cut": 11
   },
   {
    "r": "Valley",
-   "active": 1205,
-   "cut": 196
+   "active": 1106,
+   "cut": 140
   }
  ],
- "listings_src": "Zillow, active for-sale listings (houses, condos and townhomes), pulled December 18, 2026"
+ "listings_src": "Zillow, active for-sale listings (houses, condos and townhomes), pulled December 25, 2026"
 }
