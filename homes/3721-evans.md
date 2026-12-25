@@ -1,4 +1,4 @@
-# 3721 Evans St W, Los Feliz | For sale $4,800,000 | Nathaniel Grivas
+# 3721 Evans St W, Los Feliz | For sale $4,800,000
 
 Source page: https://www.nathanielgrivas.com/homes/3721-evans
 

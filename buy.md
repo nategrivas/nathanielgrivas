@@ -1,4 +1,4 @@
-# Buy a Home in Los Angeles: Off-Market Homes, Lenders & Creative Financing | Nathaniel Grivas
+# Buy a Home in Los Angeles: Off-Market & Creative Financing
 
 Source page: https://www.nathanielgrivas.com/buy
 

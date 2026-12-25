@@ -1,4 +1,4 @@
-# Century City, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Century City, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/century-city
 

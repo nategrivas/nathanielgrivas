@@ -1,4 +1,4 @@
-# West Hollywood, LA: Best Restaurants, Bars & Things to Do | Local LA
+# West Hollywood, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/west-hollywood
 

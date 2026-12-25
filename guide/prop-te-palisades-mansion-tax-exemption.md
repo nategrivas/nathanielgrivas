@@ -1,4 +1,4 @@
-# Prop TE: Palisades fire sellers can skip LA's mansion tax | Nathaniel Grivas
+# Prop TE: Palisades fire sellers can skip LA's mansion tax
 
 Source page: https://www.nathanielgrivas.com/guide/prop-te-palisades-mansion-tax-exemption
 

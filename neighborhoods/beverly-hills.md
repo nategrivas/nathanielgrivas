@@ -1,4 +1,4 @@
-# Beverly Hills, LA: History, Landmarks & Where to Eat | Local LA
+# Beverly Hills, LA: History, Landmarks & Where to Eat
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/beverly-hills
 

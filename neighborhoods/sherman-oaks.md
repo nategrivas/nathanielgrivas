@@ -1,4 +1,4 @@
-# Sherman Oaks, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Sherman Oaks, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/sherman-oaks
 

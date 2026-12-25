@@ -1,4 +1,4 @@
-# LA Neighborhood Boundaries Map: Every Pocket from the Bird Streets to North of Montana | Local LA
+# LA Neighborhood Boundaries Map: Every Pocket from the Bird Streets to North of Montana
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/map
 

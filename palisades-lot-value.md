@@ -1,4 +1,4 @@
-# Pacific Palisades Lot Value: Sell or Rebuild? | Nathaniel Grivas
+# Pacific Palisades Lot Value: Sell or Rebuild?
 
 Source page: https://www.nathanielgrivas.com/palisades-lot-value
 

@@ -1,4 +1,4 @@
-# Best Tacos & Mexican in Los Angeles by Neighborhood | Local LA
+# Best Tacos & Mexican in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/tacos
 

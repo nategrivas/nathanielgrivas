@@ -1,4 +1,4 @@
-# Moving to Los Angeles: Find Your Neighborhood | Nathaniel Grivas
+# Moving to Los Angeles: Find Your Neighborhood
 
 Source page: https://www.nathanielgrivas.com/moving-to-los-angeles
 

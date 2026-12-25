@@ -1,4 +1,4 @@
-# Bel Air vs Westwood: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Bel Air vs Westwood: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/bel-air-vs-westwood
 

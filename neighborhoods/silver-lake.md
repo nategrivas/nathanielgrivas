@@ -1,4 +1,4 @@
-# Silver Lake, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Silver Lake, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/silver-lake
 

@@ -1,4 +1,4 @@
-# Best Sushi & Japanese in Los Angeles by Neighborhood | Local LA
+# Best Sushi & Japanese in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/sushi
 

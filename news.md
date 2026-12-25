@@ -1,4 +1,4 @@
-# LA News Today: The Local LA Ledger | This Week & This Month in Los Angeles
+# LA News Today: This Week in Los Angeles | Local LA Ledger
 
 Source page: https://www.nathanielgrivas.com/news
 
@@ -181,7 +181,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Hollywood Hills How did buyers get up Laurel Canyon in 1910? On a trackless trolley, an electric bus powered by overhead wires, which climbed from Sunset Boulevard for a dime. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills#history) [Malibu Why is there so much colorful tile in the Adamson House? It was built in 1929 by the family that ran Malibu Potteries, and it holds the best surviving collection of Malibu tile. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/malibu#history) [Miracle Mile Are scientists still digging at the tar pits? Yes. La Brea is an active excavation site in the middle of the city. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#history)
+[Los Feliz Is Griffith Observatory free? Yes. Admission has been free since it opened in 1935, as Griffith wanted. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/los-feliz#history) [Marina del Rey How big is the harbor? About 800 acres, roughly half of it water, with slips for about 5,000 boats. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey#history) [Pacific Palisades Where will golf be played at the 2028 Olympics? At the Riviera Country Club in the Palisades, where Ben Hogan won the 1948 U.S. Open. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades#history)
 
 ## Previous editions Every day, archived
 

@@ -1,4 +1,4 @@
-# LA Isn't One City: Transfer Tax, Rent Control & Schools by City | Nathaniel Grivas
+# LA Isn't One City: Transfer Tax, Rent Control & Schools by City
 
 Source page: https://www.nathanielgrivas.com/tools/la-rules
 

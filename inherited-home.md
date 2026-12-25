@@ -1,4 +1,4 @@
-# Sell an Inherited, Trust or Probate Home in Los Angeles | Nathaniel Grivas
+# Sell an Inherited, Trust or Probate Home in Los Angeles
 
 Source page: https://www.nathanielgrivas.com/inherited-home
 

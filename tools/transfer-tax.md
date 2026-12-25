@@ -1,4 +1,4 @@
-# LA Transfer Tax & Measure ULA Calculator (2026) | Nathaniel Grivas
+# LA Transfer Tax & Measure ULA Calculator (2026)
 
 Source page: https://www.nathanielgrivas.com/tools/transfer-tax
 

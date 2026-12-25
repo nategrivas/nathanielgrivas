@@ -1,4 +1,4 @@
-# West Hollywood Transfer Tax Calculator (2026) | Nathaniel Grivas
+# West Hollywood Transfer Tax Calculator (2026)
 
 Source page: https://www.nathanielgrivas.com/tools/transfer-tax/west-hollywood
 

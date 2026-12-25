@@ -1,4 +1,4 @@
-# Lots and Teardowns for Sale in Los Angeles for Builders | Nathaniel Grivas
+# Lots and Teardowns for Sale in Los Angeles for Builders
 
 Source page: https://www.nathanielgrivas.com/build
 

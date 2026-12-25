@@ -1,4 +1,4 @@
-# Miracle Mile, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Miracle Mile, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/miracle-mile
 

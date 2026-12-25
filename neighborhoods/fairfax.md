@@ -1,4 +1,4 @@
-# Fairfax District, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Fairfax District, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/fairfax
 

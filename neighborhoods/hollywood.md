@@ -1,4 +1,4 @@
-# Hollywood, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Hollywood, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/hollywood
 

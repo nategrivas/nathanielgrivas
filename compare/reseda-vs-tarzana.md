@@ -1,4 +1,4 @@
-# Reseda vs Tarzana: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Reseda vs Tarzana: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/reseda-vs-tarzana
 

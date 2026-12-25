@@ -1,4 +1,4 @@
-# 14757 Hartland St, Van Nuys | Sold $825,000 | Nathaniel Grivas
+# 14757 Hartland St, Van Nuys | Sold $825,000
 
 Source page: https://www.nathanielgrivas.com/homes/14757-hartland
 

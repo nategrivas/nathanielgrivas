@@ -1,4 +1,4 @@
-# Marina del Rey, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Marina del Rey, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/marina-del-rey
 

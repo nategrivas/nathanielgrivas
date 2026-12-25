@@ -1,4 +1,4 @@
-# 616 N Fuller Ave, Fairfax District | Sold $3,275,000 | Nathaniel Grivas
+# 616 N Fuller Ave, Fairfax District | Sold $3,275,000
 
 Source page: https://www.nathanielgrivas.com/homes/616-fuller
 

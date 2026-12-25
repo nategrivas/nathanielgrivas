@@ -1,4 +1,4 @@
-# Best Fitness & outdoor sports in Los Angeles by Neighborhood | Local LA
+# Best Fitness & outdoor sports in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/fitness
 

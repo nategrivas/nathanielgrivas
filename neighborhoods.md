@@ -1,4 +1,4 @@
-# Local LA: Best Restaurants, Bars & Things to Do in 40 LA Neighborhoods | Nathaniel Grivas
+# LA Neighborhood Guide: Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods
 

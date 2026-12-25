@@ -1,4 +1,4 @@
-# Best Healthy & plant-based in Los Angeles by Neighborhood | Local LA
+# Best Healthy & plant-based in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/healthy
 

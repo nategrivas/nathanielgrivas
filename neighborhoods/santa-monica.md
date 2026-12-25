@@ -1,4 +1,4 @@
-# Santa Monica, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Santa Monica, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/santa-monica
 

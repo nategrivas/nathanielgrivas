@@ -1,4 +1,4 @@
-# Listings | Nathaniel Grivas, Compass
+# Listings and Recent Sales | Nathaniel Grivas, Compass
 
 Source page: https://www.nathanielgrivas.com/listings
 

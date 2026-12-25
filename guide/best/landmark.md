@@ -1,4 +1,4 @@
-# Best Landmarks & sights in Los Angeles by Neighborhood | Local LA
+# Best Landmarks & sights in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/landmark
 

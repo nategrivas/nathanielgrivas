@@ -1,4 +1,4 @@
-# Free Home Valuation in Los Angeles: What's My Home Worth? | Nathaniel Grivas
+# Free Home Valuation in Los Angeles | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/home-value
 

@@ -176,6 +176,9 @@ def soc_icons(cls=""):
 
 
 def head(title, desc, path, extra="", og="og-card.jpg"):
+    for suf in (" | Nathaniel Grivas", " | Local LA"):
+        if len(title) > 60 and title.endswith(suf):
+            title = title[:-len(suf)]
     canon = SITE + path
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -398,7 +401,7 @@ FEATURED = {
         body=["Architectural sophistication meets warm, organic design in this brand-new modern compound in the heart of Los Feliz. A five-bedroom main residence pairs with a fully independent three-bedroom ADU, and each home is crowned by its own rooftop lounge with panoramic hillside and mountain views.",
               "The great room opens to a view balcony and a chef's kitchen built around a fluted-wood island with Thermador appliances. Upstairs, the primary suite has its own balcony, a sitting area, a custom walk-in closet and a spa-style bath with a freestanding soaking tub. Downstairs, a game room with a wet bar, a theatre and a second primary suite open to a private, hedge-lined backyard.",
               "The rooftop over the main house has a covered outdoor kitchen, a stone fire pit, built-in lounge seating and room to add a spa. The ADU has its own entrance, full kitchen, two balconies and a rooftop deck, so it works for guests, family, an office or rental income. Minutes from Los Feliz Village, Griffith Park, Sunset Junction and Silver Lake."],
-        poster="/img/evans/p01.jpg", loop="/img/evans/loop-1080.mp4", loop_poster="/img/evans/loop-1080.jpg",
+        poster="/img/evans/p01.jpg", loop="/img/evans/loop-1080b.mp4", loop_poster="/img/evans/loop-1080.jpg",
         film="/img/evans/film-1080.mp4", film_len="1:22",
         site="https://3721evans.com/", compass="https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/",
         credit="Listed by The Brodsky Group at Compass"),
@@ -927,7 +930,7 @@ def split_chars(t):
 def home_film():
     f, p = FEATURED["evans"], PROPS["evans"]
     return f"""<section class="hm-hero film" data-film aria-label="Nathaniel Grivas, Los Angeles REALTOR">
-<div class="hm-vid"><video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-hidden="true"></video></div>
+<div class="hm-vid"><video data-src="{f['loop']}" data-src-m="/img/evans/loop-vb.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-hidden="true"></video></div>
 <div class="hm-shade" aria-hidden="true"></div><div class="hm-grain" aria-hidden="true"></div>
 <div class="wrap hm-in">
 <p class="hm-kick">REALTOR&reg; &middot; Los Angeles</p>
@@ -1013,7 +1016,7 @@ def page_home(posts):
 {foot(path, [])}"""
     desc = "Nathaniel Grivas, Los Angeles REALTOR® with The Brodsky Group at Compass Beverly Hills. Buying, selling, leasing and investing from the Westside to the Valley."
     extra = ld(person_ld()) + ld(listings_ld())
-    return head("Nathaniel Grivas | Los Angeles REALTOR® | The Brodsky Group at Compass", desc, path, extra) + body
+    return head("Nathaniel Grivas | West Los Angeles REALTOR® at Compass", desc, path, extra) + body
 
 def page_explore():
     path = "/neighborhoods/"
@@ -1054,7 +1057,7 @@ def page_explore():
     desc = "40 Los Angeles neighborhoods on a satellite map, each with hand-picked restaurants, bars and things to do, from Santa Monica to Los Feliz and the Valley."
     ld_ = crumbs_ld([("Home", "/"), ("Local LA", path)])
     extra = ld(ld_) + '\n<link rel="stylesheet" href="/assets/vendor/leaflet.css">\n<link rel="preload" as="script" href="/assets/vendor/leaflet.js">\n<link rel="preload" as="script" href="/assets/satmap.js">'
-    return head("Local LA: Best Restaurants, Bars & Things to Do in 40 LA Neighborhoods | Nathaniel Grivas", desc, path, extra) + body
+    return head("LA Neighborhood Guide: Restaurants, Bars & Things to Do", desc, path, extra) + body
 
 
 def local_extras(r):
@@ -2268,7 +2271,7 @@ def page_market():
                "variableMeasured": ["Active listings by region", "Share of listings with a price reduction", "30-year fixed mortgage rate", "Los Angeles County median price"],
                "dateModified": M["week"], "isAccessibleForFree": True, "spatialCoverage": {"@type": "Place", "name": "Los Angeles, CA"},
                "license": SITE + "/privacy/", "publisher": {"@id": SITE + "/#nathaniel"}}
-    return head(f"Market Temperature: Los Angeles Housing Market This Week ({wtxt}) | Nathaniel Grivas", desc, path, ld(data_ld)) + body
+    return head(f"Market Temperature: LA Housing Market, {wtxt}", desc, path, ld(data_ld)) + body
 
 
 def market_teaser():
@@ -2290,7 +2293,7 @@ def page_value():
                     ["A value range, with the sales behind it", "What you'd keep after taxes and costs",
                      "The option to sell quietly, off-market"],
                     "value", "lanark", VALUE_FAQ, "Home value questions",
-                    "Free Home Valuation in Los Angeles: What's My Home Worth? | Nathaniel Grivas",
+                    "Free Home Valuation in Los Angeles | Nathaniel Grivas",
                     "A free home valuation built by hand from recent sales on your street, plus what you would net. Nathaniel Grivas, The Brodsky Group at Compass Beverly Hills.",
                     method_band() + how_band(HOW_VALUE, "Your number in three steps"))
 
@@ -2300,7 +2303,7 @@ def page_buy():
                     "Tell Nathaniel what you want. He'll send what fits, including homes that never go public, and the lender who can get you there.",
                     ["New matches the day they list", "Private and off-market homes", "Lenders for every kind of income"],
                     "buy", "hartland", BUY_FAQ, "Buying questions",
-                    "Buy a Home in Los Angeles: Off-Market Homes, Lenders & Creative Financing | Nathaniel Grivas",
+                    "Buy a Home in Los Angeles: Off-Market & Creative Financing",
                     "Off-market and coming-soon homes in West LA, Beverly Hills and the Valley, with lenders for self-employed buyers and creative financing. Nathaniel Grivas.")
 
 
@@ -2366,7 +2369,7 @@ AD_LPS = {
              ("How does Nathaniel reach the builders?", "He markets the property to builders and developers directly as a land play, alongside The Brodsky Group's buyer network at Compass. On 18748 Lanark St in Reseda, that brought 7 offers in 9 days and a sale 15.6% over asking."),
              ("Does it cost anything to get my lot value?", "No. The lot value is free, with no obligation to list.")],
         faq_t="Selling to a builder",
-        title="Sell Your Lot or Teardown to a Builder in Los Angeles | Nathaniel Grivas",
+        title="Sell Your Lot or Teardown to a Builder in Los Angeles",
         desc="Find out what your lot or teardown is worth to a builder. Priced as land from recent builder sales, with zoning and ADU room checked. Free, within 24 hours."),
     "/inherited-home/": dict(
         active="value", flow="estate", kick="Inherited, trust and probate homes", h1="Selling an inherited home in LA",
@@ -2408,7 +2411,7 @@ AD_LPS = {
              ("What does it cost to list?", "Compensation is agreed in writing before you list. Nathaniel walks you through it and the full marketing plan up front."),
              ("Which areas do you cover?", "Beverly Hills, Bel Air, Brentwood, Santa Monica, Malibu, the Hollywood Hills, Los Feliz and the Valley.")],
         faq_t="Selling a luxury home",
-        title="Luxury Real Estate Agent in Beverly Hills: Sell Your Home | Nathaniel Grivas",
+        title="Luxury Real Estate Agent in Beverly Hills | Nathaniel Grivas",
         desc="Sell your luxury home with Nathaniel Grivas of The Brodsky Group at Compass Beverly Hills: pricing, film, photography and private sales. $100M+ in annual team sales."),
     "/off-market/": dict(
         active="buy", flow="offmarket", kick="Off-market homes", h1="The homes that never hit Zillow",
@@ -2420,7 +2423,7 @@ AD_LPS = {
              ("How fast will I see new homes?", "The day they come up. Nathaniel sends matches as soon as he hears about them."),
              ("Does it cost me anything as a buyer?", "Nathaniel's compensation is set in a written buyer agreement before any tour, and it's often paid by the seller. He'll walk you through it first.")],
         faq_t="Off-market questions",
-        title="Off-Market Homes in Los Angeles: Pocket Listings & Private Exclusives | Nathaniel Grivas",
+        title="Off-Market Homes in Los Angeles | Nathaniel Grivas",
         desc="Get Compass Private Exclusives, coming-soon homes and The Brodsky Group's off-market list in Los Angeles, sent to you as they come up. Free."),
     "/creative-financing/": dict(
         active="buy", flow="creative", kick="Creative financing", h1="Buy with terms that fit how you earn",
@@ -2432,7 +2435,7 @@ AD_LPS = {
              ("I'm self-employed. Can I still buy?", "Yes. Nathaniel works with lenders who qualify you on bank statements instead of tax returns."),
              ("How does a 1031 exchange work?", "You sell an investment property and buy another, deferring the capital gains tax. You have 45 days to identify the replacement and 180 days to close. Nathaniel works with your qualified intermediary to hit both dates.")],
         faq_t="Creative financing questions",
-        title="Seller Financing & Creative Financing Homes in Los Angeles | Nathaniel Grivas",
+        title="Seller Financing Homes in Los Angeles | Nathaniel Grivas",
         desc="Buy in Los Angeles with seller financing, bank-statement or DSCR loans, or a 1031 exchange. Nathaniel Grivas closed a $3.275M Fairfax home on seller financing."),
     "/invest/": dict(
         active="buy", flow="invest", kick="Investment property", h1="Income property in LA, underwritten first",
@@ -2444,7 +2447,7 @@ AD_LPS = {
              ("What is a DSCR loan?", "A loan approved on the property's rent instead of your personal income. Common for investors who own several properties."),
              ("Can you find off-market deals?", "Yes. Owners often sell quietly to investors. Nathaniel sends those first.")],
         faq_t="Investor questions",
-        title="Investment Property for Sale in Los Angeles: Duplexes, Fourplexes & Value-Add | Nathaniel Grivas",
+        title="Investment Property in Los Angeles | Nathaniel Grivas",
         desc="Income property in Los Angeles: duplexes to fourplexes, value-add and ADU plays, with rents and rent control checked first. Off-market deals and DSCR lenders."),
     "/build/": dict(
         active="buy", flow="build", kick="Lots and teardowns", h1="Lots and teardowns, checked before you offer",
@@ -2505,7 +2508,7 @@ def page_rent():
         "An application that stands out",
         "For owners: the right price and the right tenant"))
     cards = "".join(prop_card(k, "/") for k in ("edgecliffe", "glenville"))
-    title = "Homes for Lease in Los Angeles: Leasing for Tenants and Owners | Nathaniel Grivas"
+    title = "Homes for Lease in Los Angeles | Nathaniel Grivas"
     desc = "Homes for lease in Los Angeles, a lease search built around you, or a free lease estimate for your property. Nathaniel Grivas, REALTOR® at Compass."
     body = f"""{nav(path, "rent")}
 <main class="lp">
@@ -2752,7 +2755,7 @@ def lx_card(k, eager=False):
 def lx_hero():
     f, p = FEATURED["evans"], PROPS["evans"]
     return f"""<section class="lx-hero film" data-film data-full="{f['film']}" aria-label="Featured listing: {e(f['title'])}">
-<video data-src="{f['loop']}" data-src-m="/img/evans/loop-v.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
+<video data-src="{f['loop']}" data-src-m="/img/evans/loop-vb.mp4" data-poster-m="/img/evans/loop-v.jpg" poster="{f['loop_poster']}" muted loop playsinline autoplay preload="none" aria-label="Video tour of {e(f['title'])}"></video>
 <div class="lx-shade" aria-hidden="true"></div>
 <div class="wrap lx-hero-in">
 <div class="lx-top-row"><h1 class="lx-h1">Listings</h1></div>
@@ -2786,7 +2789,7 @@ def page_listings():
 {lead_band("Be first on the list", "Coming-soon and off-market homes reach his list first.", first="buy")}
 </main>
 {foot(path)}"""
-    return head("Listings | Nathaniel Grivas, Compass", "Homes for sale and lease, and recent sales, by Nathaniel Grivas, REALTOR® at Compass: 3721 Evans St W in Los Feliz, Encino, Silver Lake and more.", path, og="evans/p01.jpg") + body
+    return head("Listings and Recent Sales | Nathaniel Grivas, Compass", "Homes for sale and lease, and recent sales, by Nathaniel Grivas, REALTOR® at Compass: 3721 Evans St W in Los Feliz, Encino, Silver Lake and more.", path, og="evans/p01.jpg") + body
 
 
 WHY = [
@@ -2835,7 +2838,7 @@ def page_about():
 </main>
 {foot(path)}"""
     desc = ("Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, $100M+ in annual team sales. Off-market homes, seller financing and development.")
-    return head("About Nathaniel Grivas | REALTOR® at Compass Beverly Hills | The Brodsky Group", desc, path, ld(person_ld())) + body
+    return head("About Nathaniel Grivas | REALTOR® at Compass Beverly Hills", desc, path, ld(person_ld())) + body
 
 
 def place_card(p, d, hood_name, show_hood=False, primary=None):
@@ -3393,7 +3396,7 @@ def page_news():
     coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "The Local LA Ledger: LA News", "url": SITE + path, "description": desc,
             "dateModified": NEWS.get("updated") or (j["date"] if j else "")}
     fonts = ('<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">')
-    return head("LA News Today: The Local LA Ledger | This Week & This Month in Los Angeles", desc, path,
+    return head("LA News Today: This Week in Los Angeles | Local LA Ledger", desc, path,
                 ld(coll) + ld(crumbs_ld([("Home", "/"), ("LA News", path)])) + fonts) + body
 
 

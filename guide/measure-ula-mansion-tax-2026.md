@@ -1,4 +1,4 @@
-# Measure ULA in 2026: what LA's mansion tax actually costs a seller | Nathaniel Grivas
+# Measure ULA in 2026: what LA's mansion tax actually costs a seller
 
 Source page: https://www.nathanielgrivas.com/guide/measure-ula-mansion-tax-2026
 

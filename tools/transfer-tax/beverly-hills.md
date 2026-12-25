@@ -1,4 +1,4 @@
-# Beverly Hills Transfer Tax Calculator (2026) | Nathaniel Grivas
+# Beverly Hills Transfer Tax Calculator (2026)
 
 Source page: https://www.nathanielgrivas.com/tools/transfer-tax/beverly-hills
 

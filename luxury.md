@@ -1,4 +1,4 @@
-# Luxury Real Estate Agent in Beverly Hills: Sell Your Home | Nathaniel Grivas
+# Luxury Real Estate Agent in Beverly Hills | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/luxury
 

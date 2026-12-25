@@ -1,4 +1,4 @@
-# Mar Vista vs Palms: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Mar Vista vs Palms: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/mar-vista-vs-palms
 

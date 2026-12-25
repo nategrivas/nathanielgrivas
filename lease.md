@@ -1,4 +1,4 @@
-# Homes for Lease in Los Angeles: Leasing for Tenants and Owners | Nathaniel Grivas
+# Homes for Lease in Los Angeles | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/lease
 

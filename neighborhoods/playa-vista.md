@@ -1,4 +1,4 @@
-# Playa Vista, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Playa Vista, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/playa-vista
 

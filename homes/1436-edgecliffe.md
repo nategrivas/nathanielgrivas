@@ -1,4 +1,4 @@
-# 1436 Edgecliffe Dr, Unit 103, Silver Lake | Leased $6,995/mo | Nathaniel Grivas
+# 1436 Edgecliffe Dr, Unit 103, Silver Lake | Leased $6,995/mo
 
 Source page: https://www.nathanielgrivas.com/homes/1436-edgecliffe
 

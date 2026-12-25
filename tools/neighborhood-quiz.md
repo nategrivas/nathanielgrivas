@@ -1,4 +1,4 @@
-# Find Your Place in LA: Buy, Rent, Invest or Build | Nathaniel Grivas
+# Find Your Place in LA: Buy, Rent, Invest or Build
 
 Source page: https://www.nathanielgrivas.com/tools/neighborhood-quiz
 

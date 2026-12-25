@@ -1,4 +1,4 @@
-# Hancock Park & Larchmont, LA: History, Landmarks & Where to Eat | Local LA
+# Hancock Park & Larchmont, LA: History, Landmarks & Where to Eat
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/hancock-park
 

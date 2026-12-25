@@ -1,4 +1,4 @@
-# Valley Village, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Valley Village, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/valley-village
 

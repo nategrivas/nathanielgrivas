@@ -1,4 +1,4 @@
-# Investment Property for Sale in Los Angeles: Duplexes, Fourplexes & Value-Add | Nathaniel Grivas
+# Investment Property in Los Angeles | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/invest
 

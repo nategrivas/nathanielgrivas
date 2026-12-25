@@ -1,4 +1,4 @@
-# Bel Air vs Brentwood: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Bel Air vs Brentwood: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/bel-air-vs-brentwood
 

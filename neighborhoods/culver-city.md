@@ -1,4 +1,4 @@
-# Culver City, LA: Best Restaurants, Bars & Things to Do | Local LA
+# Culver City, LA: Best Restaurants, Bars & Things to Do
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/culver-city
 

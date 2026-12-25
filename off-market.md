@@ -1,4 +1,4 @@
-# Off-Market Homes in Los Angeles: Pocket Listings & Private Exclusives | Nathaniel Grivas
+# Off-Market Homes in Los Angeles | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/off-market
 

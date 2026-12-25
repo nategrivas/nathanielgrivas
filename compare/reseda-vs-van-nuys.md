@@ -1,4 +1,4 @@
-# Reseda vs Van Nuys: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Reseda vs Van Nuys: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/reseda-vs-van-nuys
 

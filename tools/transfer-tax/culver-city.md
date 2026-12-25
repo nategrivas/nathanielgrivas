@@ -1,4 +1,4 @@
-# Culver City Transfer Tax Calculator (Measure RE, 2026) | Nathaniel Grivas
+# Culver City Transfer Tax Calculator (Measure RE, 2026)
 
 Source page: https://www.nathanielgrivas.com/tools/transfer-tax/culver-city
 

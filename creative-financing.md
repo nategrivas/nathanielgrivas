@@ -1,4 +1,4 @@
-# Seller Financing & Creative Financing Homes in Los Angeles | Nathaniel Grivas
+# Seller Financing Homes in Los Angeles | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/creative-financing
 

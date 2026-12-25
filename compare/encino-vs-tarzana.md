@@ -1,4 +1,4 @@
-# Encino vs Tarzana: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Encino vs Tarzana: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/encino-vs-tarzana
 

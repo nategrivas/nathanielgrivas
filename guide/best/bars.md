@@ -1,4 +1,4 @@
-# Best Cocktail bars & lounges in Los Angeles by Neighborhood | Local LA
+# Best Cocktail bars & lounges in Los Angeles by Neighborhood
 
 Source page: https://www.nathanielgrivas.com/guide/best/bars
 

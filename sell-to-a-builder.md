@@ -1,4 +1,4 @@
-# Sell Your Lot or Teardown to a Builder in Los Angeles | Nathaniel Grivas
+# Sell Your Lot or Teardown to a Builder in Los Angeles
 
 Source page: https://www.nathanielgrivas.com/sell-to-a-builder
 

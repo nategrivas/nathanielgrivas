@@ -1,4 +1,4 @@
-# About Nathaniel Grivas | REALTOR® at Compass Beverly Hills | The Brodsky Group
+# About Nathaniel Grivas | REALTOR® at Compass Beverly Hills
 
 Source page: https://www.nathanielgrivas.com/about
 

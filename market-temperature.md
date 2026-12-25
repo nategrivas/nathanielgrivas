@@ -1,4 +1,4 @@
-# Market Temperature: Los Angeles Housing Market This Week (December 18, 2026) | Nathaniel Grivas
+# Market Temperature: LA Housing Market, December 18, 2026
 
 Source page: https://www.nathanielgrivas.com/market-temperature
 

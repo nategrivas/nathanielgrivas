@@ -1,4 +1,4 @@
-# Culver City vs Palms: Which LA Neighborhood Fits You? | Nathaniel Grivas
+# Culver City vs Palms: Which LA Neighborhood Fits You?
 
 Source page: https://www.nathanielgrivas.com/compare/culver-city-vs-palms
 

@@ -1,4 +1,4 @@
-# Pacific Palisades, LA: History, Landmarks & Where to Eat | Local LA
+# Pacific Palisades, LA: History, Landmarks & Where to Eat
 
 Source page: https://www.nathanielgrivas.com/neighborhoods/pacific-palisades
 
