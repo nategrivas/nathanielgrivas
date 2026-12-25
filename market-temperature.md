@@ -1,18 +1,18 @@
-# Market Temperature: LA Housing Market, December 18, 2026
+# Market Temperature: LA Housing Market, December 25, 2026
 
 Source page: https://www.nathanielgrivas.com/market-temperature
 
-Week of December 18, 2026 · Updated weekly
+Week of December 25, 2026 · Updated weekly
 
 # Market Temperature
 
 The Los Angeles market, measured every week. Just the numbers.
 
-30-year fixed rate **7.15%** Down 0.08 pts on the week · 6.21% a year ago
+30-year fixed rate **7.21%** Up 0.06 pts on the week · 6.18% a year ago
 
-Homes for sale **3,869** Across the 40 neighborhoods covered here
+Homes for sale **3,552** Across the 40 neighborhoods covered here
 
-Listings with a price cut **12.4%** 481 of 3,869 active listings
+Listings with a price cut **10.6%** 377 of 3,552 active listings
 
 LA County price, November **$931,450** -1.2% year over year
 
@@ -22,12 +22,12 @@ This week
 
 ## What the data shows
 
-- The 30-year rate fell in this week's survey and is still above its level a year ago.
-- Homes for sale fell in all six regions since the last reading two weeks ago, with the steepest drop on the Eastside and the smallest in Beverly Hills and the Hills.
-- The share of listings with a price cut also fell in every region, most on the Coast and the Eastside and least on the Westside.
-- C.A.R. released its November county report, which shows both the median price and closed sales down from October.
+- The 30-year rate rose in this week's survey and is still above its level a year ago.
+- Homes for sale fell in all six regions from last week, with the steepest drop on the Eastside and the smallest on the Coast.
+- The share of listings with a price cut also fell in every region, most in the Valley and least on the Westside.
+- The Westside now has the highest share of price cuts, a spot the Valley held last week. The Coast still has the lowest.
 
-Week over week: homes for sale down 294 from 4,163 on 2026-12-04.
+Week over week: homes for sale down 317 from 3,869 on 2026-12-18.
 
 By area
 
@@ -37,23 +37,25 @@ Active listings and the share showing a price reduction. A lower share means sel
 
 RegionFor saleReducedShare reduced
 
-[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)80269 **8.6%**
+[Coast](https://www.nathanielgrivas.com/neighborhoods#coast)74758 **7.8%**
 
-[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)62356 **9.0%**
+[Beverly Hills & the Hills](https://www.nathanielgrivas.com/neighborhoods#beverly-hills-the-hills)57446 **8.0%**
 
-[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)14815 **10.1%**
+[Eastside](https://www.nathanielgrivas.com/neighborhoods#eastside)13211 **8.3%**
 
-[Central](https://www.nathanielgrivas.com/neighborhoods#central)49853 **10.6%**
+[Central](https://www.nathanielgrivas.com/neighborhoods#central)45142 **9.3%**
 
-[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)59392 **15.5%**
+[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,106140 **12.7%**
 
-[Valley](https://www.nathanielgrivas.com/neighborhoods#valley)1,205196 **16.3%**
+[Westside](https://www.nathanielgrivas.com/neighborhoods#westside)54280 **14.8%**
 
 Week by week
 
 ## Earlier weeks
 
 Week30-year rateFor saleShare reduced
+
+2026-12-187.15%3,86912.4%
 
 2026-12-047.21%4,16315.9%
 
@@ -63,9 +65,9 @@ How it is measured
 
 ## Sources and method
 
-**Listings:** Zillow, active for-sale listings (houses, condos and townhomes), pulled December 18, 2026, counted by region across the 40 neighborhoods on this site. "Reduced" counts active listings Zillow flags as price reduced.
+**Listings:** Zillow, active for-sale listings (houses, condos and townhomes), pulled December 25, 2026, counted by region across the 40 neighborhoods on this site. "Reduced" counts active listings Zillow flags as price reduced.
 
-**Mortgage rates:** [Freddie Mac PMMS](https://www.freddiemac.com/pmms), latest weekly survey as of 2026-12-17.
+**Mortgage rates:** [Freddie Mac PMMS](https://www.freddiemac.com/pmms), latest weekly survey as of 2026-12-24.
 
 **County prices and sales:** [C.A.R. November 2026 sales report (PR Newswire)](https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html), November 2026, existing single-family homes.
 

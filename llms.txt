@@ -41,19 +41,19 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Market Temperature](https://www.nathanielgrivas.com/market-temperature): the Los Angeles housing market this week, by region, updated weekly from public data
 - [LA News](https://www.nathanielgrivas.com/news): today's Los Angeles news, the week's biggest stories and the month's headline, facts only
 
-## Los Angeles housing market this week (Market Temperature, week of December 18, 2026, updated weekly)
+## Los Angeles housing market this week (Market Temperature, week of December 25, 2026, updated weekly)
 
 - Source page: https://www.nathanielgrivas.com/market-temperature
-- 30-year fixed mortgage rate: 7.15% (Freddie Mac PMMS, 2026-12-17), 7.23% the week before, 6.21% a year ago
-- Homes for sale across the 40 neighborhoods covered: 3,869; 12.4% have had a price cut (481 listings)
-- Coast: 802 for sale, 8.6% with a price cut
-- Beverly Hills & the Hills: 623 for sale, 9.0% with a price cut
-- Eastside: 148 for sale, 10.1% with a price cut
-- Central: 498 for sale, 10.6% with a price cut
-- Westside: 593 for sale, 15.5% with a price cut
-- Valley: 1,205 for sale, 16.3% with a price cut
+- 30-year fixed mortgage rate: 7.21% (Freddie Mac PMMS, 2026-12-24), 7.15% the week before, 6.18% a year ago
+- Homes for sale across the 40 neighborhoods covered: 3,552; 10.6% have had a price cut (377 listings)
+- Coast: 747 for sale, 7.8% with a price cut
+- Beverly Hills & the Hills: 574 for sale, 8.0% with a price cut
+- Eastside: 132 for sale, 8.3% with a price cut
+- Central: 451 for sale, 9.3% with a price cut
+- Valley: 1,106 for sale, 12.7% with a price cut
+- Westside: 542 for sale, 14.8% with a price cut
 - Los Angeles County median price, November 2026: $931,450 (-1.2% year over year); closed sales -16.5% year over year (C.A.R. November 2026 sales report (PR Newswire))
-- Listing counts: Zillow, active for-sale listings (houses, condos and townhomes), pulled December 18, 2026
+- Listing counts: Zillow, active for-sale listings (houses, condos and townhomes), pulled December 25, 2026
 
 ## Listings and closed deals
 
