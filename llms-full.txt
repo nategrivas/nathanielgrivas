@@ -289,6 +289,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [King tides for Christmas, LA's priciest sale of 2026 and Doncic sidelined](https://www.nathanielgrivas.com/journal/2026-12-24) (2026-12-24): A Laurel Way mansion closes at $50 million, the state fines 30 lenders over fire payouts, Kaiser nurses return and storms line up for New Year's week.
 - [A mild Christmas, a wet New Year's outlook and a Homekey audit](https://www.nathanielgrivas.com/journal/2026-12-23) (2026-12-23): The controller will inspect every Homekey site, LAPD drops most equipment stops, Erewhon sets its Palisades return and Google plans another Playa Vista building.
 - [Winter blows in, Raman signs her first ordinance and the Rams stay alive](https://www.nathanielgrivas.com/journal/2026-12-21) (2026-12-21): A cold, windy storm hangs on through Christmas, fast-food workers get set schedules, and LA's biggest property deals of the year came out of foreclosure.
 - [The storm arrives tonight, the Rams knock out Dallas and the 405 closes overnight](https://www.nathanielgrivas.com/journal/2026-12-20) (2026-12-20): Cross the Grapevine early, Raman says police and deputies are teaming up on burglary crews, and three nights of 405 lane closures start Monday in the Sepulveda Pass.
@@ -3901,6 +3902,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Fire recovery
+
+### California fines 30 mortgage lenders over fire insurance payouts
+
+State regulators fined 30 mortgage lenders a combined $15.75 million this week for ignoring an October order to explain how they handle insurance money held for Palisades and Eaton fire survivors. That order went to about 800 lenders and servicers after homeowners reported insurance checks sitting with their mortgage company for weeks while they tried to rebuild. These fines are for failing to report, and regulators have said lenders found to be delaying payouts could face more enforcement. Survivors with a payout problem can file a complaint with the state Department of Financial Protection and Innovation at dfpi.ca.gov or 866-275-2677.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Office of the Governor](https://www.gov.ca.gov/2026/12/22/governor-newsoms-administration-fines-30-mortgage-lenders-15-75-million-for-stonewalling-la-fire-survivors/), [Live Insurance News](https://www.liveinsurancenews.com/where-the-money-california-fines/8578883/), [Mortgage Professional America](https://www.mpamag.com/us/mortgage-industry/industry-trends/california-lenders-ordered-to-account-for-wildfire-insurance-payouts/593888)
+
 Palisades
 
 ### Erewhon sets its Palisades return, and fire survivors get more time on mortgages
@@ -3924,14 +3933,6 @@ City Hall
 Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
-
-Neighborhood
-
-### The Santa Ynez Reservoir is back in service, and Gelson's plans to rebuild
-
-The Palisades reservoir that sat empty during the January 2025 fire is supplying water again under a new $14 million floating cover that LADWP says could last up to 20 years. It held about 94 million of its 117 million gallons during a Dec. 14 tour with Councilwoman Traci Park, and the utility is still weighing a longer-term fix such as a hard cover or tanks. Separately, Gelson's has put a new sign on its fire-destroyed store site at 15424 Sunset Blvd. and is aiming to reopen within two years, though no groundbreaking date is set.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Palisadian-Post](https://palipost.com/santa-ynez-reservoir-back-in-service/), [Yo! Venice](https://yovenice.com/2026/12/16/gelsons-pacific-palisades-market-rebuild/)
 
 Questions
 
@@ -14800,6 +14801,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 This week
 
 ### Fiddler in Beverly Hills, the Marx Brothers on Beverly and a Kwanzaa parade at 50
@@ -14823,14 +14832,6 @@ This weekend
 Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
-
-Beverly Hills
-
-### Beverly Hills looks for ways to bring Robertson back to life
-
-At a Tuesday study session, the City Council talked through ideas for Robertson Boulevard between Burton Way and Whitworth Drive, where staff pointed to empty storefronts and frequent turnover. Options include zoning that allows more restaurants and boutique fitness, a pedestrian-oriented designation like Rodeo Drive and South Beverly Drive have, and pop-up shops, which a new state law requires cities to allow for up to 120 days starting Jan. 1. No vote was taken.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [Beverly Press](https://beverlypress.com/2026/12/beverly-hills-looks-to-revitalize-robertson/)
 
 Questions
 
@@ -15386,6 +15387,14 @@ LA News
 ## Beverly Hills Post Office in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Real estate
+
+### A $50 million Laurel Way sale becomes the city's priciest home deal of 2026
+
+Opal, a newly built 19,100-square-foot house at 1360 Laurel Way in the Beverly Hills Post Office area, closed this week for $50 million, about 6% under its $53 million asking price. The Real Deal says that makes it the most expensive home sale in the city of LA this year and the second highest in the county, unless a bigger deal closes before Dec. 31. Developer Ramtin Ray Nosrati, who bought the site in 2022 for $5.75 million, also sold a second new house on nearby Donhill Drive for $32 million. For context, Fidelity National Title found that greater LA homes selling for $10 million or more in November closed an average of 24% below their list prices.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills Post Office](https://www.nathanielgrivas.com/neighborhoods/bhpo) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/23/50m-closing-now-las-priciest-sale-of-2026/), [New York Post via Yahoo Finance](https://finance.yahoo.com/real-estate/articles/2-la-mansions-sell-combined-195823674.html)
 
 Real estate
 
@@ -17460,6 +17469,14 @@ LA News
 
 This weekend
 
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
+This weekend
+
 ### Snow in NoHo, cider at the Farmers Market and mosaics at the Getty Villa
 
 NoHo Let It Snow fills Victory Vineland Recreation Center on Saturday from 4 to 7 p.m. with live music, food trucks, a toy giveaway, Santa and a snowfall, free with an online RSVP. The Original Farmers Market hosts holiday music, crafts and a photo booth Saturday from 6 to 9 p.m. with free hot cider until 8, and the Getty Villa runs a free drop-in mosaic workshop for families from 11 a.m. to 3 p.m. (timed reservation and paid parking). In Burbank, the free Jackalope art fair brings more than 170 artists to San Fernando Boulevard both days, and Unique Markets holds its final holiday market at the Cooper Design Space downtown after nearly 20 years.
@@ -18955,6 +18972,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 Housing
 
 ### The state sends more than $300 million to LA-area affordable housing
@@ -18978,14 +19003,6 @@ This week
 Stevie Wonder plays Intuit Dome on Friday and Saturday, Kim Petras is at the Hollywood Palladium on Thursday, and Sarah Silverman takes the stage at Largo on Monday. Griffith Park hosts a free winter solstice hike on Monday afternoon. Tonight from 6:30 to 8, the city's Emergency Management Department and LAFD hold a free Zoom class on getting ready for El Niño storms.
 
 [December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22), [Yo! Venice](https://yovenice.com/2026/12/15/venice-neighborhood-council-shares-free-el-nino-prep-seminar/)
-
-Food
-
-### Roscoe's deadline to move out of its six restaurants arrives
-
-Thursday was the court-approved date for the companies running Roscoe's House of Chicken 'N Waffles to leave all six of its Southern California restaurants, including the Hollywood and La Brea locations. The chain suspended operations last weekend after more than 50 years, and bankruptcy trustees now control the buildings and plan to sell them to repay lenders. Roscoe's has said it hopes to welcome diners back but has not said where or when.
-
-[December 10, 2026](https://www.nathanielgrivas.com/journal/2026-12-10) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/brief/news/food/roscoes-closure-bankruptcy-financial-trouble), [Los Angeles Magazine](https://lamag.com/food/roscoes-has-faced-bankruptcy-fraud-allegations-and-millions-in-debt/)
 
 Questions
 
@@ -19577,6 +19594,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This weekend
+
+### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
+
+The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Fairfax District](https://www.nathanielgrivas.com/neighborhoods/fairfax), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [We Like L.A.](https://www.welikela.com/things-to-do-this-christmas-weekend-in-los-angeles-12-25-2026-to-12-27-2026/), [MomsLA](https://momsla.com/fun-things-to-do-in-los-angeles-with-kids-this-weekend/), [Afterschool Search](https://afterschoolsearch.com/parent-resources/things-to-do-this-weekend-los-angeles-kids/)
+
 This week
 
 ### Paul R. Williams at the Getty, $20 Super Bowl tickets and a Griffith Park run
@@ -19600,14 +19625,6 @@ This weekend
 LACMA on Wilshire and the Skirball on Sepulveda are free Saturday and Sunday for Bank of America and Merrill cardholders through the Museums on Us program. Saturday night, Gustavo Dudamel conducts Beethoven's Eroica and Second Piano Concerto at Walt Disney Concert Hall at 8, and Thundercat plays the Hollywood Palladium. Earlier in the day, the Los Angeles Master Chorale sings holiday favorites at Disney Hall.
 
 [December 5, 2026](https://www.nathanielgrivas.com/journal/2026-12-05) · Neighborhoods: [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [Patch](https://patch.com/california/los-angeles/calendar), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend), [DoLA](https://dolosangeles.com/events/2026/12/5)
-
-This weekend
-
-### Hanukkah begins, plus a makers market and a John Waters Christmas
-
-The first Hanukkah candle is lit at sundown Friday. Public menorah lightings include Palisades Village on Sunday from 4 to 7 p.m. and Chabad of Toluca Lake on Riverside Drive Sunday afternoon, and the Skirball hosts a family Hanukkah festival on Sunday. Also on the calendar: the Craft Contemporary holiday makers market on Wilshire through Sunday and A John Waters Christmas at the El Portal in North Hollywood on Friday night.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Miracle Mile](https://www.nathanielgrivas.com/neighborhoods/miracle-mile), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood) · Sources: [Los Angeles Magazine](https://lamag.com/holiday/menorah-lightings-across-los-angeles-to-mark-the-start-of-hanukkah/), [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend)
 
 Questions
 
@@ -21551,6 +21568,20 @@ Next door
 **Compare East Hollywood with**
 
 [Hollywood](https://www.nathanielgrivas.com/compare/east-hollywood-vs-hollywood) [Echo Park](https://www.nathanielgrivas.com/compare/east-hollywood-vs-echo-park) [Los Feliz](https://www.nathanielgrivas.com/compare/east-hollywood-vs-los-feliz) [Silver Lake](https://www.nathanielgrivas.com/compare/east-hollywood-vs-silver-lake)
+
+LA News
+
+## East Hollywood in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+Health
+
+### Kaiser nurses are back at work after a two-day strike over AI rules
+
+Kaiser Permanente nurses returned to work on Christmas Eve after a two-day strike at more than 20 California facilities, including Kaiser's Los Angeles Medical Center on Sunset. The California Nurses Association wants contract language on how artificial intelligence is used in patient care, including the right to turn down tools nurses consider unsafe, and it called Kaiser's staggered return a lockout. Kaiser denies any lockout, says the phased return was based on patient care needs and says AI does not replace clinical judgment. No contract deal has been reached.
+
+[December 24, 2026](https://www.nathanielgrivas.com/journal/2026-12-24) · Neighborhoods: [East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/weather/2026/12/24/kaiser-nurses-back-at-work-following-two-day-strike-union-confirms/)
 
 Questions
 
