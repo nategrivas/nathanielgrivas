@@ -435,6 +435,20 @@ Next door
 
 [Century City](https://www.nathanielgrivas.com/compare/century-city-vs-cheviot-hills) [Culver City](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-culver-city) [Palms](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-palms) [Pico-Robertson & Beverlywood](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-pico-robertson) [West LA & Sawtelle](https://www.nathanielgrivas.com/compare/cheviot-hills-vs-west-la)
 
+LA News
+
+## Cheviot Hills & Rancho Park in the news
+
+[All LA news →](https://www.nathanielgrivas.com/news)
+
+This weekend
+
+### Macy Gray on Sunset, Kwanzaa story time on Pico and a bird walk in Malibu
+
+Macy Gray plays the Blue Note on Sunset in Hollywood on Saturday and Sunday, with shows at 7 and 9:30 p.m. Children's Book World on Pico hosts a free Kwanzaa celebration in story and song at 11:30 a.m. Sunday, and Malibu Lagoon has a free bird walk for young children and parents at 10 a.m. the same morning. Looking ahead, John Mulaney starts a four-night run at the Wiltern on Monday, and Christmas Carol Goes Wrong plays the Ahmanson through Jan. 10.
+
+[December 25, 2026](https://www.nathanielgrivas.com/journal/2026-12-25) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles), [MommyPoppins](https://mommypoppins.com/los-angeles-kids/christmas-hanukkah-weekend-things-to-do-in-los-angeles-zoo-lights-winter-wonderland)
+
 Questions
 
 ## Cheviot Hills & Rancho Park: common questions

@@ -833,6 +833,14 @@ LA News
 
 This weekend
 
+### Macy Gray on Sunset, Kwanzaa story time on Pico and a bird walk in Malibu
+
+Macy Gray plays the Blue Note on Sunset in Hollywood on Saturday and Sunday, with shows at 7 and 9:30 p.m. Children's Book World on Pico hosts a free Kwanzaa celebration in story and song at 11:30 a.m. Sunday, and Malibu Lagoon has a free bird walk for young children and parents at 10 a.m. the same morning. Looking ahead, John Mulaney starts a four-night run at the Wiltern on Monday, and Christmas Carol Goes Wrong plays the Ahmanson through Jan. 10.
+
+[December 25, 2026](https://www.nathanielgrivas.com/journal/2026-12-25) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles), [MommyPoppins](https://mommypoppins.com/los-angeles-kids/christmas-hanukkah-weekend-things-to-do-in-los-angeles-zoo-lights-winter-wonderland)
+
+This weekend
+
 ### Ghibli in Beverly Hills, Gremlins 2 on Beverly and a sensory-friendly Nutcracker
 
 The Fine Arts Theatre in Beverly Hills is screening all 22 Studio Ghibli features with Japan House LA through Jan. 10, at $20 a ticket. The New Beverly Cinema has a Gremlins 2 family matinee at 2 p.m. Saturday and Sunday, and the Academy Museum shows Luca in 3D on Saturday and The Adventures of Tintin in 3D on Sunday, both at 2 p.m. LA Ballet's Nutcracker plays the Dolby in Hollywood this weekend, including a sensory-friendly show Saturday at 2 p.m. In Griffith Park, the holiday lights train rides run from 5 to 9 p.m. for about $10 a ride, closed on Christmas Day.
@@ -854,14 +862,6 @@ This weekend
 Avengers: Doomsday and Dune: Part Three open the same weekend, and the El Capitan in Hollywood added around-the-clock showings, including one at 2:55 a.m. On Saturday, Chez Jay in Santa Monica hosts a free classic car meet and toy drive with the Santa Monica Fire Department from 10 a.m. to 2 p.m. Hotel Lucile in Silver Lake holds a holiday market with Erewhon the same day from 10 a.m. to 3 p.m.
 
 [December 18, 2026](https://www.nathanielgrivas.com/journal/2026-12-18) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake) · Sources: [Reuters via GV Wire](https://gvwire.com/2026/12/18/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle/), [Los Angeles Magazine](https://lamag.com/arts-and-entertainment/la-weekend-guide-spark-of-love-toy-drive-blank-street-beverly-hills-opens-sook-holiday-market/)
-
-This week
-
-### Stevie Wonder at Intuit Dome, a solstice hike and an El Niño prep class
-
-Stevie Wonder plays Intuit Dome on Friday and Saturday, Kim Petras is at the Hollywood Palladium on Thursday, and Sarah Silverman takes the stage at Largo on Monday. Griffith Park hosts a free winter solstice hike on Monday afternoon. Tonight from 6:30 to 8, the city's Emergency Management Department and LAFD hold a free Zoom class on getting ready for El Niño storms.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood) · Sources: [LAist](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22), [Yo! Venice](https://yovenice.com/2026/12/15/venice-neighborhood-council-shares-free-el-nino-prep-seminar/)
 
 Questions
 
