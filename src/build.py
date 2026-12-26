@@ -912,7 +912,7 @@ def ai_band():
 <h2>Cutting-edge AI. Relentless follow-through.</h2>
 <p class="ai-lede">Nathaniel builds his own AI tools for pricing, marketing and finding buyers, then works every deal himself, from the first call to the closing table.</p>
 <a class="ai-proof" href="/homes/18748-lanark/"><b>7 offers in 9 days</b><span>18748 Lanark St, Reseda: sold 15.6% over asking</span><i aria-hidden="true">&rarr;</i></a>
-<p class="ai-live"><span class="ai-dot" aria-hidden="true"></span><span>The <a href="/news/">LA Journal</a> on this site is researched and rebuilt every day.</span></p>
+<p class="ai-live"><span class="ai-dot" aria-hidden="true"></span><span><a href="/news/">Westside Word</a>, the LA news page on this site, is researched and rebuilt every day.</span></p>
 </div>
 <ol class="ai-cards">{cards}</ol>
 </div></section>"""
@@ -3226,8 +3226,8 @@ def page_journal_index():
     body = f"""{nav(path, "guide")}
 <main>
 <section class="ghero"><div class="wrap narrow">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/guide/">The LA Guide</a> / <span>The LA Journal</span></nav>
-<p class="kick">The LA Journal</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/guide/">The LA Guide</a> / <span>Westside Word</span></nav>
+<p class="kick">Westside Word</p>
 <h1>What's happening in LA, every day</h1>
 <p class="lede">A short daily read on Los Angeles: city news, new openings, events and the real estate stories worth knowing, written in plain English with links to the original reporting.</p>
 </div></section>
@@ -3236,8 +3236,8 @@ def page_journal_index():
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 </main>
 {foot(path)}"""
-    desc = "The LA Journal by Nathaniel Grivas: a short daily roundup of Los Angeles news, new restaurant openings, events and real estate, with links to the original reporting."
-    return head("The LA Journal: Daily Los Angeles News, Openings & Events | Nathaniel Grivas", desc, path, ld(crumbs_ld([("Home", "/"), ("The LA Guide", "/guide/"), ("The LA Journal", path)]))) + body
+    desc = "Westside Word by Nathaniel Grivas: a short daily roundup of Los Angeles news, new restaurant openings, events and real estate, with links to the original reporting."
+    return head("Westside Word: Daily Los Angeles News, Openings & Events | Nathaniel Grivas", desc, path, ld(crumbs_ld([("Home", "/"), ("The LA Guide", "/guide/"), ("Westside Word", path)]))) + body
 
 
 NEWS_F = ROOT / "src" / "news.json"
@@ -3374,7 +3374,7 @@ def page_news():
 <article class="paper">
 <header class="np-mast">
 <div class="np-ear"><b>Late edition</b><span>{day.strftime("%A")}</span><span>Updated daily</span></div>
-<div class="np-name"><span class="np-the">The</span>Local LA Ledger</div>
+<div class="np-name">Westside Word</div>
 <div class="np-ear r"><b>Free</b><span>Facts only</span><span>Every story sourced</span></div>
 </header>
 <p class="np-motto">All the facts from across Los Angeles, none of the spin</p>
@@ -3385,18 +3385,18 @@ def page_news():
 {month}
 {desk}
 {past}
-<footer class="np-foot"><p>The Local LA Ledger is written by Nathaniel Grivas, REALTOR&reg; with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? <a href="mailto:{EMAIL}">Email Nathaniel</a> and he&rsquo;ll fix it.</p></footer>
+<footer class="np-foot"><p>Westside Word is written by Nathaniel Grivas, REALTOR&reg; with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? <a href="mailto:{EMAIL}">Email Nathaniel</a> and he&rsquo;ll fix it.</p></footer>
 </article>
 </div>
 </main>
 {nl_band()}
 {lead_band("Buying or selling in LA?", "Get a free value on your home, or homes that fit, including off-market ones. You'll hear back today.")}
 {foot(path, (), "news")}"""
-    desc = "The Local LA Ledger: today's Los Angeles news, the week's biggest stories and the month's headline, written as plain facts with links to the original reporting."
-    coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "The Local LA Ledger: LA News", "url": SITE + path, "description": desc,
+    desc = "Westside Word: today's Los Angeles news, the week's biggest stories and the month's headline, written as plain facts with links to the original reporting."
+    coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Westside Word: LA News", "url": SITE + path, "description": desc,
             "dateModified": NEWS.get("updated") or (j["date"] if j else "")}
     fonts = ('<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">')
-    return head("LA News Today: This Week in Los Angeles | Local LA Ledger", desc, path,
+    return head("LA News Today: This Week in Los Angeles | Westside Word", desc, path,
                 ld(coll) + ld(crumbs_ld([("Home", "/"), ("LA News", path)])) + fonts) + body
 
 

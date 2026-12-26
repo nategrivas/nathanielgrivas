@@ -58,12 +58,21 @@ months once real people rate them highly (same bar as above). Openings that are 
 in the LA Journal first, not the guide. Update `updated` on every file you touch.
 
 ## The LA Journal (daily, evening)
+The journal is the daily edition of **Westside Word**, the name of the LA news page at /news/ (it was the Local LA
+Ledger until Dec 26, 2026) and of Nate's Instagram page, @westsideword. One research pass, two outputs: the edition
+for the website (this section) and the post ideas for the Instagram (the next section, "Westside Word feed"). Do both
+every run. The website comes first; the feed never holds it up.
 One file per day: src/journal/YYYY-MM-DD.json
   {"date","title","dek","items":[{"tag","h","t","hoods":[slugs],"src":[[outlet,url]]}],
    "openings":[{"n","hood","w","src":[outlet,url]}]}
-- 5 to 8 items about Los Angeles that day: city news, weather, transit, real estate and housing,
-  food, things to do this week, sports. Lead with what matters most to people living in the areas
-  Nate covers (West LA, Beverly Hills, the Valley, Hollywood to Silver Lake, the beach cities).
+- 6 to 10 items about Los Angeles that day. Check every beat below, then keep what matters most to people living in
+  the areas Nate covers (West LA, Beverly Hills, the Valley, Hollywood to Silver Lake, the beach cities).
+- Beats to check every run: the headline everyone in LA is talking about; weather, surf and beach conditions; transit
+  and road closures; real estate and housing; restaurants and bars; nightlife and DJs; music and concerts; film, TV,
+  comedy and pop-ups; events, farmers markets and flea markets; sports and golf; luxury (Aman, One Beverly Hills,
+  Rodeo Drive, hotels, private clubs, record sales); and what somebody who just moved here would want to know.
+- At least two items every day are things a person can go do, eat, drink or see in the next seven days, with the
+  date, the place and the price. On Wednesday and Thursday, cover the weekend.
 - `h` and `t` are our own words: 2 to 4 short sentences, plain facts, no quotes, nothing copied or
   closely paraphrased. Always link the original reporting in `src` (1 to 3 outlets).
 - Tag `hoods` with neighborhood slugs from src/hoods.py when an item is about one; the item then
@@ -73,6 +82,54 @@ One file per day: src/journal/YYYY-MM-DD.json
 - Neutral on politics: report what happened, no opinions. No crime-victim details, no private people.
 - Fair housing: describe places and events, never the people who live somewhere.
 - Never use em dashes. Search the web for every item; never write news from memory.
+
+## Westside Word feed (daily, right after the journal)
+Nate, Dec 26, 2026: "I want everyone in LA to follow it when they land in LA ... This is the place to find out
+everything all at once." The journal's research feeds @westsideword, which posts far more than one story a day.
+The Westside Word chat designs the posts and Nate decides what goes up. This run only fills the feed: never post,
+never sign in to Instagram or Buffer, never message anyone.
+
+**Who it's for:** people 20 to 40 in LA, older if they have money. Downtown west to the ocean, Malibu to the South Bay,
+plus Hollywood, West Hollywood, Silver Lake and the Valley when it's big enough.
+**What belongs:** the headline everyone is texting about, nightlife, restaurants, entertainment, music, events, farmers
+markets, surf, weather, golf, sports, rich LA (Aman, Beverly Hills, record sales, hotels, private clubs), LA history
+that ties to something happening now, and what a new arrival needs to know.
+**What doesn't:** anything a 25-year-old wouldn't send to a friend tonight. No filler, no press-release openings, no
+policy stories unless they change somebody's weekend, rent or commute.
+
+How to pick: start from "what story will people care about?", then research it, then write the post backwards from
+that. Don't start from a list of articles. Find 8 to 12 ideas, best first, with no more than 3 from one beat, and at
+least one each for going out, eating, rich LA, and outside (surf, weather, golf, hikes).
+
+Where it goes: Nate's HQ dashboard. Load ToolSearch "select:mcp__claude-artifacts__db_query,mcp__claude-artifacts__db_write".
+1. db_query slug "b181bcb0-51a7-478a-a311-978583e68f1b", collection "westside", limit 200. Never repeat a story that's
+   there unless something new happened. Ideas Nate marked "skip" show what he doesn't want; "pick" and "posted" show
+   what he does.
+2. db_write one "set" per idea, no ifVersion, path "westside/<date>-<two digit rank>", for example westside/2026-12-27-01:
+   {"date": today, "rank": 1, "from": "LA Journal", "lane": one of "Headline", "Going out", "Eat and drink", "Music",
+    "Rich LA", "Outside", "Sports", "Weekend", "New to LA", "LA history",
+    "hook": the cover line, 12 words at most, the whole story in one line, "key": the 1 to 4 words of it to print in yellow,
+    "slides": 3 more slides, each one plain sentence of 18 words at most, that tell a story in order,
+    "cap": the caption, 2 to 5 short sentences with the useful details (address, date, price, how to get in),
+    "facts": every number, date and name used, one per line,
+    "photos": one per slide, [{"s": what the picture must show, "u": page where a usable one lives or "", "c": credit or license}],
+    "till": the last day it's worth posting (YYYY-MM-DD), "hood": neighborhood name,
+    "src": [[outlet, url]], 2 sources for anything surprising, "hold": true when it accuses a real person or business of
+    something, else false, "status": "new"}
+3. If the tool is missing or the write fails, save the same list as src/westside/<date>.json, upload it with the
+   journal, and say in the final message that the feed is waiting there.
+
+Rules for ideas:
+- Every fact comes from this run's search results. Check dates twice: a 2025 page is not a 2026 event.
+- Photos: a new picture on every slide, and it has to be the real place, person or thing in the story. Usable sources:
+  Pexels, Unsplash, Wikimedia Commons, public agencies (Caltrans, CHP, USGS, NASA, National Park Service), library
+  archives, and a venue's own press photos. Never list a news photographer's picture. For a famous person write
+  "Nate supplies" in u.
+- Our own words. No quotes from articles, no em dashes. Sources stay in src, never on a slide.
+- Neutral on politics. No crime-victim details, no private people, nothing about who lives in an area.
+- It isn't a real estate page yet: don't mention Nate, The Brodsky Group, Compass or homes for sale by him.
+In the closing message to Nate, after the journal link, add one line: "Westside Word: N new post ideas in HQ" plus the top
+three hooks.
 
 ## Commit tips
 Vercel's free Hobby plan allows 100 deployments per rolling 24 hours, and every GitHub commit
@@ -134,7 +191,7 @@ after uploading.
 ## Site v11 notes (Nov 26, 2026)
 - History lessons live in src/history/{slug}.json (see src/history.py for the shape). "story_first": true puts the story right after the overview (hill and residential pages); otherwise it sits after the guide. Did-you-know pairs also feed the page's FAQPage schema and the News page "history desk".
 - Guide heading switches to "near {n}" automatically when more than half the picks are borrowed from next door.
-- News page is the Local LA Ledger (newspaper front page). The moving ticker (zipper) pulls headlines from news.json and the latest journal file; it also shows on Local LA via journal_teaser().
+- News page is Westside Word (newspaper front page; called the Local LA Ledger until Dec 26, 2026). The moving ticker (zipper) pulls headlines from news.json and the latest journal file; it also shows on Local LA via journal_teaser().
 - .wrap is 1640px max so the site fills large screens. Keep reading text capped by its own max-width, not by .wrap.
 - About: never put a small single-deal dollar figure next to the $100M+ team number. Lead with both sides represented, 15.6% over asking (7 offers in 9 days), and the $4.8M team listing.
 
