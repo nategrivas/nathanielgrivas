@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-25",
+  "title": "A slide shuts PCH, LeBron wins in LA and a wet New Year's looms",
+  "dek": "The Rams' playoff hopes fade in Seattle, the FAIR Plan gets harder to join, a county report tallies the fire toll and the state steps in at Chiquita Canyon.",
+  "items": [
+    {
+      "tag": "Transit",
+      "h": "A Christmas Eve landslide closes PCH near the county line, with no reopening date",
+      "t": "A cliff gave way onto Pacific Coast Highway around 10:50 p.m. Thursday just north of Sycamore Canyon Road, burying every lane near the LA-Ventura county line, and no one was hurt. Caltrans has closed the highway between Sycamore Canyon Road and Las Posas Road at Point Mugu. Crews had not started clearing as of Friday afternoon because the slope is still moving, so the closure has no end date, and Caltrans plans to recheck the site daily with next week's storm on the way. Anyone driving up the coast past Malibu will need another route for now, and Caltrans posts updates on its QuickMap site.",
+      "hoods": [
+        "malibu"
+      ],
+      "src": [
+        [
+          "Palisadian-Post",
+          "https://palipost.com/landslide-prompts-emergency-full-closure-of-pch-in-malibu/"
+        ],
+        [
+          "KTLA via Yahoo",
+          "https://www.yahoo.com/news/weather-news/articles/massive-landslide-closes-pacific-coast-143711183.html"
+        ],
+        [
+          "CBS Los Angeles",
+          "https://www.cbsnews.com/losangeles/news/pch-los-angeles-ventura-county-line-is-closed-landslide/"
+        ]
+      ]
+    },
+    {
+      "tag": "Weather",
+      "h": "A warm holiday weekend, then an atmospheric river for New Year's",
+      "t": "Highs should climb into the mid to upper 70s at the coast and in the valleys this weekend, peaking Sunday, with some northeast gusts that mostly stay below advisory strength. The coastal flood advisory for LA County beaches lasts until noon Saturday as king tides near 8 feet slowly ease, and a beach hazards statement covers surf of 4 to 6 feet through Saturday night. Showers reach LA Monday night, and a weak to moderate atmospheric river is expected on New Year's Eve and New Year's Day, with a 60 to 80% chance both days are wet and early estimates of 3 to 6 inches at lower elevations and 6 to 12 inches in the mountains through Jan. 2. Forecasters give widespread road flooding or mudslides a 10 to 20% chance and say the timing and totals could still change.",
+      "hoods": [],
+      "src": [
+        [
+          "National Weather Service",
+          "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"
+        ],
+        [
+          "City News Service via MyNewsLA",
+          "https://mynewsla.com/weather/2026/12/25/king-tides-persist-as-forecasters-warn-of-potential-major-socal-storm/"
+        ]
+      ]
+    },
+    {
+      "tag": "Housing",
+      "h": "The FAIR Plan will be harder to join as its enrollment finally shrinks",
+      "t": "Residential policies in the FAIR Plan, California's insurer of last resort, fell by 12,859 across October and November, the first back-to-back monthly drops since the state began publishing the numbers. Insurance Commissioner Ricardo Lara, in one of his final acts before Jane Kim takes over, signed an order bringing back a rule dropped in 2016: brokers must document at least three private or surplus lines insurers that turned a customer down before placing them in the plan. The rule starts in late March, covers renewals too, and an expensive quote alone will no longer count as proof that coverage is unavailable. The plan raised rates an average of about 29% in October, and the state says roughly half of its policyholders lack full coverage because basic policies leave out things like water damage and liability.",
+      "hoods": [],
+      "src": [
+        [
+          "Sacramento Bee via InsuranceNewsNet",
+          "https://insurancenewsnet.com/oarticle/californias-fair-plan-for-home-insurance-will-soon-be-harder-to-join-heres-why"
+        ],
+        [
+          "Beinsure",
+          "https://beinsure.com/news/california-fair-plan-rules-new-insurance/"
+        ]
+      ]
+    },
+    {
+      "tag": "Fire recovery",
+      "h": "A county report puts the fires' economic toll at up to $10.1 billion",
+      "t": "A final report from LA County's Department of Economic Opportunity and the LAEDC estimates the January 2025 Eaton and Palisades fires will cost the county $5.2 billion to $10.1 billion in lost economic output through 2029, depending on how quickly rebuilding moves. In the unincorporated part of the Palisades burn area, about 23% of destroyed properties now have rebuilding permits and 108 are under construction, while the unincorporated Eaton area is at about 44% permitted, more than 1,900 under construction and more than 270 finished. The report puts the full cost of rebuilding at $23.6 billion to $34.9 billion, and the county plans to open an Office of Economic Recovery and Resiliency in 2027.",
+      "hoods": [],
+      "src": [
+        [
+          "Santa Monica Daily Press",
+          "https://smdp.com/wildfire-business-losses-could-reach-10-1-billion-as-rebuilding-in-unincorporated-la-county-shifts-to-construction"
+        ],
+        [
+          "SCVNews",
+          "https://scvnews.com/county-releases-final-2025-wildfires-economic-impact-report"
+        ]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "LeBron's 76ers beat the Lakers on Christmas, and the Rams fall in Seattle",
+      "t": "LeBron James had 24 points and 12 rebounds in his first game back in LA, and Philadelphia ran away from a Lakers team without Luka Doncic, who has a bruised quad and was sick, winning 126-104 after a 31-16 fourth quarter. Austin Reaves led the Lakers with 25, and Bronny James checked in with 5:48 left and took a turn guarding his father. On Christmas night the Rams lost 20-13 in Seattle when a failed fourth-and-1 sneak at their own 29 led straight to Jaxon Smith-Njigba's go-ahead touchdown, and Matthew Stafford threw two interceptions. At 8-7 the Rams are out of the playoff race if Minnesota beats Washington on Saturday, while on Sunday the Lakers host Memphis and LeBron's 76ers visit the Clippers.",
+      "hoods": [],
+      "src": [
+        [
+          "AP via Yahoo Sports",
+          "https://sports.yahoo.com/nba/articles/lebron-james-leads-76ers-past-013040113.html"
+        ],
+        [
+          "Fox Sports",
+          "https://www.foxsports.com/stories/nfl/los-angeles-rams-vs-seattle-seahawks-nfl-takeaways-december-25-2026"
+        ],
+        [
+          "CBS Sports",
+          "https://www.cbssports.com/nfl/news/seahawks-vs-rams-live-updates-score-highlights/live/"
+        ]
+      ]
+    },
+    {
+      "tag": "County",
+      "h": "The state declares an emergency at Chiquita Canyon as hotel help ends Sunday",
+      "t": "Gov. Gavin Newsom declared a state of emergency on Christmas Eve over the underground heat reaction at the closed Chiquita Canyon Landfill in Castaic, where a Nov. 16 drilling accident sent gas and debris hundreds of feet into the air. The order adds real-time air monitoring, an independent study of health effects and faster permits for treating hazardous material, and it asks CalEPA to find gaps in state landfill rules. A day earlier, a federal judge denied the county's request to make operator Waste Connections keep paying for hotel rooms for families in nearby Val Verde and Hasley Hills, so that help ends Sunday morning. The company says its testing shows no need for hotel stays or relocation, while county and state officials are pushing for longer-term housing help.",
+      "hoods": [],
+      "src": [
+        [
+          "City News Service via MyNewsLA",
+          "https://mynewsla.com/government/2026/12/24/newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill/"
+        ],
+        [
+          "ABC7",
+          "https://abc7.com/post/federal-judge-declines-extend-hotel-stays-families-affected-chiquita-canyon-landfill-explosion/20192078/"
+        ]
+      ]
+    },
+    {
+      "tag": "This weekend",
+      "h": "Macy Gray on Sunset, Kwanzaa story time on Pico and a bird walk in Malibu",
+      "t": "Macy Gray plays the Blue Note on Sunset in Hollywood on Saturday and Sunday, with shows at 7 and 9:30 p.m. Children's Book World on Pico hosts a free Kwanzaa celebration in story and song at 11:30 a.m. Sunday, and Malibu Lagoon has a free bird walk for young children and parents at 10 a.m. the same morning. Looking ahead, John Mulaney starts a four-night run at the Wiltern on Monday, and Christmas Carol Goes Wrong plays the Ahmanson through Jan. 10.",
+      "hoods": [
+        "hollywood",
+        "cheviot-hills",
+        "malibu"
+      ],
+      "src": [
+        [
+          "Discover Los Angeles",
+          "https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles"
+        ],
+        [
+          "MommyPoppins",
+          "https://mommypoppins.com/los-angeles-kids/christmas-hanukkah-weekend-things-to-do-in-los-angeles-zoo-lights-winter-wonderland"
+        ]
+      ]
+    }
+  ]
+}
