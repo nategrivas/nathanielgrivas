@@ -103,6 +103,9 @@ designed covers averaged about 91k. onlyindade and whatisnewyork (2.1M each) run
 - FOOTAGE FIRST. An idea only counts if there is real video or a real photo of the actual thing, or Nate or a friend could
   film it on a phone in the next two days. Say which in photos[0].s: "Film it: ..." with the place and what to get, or
   "Ask for it: ..." with the venue or creator to ask, or "Have it: ..." with the source. No renderings, no stock stand-ins.
+- PHOTO QUALITY (Nate, Dec 26: "it needs to be perfect before I see it"): list a photo only if you opened its page and the
+  original is at least 1620x2025 after a 4:5 crop, sharp, well lit, with no watermark and nothing distracting. Put the
+  pixel size in c. If the best photo is only okay, use "Film it" or "Ask for it" instead, or drop the idea.
 - STORY TEST, all four: a 25-year-old would text it to a friend tonight; it has one odd, specific detail; it could only
   happen in LA; it can be said in one sentence with no setup. Good: a Torrance restaurant built around King's Hawaiian
   rolls, a kitchen supply store hidden under Koreatown, a mansion sold at an auction in Pomona. Bad: weather roundups,
