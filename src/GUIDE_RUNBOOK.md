@@ -97,9 +97,20 @@ that ties to something happening now, and what a new arrival needs to know.
 **What doesn't:** anything a 25-year-old wouldn't send to a friend tonight. No filler, no press-release openings, no
 policy stories unless they change somebody's weekend, rent or commute.
 
+**The bar went up on Dec 26, 2026.** Nate: "like even the news stories aren't even that good." What was checked that day:
+on secret.losangeles (1.3M), the two plain phone clips with one line of text had 145k and 235k views, while eight
+designed covers averaged about 91k. onlyindade and whatisnewyork (2.1M each) run mostly on phone footage people send in.
+- FOOTAGE FIRST. An idea only counts if there is real video or a real photo of the actual thing, or Nate or a friend could
+  film it on a phone in the next two days. Say which in photos[0].s: "Film it: ..." with the place and what to get, or
+  "Ask for it: ..." with the venue or creator to ask, or "Have it: ..." with the source. No renderings, no stock stand-ins.
+- STORY TEST, all four: a 25-year-old would text it to a friend tonight; it has one odd, specific detail; it could only
+  happen in LA; it can be said in one sentence with no setup. Good: a Torrance restaurant built around King's Hawaiian
+  rolls, a kitchen supply store hidden under Koreatown, a mansion sold at an auction in Pomona. Bad: weather roundups,
+  ticket announcements, event listings, hotel renderings, "X is now open".
+- Fewer is better: 5 to 8 ideas that pass beat 12 that don't. Send none from a beat that has nothing good.
+
 How to pick: start from "what story will people care about?", then research it, then write the post backwards from
-that. Don't start from a list of articles. Find 8 to 12 ideas, best first, with no more than 3 from one beat, and at
-least one each for going out, eating, rich LA, and outside (surf, weather, golf, hikes).
+that. Don't start from a list of articles. Best first, no more than 3 from one beat.
 
 Where it goes: Nate's HQ dashboard. Load ToolSearch "select:mcp__claude-artifacts__db_query,mcp__claude-artifacts__db_write".
 1. db_query slug "b181bcb0-51a7-478a-a311-978583e68f1b", collection "westside", limit 200. Never repeat a story that's
