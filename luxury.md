@@ -20,13 +20,13 @@ Watch a launch
 
 3721 Evans St W in Los Feliz, launched with a film, photography and a broker's preview.
 
-For sale · $4,800,000
+Off market
 
 ### [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
 Los Feliz, with Or Brodsky
 
-[See the launch →](https://www.nathanielgrivas.com/homes/3721-evans)
+[See the home →](https://www.nathanielgrivas.com/homes/3721-evans)
 
 Reviews
 

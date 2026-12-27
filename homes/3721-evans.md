@@ -1,14 +1,12 @@
-# 3721 Evans St W, Los Feliz | For sale $4,800,000
+# 3721 Evans St W, Los Feliz | Off market
 
 Source page: https://www.nathanielgrivas.com/homes/3721-evans
 
-For sale · Los Feliz
+Off market · Los Feliz
 
 # 3721 Evans St W
 
 Los Feliz, Los Angeles, CA 90027
-
-Offered at $4,800,000
 
 **8** Bedrooms
 
@@ -24,7 +22,7 @@ A brand-new modern compound in Los Feliz: a five-bedroom main house and a three-
 
 Call 310-269-5541
 
-[3721evans.com ↗](https://3721evans.com/) [View on Compass ↗](https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/)
+[3721evans.com ↗](https://3721evans.com/)
 
 The home
 

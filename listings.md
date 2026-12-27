@@ -4,19 +4,19 @@ Source page: https://www.nathanielgrivas.com/listings
 
 # Listings
 
-For sale · Featured listing
+Off market · Featured home
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
 Los Feliz · 8 beds · 10 baths · 4,989 sq ft · Two rooftop lounges
 
-$4,800,000
 
-[See the home](https://www.nathanielgrivas.com/homes/3721-evans) [3721evans.com ↗](https://3721evans.com/) [Request a showing](https://www.nathanielgrivas.com/#contact)
+
+[See the home](https://www.nathanielgrivas.com/homes/3721-evans) [3721evans.com ↗](https://3721evans.com/) [Ask about this home](https://www.nathanielgrivas.com/#contact)
 
 Available now
 
-## For sale
+## Coming soon
 
 [Coming soon](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 

@@ -64,8 +64,13 @@ SAME_AS = [
     "https://www.google.com/search?kgmid=/g/11nr10vv1j",
 ]
 
+# 3721 Evans came off the MLS on Dec 17, 2026 at $4.8M. While it is off the market the site shows it as "Off market" with no price.
+# When it relists: set EVANS = ("For sale", "$X.XM", "$X,XXX,XXX") with the new price and rebuild. Never show the old $4.8M.
+NOP = "NOPRICEX"
+EVANS = ("Off market", NOP, NOP)
+
 PROPS = {
-    "evans": dict(tag="For sale", price="$4.8M", addr="3721 Evans St", area="Los Feliz", spec="8 beds, 10 baths, 4,989 sq ft",
+    "evans": dict(tag=EVANS[0], price=EVANS[1], addr="3721 Evans St", area="Los Feliz", spec="8 beds, 10 baths, 4,989 sq ft",
                   img="evans.jpg", url="https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/", site="https://3721evans.com/", page="/homes/3721-evans/"),
     "zelzah": dict(tag="Coming soon", price="$599K", addr="5142 Zelzah Ave #26", area="Encino", spec="2 beds, 3 baths, 1,304 sq ft",
                    img="zelzah.jpg", url="https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/"),
@@ -81,7 +86,8 @@ PROPS = {
                       img="glenville.jpg", url="https://www.compass.com/homedetails/1127-Glenville-Dr-Unit-2-Los-Angeles-CA-90035/2190057374525691585_lid/"),
 }
 BG = "https://orbrodskygroup.com/"
-ACTIVE = ["evans", "zelzah"]
+ACTIVE = (["evans"] if EVANS[0] == "For sale" else []) + ["zelzah"]
+OFFM = [] if EVANS[0] == "For sale" else ["evans"]
 SOLD = ["edgecliffe", "fuller", "lanark", "hartland", "glenville"]
 
 CATEGORIES = ["Overrated vs. Underrated", "Eat & Drink", "Living in LA", "Renting in LA", "Courts & Outdoors",
@@ -395,7 +401,7 @@ GALLERIES = {"evans": ("evans", EVANS_PHOTOS), "edgecliffe": ("edgecliffe", EDGE
 
 FEATURED = {
     "evans": dict(
-        title="3721 Evans St W", where="Los Feliz, Los Angeles, CA 90027", status="For sale", price="$4,800,000",
+        title="3721 Evans St W", where="Los Feliz, Los Angeles, CA 90027", status=EVANS[0], price=EVANS[2],
         stats=[("8", "Bedrooms"), ("10", "Bathrooms"), ("4,989", "Sq ft"), ("2", "Primary suites"), ("2", "Rooftop lounges")],
         line="A brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge.",
         body=["Architectural sophistication meets warm, organic design in this brand-new modern compound in the heart of Los Feliz. A five-bedroom main residence pairs with a fully independent three-bedroom ADU, and each home is crowned by its own rooftop lounge with panoramic hillside and mountain views.",
@@ -979,7 +985,7 @@ def home_listings():
                 f'<span class="hm-tag{" sold" if p.get("sold") else ""}">{e(p["tag"])}</span><b>{price}</b><span class="hm-addr">{e(p["addr"])} &middot; {e(p["area"])}</span></a>')
     return f"""<section class="hm-sec hm-list"><div class="wrap">
 <div class="hm-head row"><div><p class="kick">Listings</p><h2>Selected homes</h2></div><a class="hm-more" href="/listings/">All listings and sales &rarr;</a></div>
-<div class="hm-cards">{card("evans", "$4,800,000")}{card("edgecliffe", "$6,995 / month")}{card("fuller", "$3,275,000")}</div>
+<div class="hm-cards">{card("evans", EVANS[2])}{card("edgecliffe", "$6,995 / month")}{card("fuller", "$3,275,000")}</div>
 </div></section>"""
 
 
@@ -2347,7 +2353,7 @@ def film_band(kick, heading, sub):
     f = FEATURED["evans"]
     return (f'<section class="band lux-band featured"><div class="wrap"><div class="lux-head"><p class="kick">{e(kick)}</p><h2>{e(heading)}</h2><p class="res-sub">{e(sub)}</p></div>'
             f'<div class="feat-grid" style="grid-template-columns:minmax(0,1fr);max-width:980px;margin:0 auto"><div class="feat-a">{film_evans()}<div class="fh-cap"><span class="fh-st live">{e(f["status"])} &middot; {e(f["price"])}</span>'
-            f'<h3><a href="{PROPS["evans"]["page"]}">{e(f["title"])}</a></h3><p>Los Feliz, with Or Brodsky</p><div class="fh-links"><a href="{PROPS["evans"]["page"]}">See the launch &rarr;</a></div></div></div></div></div></section>')
+            f'<h3><a href="{PROPS["evans"]["page"]}">{e(f["title"])}</a></h3><p>Los Feliz, with Or Brodsky</p><div class="fh-links"><a href="{PROPS["evans"]["page"]}">See the home &rarr;</a></div></div></div></div></div></section>')
 
 
 def links_band(kick, heading, items):
@@ -2559,7 +2565,8 @@ def page_featured(k):
     links = ""
     if f.get("site"):
         links += f'<a class="btn lux" href="{f["site"]}" rel="noopener">{f["site"].split("//")[1].strip("/")} &#8599;</a>'
-    links += f'<a class="btn lux" href="{f["compass"]}" rel="noopener">View on Compass &#8599;</a>'
+    if f["status"] != "Off market":
+        links += f'<a class="btn lux" href="{f["compass"]}" rel="noopener">View on Compass &#8599;</a>'
     gal = ""
     if k in GALLERIES:
         gd, gp = GALLERIES[k]
@@ -2567,7 +2574,7 @@ def page_featured(k):
         all_ = "".join(f'<i data-full="/img/{gd}/{pid}.jpg" data-alt="{e(alt)}"></i>' for pid, alt in gp)
         gal = f'<section class="band lux-band"><div class="wrap"><div class="lux-head"><p class="kick">Gallery</p><h2>Inside {e(f["title"])}</h2></div><div class="hgal" data-gallery>{figs}<div hidden class="gall">{all_}</div></div></div></section>'
     done = f["status"] in ("Sold", "Leased")
-    cta_txt = "Schedule a showing" if not done else "Get a result like this"
+    cta_txt = ("Ask about this home" if f["status"] == "Off market" else "Schedule a showing") if not done else "Get a result like this"
     body = f"""{nav(path, "listings")}
 <main>
 <section class="home-top"><div class="wrap">
@@ -2760,11 +2767,11 @@ def lx_hero():
 <div class="wrap lx-hero-in">
 <div class="lx-top-row"><h1 class="lx-h1">Listings</h1></div>
 <div class="lx-hero-txt">
-<p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>For sale &middot; Featured listing</p>
+<p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>{e(f["status"])} &middot; Featured home</p>
 <h2><a href="{p['page']}">{e(f['title'])}</a></h2>
 <p class="lx-where">Los Feliz &middot; 8 beds &middot; 10 baths &middot; 4,989 sq ft &middot; Two rooftop lounges</p>
 <p class="lx-hprice">{f['price']}</p>
-<div class="lx-cta"><a class="btn lux solid" href="{p['page']}">See the home</a><a class="btn lux" href="{p['site']}" target="_blank" rel="noopener">3721evans.com &#8599;</a><a class="btn lux" href="/#contact" data-msg>Request a showing</a></div>
+<div class="lx-cta"><a class="btn lux solid" href="{p['page']}">See the home</a><a class="btn lux" href="{p['site']}" target="_blank" rel="noopener">3721evans.com &#8599;</a><a class="btn lux" href="/#contact" data-msg>{"Request a showing" if f["status"] == "For sale" else "Ask about this home"}</a></div>
 </div></div>
 <button type="button" class="film-snd lx-snd" aria-label="Turn sound on" aria-pressed="false"></button>
 </section>"""
@@ -2778,7 +2785,7 @@ def page_listings():
 <main>
 {lx_hero()}
 <section class="band lx-sec"><div class="wrap">
-<div class="lx-head"><div><p class="kick">Available now</p><h2>For sale</h2></div></div>
+<div class="lx-head"><div><p class="kick">Available now</p><h2>{"For sale" if "evans" in ACTIVE else "Coming soon"}</h2></div></div>
 <div class="lx-grid">{avail}</div>
 </div></section>
 <section class="band lx-sec lx-sold"><div class="wrap">
@@ -3802,5 +3809,23 @@ def llms_txt(posts):
     return "\n".join(lines) + "\n"
 
 
+def no_price():
+    """Takes the price, and the separator in front of it, out of every page that shows a home with no public price."""
+    sep = r"(?:\s*(?:&middot;|\u00b7|\\u00b7|,|\|)\s*)?"
+    for d in (DIST, ROOT / "deploy"):
+        for f in d.rglob("*"):
+            if f.is_file() and f.suffix in (".html", ".md", ".txt", ".json"):
+                t = f.read_text()
+                if NOP not in t:
+                    continue
+                t = re.sub(r'<p class="(?:ht-price|lx-hprice)">[^<]*NOPRICEX</p>\n?', "", t)
+                t = re.sub(r"<b>NOPRICEX</b>", "", t)
+                t = re.sub(r"Off market NOPRICEX", "Off market", t)
+                t = re.sub(r"Offered at NOPRICEX\n*", "", t)
+                t = re.sub(sep + NOP, "", t)
+                f.write_text(t)
+
+
 if __name__ == "__main__":
     main()
+    no_price()

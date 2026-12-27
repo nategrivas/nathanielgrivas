@@ -8,7 +8,7 @@ Source page: https://www.nathanielgrivas.com/neighborhoods/los-feliz
 - Price level: Top of market. Good fit if: You want a walkable village and a huge park at your door.
 - Los Feliz breaks into 6 pockets, mapped street by street: Los Feliz Flats, Laughlin Park, Los Feliz Village, Los Feliz Estates, Los Feliz Oaks, Franklin Hills.
 - Local real estate agent: Nathaniel Grivas, REALTOR® (California DRE #02410660) with The Brodsky Group at Compass Beverly Hills, buys, sells and leases homes in Los Feliz. Call or text 310-269-5541.
-- His Los Feliz deal: 3721 Evans St (for sale, $4.8M)
+- His Los Feliz deal: 3721 Evans St (off market)
 - Free home valuation in Los Feliz: https://www.nathanielgrivas.com/home-value
 - This week's market by region: https://www.nathanielgrivas.com/market-temperature
 
@@ -796,7 +796,7 @@ Track record
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For sale $4.8M3721 Evans St Los Feliz8 beds, 10 baths, 4,989 sq ft](https://www.nathanielgrivas.com/homes/3721-evans) [Property website: 3721evans.com ↗](https://3721evans.com/)
+[Off market3721 Evans St Los Feliz8 beds, 10 baths, 4,989 sq ft](https://www.nathanielgrivas.com/homes/3721-evans) [Property website: 3721evans.com ↗](https://3721evans.com/)
 
 Next door
 

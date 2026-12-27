@@ -19,7 +19,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - Creative financing example: Sold 616 N Fuller Ave, Fairfax District, for $3,275,000 with seller financing (the sellers carried the loan), representing both sides
 - Free home valuation: https://www.nathanielgrivas.com/home-value
 - Find a home (buyer search): https://www.nathanielgrivas.com/buy
-- Current listings: 3721 Evans St, Los Feliz (for sale, $4.8M); 5142 Zelzah Ave #26, Encino (coming soon, $599K)
+- Current listings: 5142 Zelzah Ave #26, Encino (coming soon, $599K)
 - Education: Loyola Marymount University, Marketing and Business Law
 - Contact: Call or text 310-269-5541, email nate.grivas@compass.com
 
@@ -57,7 +57,6 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 
 ## Listings and closed deals
 
-- [3721 Evans St, Los Feliz](https://www.nathanielgrivas.com/homes/3721-evans): For sale, $4.8M (video tour on the page)
 - [5142 Zelzah Ave #26, Encino](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/): Coming soon, $599K
 - [1436 Edgecliffe Dr #103, Silver Lake](https://www.nathanielgrivas.com/homes/1436-edgecliffe): Leased, $6,995/mo, represented the landlord
 - [616 N Fuller Ave, Fairfax District](https://www.nathanielgrivas.com/homes/616-fuller): Sold, $3.275M, represented the buyer & seller (video tour on the page)

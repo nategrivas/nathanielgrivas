@@ -207,7 +207,7 @@ after uploading.
 - Guide heading switches to "near {n}" automatically when more than half the picks are borrowed from next door.
 - News page is Westside Word (newspaper front page; called the Local LA Ledger until Dec 26, 2026). The moving ticker (zipper) pulls headlines from news.json and the latest journal file; it also shows on Local LA via journal_teaser().
 - .wrap is 1640px max so the site fills large screens. Keep reading text capped by its own max-width, not by .wrap.
-- About: never put a small single-deal dollar figure next to the $100M+ team number. Lead with both sides represented, 15.6% over asking (7 offers in 9 days), and the $4.8M team listing.
+- About: never put a small single-deal dollar figure next to the $100M+ team number. Lead with both sides represented, 15.6% over asking (7 offers in 9 days), and the brand-new Los Feliz team listing (no price while it is off the market).
 
 ## Market Temperature (weekly, /market-temperature/)
 Files: src/market/regions.json (how each region is queried), src/market/latest.json (this week), src/market/history.json (one entry per week, newest last). build.py page_market() renders them.
@@ -222,3 +222,6 @@ Files: src/market/regions.json (how each region is queried), src/market/latest.j
 4. Write latest.json with "week" = today's date (YYYY-MM-DD), the numbers above, and "take": 3 or 4 short, neutral sentences about what changed. No forecasts, no hype words, no advice. Do not repeat any number already shown in the cards or the region table (rate, homes for sale, share reduced, county price, county sales); describe direction and which regions lead or lag instead.
 5. Append {"week", "rate", "regions"} to history.json (replace the entry if the week already exists).
 6. Build and publish per "Running it from a fresh session". Changed deploy files: market-temperature/, sitemap.xml, llms files. Upload src/market/*.json too.
+
+## 3721 Evans is off the market (Dec 26, 2026)
+It came off the MLS on Dec 17, 2026. The site shows "Off market" with no price and no Compass link everywhere. Never write that it is for sale and never show $4.8M. When it relists, set EVANS at the top of PROPS in src/build.py to the new status and price, fix the Compass link, and rebuild.

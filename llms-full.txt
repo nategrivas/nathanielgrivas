@@ -19,7 +19,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - Creative financing example: Sold 616 N Fuller Ave, Fairfax District, for $3,275,000 with seller financing (the sellers carried the loan), representing both sides
 - Free home valuation: https://www.nathanielgrivas.com/home-value
 - Find a home (buyer search): https://www.nathanielgrivas.com/buy
-- Current listings: 3721 Evans St, Los Feliz (for sale, $4.8M); 5142 Zelzah Ave #26, Encino (coming soon, $599K)
+- Current listings: 5142 Zelzah Ave #26, Encino (coming soon, $599K)
 - Education: Loyola Marymount University, Marketing and Business Law
 - Contact: Call or text 310-269-5541, email nate.grivas@compass.com
 
@@ -57,7 +57,6 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 
 ## Listings and closed deals
 
-- [3721 Evans St, Los Feliz](https://www.nathanielgrivas.com/homes/3721-evans): For sale, $4.8M (video tour on the page)
 - [5142 Zelzah Ave #26, Encino](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/): Coming soon, $599K
 - [1436 Edgecliffe Dr #103, Silver Lake](https://www.nathanielgrivas.com/homes/1436-edgecliffe): Leased, $6,995/mo, represented the landlord
 - [616 N Fuller Ave, Fairfax District](https://www.nathanielgrivas.com/homes/616-fuller): Sold, $3.275M, represented the buyer & seller (video tour on the page)
@@ -365,14 +364,13 @@ From Westchester to Malibu, Hollywood to Silver Lake, and across the San Fernand
 
 ## Featured homes (with video tours)
 
-- [3721 Evans St W, Los Feliz, Los Angeles, CA 90027](https://www.nathanielgrivas.com/homes/3721-evans): For sale, $4,800,000. A brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge.
+- [3721 Evans St W, Los Feliz, Los Angeles, CA 90027](https://www.nathanielgrivas.com/homes/3721-evans): Off market. A brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge.
 - [616 N Fuller Ave, Fairfax District, Los Angeles, CA 90036](https://www.nathanielgrivas.com/homes/616-fuller): Sold, $3,275,000. A three-level modern home with a pool in the Fairfax District. Nathaniel sold it with seller financing, representing both the sellers and the buyer.
 
 ## Listings
 
 Available:
 
-- 3721 Evans St, Los Feliz: For sale, $4.8M, 8 beds, 10 baths, 4,989 sq ft. Listing: https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/ Property website: https://3721evans.com/
 - 5142 Zelzah Ave #26, Encino: Coming soon, $599K, 2 beds, 3 baths, 1,304 sq ft. Listing: https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/
 
 Sold and leased:
@@ -933,19 +931,19 @@ Source page: https://www.nathanielgrivas.com/listings
 
 # Listings
 
-For sale · Featured listing
+Off market · Featured home
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
 Los Feliz · 8 beds · 10 baths · 4,989 sq ft · Two rooftop lounges
 
-$4,800,000
 
-[See the home](https://www.nathanielgrivas.com/homes/3721-evans) [3721evans.com ↗](https://3721evans.com/) [Request a showing](https://www.nathanielgrivas.com/#contact)
+
+[See the home](https://www.nathanielgrivas.com/homes/3721-evans) [3721evans.com ↗](https://3721evans.com/) [Ask about this home](https://www.nathanielgrivas.com/#contact)
 
 Available now
 
-## For sale
+## Coming soon
 
 [Coming soon](https://www.compass.com/homedetails/5142-Zelzah-Ave-Unit-26-Encino-CA-91316/1I672I_pid/)
 
@@ -1064,17 +1062,15 @@ Nathaniel Grivas, REALTOR® (California DRE #02410660), The Brodsky Group at Com
 
 <!-- https://www.nathanielgrivas.com/homes/3721-evans -->
 
-# 3721 Evans St W, Los Feliz | For sale $4,800,000
+# 3721 Evans St W, Los Feliz | Off market
 
 Source page: https://www.nathanielgrivas.com/homes/3721-evans
 
-For sale · Los Feliz
+Off market · Los Feliz
 
 # 3721 Evans St W
 
 Los Feliz, Los Angeles, CA 90027
-
-Offered at $4,800,000
 
 **8** Bedrooms
 
@@ -1090,7 +1086,7 @@ A brand-new modern compound in Los Feliz: a five-bedroom main house and a three-
 
 Call 310-269-5541
 
-[3721evans.com ↗](https://3721evans.com/) [View on Compass ↗](https://www.compass.com/homedetails/3721-Evans-St-W-Los-Angeles-CA-90027/1K38M8_pid/)
+[3721evans.com ↗](https://3721evans.com/)
 
 The home
 
@@ -1223,7 +1219,7 @@ Also featured
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
-[For sale · $4,800,000 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
+[Off market 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
 
 What you get
 
@@ -1332,7 +1328,7 @@ Also featured
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
-[For sale · $4,800,000 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
+[Off market 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
 
 What you get
 
@@ -22445,7 +22441,7 @@ Source page: https://www.nathanielgrivas.com/neighborhoods/los-feliz
 - Price level: Top of market. Good fit if: You want a walkable village and a huge park at your door.
 - Los Feliz breaks into 6 pockets, mapped street by street: Los Feliz Flats, Laughlin Park, Los Feliz Village, Los Feliz Estates, Los Feliz Oaks, Franklin Hills.
 - Local real estate agent: Nathaniel Grivas, REALTOR® (California DRE #02410660) with The Brodsky Group at Compass Beverly Hills, buys, sells and leases homes in Los Feliz. Call or text 310-269-5541.
-- His Los Feliz deal: 3721 Evans St (for sale, $4.8M)
+- His Los Feliz deal: 3721 Evans St (off market)
 - Free home valuation in Los Feliz: https://www.nathanielgrivas.com/home-value
 - This week's market by region: https://www.nathanielgrivas.com/market-temperature
 
@@ -23233,7 +23229,7 @@ Track record
 
 [All listings →](https://www.nathanielgrivas.com/listings)
 
-[For sale $4.8M3721 Evans St Los Feliz8 beds, 10 baths, 4,989 sq ft](https://www.nathanielgrivas.com/homes/3721-evans) [Property website: 3721evans.com ↗](https://3721evans.com/)
+[Off market3721 Evans St Los Feliz8 beds, 10 baths, 4,989 sq ft](https://www.nathanielgrivas.com/homes/3721-evans) [Property website: 3721evans.com ↗](https://3721evans.com/)
 
 Next door
 
