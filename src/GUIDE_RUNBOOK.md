@@ -112,6 +112,19 @@ designed covers averaged about 91k. onlyindade and whatisnewyork (2.1M each) run
   ticket announcements, event listings, hotel renderings, "X is now open".
 - Fewer is better: 5 to 8 ideas that pass beat 12 that don't. Send none from a beat that has nothing good.
 
+**Two tracks since Dec 26, 2026, 8:35 PM.** Nate wants at least 2 news posts a day and 4 to 5 history reels a week, both
+fed by this run.
+- NEWS: at least 4 of the ideas are things happening in LA today or tomorrow that a stranger would text to a friend, from
+  at least 3 different beats, so the best 2 can be built the next morning. Set "kind": "news". What worked: "LA's speed
+  cameras just started sending real tickets" and "The Rose Parade could get rained on two years in a row".
+- PHOTOS FOR NEWS: public agency photos count when they show the actual event or place (Caltrans, CHP, NASA, National Park
+  Service, U.S. military photos on dvidshub.net, which are public domain and cover most big LA events). A licensed Unsplash
+  or Pexels photo counts only when it is the exact street, building or beach in the story. Put the page address in u.
+- HISTORY REELS: every run adds exactly 3 more ideas with "lane": "LA history" and "kind": "reel". Nate picks one and the
+  surfer tells it. Each needs a real "wait, what?" fact about a place people still go, two sources, and old photos in a
+  library archive (USC, LAPL, UCLA, Library of Congress, Calisphere). Put the archive page in photos[].u. Never repeat a
+  story already in the feed. These 3 are on top of the news ideas.
+
 How to pick: start from "what story will people care about?", then research it, then write the post backwards from
 that. Don't start from a list of articles. Best first, no more than 3 from one beat.
 
@@ -128,6 +141,7 @@ Where it goes: Nate's HQ dashboard. Load ToolSearch "select:mcp__claude-artifact
     "facts": every number, date and name used, one per line,
     "photos": one per slide, [{"s": what the picture must show, "u": page where a usable one lives or "", "c": credit or license}],
     "till": the last day it's worth posting (YYYY-MM-DD), "hood": neighborhood name,
+    "kind": "news" or "reel" (leave it out for anything else),
     "src": [[outlet, url]], 2 sources for anything surprising, "hold": true when it accuses a real person or business of
     something, else false, "status": "new"}
 3. If the tool is missing or the write fails, save the same list as src/westside/<date>.json, upload it with the
