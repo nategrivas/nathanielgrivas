@@ -225,3 +225,6 @@ Files: src/market/regions.json (how each region is queried), src/market/latest.j
 
 ## 3721 Evans is off the market (Dec 26, 2026)
 It came off the MLS on Dec 17, 2026. The site shows "Off market" with no price and no Compass link everywhere. Never write that it is for sale and never show $4.8M. When it relists, set EVANS at the top of PROPS in src/build.py to the new status and price, fix the Compass link, and rebuild.
+
+## links.html is edited by hand (Dec 26, 2026)
+The QR code page (/links) is NOT rebuilt by src/build.py. Whenever a listing changes status or price, edit links.html too: Active Listings holds only homes that are for sale, for lease or coming soon, and leased or sold homes move to Recent Transactions. Check it with: grep for the address and the price in links.html.
