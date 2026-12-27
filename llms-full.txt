@@ -288,6 +288,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [A sunny Sunday, a soaked New Year's and speed cameras start ticketing](https://www.nathanielgrivas.com/journal/2026-12-26) (2026-12-26): Deed alerts and a wider emergency rent cap arrive Jan. 1, Marina del Rey's fireworks go on rain or shine, and LA restaurants close out a rough year.
 - [A slide shuts PCH, LeBron wins in LA and a wet New Year's looms](https://www.nathanielgrivas.com/journal/2026-12-25) (2026-12-25): The Rams' playoff hopes fade in Seattle, the FAIR Plan gets harder to join, a county report tallies the fire toll and the state steps in at Chiquita Canyon.
 - [King tides for Christmas, LA's priciest sale of 2026 and Doncic sidelined](https://www.nathanielgrivas.com/journal/2026-12-24) (2026-12-24): A Laurel Way mansion closes at $50 million, the state fines 30 lenders over fire payouts, Kaiser nurses return and storms line up for New Year's week.
 - [A mild Christmas, a wet New Year's outlook and a Homekey audit](https://www.nathanielgrivas.com/journal/2026-12-23) (2026-12-23): The controller will inspect every Homekey site, LAPD drops most equipment stops, Erewhon sets its Palisades return and Google plans another Playa Vista building.
@@ -2531,6 +2532,22 @@ LA News
 
 Transit
 
+### LA's speed cameras start writing tickets, and PCH stays shut near Point Mugu
+
+The city's first 26 speed cameras switched from warnings to fines on Saturday: $50 for driving 11 to 15 mph over the limit, $100 for 16 to 25 over, $200 for 26 or more and $500 for 100 mph or faster, with no points on your license. Another 38 cameras are still in their 60-day warning period, and six new cameras on PCH in Malibu begin their own warning period on Jan. 1. Farther up the coast, PCH is still closed in both directions between Sycamore Canyon Road and Las Posas Road because rocks keep falling from the Christmas Eve slide, and Caltrans warns next week's rain could drag the closure out. Drivers headed to Oxnard or Ventura will need the 101 for now.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/los-angeles-speed-cameras-begin-citations/), [KTLA](https://ktla.com/news/local-news/active-landslide-keeps-pch-closed-indefinitely-near-malibu-as-storm-approaches/)
+
+Food
+
+### A hard year for LA restaurants ends with more goodbyes
+
+At least 300 restaurants closed in Los Angeles in 2026, according to a California Post count cited by FOX 11, with owners pointing to food, labor, rent and insurance costs. Café Habana in Malibu closed this month after 15 years as its lease ran out, citing rising rent along with fires, flooding and road closures, and Sky's Gourmet Tacos has shut its Pico Boulevard location after 34 years to focus on catering. Arts District bistro Camelia plans to serve its last meals on Jan. 10. On the other side of the ledger, The Infatuation counted more than 400 openings this year.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [FOX 11](https://www.foxla.com/news/la-restaurant-closures-2026), [FOX 11](https://www.foxla.com/news/cindy-crawford-rande-gerber-cafe-habana-malibu-closes), [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Transit
+
 ### A Christmas Eve landslide closes PCH near the county line, with no reopening date
 
 A cliff gave way onto Pacific Coast Highway around 10:50 p.m. Thursday just north of Sycamore Canyon Road, burying every lane near the LA-Ventura county line, and no one was hurt. Caltrans has closed the highway between Sycamore Canyon Road and Las Posas Road at Point Mugu. Crews had not started clearing as of Friday afternoon because the slope is still moving, so the closure has no end date, and Caltrans plans to recheck the site daily with next week's storm on the way. Anyone driving up the coast past Malibu will need another route for now, and Caltrans posts updates on its QuickMap site.
@@ -2544,22 +2561,6 @@ This weekend
 Macy Gray plays the Blue Note on Sunset in Hollywood on Saturday and Sunday, with shows at 7 and 9:30 p.m. Children's Book World on Pico hosts a free Kwanzaa celebration in story and song at 11:30 a.m. Sunday, and Malibu Lagoon has a free bird walk for young children and parents at 10 a.m. the same morning. Looking ahead, John Mulaney starts a four-night run at the Wiltern on Monday, and Christmas Carol Goes Wrong plays the Ahmanson through Jan. 10.
 
 [December 25, 2026](https://www.nathanielgrivas.com/journal/2026-12-25) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles), [MommyPoppins](https://mommypoppins.com/los-angeles-kids/christmas-hanukkah-weekend-things-to-do-in-los-angeles-zoo-lights-winter-wonderland)
-
-Transit
-
-### Slower speed limits are going up along PCH in Malibu
-
-Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [FOX 11](https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know), [Santa Monica Daily Press](https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/)
-
-Beaches
-
-### Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas
-
-That stretch of Malibu is closed to swimmers after about 4.79 million gallons of wastewater and stormwater were released into Malibu Lagoon from the Tapia reclamation plant in Calabasas. Long Beach also closed its swimming areas west of Belmont Pier after a separate spill, and every Ventura County beach is shut. No reopening date has been set, and forecasters warn of strong rip currents on LA County beaches through Saturday afternoon.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [LAist](https://laist.com/news/climate-environment/sewage-spills-close-some-socal-beaches-in-storms-aftermath), [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD)
 
 Questions
 
@@ -3180,6 +3181,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+New Year's Eve
+
+### Free ways to ring in 2027: Grand Park, Marina del Rey fireworks and free Metro
+
+Grand Park's NYELA runs from 8 p.m. to 1 a.m. Thursday with two music stages, food trucks and a midnight countdown projected on City Hall; it's free with an online RSVP, and the Music Center and Disney Hall garages charge a flat $10. On the Westside, Marina del Rey's free Glow Party at Burton Chace Park runs from 7 p.m. to midnight, followed by a 10-minute fireworks show off the south jetty at 11:59 p.m., rain or shine, with county lots charging $11 to $20. Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. Pack a rain jacket, since some of the week's heaviest rain could fall on Wednesday and Thursday.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Gloria Molina Grand Park](https://grandparkla.org/nyela), [LA County Beaches & Harbors](https://beaches.lacounty.gov/nye2025/), [NBC Los Angeles](https://www.nbclosangeles.com/news/local/la-metro-announces-free-fares-for-holiday-celebrations/3985900/)
+
 This week
 
 ### A rink in WeHo, boats in the Marina and Krampus in Los Feliz
@@ -3203,14 +3212,6 @@ This week
 Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
 
 [November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
-
-Weather
-
-### Record king tides and big surf hit the coast on Thanksgiving morning
-
-An extreme high tide of about 8 feet arrived Thursday morning, with a coastal flood advisory for the Malibu coast and LA County beaches through noon and a high surf warning until 9 p.m. Forecasters expect waves of roughly 6 to 11 feet with strong rip currents, and the LA Harbor tied its all-time high-water mark. If you're heading to the beach this weekend, check tide times before parking in beach lots and stay off the rocks and jetties.
-
-[November 26, 2026](https://www.nathanielgrivas.com/journal/2026-11-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu), [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice), [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Playa del Rey](https://www.nathanielgrivas.com/neighborhoods/playa-del-rey) · Sources: [ABC7 live updates](https://abc7.com/live-updates/king-tides-live-updates-socal-coastal-communities-brace-possible-record-breaking-high-surf-flooding-heres-timeline/20070299/), [Yahoo News / ABC7](https://www.yahoo.com/news/weather-news/articles/amtrak-pacific-surfliner-train-suspended-191750201.html)
 
 Questions
 
@@ -5970,6 +5971,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+This week
+
+### Rose Parade horses in Burbank and the last week of the pier's Swiss market
+
+Equestfest brings the Rose Parade's riding units to the Los Angeles Equestrian Center in Burbank on Tuesday from 10 a.m. to 3 p.m., with drill teams, trick roping and a chance to meet the riders; tickets are $26.50, and kids 5 and under get in free. The Swiss Winter Village on the Santa Monica Pier's Event Deck, with food chalets, a holiday market and an ice rink, closes for the season on Jan. 3. Timed adult tickets run $12.90 to $15.90, and food, drinks and shopping cost extra.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica) · Sources: [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/regal-rose-parade-horses-will-show-off-their-spectacular-stuff-at-equestfest/3985286/), [NBC Los Angeles](https://www.nbclosangeles.com/the-scene/santa-monica-pier-meets-the-alps-roam-a-holiday-style-swiss-winter-village/3970975/)
+
 Transit
 
 ### LAX's holiday rush peaks this week, and a Santa Monica ramp to PCH closes in January
@@ -5993,14 +6002,6 @@ Housing
 The Santa Monica City Council voted 7-0 for an overnight safe parking lot with about 20 spaces at the Arcadia Water Treatment Plant, 1228 S. Bundy Drive in Brentwood, to be run by Safe Parking LA. It also gave first approval to an ordinance that would bar living in a vehicle on public property outside that program, and leased a 31-room interim housing building on Halldale Avenue in Los Angeles. Both sites cost $1.575 million this fiscal year from Measure GS funds. Separately, Santa Monica Renter Aid reopens applications Jan. 11 to 29 for renters who are behind on rent and earn up to 120% of the area median income.
 
 [December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood) · Sources: [Santa Monica Daily Press](https://www.smdp.com/council-approves-safe-parking-lot-vehicle-living-ban-and-new-interim-housing-site/), [Santa Monica Daily Press](https://www.smdp.com/santa-monica-renter-aid-program-to-reopen-applications-jan-11/)
-
-This weekend
-
-### A digital art museum at Santa Monica Place, Ghibli double features and a Venice holiday pop-up
-
-Arte Museum opened its first California location Thursday on the third floor of Santa Monica Place, with 16 large-scale digital artworks across 48,000 square feet; weekday adult tickets start at $45, with $10 off for California residents. The Fine Arts Theatre in Beverly Hills is showing all 22 Studio Ghibli features as Friday-to-Sunday double features starting at 7 p.m., through Jan. 10. On Abbot Kinney, Albion Garden hosts a holiday pop-up with live music, local vendors and a raffle from 4 to 6 p.m. Sunday through Wednesday, at $12 a night.
-
-[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Santa Monica](https://www.nathanielgrivas.com/neighborhoods/santa-monica), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills), [Venice](https://www.nathanielgrivas.com/neighborhoods/venice) · Sources: [Santa Monica Daily Press](https://www.smdp.com/immersive-arte-museum-opens-first-california-location-thursday-in-santa-monica/), [Beverly Press](https://beverlypress.com/2026/12/fine-arts-theatre-celebrates-artistry-of-studio-ghibli/), [Santa Monica Daily Press](https://www.smdp.com/holiday-pop-up-party-at-albion-garden-to-feature-live-music-daily/)
 
 Questions
 
