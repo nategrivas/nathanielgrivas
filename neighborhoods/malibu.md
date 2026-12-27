@@ -681,6 +681,22 @@ LA News
 
 Transit
 
+### LA's speed cameras start writing tickets, and PCH stays shut near Point Mugu
+
+The city's first 26 speed cameras switched from warnings to fines on Saturday: $50 for driving 11 to 15 mph over the limit, $100 for 16 to 25 over, $200 for 26 or more and $500 for 100 mph or faster, with no points on your license. Another 38 cameras are still in their 60-day warning period, and six new cameras on PCH in Malibu begin their own warning period on Jan. 1. Farther up the coast, PCH is still closed in both directions between Sycamore Canyon Road and Las Posas Road because rocks keep falling from the Christmas Eve slide, and Caltrans warns next week's rain could drag the closure out. Drivers headed to Oxnard or Ventura will need the 101 for now.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/los-angeles-speed-cameras-begin-citations/), [KTLA](https://ktla.com/news/local-news/active-landslide-keeps-pch-closed-indefinitely-near-malibu-as-storm-approaches/)
+
+Food
+
+### A hard year for LA restaurants ends with more goodbyes
+
+At least 300 restaurants closed in Los Angeles in 2026, according to a California Post count cited by FOX 11, with owners pointing to food, labor, rent and insurance costs. Café Habana in Malibu closed this month after 15 years as its lease ran out, citing rising rent along with fires, flooding and road closures, and Sky's Gourmet Tacos has shut its Pico Boulevard location after 34 years to focus on catering. Arts District bistro Camelia plans to serve its last meals on Jan. 10. On the other side of the ledger, The Infatuation counted more than 400 openings this year.
+
+[December 26, 2026](https://www.nathanielgrivas.com/journal/2026-12-26) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [FOX 11](https://www.foxla.com/news/la-restaurant-closures-2026), [FOX 11](https://www.foxla.com/news/cindy-crawford-rande-gerber-cafe-habana-malibu-closes), [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Transit
+
 ### A Christmas Eve landslide closes PCH near the county line, with no reopening date
 
 A cliff gave way onto Pacific Coast Highway around 10:50 p.m. Thursday just north of Sycamore Canyon Road, burying every lane near the LA-Ventura county line, and no one was hurt. Caltrans has closed the highway between Sycamore Canyon Road and Las Posas Road at Point Mugu. Crews had not started clearing as of Friday afternoon because the slope is still moving, so the closure has no end date, and Caltrans plans to recheck the site daily with next week's storm on the way. Anyone driving up the coast past Malibu will need another route for now, and Caltrans posts updates on its QuickMap site.
@@ -694,22 +710,6 @@ This weekend
 Macy Gray plays the Blue Note on Sunset in Hollywood on Saturday and Sunday, with shows at 7 and 9:30 p.m. Children's Book World on Pico hosts a free Kwanzaa celebration in story and song at 11:30 a.m. Sunday, and Malibu Lagoon has a free bird walk for young children and parents at 10 a.m. the same morning. Looking ahead, John Mulaney starts a four-night run at the Wiltern on Monday, and Christmas Carol Goes Wrong plays the Ahmanson through Jan. 10.
 
 [December 25, 2026](https://www.nathanielgrivas.com/journal/2026-12-25) · Neighborhoods: [Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood), [Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills), [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles), [MommyPoppins](https://mommypoppins.com/los-angeles-kids/christmas-hanukkah-weekend-things-to-do-in-los-angeles-zoo-lights-winter-wonderland)
-
-Transit
-
-### Slower speed limits are going up along PCH in Malibu
-
-Caltrans is posting lower limits on Pacific Coast Highway through Malibu by the end of December. The limit drops 10 mph on three stretches: to 35 mph from Coastline Drive to John Tyler Drive, 40 mph from John Tyler to Trancas Canyon Road and 45 mph from Trancas to the Ventura County line, while the run from the McClure Tunnel to Coastline stays at 45. Malibu's speed cameras start sending warnings Jan. 1 to drivers going 11 mph or more over the limit, and fines of $50 to $500 begin March 3.
-
-[December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [FOX 11](https://www.foxla.com/news/new-lower-speed-limits-announced-pch-malibu-heres-what-know), [Santa Monica Daily Press](https://www.smdp.com/malibus-pch-speed-camera-warnings-to-begin-jan-1/)
-
-Beaches
-
-### Sewage spills close Malibu beaches from Leo Carrillo to Las Tunas
-
-That stretch of Malibu is closed to swimmers after about 4.79 million gallons of wastewater and stormwater were released into Malibu Lagoon from the Tapia reclamation plant in Calabasas. Long Beach also closed its swimming areas west of Belmont Pier after a separate spill, and every Ventura County beach is shut. No reopening date has been set, and forecasters warn of strong rip currents on LA County beaches through Saturday afternoon.
-
-[December 4, 2026](https://www.nathanielgrivas.com/journal/2026-12-04) · Neighborhoods: [Malibu](https://www.nathanielgrivas.com/neighborhoods/malibu) · Sources: [LAist](https://laist.com/news/climate-environment/sewage-spills-close-some-socal-beaches-in-storms-aftermath), [National Weather Service Los Angeles](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD)
 
 Questions
 
