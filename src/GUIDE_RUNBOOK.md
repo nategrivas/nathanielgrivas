@@ -237,8 +237,8 @@ Files: src/market/regions.json (how each region is queried), src/market/latest.j
 5. Append {"week", "rate", "regions"} to history.json (replace the entry if the week already exists).
 6. Build and publish per "Running it from a fresh session". Changed deploy files: market-temperature/, sitemap.xml, llms files. Upload src/market/*.json too.
 
-## 3721 Evans is off the market (Dec 26, 2026)
-It came off the MLS on Dec 17, 2026. The site shows "Off market" with no price and no Compass link everywhere. Never write that it is for sale and never show $4.8M. When it relists, set EVANS at the top of PROPS in src/build.py to the new status and price, fix the Compass link, and rebuild.
+## 3721 Evans is back on the site as "Featured" (Dec 26, 2026, Nate: "put it back on the website with the old price")
+It came off the MLS on Dec 17, 2026 and relists in January. The site shows it with its photos and $4,800,000, tagged "Featured", with one line: "Temporarily off the MLS. Ask Nathaniel about availability." Do not write "For sale" or "Active" on it until it is back on the MLS, or Nate says Or confirmed the seller OK'd public marketing. No Compass link until then (Compass shows the 2015 sale on that page). When it relists, set EVANS near the top of src/build.py to ("For sale", new price, new price), fix the Compass link, update its card in links.html, and rebuild.
 
 ## links.html is edited by hand (Dec 26, 2026)
 The QR code page (/links) is NOT rebuilt by src/build.py. Whenever a listing changes status or price, edit links.html too: Active Listings holds only homes that are for sale, for lease or coming soon, and leased or sold homes move to Recent Transactions. Check it with: grep for the address and the price in links.html.

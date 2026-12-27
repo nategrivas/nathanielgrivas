@@ -4,13 +4,15 @@ Source page: https://www.nathanielgrivas.com/listings
 
 # Listings
 
-Off market · Featured home
+Featured home
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
 Los Feliz · 8 beds · 10 baths · 4,989 sq ft · Two rooftop lounges
 
+$4,800,000
 
+Temporarily off the MLS. Ask Nathaniel about availability.
 
 [See the home](https://www.nathanielgrivas.com/homes/3721-evans) [3721evans.com ↗](https://3721evans.com/) [Ask about this home](https://www.nathanielgrivas.com/#contact)
 

@@ -40,7 +40,7 @@ Also featured
 
 ## [3721 Evans St W](https://www.nathanielgrivas.com/homes/3721-evans)
 
-[Off market 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
+[Featured · $4,800,000 3721 Evans St WA brand-new modern compound in Los Feliz: a five-bedroom main house and a three-bedroom ADU, each with its own rooftop lounge. Watch the film →](https://www.nathanielgrivas.com/homes/3721-evans)
 
 What you get
 

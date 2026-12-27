@@ -1,12 +1,16 @@
-# 3721 Evans St W, Los Feliz | Off market
+# 3721 Evans St W, Los Feliz | $4,800,000 | Nathaniel Grivas
 
 Source page: https://www.nathanielgrivas.com/homes/3721-evans
 
-Off market · Los Feliz
+Featured · Los Feliz
 
 # 3721 Evans St W
 
 Los Feliz, Los Angeles, CA 90027
+
+Listed at $4,800,000
+
+Temporarily off the MLS. Ask Nathaniel about availability.
 
 **8** Bedrooms
 

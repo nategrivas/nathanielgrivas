@@ -64,10 +64,13 @@ SAME_AS = [
     "https://www.google.com/search?kgmid=/g/11nr10vv1j",
 ]
 
-# 3721 Evans came off the MLS on Dec 17, 2026 at $4.8M. While it is off the market the site shows it as "Off market" with no price.
-# When it relists: set EVANS = ("For sale", "$X.XM", "$X,XXX,XXX") with the new price and rebuild. Never show the old $4.8M.
+# 3721 Evans came off the MLS on Dec 17, 2026 at $4.8M and relists in January.
+# Nate, Dec 26: "put it back on the website with the old price." So it is back everywhere with $4,800,000 as "Featured", plus one line that it is
+# temporarily off the MLS. It does not say "For sale" or "Active" until it is back on the MLS (or Or confirms the seller OK'd public marketing).
+# When it relists: set EVANS = ("For sale", "$X.XM", "$X,XXX,XXX") with the new price and rebuild. To hide the price again: ("Off market", NOP, NOP).
 NOP = "NOPRICEX"
-EVANS = ("Off market", NOP, NOP)
+EVANS = ("Featured", "$4.8M", "$4,800,000")
+EVANS_NOTE = "Temporarily off the MLS. Ask Nathaniel about availability." if EVANS[0] == "Featured" else ""
 
 PROPS = {
     "evans": dict(tag=EVANS[0], price=EVANS[1], addr="3721 Evans St", area="Los Feliz", spec="8 beds, 10 baths, 4,989 sq ft",
@@ -2565,7 +2568,7 @@ def page_featured(k):
     links = ""
     if f.get("site"):
         links += f'<a class="btn lux" href="{f["site"]}" rel="noopener">{f["site"].split("//")[1].strip("/")} &#8599;</a>'
-    if f["status"] != "Off market":
+    if f["status"] not in ("Off market", "Featured"):
         links += f'<a class="btn lux" href="{f["compass"]}" rel="noopener">View on Compass &#8599;</a>'
     gal = ""
     if k in GALLERIES:
@@ -2574,7 +2577,7 @@ def page_featured(k):
         all_ = "".join(f'<i data-full="/img/{gd}/{pid}.jpg" data-alt="{e(alt)}"></i>' for pid, alt in gp)
         gal = f'<section class="band lux-band"><div class="wrap"><div class="lux-head"><p class="kick">Gallery</p><h2>Inside {e(f["title"])}</h2></div><div class="hgal" data-gallery>{figs}<div hidden class="gall">{all_}</div></div></div></section>'
     done = f["status"] in ("Sold", "Leased")
-    cta_txt = ("Ask about this home" if f["status"] == "Off market" else "Schedule a showing") if not done else "Get a result like this"
+    cta_txt = ("Ask about this home" if f["status"] in ("Off market", "Featured") else "Schedule a showing") if not done else "Get a result like this"
     body = f"""{nav(path, "listings")}
 <main>
 <section class="home-top"><div class="wrap">
@@ -2585,7 +2588,7 @@ def page_featured(k):
 <p class="kick">{e(f["status"])} &middot; {e(f["where"].split(",")[0])}</p>
 <h1>{e(f["title"])}</h1>
 <p class="ht-where">{e(f["where"])}</p>
-<p class="ht-price">{"Sold for " if f["status"] == "Sold" else ("Leased at " if f["status"] == "Leased" else ("For lease at " if f["status"] == "For lease" else "Offered at "))}{e(f["price"])}</p>
+<p class="ht-price">{"Sold for " if f["status"] == "Sold" else ("Leased at " if f["status"] == "Leased" else ("For lease at " if f["status"] == "For lease" else ("Listed at " if f["status"] == "Featured" else "Offered at ")))}{e(f["price"])}</p>{f'<p class="ht-where">{e(EVANS_NOTE)}</p>' if k == "evans" and EVANS_NOTE else ""}
 <div class="ht-stats">{stats}</div>
 <p class="ht-line">{e(f["line"])}</p>
 <div class="lh-cta">{f'<a class="btn lux solid" href="#lead" data-tabgo="v">{cta_txt}</a>' if done else f'<button type="button" class="btn lux solid" data-msg>{cta_txt}</button>'}<a class="btn lux" href="tel:{TEL}">Call {PHONE}</a></div>
@@ -2606,7 +2609,7 @@ def page_featured(k):
            "address": {"@type": "PostalAddress", "streetAddress": f["title"], "addressLocality": "Los Angeles", "addressRegion": "CA", "postalCode": f["where"][-5:]},
            "numberOfRooms": f["stats"][0][0], "floorSize": {"@type": "QuantitativeValue", "value": f["stats"][2][0].replace(",", ""), "unitCode": "FTK"},
            "image": SITE + f["poster"], "description": f["line"]}
-    title = f'{f["title"]}, {f["where"].split(",")[0]} | {f["status"]} {f["price"]} | Nathaniel Grivas'
+    title = f'{f["title"]}, {f["where"].split(",")[0]} | {"" if f["status"] == "Featured" else f["status"] + " "}{f["price"]} | Nathaniel Grivas'
     return head(title, f["line"], path, ld(ld_) + ld(crumbs_ld([("Home", "/"), ("Listings", "/listings/"), (f["title"], path)])), og=f["poster"].replace("/img/", "")) + body
 
 
@@ -2767,10 +2770,10 @@ def lx_hero():
 <div class="wrap lx-hero-in">
 <div class="lx-top-row"><h1 class="lx-h1">Listings</h1></div>
 <div class="lx-hero-txt">
-<p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>{e(f["status"])} &middot; Featured home</p>
+<p class="lx-pill"><span class="lx-dot" aria-hidden="true"></span>{"Featured home" if f["status"] == "Featured" else e(f["status"]) + " &middot; Featured home"}</p>
 <h2><a href="{p['page']}">{e(f['title'])}</a></h2>
 <p class="lx-where">Los Feliz &middot; 8 beds &middot; 10 baths &middot; 4,989 sq ft &middot; Two rooftop lounges</p>
-<p class="lx-hprice">{f['price']}</p>
+<p class="lx-hprice">{f['price']}</p>{f'<p class="lx-where">{e(EVANS_NOTE)}</p>' if EVANS_NOTE else ""}
 <div class="lx-cta"><a class="btn lux solid" href="{p['page']}">See the home</a><a class="btn lux" href="{p['site']}" target="_blank" rel="noopener">3721evans.com &#8599;</a><a class="btn lux" href="/#contact" data-msg>{"Request a showing" if f["status"] == "For sale" else "Ask about this home"}</a></div>
 </div></div>
 <button type="button" class="film-snd lx-snd" aria-label="Turn sound on" aria-pressed="false"></button>
@@ -3703,7 +3706,7 @@ def search_index(posts):
         for pl in d["places"]:
             out.append({"t": pl["n"], "s": f"{G.CATS[pl['c'][0]][0]} \u00b7 {hn}", "u": f"/neighborhoods/{slug}/#eat",
                         "k": " ".join(G.CATS[c][0] + " " + G.CATS[c][1] for c in pl["c"] if c in G.CATS) + " " + hn + " " + (pl.get("a") or ""), "g": "Places"})
-    for k in ACTIVE + SOLD:
+    for k in (OFFM if EVANS_NOTE else []) + ACTIVE + SOLD:
         pr = PROPS[k]
         out.append({"t": pr["addr"], "s": f"{pr['tag']} \u00b7 {pr['price']} \u00b7 {pr['area']}", "u": pr.get("page") or pr["url"], "k": "listing home sold", "g": "Listings"})
     out = [{"t": "What's my home worth?", "s": "Free home valuation, within 24 hours", "u": VALUE_URL, "k": "sell selling value valuation worth price cma appraisal estimate", "g": "Start here"},
@@ -3723,7 +3726,7 @@ def home_md(posts):
         p_ = PROPS[k]
         extra = f" Property website: {p_['site']}" if p_.get("site") else ""
         what = f"represented {p_['rep'].lower()}" if p_.get("sold") else p_["spec"]
-        return f"- {p_['addr']}, {p_['area']}: {p_['tag']}, {p_['price']}{p_.get('per', '')}, {what}. Listing: {p_['url']}{extra}"
+        return f"- {p_['addr']}, {p_['area']}: {p_['tag']}, {p_['price']}{p_.get('per', '')}, {what}. {'Page: ' + SITE + p_['page'] if p_['tag'] == 'Featured' else 'Listing: ' + p_['url']}{extra}"
     out = [
         "# Nathaniel Grivas, West Los Angeles REALTOR®", "",
         f"Nathaniel Grivas is a REALTOR® (California DRE #{DRE}) with The Brodsky Group at Compass Beverly Hills, {ADDR}. "
@@ -3733,7 +3736,7 @@ def home_md(posts):
         "## Areas served", "", AREAS_LINE + " Neighborhoods: " + ", ".join(h["name"] for h in ORDER) + ".", "",
         "## How he helps", ""] + [f"- {t}: {d}" for _, t, d in HELP] + [
         "", "## Featured homes (with video tours)", ""] + [f"- [{FEATURED[k]['title']}, {FEATURED[k]['where']}]({SITE}{PROPS[k]['page']}): {FEATURED[k]['status']}, {FEATURED[k]['price']}. {FEATURED[k]['line']}" for k in ("evans", "fuller")] + [
-        "", "## Listings", "", "Available:", ""] + [line(k) for k in ACTIVE] + ["", "Sold and leased:", ""] + [line(k) for k in SOLD] + [
+        "", "## Listings", "", "Available:", ""] + [line(k) for k in ACTIVE] + (["", "Featured (temporarily off the MLS):", ""] + [line(k) for k in OFFM] if EVANS_NOTE else []) + ["", "Sold and leased:", ""] + [line(k) for k in SOLD] + [
         "", "## About", "",
         "Raised between New York and Seattle, Nathaniel studied Marketing and Business Law at Loyola Marymount University. "
         "He represents buyers, sellers, landlords and developers with The Brodsky Group at Compass Beverly Hills. "
