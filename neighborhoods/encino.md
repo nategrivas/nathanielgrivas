@@ -363,6 +363,10 @@ Sources for this history
 - [Office of Historic Preservation: Los Encinos](https://ohp.parks.ca.gov/ListedResources/Detail/689)
 - [Historical Marker Database: Encino Oak Tree](https://www.hmdb.org/m.asp?m=165309)
 
+**Selling an older house in Encino?** See what builders pay for the land, with the Encino zoning checked first.
+
+[Selling to a builder in Encino](https://www.nathanielgrivas.com/sell-to-a-builder/encino)
+
 Next door
 
 ## Neighborhoods nearby

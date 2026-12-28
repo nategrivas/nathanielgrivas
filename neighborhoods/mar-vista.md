@@ -557,6 +557,10 @@ Sources for this history
 - [LA City Planning: Palms-Mar Vista-Del Rey survey](https://planning.lacity.gov/odocument/d4cf3df4-94a5-47c7-b107-8a9c89d508e0/Group_3_Palms-Mar_Vista-Del_Rey_Survey_Report_Final.pdf)
 - [Wikipedia: Mar Vista](https://en.wikipedia.org/wiki/Mar_Vista,_Los_Angeles)
 
+**Selling an older house in Mar Vista?** See what builders pay for the land, with the Mar Vista zoning checked first.
+
+[Selling to a builder in Mar Vista](https://www.nathanielgrivas.com/sell-to-a-builder/mar-vista)
+
 Next door
 
 ## Neighborhoods nearby

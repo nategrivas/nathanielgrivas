@@ -14,6 +14,38 @@ Your property priced as land: lot size, zoning and ADU room, from what builders 
 
 [5.0 on Google](https://share.google/EwuPsirAOfl9Hvj1o) $100M+ in annual team sales Compass Beverly Hills
 
+By neighborhood
+
+## Selling to a builder, neighborhood by neighborhood
+
+###
+
+[Mar VistaR1 Variation Zone rules on post-war flat lots.](https://www.nathanielgrivas.com/sell-to-a-builder/mar-vista)
+
+###
+
+[Cheviot Hills1930s and 1940s houses on larger lots.](https://www.nathanielgrivas.com/sell-to-a-builder/cheviot-hills)
+
+###
+
+[Beverly GroveDuplexes and single-family streets with their own size limits.](https://www.nathanielgrivas.com/sell-to-a-builder/beverly-grove)
+
+###
+
+[Sherman OaksFlat lots north of Ventura, hillside rules south of it.](https://www.nathanielgrivas.com/sell-to-a-builder/sherman-oaks)
+
+###
+
+[EncinoLarge flat lots, hillside estates and the Mulholland plan.](https://www.nathanielgrivas.com/sell-to-a-builder/encino)
+
+###
+
+[VeniceSmall lots and Coastal Zone permits.](https://www.nathanielgrivas.com/sell-to-a-builder/venice)
+
+###
+
+[Pacific PalisadesFire lots: selling and rebuilding side by side.](https://www.nathanielgrivas.com/palisades-lot-value)
+
 How it works
 
 ## How it works

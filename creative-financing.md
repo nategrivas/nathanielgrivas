@@ -14,6 +14,10 @@ Seller financing, bank-statement and DSCR loans, and 1031 exchanges, structured 
 
 [5.0 on Google](https://share.google/EwuPsirAOfl9Hvj1o) $100M+ in annual team sales Compass Beverly Hills
 
+**Selling, and open to carrying the loan?** How owners carry the loan, how they are protected, and the terms to settle first.
+
+[Seller financing for owners](https://www.nathanielgrivas.com/sell-with-seller-financing)
+
 Track record
 
 ## Recent results

@@ -514,6 +514,10 @@ Sources for this history
 - [LAist: the Beverly Grove theme park](https://laist.com/news/entertainment/beverly-grove-park-disney)
 - [Los Angeles Theatres: Gilmore Drive-In](https://losangelestheatres.blogspot.com/2022/02/gilmore-drive-in.html)
 
+**Selling an older house in Beverly Grove?** See what builders pay for the land, with the Beverly Grove zoning checked first.
+
+[Selling to a builder in Beverly Grove](https://www.nathanielgrivas.com/sell-to-a-builder/beverly-grove)
+
 Next door
 
 ## Neighborhoods nearby

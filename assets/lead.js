@@ -175,6 +175,37 @@
       after: 'A few more so only homes that fit come through. All optional:',
       end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}. You're on the list.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
     },
+    sfin: {
+      kind: 'Seller financing owner', addr: true,
+      steps: [
+        { k: 'address', t: 'text', q: "What's the address of the home?", sub: 'Start typing and pick it from the list. The county record fills in the rest.', ph: 'Street address, city or ZIP', req: true, unit: true },
+        { k: 'record', t: 'record', q: "Here's what LA County has on file", sub: 'Confirm it or fix what is off.', when: (A) => !!A._rec },
+        { k: 'owe', t: 'one', q: 'How much do you still owe on it?', o: ['Nothing, it is paid off', 'Under a quarter of its value', 'A quarter to half', 'More than half', 'Not sure'] },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel send your options?', sub: 'Seller financing terms for your home, side by side with an all-cash sale. Free.', btn: 'Show me my options' },
+        { k: 'goal', t: 'one', post: true, q: 'What matters most to you?', o: ['Monthly income', 'Spreading out taxes', 'A faster sale', 'The highest price', 'Not sure yet'] },
+        { k: 'timing', t: 'one', post: true, q: 'When might you sell?', o: WHEN.map((w) => w[1]) },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'A tenant, a trust, more than one owner, terms you have in mind.' },
+      ],
+      subject: (A) => 'Seller financing owner: ' + (A.address || 'no address'),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel is working up seller financing terms for <b>${esc(A.address)}</b>. Expect to hear from him today.</p>`,
+      after: 'A few more taps help him shape the terms. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>Want to talk it through? Call or text Nathaniel anytime.</p>`,
+    },
+    prefc: {
+      kind: 'Pre-foreclosure owner', addr: true,
+      steps: [
+        { k: 'address', t: 'text', q: "What's the address of the home?", sub: 'Start typing and pick it from the list. Everything you share stays private.', ph: 'Street address, city or ZIP', req: true, unit: true },
+        { k: 'stage', t: 'one', q: 'Where do things stand?', o: ['Behind on payments, no notice yet', 'I got a Notice of Default', 'A sale date is set', 'Helping a family member', 'Not sure'] },
+        { k: 'contact', t: 'contact', q: 'Where should Nathaniel reach you?', sub: 'A confidential call, your value and your timeline. Nothing to pay up front.', btn: 'Get my options' },
+        { k: 'date', t: 'one', post: true, q: 'If a sale date is set, how soon is it?', o: ['Under 30 days', '30 to 60 days', 'More than 60 days', 'No date yet', 'Not sure'] },
+        { k: 'occupancy', t: 'one', post: true, q: 'Who lives there now?', o: ['I do', 'A family member', 'A tenant', 'No one, it is vacant'] },
+        { k: 'notes', t: 'area', post: true, q: 'Anything else Nathaniel should know?', ph: 'Your lender, an attorney involved, other liens, what you hope happens.' },
+      ],
+      subject: (A) => 'Pre-foreclosure owner: ' + (A.address || 'no address'),
+      done: (A, first) => `<p class="lf-kick">Request received</p><h3>Got it, ${esc(first)}.</h3><p>Nathaniel will call you today about <b>${esc(A.address)}</b>. Everything stays between you and him.</p>`,
+      after: 'A few more taps help him plan your timeline. All optional:',
+      end: (A, first) => `<p class="lf-kick">All set</p><h3>Thanks, ${esc(first)}.</h3><p>If your sale date is close, call or text Nathaniel now so no time is lost.</p>`,
+    },
     creative: {
       kind: 'Creative financing buyer',
       steps: [

@@ -405,6 +405,10 @@ Sources
 
 - [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Cheviot+Hills+Los+Angeles+CA)
 
+**Selling an older house in Cheviot Hills & Rancho Park?** See what builders pay for the land, with the Cheviot Hills & Rancho Park zoning checked first.
+
+[Selling to a builder in Cheviot Hills & Rancho Park](https://www.nathanielgrivas.com/sell-to-a-builder/cheviot-hills)
+
 Next door
 
 ## Neighborhoods nearby

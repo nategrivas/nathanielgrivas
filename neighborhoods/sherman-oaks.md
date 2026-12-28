@@ -385,6 +385,10 @@ Sources for this history
 - [The Sherman Library and Gardens: Moses Sherman](https://thesherman.org/?p=48)
 - [Water and Power Associates: early views of the Valley](https://waterandpower.org/museum/Early_Views_of_the_San_Fernando_Valley_5_of_10.html)
 
+**Selling an older house in Sherman Oaks?** See what builders pay for the land, with the Sherman Oaks zoning checked first.
+
+[Selling to a builder in Sherman Oaks](https://www.nathanielgrivas.com/sell-to-a-builder/sherman-oaks)
+
 Next door
 
 ## Neighborhoods nearby

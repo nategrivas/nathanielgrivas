@@ -270,7 +270,7 @@ def nav(path, active, over=False):
 
 MENU = [
     ("Buy", "/buy/", [("Find a home", "/buy/", "buy"), ("Listings", "/listings/", "listings"), ("Lease a home", "/lease/", "rent")]),
-    ("Sell", "/home-value/", [("What's my home worth?", "/home-value/", "value"), ("Market Temperature", "/market-temperature/", "market")]),
+    ("Sell", "/home-value/", [("What's my home worth?", "/home-value/", "value"), ("Seller financing", "/sell-with-seller-financing/", "split"), ("Sell to a builder", "/sell-to-a-builder/", "build"), ("Market Temperature", "/market-temperature/", "market")]),
     ("LA News", "/news/", None),
     ("Local LA", "/neighborhoods/", [("Neighborhoods &amp; map", "/neighborhoods/", "explore"), ("Free tools", "/tools/", "tools"), ("Moving to Los Angeles", "/moving-to-los-angeles/", "guide")]),
     ("About", "/about/", None),
@@ -302,12 +302,12 @@ def foot(path, scripts=(), active=""):
     extra = "".join(f'<script src="/assets/{s_}" defer></script>' for s_ in scripts)
     def cur(k):
         return ' aria-current="page"' if k == active else ""
-    strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
+    strip = "" if (path in ("/", "/listings/", "/about/", "/buy/", "/lease/", "/home-value/", "/moving-to-los-angeles/", "/sell-with-seller-financing/", "/sell-before-foreclosure/") or path.startswith("/homes/") or path.startswith("/neighborhoods/") or path == "/tools/neighborhood-quiz/") else featured_strip()
     news = "" if (path == "/" or path.startswith(("/news", "/journal"))) else zipper("/news/", quiet=True)
     def col(t, links):
         return f'<div><h4>{t}</h4><ul>' + "".join(f'<li><a href="{h}">{n}</a></li>' for n, h in links) + '</ul></div>'
     cols4 = (col("Buy", [("Find a home", "/buy/"), ("Listings", "/listings/"), ("Lease a home", "/lease/")])
-             + col("Sell", [("What's my home worth?", "/home-value/"), ("Market Temperature", "/market-temperature/")])
+             + col("Sell", [("What's my home worth?", "/home-value/"), ("Seller financing", "/sell-with-seller-financing/"), ("Sell to a builder", "/sell-to-a-builder/"), ("Selling before foreclosure", "/sell-before-foreclosure/"), ("West LA agent", "/west-los-angeles-real-estate-agent/"), ("Market Temperature", "/market-temperature/")])
              + col("Local LA", [("LA News", "/news/"), ("Neighborhoods &amp; map", "/neighborhoods/"), ("Free tools", "/tools/"), ("Moving to Los Angeles", "/moving-to-los-angeles/")])
              + col("Nathaniel", [("About", "/about/"), ("Google reviews", GBP_URL), ("The Brodsky Group", BG), ("Compass profile", CO_URL), ("Privacy", "/privacy/")]))
     return f"""{strip}{news}<footer class="foot"><div class="wrap">
@@ -1444,6 +1444,7 @@ def page_hood(h, posts):
 {"" if first else hist_html}
 {gal}
 {deals_html}
+{builder_strip(h["slug"], n)}
 <section class="band" id="nearby"><div class="wrap">
 <div class="sec-head"><div><p class="kick">Next door</p><h2>Neighborhoods nearby</h2></div><a href="/neighborhoods/">All 40 neighborhoods &rarr;</a></div>
 <div class="tilerow">{near}</div>
@@ -2378,6 +2379,14 @@ AD_LPS = {
              ("How does Nathaniel reach the builders?", "He markets the property to builders and developers directly as a land play, alongside The Brodsky Group's buyer network at Compass. On 18748 Lanark St in Reseda, that brought 7 offers in 9 days and a sale 15.6% over asking."),
              ("Does it cost anything to get my lot value?", "No. The lot value is free, with no obligation to list.")],
         faq_t="Selling to a builder",
+        links_k="By neighborhood", links_h="Selling to a builder, neighborhood by neighborhood",
+        links=[("home", "Mar Vista", "R1 Variation Zone rules on post-war flat lots.", "/sell-to-a-builder/mar-vista/"),
+               ("home", "Cheviot Hills", "1930s and 1940s houses on larger lots.", "/sell-to-a-builder/cheviot-hills/"),
+               ("split", "Beverly Grove", "Duplexes and single-family streets with their own size limits.", "/sell-to-a-builder/beverly-grove/"),
+               ("build", "Sherman Oaks", "Flat lots north of Ventura, hillside rules south of it.", "/sell-to-a-builder/sherman-oaks/"),
+               ("build", "Encino", "Large flat lots, hillside estates and the Mulholland plan.", "/sell-to-a-builder/encino/"),
+               ("map", "Venice", "Small lots and Coastal Zone permits.", "/sell-to-a-builder/venice/"),
+               ("map", "Pacific Palisades", "Fire lots: selling and rebuilding side by side.", "/palisades-lot-value/")],
         title="Sell Your Lot or Teardown to a Builder in Los Angeles",
         desc="Find out what your lot or teardown is worth to a builder. Priced as land from recent builder sales, with zoning and ADU room checked. Free, within 24 hours."),
     "/inherited-home/": dict(
@@ -2444,6 +2453,7 @@ AD_LPS = {
              ("I'm self-employed. Can I still buy?", "Yes. Nathaniel works with lenders who qualify you on bank statements instead of tax returns."),
              ("How does a 1031 exchange work?", "You sell an investment property and buy another, deferring the capital gains tax. You have 45 days to identify the replacement and 180 days to close. Nathaniel works with your qualified intermediary to hit both dates.")],
         faq_t="Creative financing questions",
+        strip=("Selling, and open to carrying the loan?", "How owners carry the loan, how they are protected, and the terms to settle first.", "Seller financing for owners", "/sell-with-seller-financing/"),
         title="Seller Financing Homes in Los Angeles | Nathaniel Grivas",
         desc="Buy in Los Angeles with seller financing, bank-statement or DSCR loans, or a 1031 exchange. Nathaniel Grivas closed a $3.275M Fairfax home on seller financing."),
     "/invest/": dict(
@@ -2494,9 +2504,294 @@ def page_adlp(path):
     if c.get("film"):
         after = film_band("Watch a launch", "How a listing is launched", "3721 Evans St W in Los Feliz, launched with a film, photography and a broker's preview.") + after
     if c.get("links"):
-        after = links_band("Plan the move", "Everything to pick your spot", c["links"]) + after
+        after = links_band(c.get("links_k", "Plan the move"), c.get("links_h", "Everything to pick your spot"), c["links"]) + after
+    if c.get("strip"):
+        after = after + link_strip(*c["strip"])
     return lp2(path, c["active"], c["kick"], c["h1"], c["lede"], c["checks"], c["flow"], c["faq"], c["faq_t"], c["title"], c["desc"],
                after_hero=after, proof=c.get("proof", ()), end_btn=c["end_btn"])
+
+
+# ---------------------------------------------------------------- hire-intent pages (Dec 27, 2026)
+# Pages for owners ready to act: seller financing, selling before foreclosure, West LA, and teardowns by neighborhood.
+# Every fact on these pages is sourced; the sources sit at the foot of each article band.
+def art_band(kick, heading, html, sources=()):
+    src = ""
+    if sources:
+        src = '<p class="muted art-src">Sources: ' + ", ".join(f'<a href="{u}" rel="noopener" target="_blank">{e(t)}</a>' for t, u in sources) + "</p>"
+    return (f'<section class="band article lp-art"><div class="wrap narrow"><p class="kick">{e(kick)}</p><h2 class="h2">{e(heading)}</h2>'
+            f'<div class="body">{html}{src}</div></div></section>')
+
+
+ULA_LINE = ("The City of Los Angeles charges a 0.45% transfer tax on every sale, and LA County adds 0.11%. Measure ULA adds 4% of the full price on sales above $5.4 million "
+            "and 5.5% at $10.9 million and up, for sales closing July 1, 2026 or later. The thresholds adjust every July 1.")
+SRC_ZIMAS = ("ZIMAS parcel map", "https://zimas.lacity.org/")
+SRC_R1V = ("LA Conservancy on the 2017 R1 Variation Zones", "https://www.laconservancy.org/recode-r1-single-family-variation-zones")
+SRC_SFR = ("LA City Planning single-family rules Q&amp;A", "https://planning.lacity.gov/ordinances/docs/R1VariationZones/FinalQA.pdf")
+SRC_MULH = ("Mulholland Scenic Parkway Specific Plan handout", "https://planning.lacity.gov/odocument/8c9e8eee-f31a-471f-a04c-ac4fe587efcc/CP13-3618_Mulholland_SP_General_Information_Handout.pdf")
+
+BUILDER_HOW = [("Send the address", "The county record fills in lot size and zoning."),
+               ("He prices it as land", "From what builders paid for similar lots nearby, and what the zoning lets them build."),
+               ("You get a number and a buyer list", "Your lot value, what you would keep, and the builders likely to pay most. Within 24 hours.")]
+
+# slug -> (name, lede, [article sections as (heading, html)], [(link text, href)], [faq], sources)
+TEARDOWNS = {
+    "mar-vista": ("Mar Vista",
+        "Post-war houses on flat lots, an R1 Variation Zone and a steady stream of new builds. Find out what your Mar Vista lot is worth as land. Free, within 24 hours.",
+        [("What builders look for in Mar Vista",
+          "<p>Most of Mar Vista is post-war single-family houses on lots of about 5,000 to 7,000 square feet, with remodels, new builds and ADUs mixed in. South of Venice Boulevard the lots run smaller and new builds are common. "
+          "A builder pricing a Mar Vista lot looks at its width and depth, whether it is flat, how quiet the street is, and how much house and ADU space the zoning allows.</p>"),
+         ("The rules that decide what can be built",
+          "<p>Mar Vista was one of the neighborhoods rezoned in March 2017 to an R1 Variation Zone. These zones set tighter, more detailed limits on bulk, lot coverage and height than standard R1, "
+          "on top of the citywide single-family rules that took effect the same month. A builder prices the house it can build, so the exact zone on your parcel matters, and two lots of the same size can price differently.</p>"
+          "<p>California law also allows an ADU on most single-family lots, and builders often count that space when they run their numbers. Nathaniel checks your parcel's zone on the city's ZIMAS map before he prices anything.</p>")],
+        [("The Mar Vista neighborhood guide", "/neighborhoods/mar-vista/"), ("Mar Vista vs Palms", "/compare/mar-vista-vs-palms/"), ("Mar Vista vs Venice", "/compare/mar-vista-vs-venice/")],
+        [("What does Mar Vista's R1 Variation Zone mean for selling to a builder?", "It sets how large and how bulky a new house can be on your lot. Builders price the house they can build, so the zone is one of the first things Nathaniel checks."),
+         ("Can a builder add an ADU on a Mar Vista lot?", "On most single-family lots, yes. California law allows ADUs on single-family lots, and that extra space often adds to what a builder will pay. The details depend on the lot, so he checks yours."),
+         ("Do I have to fix up the house before selling?", "No. Builders buy as is, and the house is usually coming down."),
+         ("Is the lot value free?", "Yes. It is free, with no obligation to list.")],
+        (SRC_R1V, SRC_SFR, SRC_ZIMAS)),
+    "cheviot-hills": ("Cheviot Hills",
+        "1930s and 1940s houses on larger lots, next to Century City. Find out what your Cheviot Hills or Rancho Park lot is worth as land. Free, within 24 hours.",
+        [("What builders look for in Cheviot Hills",
+          "<p>Cheviot Hills is curving streets of 1930s and 1940s traditional homes on larger lots and rolling terrain, next to Hillcrest Country Club. Rancho Park, next door, has smaller homes. "
+          "Both see steady teardown and new-build activity, because a larger lot this close to Century City gives a builder room for a big new house.</p>"),
+         ("The rules that decide what can be built",
+          "<p>Single-family lots here follow the citywide limits on house size that took effect in March 2017. They cap residential floor area, and adding another 10% on a lot outside a Hillside Area now takes a public hearing. "
+          "A lot on a steeper street may sit in a designated Hillside Area, where the Baseline Hillside Ordinance sets its own limits on size, height and grading. Beverlywood, next door, has its own R1 Variation Zone, so a lot near the edge gets a careful look.</p>"
+          "<p>Nathaniel pulls your parcel's exact zone and any overlay from the city's ZIMAS map before he prices the lot.</p>")],
+        [("The Cheviot Hills and Rancho Park guide", "/neighborhoods/cheviot-hills/"), ("Cheviot Hills vs Palms", "/compare/cheviot-hills-vs-palms/"), ("Century City vs Cheviot Hills", "/compare/century-city-vs-cheviot-hills/"), ("Cheviot Hills vs Culver City", "/compare/cheviot-hills-vs-culver-city/")],
+        [("Is my Cheviot Hills house worth more as a teardown?", "Sometimes. When the house is small or dated for its lot, a builder may pay more for the land than a buyer would pay for the house. Nathaniel prices it both ways so you can compare."),
+         ("Does a sloped lot change what a builder pays?", "It can. Slope adds foundation and grading cost, and a lot in a Hillside Area has different size limits. A flat, wide lot is simpler to build on."),
+         ("Do I have to fix up the house before selling?", "No. Builders buy as is."),
+         ("Is the lot value free?", "Yes. It is free, with no obligation to list.")],
+        (SRC_SFR, SRC_R1V, SRC_ZIMAS)),
+    "beverly-grove": ("Beverly Grove",
+        "Spanish duplexes and single-family streets near Third Street and the Beverly Center. Find out what your Beverly Grove property is worth to a builder. Free, within 24 hours.",
+        [("What builders look for in Beverly Grove",
+          "<p>Beverly Grove is a mix of Spanish-style duplexes and single-family streets, close to Third Street, the Beverly Center and Cedars-Sinai. "
+          "What a builder pays for an older house or duplex here depends on what can replace it: a new single-family home, or more units where the zoning allows.</p>"),
+         ("The rules that decide what can be built",
+          "<p>Beverly Grove's single-family streets have carried their own limits on house size for years. Parts of the neighborhood sit in the Beverly Grove Residential Floor Area District, "
+          "and North Beverly Grove was rezoned in March 2017 to an R1 Variation Zone, which sets detailed limits on bulk, lot coverage and height.</p>"
+          "<p>Duplexes follow different zoning. If a duplex is a rent-stabilized building with tenants, taking it off the rental market goes through the city's Ellis Act process, including relocation payments to tenants, "
+          "and a builder will price that cost and time into the offer.</p>")],
+        [("The Beverly Grove neighborhood guide", "/neighborhoods/beverly-grove/"), ("Beverly Grove vs Fairfax", "/compare/beverly-grove-vs-fairfax/"), ("Beverly Grove vs West Hollywood", "/compare/beverly-grove-vs-west-hollywood/")],
+        [("Can I sell a Beverly Grove duplex to a builder?", "Yes. The zoning and whether tenants live there decide what a builder will pay, so Nathaniel checks both before he prices it."),
+         ("What if tenants live in the duplex?", "Tenants in a rent-stabilized building have strong protections in the City of Los Angeles. Nathaniel lays out a sale with tenants in place next to a vacant sale, and a landlord-tenant attorney should confirm the tenant steps."),
+         ("Do I have to fix anything before selling?", "No. Builders buy as is."),
+         ("Is the value free?", "Yes. It is free, with no obligation to list.")],
+        (("LA City Planning staff report on the Beverly Grove floor area district", "https://planning.lacity.gov/StaffRpt/InitialRpts/CPC-2017-4556.PDF"), SRC_R1V, SRC_ZIMAS)),
+    "sherman-oaks": ("Sherman Oaks",
+        "Flat lots north of Ventura and hillside lots south of it, with very different rules. Find out what your Sherman Oaks lot is worth to a builder. Free, within 24 hours.",
+        [("Two kinds of lots",
+          "<p>North of Ventura Boulevard, Sherman Oaks is mostly ranch homes on flat lots, along with condos and apartments. South of Ventura the land rises into the hills, with larger homes and views. "
+          "Hillside land makes up about half of the Sherman Oaks, Studio City, Toluca Lake and Cahuenga Pass planning area, and the rules change when a lot crosses into it.</p>"),
+         ("The rules that decide what can be built",
+          "<p>A flat lot north of Ventura follows the citywide single-family rules, which usually means a simpler permit path. A lot in a designated Hillside Area falls under the Baseline Hillside Ordinance, "
+          "which sets limits on house size, height and grading, and the city is folding those rules into the base zoning as part of the Southeast Valley community plan update. "
+          "Lots near Mulholland Drive can also fall inside the Mulholland Scenic Parkway Specific Plan, where a project that adds more than 900 square feet goes to a design review board.</p>"
+          "<p>Slope, street width and these reviews add time and cost for a builder, so two lots of the same size can sell for very different prices.</p>")],
+        [("The Sherman Oaks neighborhood guide", "/neighborhoods/sherman-oaks/"), ("Encino vs Sherman Oaks", "/compare/encino-vs-sherman-oaks/"), ("Sherman Oaks vs Studio City", "/compare/sherman-oaks-vs-studio-city/")],
+        [("Is my Sherman Oaks lot in a Hillside Area?", "The city's ZIMAS map shows it parcel by parcel. Nathaniel checks it, along with the Mulholland plan boundary, before he prices the lot."),
+         ("Do builders prefer flat lots?", "Flat lots are usually faster and cheaper to build on, so they draw the widest group of builders. Hillside lots with views draw a smaller group that weighs the view against the extra work."),
+         ("Do I have to fix up the house before selling?", "No. Builders buy as is."),
+         ("Is the lot value free?", "Yes. It is free, with no obligation to list.")],
+        (("LA City Planning, hillsides in the Southeast Valley", "https://planning.lacity.gov/odocument/8b79dab6-b8d9-4a1d-bc47-25f1f0452c1b/Hillside_Handout_Formatted.pdf"), SRC_MULH, SRC_ZIMAS)),
+    "encino": ("Encino",
+        "Large flat lots in Amestoy Estates and the Encino flats, hillside estates south of Ventura. Find out what your Encino lot is worth to a builder. Free, within 24 hours.",
+        [("What builders look for in Encino",
+          "<p>Amestoy Estates, north of the freeway, and the flats on Encino's west side are single-family streets on large flat lots. South of Ventura in 91436, the land rises into larger homes and estates, some gated. "
+          "North of Ventura, much of the housing is condos. A large flat lot gives a builder room for a big new house with a yard and a pool, and that is what builders pay for.</p>"),
+         ("The rules that decide what can be built",
+          "<p>More than half of the Encino-Tarzana planning area is hillside, most of it south of Ventura Boulevard. Lots there fall under the Baseline Hillside Ordinance's limits on size, height and grading, "
+          "and lots near Mulholland Drive can fall inside the Mulholland Scenic Parkway Specific Plan, which sends larger projects to a design review board. The flats follow the citywide single-family rules.</p>"
+          "<p>Nathaniel checks your parcel on the city's ZIMAS map for the zone, any hillside designation and the Mulholland boundary before he prices the lot.</p>")],
+        [("The Encino neighborhood guide", "/neighborhoods/encino/"), ("Encino vs Sherman Oaks", "/compare/encino-vs-sherman-oaks/"), ("Encino vs Tarzana", "/compare/encino-vs-tarzana/")],
+        [("Which Encino lots do builders want most?", "Large flat lots on quiet streets draw the most builders, because they are the simplest to build on. Hillside lots with views draw a smaller group that weighs the view against the extra cost."),
+         ("Do I need plans or permits before I sell?", "No. Most builders want to design their own house. Plans or permits already approved can help, and Nathaniel will tell you if they add to the price."),
+         ("Do I have to fix up the house before selling?", "No. Builders buy as is."),
+         ("Is the lot value free?", "Yes. It is free, with no obligation to list.")],
+        (("LA City Planning, hillsides in the Southwest Valley", "https://planning.lacity.gov/odocument/e74929c3-cf44-4559-be4e-fdaaf7fedc05/Hillsides_in_the_Southwest_Valley.pdf"), SRC_MULH, SRC_ZIMAS)),
+    "venice": ("Venice",
+        "Small lots, pedestrian streets and the Coastal Zone. Find out what your Venice lot is worth to a builder, with the coastal rules checked first. Free, within 24 hours.",
+        [("What builders look for in Venice",
+          "<p>Venice is small lots, pedestrian-only streets where homes face a path, and 1920s cottages next to architect-built modern homes. North Venice between Main and Sixth has small lots near Rose Avenue, "
+          "and Penmar, east of Lincoln, has larger lots. Builders here weigh lot size against how long the approvals will take.</p>"),
+         ("The rules that decide what can be built",
+          "<p>Venice sits in the California Coastal Zone, so a new house needs a Coastal Development Permit on top of regular city permits. The Venice Coastal Zone Specific Plan sets height, density and setbacks by subarea, "
+          "with lower height limits along some pedestrian streets. Demolishing a home in the Coastal Zone also brings a Mello Act review, and parts of Venice need a permit from the Coastal Commission as well as the city.</p>"
+          "<p>Because approvals take longer here, a lot with a Coastal Development Permit already approved can be more attractive to a builder, since it saves them time.</p>")],
+        [("The Venice neighborhood guide", "/neighborhoods/venice/"), ("Mar Vista vs Venice", "/compare/mar-vista-vs-venice/"), ("Santa Monica vs Venice", "/compare/santa-monica-vs-venice/")],
+        [("Do I need a Coastal Development Permit to sell my Venice lot?", "No. The permit is for building, not selling. A permit or plans already approved can make the lot more attractive to a builder, and Nathaniel will tell you if they add to the price."),
+         ("Which subarea is my lot in?", "The city's ZIMAS map shows the Specific Plan subarea for each parcel. The subarea sets the height and density a builder can work with, so Nathaniel checks it first."),
+         ("Do I have to fix up the house before selling?", "No. Builders buy as is."),
+         ("Is the lot value free?", "Yes. It is free, with no obligation to list.")],
+        (("LA City Planning, Venice Coastal Zone Specific Plan", "https://planning.lacity.gov/plans-policies/overlays/venice-coastal-zone"), SRC_ZIMAS)),
+}
+
+TEARDOWN_ICON = {"mar-vista": "home", "cheviot-hills": "home", "beverly-grove": "split", "sherman-oaks": "build", "encino": "build", "venice": "map"}
+
+
+def teardown_lp(slug):
+    n, lede, secs, links, faq, srcs = TEARDOWNS[slug]
+    html = "".join(f"<h3>{e(h)}</h3>{b}" for h, b in secs)
+    html += f"<h3>Taxes at the sale</h3><p>{e(n)} is in the City of Los Angeles. {ULA_LINE} On a lot priced near a threshold, read the price and the tax together. <a href=\"/tools/transfer-tax/los-angeles/\">Run the numbers for your sale</a>.</p>"
+    html += "<h3>More on " + e(n) + "</h3><ul>" + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for t, h in links) + '<li><a href="/sell-to-a-builder/">Selling to a builder anywhere in LA</a></li></ul>'
+    return dict(active="value", flow="lot", kick=f"Sell to a builder · {n}", h1=f"Selling a teardown in {n}", lede=lede,
+                checks=["Priced as land, from recent builder purchases", "Your parcel's exact zone checked", "Marketed to the builders who pay the most"],
+                proof=("lanark",), end_btn="Get my lot value", how=BUILDER_HOW,
+                mid=art_band(n, f"Selling an older house or lot in {n}", html, srcs),
+                faq=faq, faq_t=f"Selling to a builder in {n}",
+                title=f"Sell Your Teardown or Lot in {n} to a Builder",
+                desc=f"What is your {n} lot or teardown worth to a builder? The zoning rules in {n}, what builders look for, and taxes at the sale. Free lot value within 24 hours.")
+
+
+SF_HTML = (
+    "<h3>When carrying the loan makes sense</h3><ul>"
+    "<li><b>You own the home free and clear, or owe little on it.</b> Most mortgages have to be paid off when the home sells, so the buyer's down payment needs to cover any payoff. The less you owe, the more room there is to carry.</li>"
+    "<li><b>You want income over time.</b> Instead of one lump sum, you collect a monthly payment with interest until the loan is paid off or the balloon comes due.</li>"
+    "<li><b>You want a wider pool of buyers.</b> Good terms bring in investors and self-employed buyers who would rather pay a seller than a bank.</li>"
+    "<li><b>You want to spread out the taxable gain.</b> On an installment sale, the IRS generally has you report the gain as payments come in rather than all in the year of sale. Confirm it with your CPA.</li></ul>"
+    "<h3>How the seller is protected</h3>"
+    "<p>The seller's loan is secured by a recorded first trust deed, with title insurance and hazard insurance protecting their position. No other loan goes ahead of it without the seller's written consent, and the buyer puts real money down at closing.</p>"
+    "<p>When an agent arranges the financing on a one-to-four unit home, California requires a written seller financing disclosure that the buyer and seller both review and sign, covering the loan terms and the buyer's credit information. "
+    "Many sellers also hire a loan servicing company to collect the payments and keep the records.</p>"
+    "<h3>A real example: 616 N Fuller Ave</h3>"
+    "<p>In October 2026 Nathaniel closed 616 N Fuller Ave in Fairfax at $3,275,000 on seller financing, representing both the sellers and the buyer. The terms were 15% down, 0% interest in years 1 to 3, then 5% in years 4 and 5, "
+    "$30,000 a month, and a 5-year term. <a href=\"/homes/616-fuller/\">See how the deal came together</a>.</p>"
+    "<h3>What to settle before you agree</h3><ul>"
+    "<li>Price and down payment.</li>"
+    "<li>The interest rate. A zero or very low rate can trigger the IRS imputed interest rules, so your CPA should review it.</li>"
+    "<li>The monthly payment, the term and the balloon date.</li>"
+    "<li>Who pays property taxes and insurance, and the late fees.</li>"
+    "<li>Who collects the payments.</li>"
+    "<li>Federal lending rules can apply depending on how many homes you finance and the loan terms, so have your attorney review the note.</li></ul>"
+    "<p>Nathaniel is not an attorney or a tax advisor. He structures and negotiates the deal and works alongside yours.</p>")
+
+PF_HTML = (
+    "<h3>How the timeline works in California</h3>"
+    "<p>Most California home foreclosures happen outside of court, through a trustee sale. The steps run on a set clock:</p><ul>"
+    "<li><b>Notice of Default.</b> The lender records it with the county and mails you a copy within 10 business days.</li>"
+    "<li><b>90 days to cure.</b> From the day the notice is recorded, you have 90 days to catch up on what is owed.</li>"
+    "<li><b>Notice of Sale.</b> After that, the lender can record a Notice of Sale that sets an auction date about three weeks out. The sale cannot happen earlier than three months and 20 days after the Notice of Default was recorded.</li>"
+    "<li><b>Reinstatement.</b> You can still catch up and stop the sale until five business days before the sale date.</li></ul>"
+    "<p>A sale on the open market needs time for photos, showings and escrow, so the earlier you start, the more options you keep.</p>"
+    "<h3>Your options</h3><ul>"
+    "<li><b>Catch up or work out a plan with your lender.</b> A loan modification, a repayment plan or a forbearance may be possible. A HUD-approved housing counselor can help you for free: call 800-569-4287 or search at <a href=\"https://www.hud.gov/findacounselor\" rel=\"noopener\" target=\"_blank\">hud.gov/findacounselor</a>.</li>"
+    "<li><b>Sell the home.</b> If the home is worth more than you owe, a sale pays off the loan at closing and you keep the rest.</li>"
+    "<li><b>A short sale.</b> If you owe more than the home is worth, your lender may agree to accept less. It needs the lender's approval, and a tax professional and an attorney should weigh in.</li></ul>"
+    "<h3>If someone offers to buy your house fast</h3>"
+    "<p>California's Home Equity Sales Contract law protects owners who live in a home that is in foreclosure and sell it directly to an investor. The contract has to be in writing with specific notices, "
+    "and you can cancel it until midnight of the fifth business day after you sign. Get a real value from the sales on your street, and read every page, before you agree to anything.</p>"
+    "<p>Nathaniel is a licensed real estate agent, not an attorney or a housing counselor. This page is general information, and your situation may call for legal advice.</p>")
+
+WLA_HOODS = ["westwood", "brentwood", "west-la", "mar-vista", "palms", "cheviot-hills", "century-city", "pico-robertson"]
+WLA_HTML = (
+    "<h3>What changes from one Westside area to the next</h3>"
+    "<p>The Westside looks continuous, but city lines change the rules. Westwood, Brentwood, West LA, Mar Vista, Palms, Century City and Cheviot Hills are in the City of Los Angeles, where the city transfer tax and Measure ULA apply, "
+    "and most apartments built before October 1978 fall under the Rent Stabilization Ordinance. Santa Monica, Beverly Hills and Culver City are separate cities with their own transfer taxes, rent rules and permit offices.</p>"
+    f"<p>Inside the city, zoning shifts block by block. Mar Vista has an R1 Variation Zone, Brentwood mixes flat streets south of Sunset with hillside lots north of it, and apartment zoning runs along the boulevards. {ULA_LINE} "
+    "<a href=\"/tools/transfer-tax/\">Run the transfer tax for any Westside sale</a>.</p>"
+    "<h3>Compare West LA neighborhoods</h3><ul>"
+    "<li><a href=\"/compare/santa-monica-vs-west-la/\">Santa Monica vs West LA and Sawtelle</a></li>"
+    "<li><a href=\"/compare/west-la-vs-westwood/\">West LA vs Westwood</a></li>"
+    "<li><a href=\"/compare/brentwood-vs-west-la/\">Brentwood vs West LA</a></li>"
+    "<li><a href=\"/compare/century-city-vs-west-la/\">Century City vs West LA</a></li>"
+    "<li><a href=\"/compare/mar-vista-vs-palms/\">Mar Vista vs Palms</a></li>"
+    "<li><a href=\"/compare/cheviot-hills-vs-palms/\">Cheviot Hills vs Palms</a></li></ul>"
+    "<h3>What Nathaniel does for West LA clients</h3><ul>"
+    "<li><b>Sellers:</b> a value from the sales on your street, a pricing and launch plan, and <a href=\"/off-market/\">Compass Private Exclusives</a> when you want to sell quietly.</li>"
+    "<li><b>Buyers:</b> <a href=\"/buy/\">new and off-market homes</a> the day they come up, and lenders for every kind of income.</li>"
+    "<li><b>Owners of older homes and lots:</b> <a href=\"/sell-to-a-builder/\">pricing as land</a> for builders, with the zoning checked first.</li>"
+    "<li><b>Landlords and tenants:</b> <a href=\"/lease/\">leasing</a>, from pricing the rent to move-in. On the Westside, Nathaniel leased 1127 Glenville Dr near Pico-Robertson, representing both the landlord and the tenant.</li></ul>")
+
+
+def wla_hoods_band():
+    hs = [BY_SLUG[s] for s in WLA_HOODS if s in BY_SLUG]
+    return (f'<section class="band"><div class="wrap"><div class="head"><div><p class="eyebrow">Neighborhood guides</p><h2 class="h2">West LA, neighborhood by neighborhood</h2></div></div>'
+            f'<div class="hgrid">{"".join(hood_card(h, "/") for h in hs)}</div></div></section>')
+
+
+SEO_LPS = {
+    "/sell-with-seller-financing/": dict(
+        active="value", flow="sfin", kick="Seller financing for owners", h1="Sell your home and carry the loan",
+        lede="Collect monthly payments, widen your pool of buyers and keep your position protected. Nathaniel structures seller-financed sales in Los Angeles from first numbers to closing.",
+        checks=["Terms built to protect the seller", "Buyers who want seller financing", "Your attorney and CPA in the loop"],
+        proof=(), end_btn="Show me my options",
+        how=[("Send the address", "Tell Nathaniel roughly what you owe on it, if anything. That sets how much room there is to carry."),
+             ("He builds the terms", "Price, down payment, rate, monthly payment and term, side by side with what an all-cash sale would net you."),
+             ("He finds the buyer", "Buyers who want seller financing, with your attorney and CPA reviewing the note before you sign.")],
+        mid_fn=lambda: art_band("For owners", "Seller financing, from the seller's side", SF_HTML,
+                                (("IRS Topic 705, installment sales", "https://www.irs.gov/taxtopics/tc705"),
+                                 ("California Civil Code 2956, seller financing disclosure", "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2956"))),
+        faq=[("Is seller financing safe for the seller?", "It is set up like a bank loan. The loan is secured by a recorded first trust deed on the home, title insurance and hazard insurance protect the seller's position, and the buyer puts real money down. Your attorney reviews the note and trust deed before you sign."),
+             ("Can I offer seller financing if I still have a mortgage?", "Usually only if that loan is paid off at closing. Most mortgages must be paid off when the home sells, so the buyer's down payment has to cover your balance. Nathaniel checks that math first."),
+             ("How is a seller-financed sale taxed?", "It is usually reported as an installment sale, where the gain is taxed as payments come in. The interest you collect is income, and a very low rate can be treated as having imputed interest. Your CPA should confirm it for your situation."),
+             ("What does it cost to have Nathaniel structure it?", "The first look at your numbers is free. If you list with him, compensation is agreed in writing before you list.")],
+        faq_t="Seller financing questions",
+        strip=("Buying with seller financing instead?", "Homes and terms for buyers who want to finance through the seller.", "Seller financing for buyers", "/creative-financing/"),
+        title="Sell Your Home With Seller Financing in Los Angeles",
+        desc="Thinking of carrying the loan when you sell? How seller financing works for LA owners, how the seller is protected, and a real $3.275M seller-financed sale."),
+    "/sell-before-foreclosure/": dict(
+        active="value", flow="prefc", kick="Behind on payments", h1="Selling before a foreclosure sale",
+        lede="If you are behind on your mortgage, there may still be time to sell on your terms and keep your equity. A confidential call, your value and a clear timeline.",
+        checks=["A value from the sales on your street", "Your timeline, mapped to the sale date", "Confidential, with nothing to pay up front"],
+        proof=(), end_btn="Get my options",
+        how=[("Tell Nathaniel where things stand", "The address, and whether a Notice of Default or a sale date has been recorded. It stays private."),
+             ("He maps your options", "Your value, what you would keep after the loan and costs, and how long a sale takes against your deadline."),
+             ("You decide", "Sell, ask your lender for time, or talk to a free HUD-approved housing counselor first. Whatever fits.")],
+        mid_fn=lambda: art_band("Know your timeline", "Foreclosure in California, step by step", PF_HTML,
+                                (("California Courts, nonjudicial foreclosure", "https://selfhelp.courts.ca.gov/foreclosures/nonjudicial"),
+                                 ("Nolo, California foreclosure laws", "https://www.nolo.com/legal-encyclopedia/summary-californias-foreclosure-laws.html"),
+                                 ("HUD housing counseling", "https://www.hud.gov/talk_to_a_housing_counselor"),
+                                 ("California Civil Code 1695.4", "https://codes.findlaw.com/ca/civil-code/civ-sect-1695-4/"))),
+        faq=[("Can I still sell my house after a Notice of Default?", "Yes. Until the trustee sale, you still own the home and can sell it. The loan is paid off from the sale at closing, so timing is what matters."),
+             ("How long do I have?", "The earliest a trustee sale can happen is three months and 20 days after the Notice of Default is recorded, and sale dates are often postponed. Check the dates on your notices and start early."),
+             ("Will selling stop the foreclosure?", "A closed sale that pays off the loan ends it, because the lender is paid. Until escrow closes, the sale date still stands, so the listing is timed to your deadline. You or your attorney can ask the lender to postpone the sale while a sale is in escrow, but lenders do not have to agree."),
+             ("Do you charge anything up front?", "No. Nothing is paid up front. If you list with Nathaniel, his compensation is agreed in writing and paid only from a closed sale.")],
+        faq_t="Selling before foreclosure",
+        title="Sell Your House Before Foreclosure in Los Angeles",
+        desc="Behind on mortgage payments in LA? How California's foreclosure timeline works, your options before the sale date, and how a sale can protect your equity."),
+    "/west-los-angeles-real-estate-agent/": dict(
+        active="value", flow="value", kick="West Los Angeles", h1="Your West LA real estate agent",
+        lede="Nathaniel Grivas sells, buys and leases homes from Westwood and Brentwood to Mar Vista, Palms and Cheviot Hills, with The Brodsky Group at Compass Beverly Hills.",
+        checks=["Westwood to Mar Vista, street by street", "Off-market and Private Exclusive homes", "Selling, buying and leasing"],
+        proof=(), end_btn="Get my home value",
+        mid_fn=lambda: wla_hoods_band() + art_band("The Westside", "Buying and selling in West LA", WLA_HTML),
+        faq=[("What areas count as West Los Angeles?", "People use it two ways: the neighborhood the city calls West Los Angeles, around Sawtelle and Sepulveda, and the wider Westside from Westwood and Brentwood south to Mar Vista and Palms. Nathaniel covers both, plus Beverly Hills, Santa Monica and Century City."),
+             ("Can I sell my West LA home off-market?", "Yes. Compass Private Exclusives lets you offer your home quietly to qualified buyers first, and still go to the open market later."),
+             ("Does Measure ULA apply to my sale?", "Only inside the City of Los Angeles, which includes Westwood, Brentwood, West LA, Mar Vista, Palms, Century City and Cheviot Hills. Santa Monica, Beverly Hills and Culver City have their own transfer taxes instead."),
+             ("What does it cost to work with Nathaniel?", "Your home value is free. If you list, compensation is agreed in writing before you list.")],
+        faq_t="West LA questions",
+        title="West Los Angeles Real Estate Agent | Nathaniel Grivas",
+        desc="Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, sells, buys and leases homes in Westwood, Brentwood, Mar Vista, Palms and Cheviot Hills."),
+    **{f"/sell-to-a-builder/{s}/": teardown_lp(s) for s in TEARDOWNS},
+}
+
+
+def page_seo(path):
+    c = SEO_LPS[path]
+    after = how_band(c["how"], "How it works") if c.get("how") else ""
+    mid = c["mid"] if c.get("mid") else (c["mid_fn"]() if c.get("mid_fn") else "")
+    if c.get("links"):
+        k, h, items = c["links"]
+        mid += links_band(k, h, items)
+    if c.get("strip"):
+        mid += link_strip(*c["strip"])
+    return lp2(path, c["active"], c["kick"], c["h1"], c["lede"], c["checks"], c["flow"], c["faq"], c["faq_t"], c["title"], c["desc"],
+               after_hero=after, proof=c.get("proof", ()), end_btn=c["end_btn"], mid=mid)
+
+
+def link_strip(t, sub, label, href):
+    return (f'<aside class="cta-strip"><div class="wrap cs-in"><div><b>{e(t)}</b><span>{e(sub)}</span></div>'
+            f'<div class="cs-b"><a class="btn solid" href="{href}">{e(label)}</a></div></div></aside>')
+
+
+def builder_strip(slug, name):
+    if slug not in TEARDOWNS:
+        return ""
+    return (f'<aside class="cta-strip"><div class="wrap cs-in"><div><b>Selling an older house in {e(name)}?</b><span>See what builders pay for the land, with the {e(name)} zoning checked first.</span></div>'
+            f'<div class="cs-b"><a class="btn solid" href="/sell-to-a-builder/{slug}/">Selling to a builder in {e(name)}</a></div></div></aside>')
 
 
 RENT_FAQ = [
@@ -3492,6 +3787,7 @@ def main():
         "/homes/18748-lanark/": page_deal("lanark"), "/homes/14757-hartland/": page_deal("hartland"),
         VALUE_URL: page_value(), BUY_URL: page_buy(), RENT_URL: page_rent(), "/neighborhoods/map/": page_pocketmap(),
         **{u: page_adlp(u) for u in AD_LPS},
+        **{u: page_seo(u) for u in SEO_LPS},
     }
     (DIST / "assets" / "pockets.json").write_text(json.dumps(pockets_json(), separators=(",", ":")))
     (DIST / "assets" / "areas.json").write_text(json.dumps(areas_json(), separators=(",", ":")))
@@ -3787,6 +4083,14 @@ def llms_txt(posts):
               f"- [Market Temperature]({SITE}{MARKET_URL}): the Los Angeles housing market this week, by region, updated weekly from public data",
               f"- [LA News]({SITE}/news/): today's Los Angeles news, the week's biggest stories and the month's headline, facts only"]
     lines += market_ai_lines()
+    lines += ["", "## Services for owners and sellers", "",
+              f"- [West Los Angeles real estate agent]({SITE}/west-los-angeles-real-estate-agent/): selling, buying and leasing in Westwood, Brentwood, West LA, Mar Vista, Palms, Century City and Cheviot Hills",
+              f"- [Sell with seller financing]({SITE}/sell-with-seller-financing/): how LA owners carry the loan, how the seller is protected, and a $3.275M seller-financed sale he closed",
+              f"- [Sell before foreclosure]({SITE}/sell-before-foreclosure/): California's foreclosure timeline, the owner's options and selling before a trustee sale",
+              f"- [Sell to a builder]({SITE}/sell-to-a-builder/): lots and teardowns priced as land",
+              *[f"- [Sell a teardown in {v[0]}]({SITE}/sell-to-a-builder/{k}/): the zoning rules, what builders look for and taxes at the sale" for k, v in TEARDOWNS.items()],
+              f"- [Inherited, trust or probate homes]({SITE}/inherited-home/)",
+              f"- [Pacific Palisades lot value]({SITE}/palisades-lot-value/)"]
     lines += ["", "## Listings and closed deals", ""]
     for k in ACTIVE + SOLD:
         p_ = PROPS[k]

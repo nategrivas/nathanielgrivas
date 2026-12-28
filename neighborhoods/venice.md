@@ -874,6 +874,10 @@ Photos
 
 ## Venice in pictures
 
+**Selling an older house in Venice?** See what builders pay for the land, with the Venice zoning checked first.
+
+[Selling to a builder in Venice](https://www.nathanielgrivas.com/sell-to-a-builder/venice)
+
 Next door
 
 ## Neighborhoods nearby
