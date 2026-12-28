@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "title": "The rain starts Monday, Hollywood Sign gridlock and a bookstore for sale",
+  "dek": "An atmospheric river lines up for New Year's, the Chargers win in Miami while the Rams hang on, and the Last Bookstore looks for a buyer in Studio City.",
+  "items": [
+    {
+      "tag": "Weather",
+      "h": "Sunday was the last warm day: rain arrives Monday night and peaks over New Year's",
+      "t": "After highs in the low to mid 70s today, the National Weather Service expects a first round of rain Monday night, about a third to half an inch for most coasts and valleys. Following a mostly dry Tuesday, a long atmospheric river sets in Wednesday and runs into Friday, with 2 to 5 inches possible in the coasts and valleys, 6 to 12 inches on the coastal mountain slopes and the biggest flood risk likely Thursday into Friday. Gusts could reach 45 mph in the lowlands and 60 mph or more in the mountains, and surf on LA County beaches runs up to 7 feet. LAFD hands out free ready-to-fill sandbags at every neighborhood fire station, up to 25 per household.",
+      "hoods": [],
+      "src": [
+        ["National Weather Service", "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"],
+        ["KTLA", "https://ktla.com/weather/socal-atmospheric-river-new-years/"],
+        ["LAFD", "https://lafd.org/news/lafd-provides-sandbags-homeowners"]
+      ]
+    },
+    {
+      "tag": "Sports",
+      "h": "The Chargers squeak past Miami, and the Rams' long shot survives another week",
+      "t": "A Justin Eboigbe interception set up Cameron Dicker's 30-yard field goal with 1:35 left, and the Chargers beat the Dolphins 22-20 to move to 3-12; Justin Herbert threw for one touchdown and ran for another. The Rams are still mathematically alive after Washington beat Minnesota 17-10 on Saturday night, though they need to win out and get more help. Tonight at 6, the Lakers host Memphis with Luka Doncic listed as doubtful because of his bruised right quad, and the Clippers host the 76ers at Intuit Dome.",
+      "hoods": [],
+      "src": [
+        ["AP via KSL", "https://www.ksl.com/article/51654906/chargers-find-a-way-at-the-end-beat-dolphins-22-20-in-matchup-of-teams-with-nfls-worst-records"],
+        ["Yahoo Sports", "https://sports.yahoo.com/nfl/articles/rams-playoff-hopes-remain-alive-041718240.html"],
+        ["Heavy", "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-grizzlies-december-27/"]
+      ]
+    },
+    {
+      "tag": "Hollywood Hills",
+      "h": "Hollywood Sign crowds bring holiday tickets and a lawsuit against the city",
+      "t": "Neighbors below the Hollywood Sign say visitor traffic now clogs their narrow streets almost year-round, and they worry fire engines could not get through in an emergency. Residents have sued the city to push for a fix, and a traffic officer working the area this weekend told ABC7 he had already written 36 tickets; parking on those streets is banned on weekends and holidays. Traffic cameras counted 32,300 vehicles over two weeks earlier this year, up 124% from 2024, and this spring the city said a consultant was drafting a Hollywood Bowl-style traffic plan that could include a hard closure at Canyon Lake Drive.",
+      "hoods": ["hollywood-hills"],
+      "src": [
+        ["ABC7", "https://abc7.com/story/hollywood-sign-tourists-overwhelm-neighborhood-prompting-safety-concerns-residents/20198890/"],
+        ["CBS News Los Angeles", "https://www.cbsnews.com/news/hollywood-sign-public-safety-concerns-residents-tourism-crowds/"]
+      ]
+    },
+    {
+      "tag": "Studio City",
+      "h": "The Last Bookstore puts its Studio City shop up for sale",
+      "t": "The owner of the Last Bookstore says the Studio City store at 4437 Lankershim Blvd. is now for sale, after an emergency GoFundMe seeking $250,000 for rent, taxes and debts fell well short. The sprawling 10,000-square-foot shop opened in December 2024 and plans to stay open as long as it can. The downtown flagship on Spring Street and Lost Books in Montrose are also at risk of closing in January.",
+      "hoods": ["studio-city"],
+      "src": [
+        ["ABC7", "https://abc7.com/story/last-bookstores-studio-city-location-is-sale-risk-closing/20198456/"],
+        ["Time Out Los Angeles", "https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526"]
+      ]
+    },
+    {
+      "tag": "This week",
+      "h": "Rainy-night plans: 70mm classics at the Aero and Mulaney's last tour stop",
+      "t": "The Aero Theatre at 1328 Montana Ave. in Santa Monica is showing 70mm prints through the holiday: 2001: A Space Odyssey on Wednesday at 7:30 p.m. (and again Saturday at 7), Boogie Nights on New Year's Eve at 7:30 and Phantom Thread on New Year's Day at 7:30. Tickets are $19, or $14 for American Cinematheque members. John Mulaney closes his Mister Whatever tour with 7:30 p.m. shows at the Wiltern Monday through Thursday, with resale seats starting around $140.",
+      "hoods": [],
+      "src": [
+        ["American Cinematheque", "https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/"],
+        ["American Cinematheque", "https://www.americancinematheque.com/now-showing/boogie-nights-in-70mm-12-31-2026/"],
+        ["Discover Los Angeles", "https://www.discoverlosangeles.com/events"]
+      ]
+    },
+    {
+      "tag": "Last call",
+      "h": "Palisades snowfall, a K-pop pop-up and a free Getty photo show wrap up this week",
+      "t": "Palisades Village makes it snow every night at 6 through New Year's Eve, free, at 15225 Palisades Village Lane. Netflix's KPop Demon Hunters pop-up, Holiday Honmoon, is open daily from 11 a.m. to 9 p.m. at 6902 Hollywood Blvd., near the TCL Chinese Theatre, through Jan. 3, with free entry and merch for sale. Also closing Jan. 3 is the Getty Center's Every Minute Is History: Five Views of Los Angeles, photographs of Chicano Los Angeles by five artists; entry is free with a timed reservation, parking costs extra and the museum is closed Mondays.",
+      "hoods": [],
+      "src": [
+        ["Fun With Kids in LA", "https://www.funwithkidsinla.com/post/fun-things-to-do-this-new-year-s-eve-week-in-la-with-your-kids"],
+        ["Haunted Attraction Network", "https://hauntedattractionnetwork.com/kpop-demon-hunters-pop-up-los-angeles/"],
+        ["Getty", "https://www.getty.edu/exhibitions/five-views"]
+      ]
+    }
+  ]
+}
