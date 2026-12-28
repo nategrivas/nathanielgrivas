@@ -632,6 +632,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Studio City
+
+### The Last Bookstore puts its Studio City shop up for sale
+
+The owner of the Last Bookstore says the Studio City store at 4437 Lankershim Blvd. is now for sale, after an emergency GoFundMe seeking $250,000 for rent, taxes and debts fell well short. The sprawling 10,000-square-foot shop opened in December 2024 and plans to stay open as long as it can. The downtown flagship on Spring Street and Lost Books in Montrose are also at risk of closing in January.
+
+[December 27, 2026](https://www.nathanielgrivas.com/journal/2026-12-27) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [ABC7](https://abc7.com/story/last-bookstores-studio-city-location-is-sale-risk-closing/20198456/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526)
+
 Real estate
 
 ### LA's biggest property deals of 2026 came through foreclosure
@@ -655,14 +663,6 @@ Neighborhood
 The Last Bookstore started a $250,000 GoFundMe, warning that its downtown flagship on Spring Street, its Studio City store and Lost Books in Montrose could all close by January if it can't catch up on rent, taxes and debts. Most of the money would go to back rent, with the rest covering short-term loans, overdue taxes and vendor bills so new books and records can arrive again. Founder Josh Spencer says the company is also looking for investors, partners or new operators for some of the stores.
 
 [December 15, 2026](https://www.nathanielgrivas.com/journal/2026-12-15) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526)
-
-Real estate
-
-### Netflix closes in on Radford Studio Center
-
-Netflix is closing on Radford Studio Center in Studio City, The Real Deal reported, following a $380 million credit bid by Goldman Sachs for the lot.
-
-[November 28, 2026](https://www.nathanielgrivas.com/journal/2026-11-28) · Neighborhoods: [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · Sources: [The Real Deal](https://therealdeal.com/la/)
 
 Questions
 

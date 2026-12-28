@@ -666,6 +666,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Hollywood Hills
+
+### Hollywood Sign crowds bring holiday tickets and a lawsuit against the city
+
+Neighbors below the Hollywood Sign say visitor traffic now clogs their narrow streets almost year-round, and they worry fire engines could not get through in an emergency. Residents have sued the city to push for a fix, and a traffic officer working the area this weekend told ABC7 he had already written 36 tickets; parking on those streets is banned on weekends and holidays. Traffic cameras counted 32,300 vehicles over two weeks earlier this year, up 124% from 2024, and this spring the city said a consultant was drafting a Hollywood Bowl-style traffic plan that could include a hard closure at Canyon Lake Drive.
+
+[December 27, 2026](https://www.nathanielgrivas.com/journal/2026-12-27) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [ABC7](https://abc7.com/story/hollywood-sign-tourists-overwhelm-neighborhood-prompting-safety-concerns-residents/20198890/), [CBS News Los Angeles](https://www.cbsnews.com/news/hollywood-sign-public-safety-concerns-residents-tourism-crowds/)
+
 Public safety
 
 ### Raman says police and deputies are teaming up against burglary crews
@@ -689,14 +697,6 @@ Real estate
 Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
 
 [December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
-
-Storm
-
-### Flash flood warning across the Valley, and 217 burn-scar properties still under orders
-
-The mayor's office said a flash flood warning covered Valley neighborhoods including Van Nuys, Encino, Woodland Hills, North Hollywood, Northridge and Sylmar, along with the Palisades burn scar, through at least midday. Evacuation orders stayed in place for 217 properties in Pacific Palisades, Mandeville Canyon, Runyon Canyon and the Oak Ridge Mobile Home Park in Sylmar, and an evacuation warning covered every recent burn area.
-
-[December 1, 2026](https://www.nathanielgrivas.com/journal/2026-12-01) · Neighborhoods: [Van Nuys](https://www.nathanielgrivas.com/neighborhoods/van-nuys), [Encino](https://www.nathanielgrivas.com/neighborhoods/encino), [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills), [North Hollywood](https://www.nathanielgrivas.com/neighborhoods/north-hollywood), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [Office of Mayor Karen Bass](https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles), [NBC News](https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109)
 
 Questions
 
