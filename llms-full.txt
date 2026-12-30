@@ -303,6 +303,7 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 ## LA News: daily Los Angeles news and openings
 
 - [Today, this week and this month](https://www.nathanielgrivas.com/news)
+- [New Year's storm cancels the big countdowns, and a golf course gets 398 homes](https://www.nathanielgrivas.com/journal/2026-12-30) (2026-12-30): An atmospheric river brings flood watches and burn-area evacuation warnings into Friday, the Rose Parade weighs its start time, and the city clears housing on the Woodland Hills Country Club.
 - [The rain starts Monday, Hollywood Sign gridlock and a bookstore for sale](https://www.nathanielgrivas.com/journal/2026-12-27) (2026-12-27): An atmospheric river lines up for New Year's, the Chargers win in Miami while the Rams hang on, and the Last Bookstore looks for a buyer in Studio City.
 - [A sunny Sunday, a soaked New Year's and speed cameras start ticketing](https://www.nathanielgrivas.com/journal/2026-12-26) (2026-12-26): Deed alerts and a wider emergency rent cap arrive Jan. 1, Marina del Rey's fireworks go on rain or shine, and LA restaurants close out a rough year.
 - [A slide shuts PCH, LeBron wins in LA and a wet New Year's looms](https://www.nathanielgrivas.com/journal/2026-12-25) (2026-12-25): The Rams' playoff hopes fade in Seattle, the FAIR Plan gets harder to join, a county report tallies the fire toll and the state steps in at Chiquita Canyon.
@@ -3209,6 +3210,14 @@ LA News
 
 New Year's Eve
 
+### Grand Park and Marina del Rey both call off their parties, and Metro is free
+
+The two big free countdowns are off because of the storm: NYELA at Gloria Molina Grand Park downtown, and the Marina del Rey fireworks and glow party at Burton Chace Park, which had been billed as rain or shine. If you are still heading out, Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. The C and K lines stop at 2 a.m. and start again at 4 a.m.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/las-largest-free-new-years-eve-celebration-has-just-been-canceled-heres-why-123026), [LA County Beaches and Harbors](https://beaches.lacounty.gov/nye/), [NBC LA](https://www.nbclosangeles.com/news/local/la-metro-announces-free-fares-for-holiday-celebrations/3985900/)
+
+New Year's Eve
+
 ### Free ways to ring in 2027: Grand Park, Marina del Rey fireworks and free Metro
 
 Grand Park's NYELA runs from 8 p.m. to 1 a.m. Thursday with two music stages, food trucks and a midnight countdown projected on City Hall; it's free with an online RSVP, and the Music Center and Disney Hall garages charge a flat $10. On the Westside, Marina del Rey's free Glow Party at Burton Chace Park runs from 7 p.m. to midnight, followed by a 10-minute fireworks show off the south jetty at 11:59 p.m., rain or shine, with county lots charging $11 to $20. Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. Pack a rain jacket, since some of the week's heaviest rain could fall on Wednesday and Thursday.
@@ -3230,14 +3239,6 @@ Next week
 The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.
 
 [December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade)
-
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Questions
 
@@ -3928,6 +3929,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Westside
+
+### Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+
+Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [WestsideToday](https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/), [AP via PBS](https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in)
+
 Fire recovery
 
 ### California fines 30 mortgage lenders over fire insurance payouts
@@ -3951,14 +3960,6 @@ Real estate
 A Los Angeles Business Journal year-end review finds that most of the county's largest deals this year were lender takeovers. Peter Thiel bought Bel Air's Casa Encantada for $130 million at a foreclosure auction in July, and Netflix paid $380 million for the 55-acre Radford studio lot in Studio City on the same November day lenders took it back. Some tenants became owners too, with Cedars-Sinai buying the Beverly Connection mall in March. On the rebuild, 91 new homes were finished in the Palisades as of December, against 6,822 structures lost in the fire.
 
 [December 21, 2026](https://www.nathanielgrivas.com/journal/2026-12-21) · Neighborhoods: [Bel Air](https://www.nathanielgrivas.com/neighborhoods/bel-air), [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city), [Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [Los Angeles Business Journal](https://labusinessjournal.com/featured/towering-deals-bad-debt-means-good-deals-for-2027s-buyers/)
-
-City Hall
-
-### Raman orders one-trip cleanups for graffiti, trash and weeds
-
-Mayor Nithya Raman signed an executive directive on Friday telling city departments to group cleanup requests by area, so a single crew can paint over graffiti, haul away trash and clear weeds on a block in one visit. The first coordinated sweep was in Sun Valley, and the approach runs for 60 days before it expands based on 311 data, using staff and money already in the budget. Earlier in the week she met with Palisades fire survivors, said rebuilding has moved too slowly and started a search for a Palisades recovery czar to work out of her office.
-
-[December 19, 2026](https://www.nathanielgrivas.com/journal/2026-12-19) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [ABC7](https://abc7.com/live-updates/nithya-ramans-1st-week-office-new-mayor-los-angeles-announces-series-actions/20162213/)
 
 Questions
 
@@ -4534,6 +4535,14 @@ LA News
 ## Playa Vista in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Playa Vista
+
+### Google files plans for a 268,000-square-foot building in Playa Vista
+
+Google has asked the city to approve a three-story, 267,863-square-foot office and production support building at 5805 S. Campus Center Drive, on Playa Vista land it bought for $120 million in 2014. The case was filed Dec. 22 and is on hold for now, with no hearing date set.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [LA City Planning](https://planning.lacity.gov/pdiscaseinfo/Search/casenumber/DIR-2026-6682-SPPC-PR), [The Registry](https://theregistrysocal.com/)
 
 Real estate
 
@@ -7854,6 +7863,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Westside
+
+### Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+
+Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [WestsideToday](https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/), [AP via PBS](https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in)
+
 Transit
 
 ### Three nights of 405 closures through the Sepulveda Pass start Monday
@@ -7877,14 +7894,6 @@ Public safety
 LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
-
-Real estate
-
-### High-end buyers stick mostly to homes under $10 million
-
-Seventeen luxury homes and condos went into contract across LA in the week ending Dec. 13, and only two were listed above $10 million, one in Brentwood and one in Beverly Hills, according to the Eklund weekly luxury report. Total asking volume came to $115.2 million, down nearly 22% from a year earlier. The priciest was a 1951 contemporary at 621 N. Bonhill Road in Brentwood, asking $12.495 million after an October cut from $13.995 million.
-
-[December 16, 2026](https://www.nathanielgrivas.com/journal/2026-12-16) · Neighborhoods: [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Beverly Hills](https://www.nathanielgrivas.com/neighborhoods/beverly-hills) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/), [Douglas Elliman listing](https://www.elliman.com/listing/621-n-bonhill-rd-los-angeles-ca-90049/34366532)
 
 Questions
 
@@ -13388,6 +13397,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Luxury
+
+### A 1951 estate on Club View Drive sells for $22 million
+
+A five-bedroom house built in 1951 on 1.4 acres at 650 Club View Drive, where Westwood meets Holmby Hills, sold for $22 million, The Registry reports. It is the property's first recorded sale since 1964, and the price reflects the land far more than the house. The deal carries roughly $1.3 million in city transfer taxes.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) · Sources: [The Registry](https://theregistrysocal.com/1951-westwood-estate-on-1-4-acres-at-650-club-view-drive-sells-for-22mm-first-recorded-sale-since-1964/)
+
 Next weekend
 
 ### Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach
@@ -16185,6 +16202,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Westside
+
+### Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+
+Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [WestsideToday](https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/), [AP via PBS](https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in)
+
 Hollywood Hills
 
 ### Hollywood Sign crowds bring holiday tickets and a lawsuit against the city
@@ -16208,14 +16233,6 @@ Public safety
 LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
-
-Real estate
-
-### Two celebrity homes sell, one fast and one after a long slide
-
-Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
-
-[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
 
 Questions
 
@@ -28466,6 +28483,14 @@ LA News
 ## Woodland Hills in the news
 
 [All LA news →](https://www.nathanielgrivas.com/news)
+
+Housing
+
+### City reverses course and clears 398 homes at the Woodland Hills Country Club
+
+Los Angeles planners now say about 20 acres of the Woodland Hills Country Club at 4868 Canoga Ave. do not count as mountain lion habitat under the state's AB 2011, undoing the August finding that had stalled the project. Owner Arrimus Capital plans 175 for-sale homes and 223 apartments in buildings up to four stories, with 61 set aside for low-income households. The shift followed an October warning from the state housing department and a YIMBY Law petition, and the rest of the golf course is expected to close.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills) · Sources: [Urbanize LA](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club), [LAist](https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing)
 
 Storm
 

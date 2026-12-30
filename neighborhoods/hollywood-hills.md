@@ -666,6 +666,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Westside
+
+### Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+
+Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [WestsideToday](https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/), [AP via PBS](https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in)
+
 Hollywood Hills
 
 ### Hollywood Sign crowds bring holiday tickets and a lawsuit against the city
@@ -689,14 +697,6 @@ Public safety
 LAPD Capt. Mike Bland announced Operation Home Safe on Wednesday after police counted at least 27 home burglaries in recent weeks across West LA, Brentwood and the Hollywood Hills. Police say organized crews with ties to local street gangs are behind many of them, in some cases using devices that knock out Wi-Fi security cameras. Several LAPD divisions will work with the mayor's office and outside agencies, and investigators also plan to go after people who buy the stolen goods. Bland asked residents to join neighborhood watch groups, stay in touch with their local station and report anything suspicious right away.
 
 [December 17, 2026](https://www.nathanielgrivas.com/journal/2026-12-17) · Neighborhoods: [West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills) · Sources: [City News Service via MyNewsLA](https://mynewsla.com/crime/2026/12/17/lapd-establishes-task-force-to-combat-wave-of-burglaries-across-los-angeles/), [Yo! Venice](https://yovenice.com/2026/12/17/lapd-plans-operation-home-safe-after-30-westside-burglaries/)
-
-Real estate
-
-### Two celebrity homes sell, one fast and one after a long slide
-
-Halle Berry sold her 1920s compound at 1164 N Doheny Dr, above the Sunset Strip, for $10.5 million seven weeks after listing it; she bought it for $5.9 million in 2005. In Pacific Palisades, the home Chris Pratt and Katherine Schwarzenegger first listed at $32 million in 2023 sold for $17 million, after a relisting at $20 million in August. Well-priced homes still move quickly, while ambitious asks keep coming down.
-
-[December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills), [Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades) · Sources: [The Real Deal](https://therealdeal.com/la/2026/12/02/halle-berry-finds-buyer-for-hollywood-hills-home/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/chris-pratt-katherine-schwarzenegger-finally-163037586.html)
 
 Questions
 

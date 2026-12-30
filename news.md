@@ -2,7 +2,7 @@
 
 Source page: https://www.nathanielgrivas.com/news
 
-**Late edition** Sunday Updated daily
+**Late edition** Wednesday Updated daily
 
 Westside Word
 
@@ -10,7 +10,7 @@ Westside Word
 
 All the facts from across Los Angeles, none of the spin
 
-Vol. I · No. 26 Los Angeles, Sunday, December 27, 2026 Compiled by Nathaniel Grivas
+Vol. I · No. 27 Los Angeles, Wednesday, December 30, 2026 Compiled by Nathaniel Grivas
 
 The headline · November 2026
 
@@ -58,72 +58,96 @@ Sources: [LAist](https://laist.com/brief/news/politics/lapd-chief-jim-mcdonnell-
 
 Today’s briefing
 
-The rain starts Monday, Hollywood Sign gridlock and a bookstore for sale
+New Year's storm cancels the big countdowns, and a golf course gets 398 homes
 
-- WeatherSunday was the last warm day: rain arrives Monday night and peaks over New Year's
-- SportsThe Chargers squeak past Miami, and the Rams' long shot survives another week
-- Hollywood HillsHollywood Sign crowds bring holiday tickets and a lawsuit against the city
-- Studio CityThe Last Bookstore puts its Studio City shop up for sale
-- This weekRainy-night plans: 70mm classics at the Aero and Mulaney's last tour stop
-- Last callPalisades snowfall, a K-pop pop-up and a free Getty photo show wrap up this week
+- WeatherThe atmospheric river peaks late New Year's Eve through Friday evening
+- WestsideEvacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+- New Year's EveGrand Park and Marina del Rey both call off their parties, and Metro is free
+- SportsThe Rose Parade weighs its start time, and the Rose Bowl kicks off Friday at 5
+- HousingCity reverses course and clears 398 homes at the Woodland Hills Country Club
+- LuxuryA 1951 estate on Club View Drive sells for $22 million
+- Playa VistaGoogle files plans for a 268,000-square-foot building in Playa Vista
+- This weekendSee the Rose Parade floats up close at Floatfest, Jan. 1 to 3
 
 Read today’s edition ↓
 
-## Today Sunday, December 27, 2026
+## Today Wednesday, December 30, 2026
 
-An atmospheric river lines up for New Year's, the Chargers win in Miami while the Rams hang on, and the Last Bookstore looks for a buyer in Studio City.
+An atmospheric river brings flood watches and burn-area evacuation warnings into Friday, the Rose Parade weighs its start time, and the city clears housing on the Woodland Hills Country Club.
 
 Weather
 
-### Sunday was the last warm day: rain arrives Monday night and peaks over New Year's
+### The atmospheric river peaks late New Year's Eve through Friday evening
 
-After highs in the low to mid 70s today, the National Weather Service expects a first round of rain Monday night, about a third to half an inch for most coasts and valleys. Following a mostly dry Tuesday, a long atmospheric river sets in Wednesday and runs into Friday, with 2 to 5 inches possible in the coasts and valleys, 6 to 12 inches on the coastal mountain slopes and the biggest flood risk likely Thursday into Friday. Gusts could reach 45 mph in the lowlands and 60 mph or more in the mountains, and surf on LA County beaches runs up to 7 feet. LAFD hands out free ready-to-fill sandbags at every neighborhood fire station, up to 25 per household.
+Rain started Monday night, but the National Weather Service expects the heaviest rounds from late Thursday through Friday evening, with 3 to 8 inches in the coasts and valleys and 8 to 16 inches on foothill and mountain slopes. Coastal slopes could see an inch or two an hour, thunderstorms are possible, and gusts could reach 45 mph in the lowlands and top 60 mph in the mountains. A flood watch covers most of LA County into early Saturday, rain should ease late Friday or early Saturday, and Sunday looks mostly dry before a weaker system Sunday night. LA fire stations hand out free sandbags, and LADWP has extra crews ready for outages (800-342-5397).
 
-Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [KTLA](https://ktla.com/weather/socal-atmospheric-river-new-years/), [LAFD](https://lafd.org/news/lafd-provides-sandbags-homeowners)
+Sources: [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD), [LAist](https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain), [LADWP](https://ladwpnews.com/ladwp-crews-ready-to-respond-to-wet-windy-weather-through-new-years-holiday/)
+
+Westside
+
+### Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar
+
+[Pacific Palisades](https://www.nathanielgrivas.com/neighborhoods/pacific-palisades), [Brentwood](https://www.nathanielgrivas.com/neighborhoods/brentwood), [Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+
+Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.
+
+Sources: [WestsideToday](https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/), [AP via PBS](https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in)
+
+New Year's Eve
+
+### Grand Park and Marina del Rey both call off their parties, and Metro is free
+
+[Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey)
+
+The two big free countdowns are off because of the storm: NYELA at Gloria Molina Grand Park downtown, and the Marina del Rey fireworks and glow party at Burton Chace Park, which had been billed as rain or shine. If you are still heading out, Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. The C and K lines stop at 2 a.m. and start again at 4 a.m.
+
+Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/las-largest-free-new-years-eve-celebration-has-just-been-canceled-heres-why-123026), [LA County Beaches and Harbors](https://beaches.lacounty.gov/nye/), [NBC LA](https://www.nbclosangeles.com/news/local/la-metro-announces-free-fares-for-holiday-celebrations/3985900/)
 
 Sports
 
-### The Chargers squeak past Miami, and the Rams' long shot survives another week
+### The Rose Parade weighs its start time, and the Rose Bowl kicks off Friday at 5
 
-A Justin Eboigbe interception set up Cameron Dicker's 30-yard field goal with 1:35 left, and the Chargers beat the Dolphins 22-20 to move to 3-12; Justin Herbert threw for one touchdown and ran for another. The Rams are still mathematically alive after Washington beat Minnesota 17-10 on Saturday night, though they need to win out and get more help. Tonight at 6, the Lakers host Memphis with Luka Doncic listed as doubtful because of his bruised right quad, and the Clippers host the 76ers at Intuit Dome.
+Tournament of Roses officials said they would decide Wednesday whether to change Friday's 8 a.m. parade start, since high winds and lightning, more than rain, are the safety concern. The 138th parade was still set for 8 a.m. as of Wednesday afternoon. No. 5 Texas plays No. 4 Wake Forest in the Rose Bowl, a College Football Playoff quarterfinal, at 5 p.m. Friday on ESPN.
 
-Sources: [AP via KSL](https://www.ksl.com/article/51654906/chargers-find-a-way-at-the-end-beat-dolphins-22-20-in-matchup-of-teams-with-nfls-worst-records), [Yahoo Sports](https://sports.yahoo.com/nfl/articles/rams-playoff-hopes-remain-alive-041718240.html), [Heavy](https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-grizzlies-december-27/)
+Sources: [KFI (City News Service)](https://kfiam640.iheart.com/content/2026-12-29-tournament-of-roses-closely-monitoring-weather-forecasts/), [Pasadena Now](https://pasadenanow.com/main/rose-parade-officials-weigh-schedule-changes-amid-storm-threat), [NCAA.com](https://www.ncaa.com/game/6677596)
 
-Hollywood Hills
+Housing
 
-### Hollywood Sign crowds bring holiday tickets and a lawsuit against the city
+### City reverses course and clears 398 homes at the Woodland Hills Country Club
 
-[Hollywood Hills](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills)
+[Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills)
 
-Neighbors below the Hollywood Sign say visitor traffic now clogs their narrow streets almost year-round, and they worry fire engines could not get through in an emergency. Residents have sued the city to push for a fix, and a traffic officer working the area this weekend told ABC7 he had already written 36 tickets; parking on those streets is banned on weekends and holidays. Traffic cameras counted 32,300 vehicles over two weeks earlier this year, up 124% from 2024, and this spring the city said a consultant was drafting a Hollywood Bowl-style traffic plan that could include a hard closure at Canyon Lake Drive.
+Los Angeles planners now say about 20 acres of the Woodland Hills Country Club at 4868 Canoga Ave. do not count as mountain lion habitat under the state's AB 2011, undoing the August finding that had stalled the project. Owner Arrimus Capital plans 175 for-sale homes and 223 apartments in buildings up to four stories, with 61 set aside for low-income households. The shift followed an October warning from the state housing department and a YIMBY Law petition, and the rest of the golf course is expected to close.
 
-Sources: [ABC7](https://abc7.com/story/hollywood-sign-tourists-overwhelm-neighborhood-prompting-safety-concerns-residents/20198890/), [CBS News Los Angeles](https://www.cbsnews.com/news/hollywood-sign-public-safety-concerns-residents-tourism-crowds/)
+Sources: [Urbanize LA](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club), [LAist](https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing)
 
-Studio City
+Luxury
 
-### The Last Bookstore puts its Studio City shop up for sale
+### A 1951 estate on Club View Drive sells for $22 million
 
-[Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city)
+[Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood)
 
-The owner of the Last Bookstore says the Studio City store at 4437 Lankershim Blvd. is now for sale, after an emergency GoFundMe seeking $250,000 for rent, taxes and debts fell well short. The sprawling 10,000-square-foot shop opened in December 2024 and plans to stay open as long as it can. The downtown flagship on Spring Street and Lost Books in Montrose are also at risk of closing in January.
+A five-bedroom house built in 1951 on 1.4 acres at 650 Club View Drive, where Westwood meets Holmby Hills, sold for $22 million, The Registry reports. It is the property's first recorded sale since 1964, and the price reflects the land far more than the house. The deal carries roughly $1.3 million in city transfer taxes.
 
-Sources: [ABC7](https://abc7.com/story/last-bookstores-studio-city-location-is-sale-risk-closing/20198456/), [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-last-bookstore-is-close-to-shuttering-its-3-l-a-locationsbut-angelenos-can-help-save-it-121526)
+Sources: [The Registry](https://theregistrysocal.com/1951-westwood-estate-on-1-4-acres-at-650-club-view-drive-sells-for-22mm-first-recorded-sale-since-1964/)
 
-This week
+Playa Vista
 
-### Rainy-night plans: 70mm classics at the Aero and Mulaney's last tour stop
+### Google files plans for a 268,000-square-foot building in Playa Vista
 
-The Aero Theatre at 1328 Montana Ave. in Santa Monica is showing 70mm prints through the holiday: 2001: A Space Odyssey on Wednesday at 7:30 p.m. (and again Saturday at 7), Boogie Nights on New Year's Eve at 7:30 and Phantom Thread on New Year's Day at 7:30. Tickets are $19, or $14 for American Cinematheque members. John Mulaney closes his Mister Whatever tour with 7:30 p.m. shows at the Wiltern Monday through Thursday, with resale seats starting around $140.
+[Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista)
 
-Sources: [American Cinematheque](https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/), [American Cinematheque](https://www.americancinematheque.com/now-showing/boogie-nights-in-70mm-12-31-2026/), [Discover Los Angeles](https://www.discoverlosangeles.com/events)
+Google has asked the city to approve a three-story, 267,863-square-foot office and production support building at 5805 S. Campus Center Drive, on Playa Vista land it bought for $120 million in 2014. The case was filed Dec. 22 and is on hold for now, with no hearing date set.
 
-Last call
+Sources: [LA City Planning](https://planning.lacity.gov/pdiscaseinfo/Search/casenumber/DIR-2026-6682-SPPC-PR), [The Registry](https://theregistrysocal.com/)
 
-### Palisades snowfall, a K-pop pop-up and a free Getty photo show wrap up this week
+This weekend
 
-Palisades Village makes it snow every night at 6 through New Year's Eve, free, at 15225 Palisades Village Lane. Netflix's KPop Demon Hunters pop-up, Holiday Honmoon, is open daily from 11 a.m. to 9 p.m. at 6902 Hollywood Blvd., near the TCL Chinese Theatre, through Jan. 3, with free entry and merch for sale. Also closing Jan. 3 is the Getty Center's Every Minute Is History: Five Views of Los Angeles, photographs of Chicano Los Angeles by five artists; entry is free with a timed reservation, parking costs extra and the museum is closed Mondays.
+### See the Rose Parade floats up close at Floatfest, Jan. 1 to 3
 
-Sources: [Fun With Kids in LA](https://www.funwithkidsinla.com/post/fun-things-to-do-this-new-year-s-eve-week-in-la-with-your-kids), [Haunted Attraction Network](https://hauntedattractionnetwork.com/kpop-demon-hunters-pop-up-los-angeles/), [Getty](https://www.getty.edu/exhibitions/five-views)
+After the parade, the floats line up along Sierra Madre and Washington boulevards in east Pasadena for Floatfest: 1:30 to 5 p.m. Friday, 9 a.m. to 5 p.m. Saturday (7 to 9 a.m. is reserved for seniors and visitors with mobility needs) and 9 a.m. to 4 p.m. Sunday. Tickets are $26.50, free for kids 5 and under, sold only online through Sharp Seating, and they include free shuttles from Pasadena City College, Caltech and other lots. It is billed as rain or shine, so check the site before you go. Sunday looks like the driest day.
+
+Sources: [Visit Pasadena](https://www.visitpasadena.com/events/annual-events/floatfest), [National Weather Service](https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD)
 
 ## Also this month November 2026
 
@@ -159,11 +183,11 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Miracle Mile What is inside the old May Company building? The Academy Museum of Motion Pictures, which opened there in 2021. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/miracle-mile#history) [Palms When did Palms join Los Angeles? May 22, 1915, the same day as most of the San Fernando Valley. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/palms#history) [Reseda Where does the name Reseda come from? From the Latin name of mignonette, a fragrant plant, chosen in 1921. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/reseda#history)
+[Reseda Was the Northridge earthquake really centered in Northridge? No. The epicenter was just west of Reseda Boulevard in Reseda. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/reseda#history) [Silver Lake Where are the Music Box Steps? Off Vendome Street, where Laurel and Hardy filmed The Music Box in 1932. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/silver-lake#history) [Van Nuys When did Van Nuys Airport open? December 17, 1928, the 25th anniversary of the Wright brothers' first flight. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/van-nuys#history)
 
 ## Previous editions Every day, archived
 
-[December 26, 2026 A sunny Sunday, a soaked New Year's and speed cameras start ticketing](https://www.nathanielgrivas.com/journal/2026-12-26) [December 25, 2026 A slide shuts PCH, LeBron wins in LA and a wet New Year's looms](https://www.nathanielgrivas.com/journal/2026-12-25) [December 24, 2026 King tides for Christmas, LA's priciest sale of 2026 and Doncic sidelined](https://www.nathanielgrivas.com/journal/2026-12-24) [December 23, 2026 A mild Christmas, a wet New Year's outlook and a Homekey audit](https://www.nathanielgrivas.com/journal/2026-12-23) [December 21, 2026 Winter blows in, Raman signs her first ordinance and the Rams stay alive](https://www.nathanielgrivas.com/journal/2026-12-21) [December 20, 2026 The storm arrives tonight, the Rams knock out Dallas and the 405 closes overnight](https://www.nathanielgrivas.com/journal/2026-12-20) [December 19, 2026 A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) [December 18, 2026 Speed cameras start ticketing, free Metro on the holidays and a Dunesday weekend](https://www.nathanielgrivas.com/journal/2026-12-18) [December 17, 2026 A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) [December 16, 2026 Mel's on Lincoln becomes a landmark, a pro league lands at Barker Hangar and LA stays warm](https://www.nathanielgrivas.com/journal/2026-12-16) [December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
+[December 27, 2026 The rain starts Monday, Hollywood Sign gridlock and a bookstore for sale](https://www.nathanielgrivas.com/journal/2026-12-27) [December 26, 2026 A sunny Sunday, a soaked New Year's and speed cameras start ticketing](https://www.nathanielgrivas.com/journal/2026-12-26) [December 25, 2026 A slide shuts PCH, LeBron wins in LA and a wet New Year's looms](https://www.nathanielgrivas.com/journal/2026-12-25) [December 24, 2026 King tides for Christmas, LA's priciest sale of 2026 and Doncic sidelined](https://www.nathanielgrivas.com/journal/2026-12-24) [December 23, 2026 A mild Christmas, a wet New Year's outlook and a Homekey audit](https://www.nathanielgrivas.com/journal/2026-12-23) [December 21, 2026 Winter blows in, Raman signs her first ordinance and the Rams stay alive](https://www.nathanielgrivas.com/journal/2026-12-21) [December 20, 2026 The storm arrives tonight, the Rams knock out Dallas and the 405 closes overnight](https://www.nathanielgrivas.com/journal/2026-12-20) [December 19, 2026 A cold Christmas-week storm, a taller Encino tower and a Lakers first since 1965](https://www.nathanielgrivas.com/journal/2026-12-19) [December 18, 2026 Speed cameras start ticketing, free Metro on the holidays and a Dunesday weekend](https://www.nathanielgrivas.com/journal/2026-12-18) [December 17, 2026 A Westside burglary task force, slower home sales and a cold front Monday](https://www.nathanielgrivas.com/journal/2026-12-17) [December 16, 2026 Mel's on Lincoln becomes a landmark, a pro league lands at Barker Hangar and LA stays warm](https://www.nathanielgrivas.com/journal/2026-12-16) [December 15, 2026 Raman's homelessness department, Lakers TV in limbo and a Getty debut](https://www.nathanielgrivas.com/journal/2026-12-15) [December 14, 2026 Raman takes office, winds fade and the Rams stumble in Santa Clara](https://www.nathanielgrivas.com/journal/2026-12-14) [December 10, 2026 A Palisades rebuild vote, Roscoe's clears out and rates hold steady](https://www.nathanielgrivas.com/journal/2026-12-10) [December 9, 2026 Rates rise, winds ease and LA gets a new mayor Sunday](https://www.nathanielgrivas.com/journal/2026-12-09) [December 8, 2026 Santa Anas peak, more South Bay quakes and a $26 million Bel Air listing](https://www.nathanielgrivas.com/journal/2026-12-08) [December 5, 2026 Two more small quakes, gas keeps falling, and Paris Hilton's hotel plans](https://www.nathanielgrivas.com/journal/2026-12-05) [December 4, 2026 Hanukkah begins, the subway to Century City costs more, and the Rams' streak ends](https://www.nathanielgrivas.com/journal/2026-12-04) [December 3, 2026 A state of emergency, a bridge for wildlife over the 101, and Rams-Chiefs at SoFi](https://www.nathanielgrivas.com/journal/2026-12-03) [December 2, 2026 Cleanup day, motel rooms instead of shelter beds, and two big celebrity sales](https://www.nathanielgrivas.com/journal/2026-12-02) [December 1, 2026 Up to 9 inches of rain, Valley flood warnings and an empty commute](https://www.nathanielgrivas.com/journal/2026-12-01) [November 30, 2026 A Level 4 flood alert, evacuation orders and a work-from-home Tuesday](https://www.nathanielgrivas.com/journal/2026-11-30) [November 29, 2026 Burn scar warnings, nearly 100 aftershocks and parade night](https://www.nathanielgrivas.com/journal/2026-11-29) [November 28, 2026 A 5.0 quake off Manhattan Beach, USC routs UCLA and a big storm Tuesday](https://www.nathanielgrivas.com/journal/2026-11-28) [November 27, 2026 A warm Black Friday, parade weekend in Hollywood and rain on the way](https://www.nathanielgrivas.com/journal/2026-11-27) [November 26, 2026 King tides, the Netflix lot deal and a busy holiday weekend](https://www.nathanielgrivas.com/journal/2026-11-26)
 
 Westside Word is written by Nathaniel Grivas, REALTOR® with The Brodsky Group at Compass Beverly Hills, from public reporting. Facts only: no endorsements, no predictions, and every story links to its sources so you can read them yourself. See something wrong? Email Nathaniel and he’ll fix it.
 

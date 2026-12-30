@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-30",
+ "title": "New Year's storm cancels the big countdowns, and a golf course gets 398 homes",
+ "dek": "An atmospheric river brings flood watches and burn-area evacuation warnings into Friday, the Rose Parade weighs its start time, and the city clears housing on the Woodland Hills Country Club.",
+ "items": [
+  {
+   "tag": "Weather",
+   "h": "The atmospheric river peaks late New Year's Eve through Friday evening",
+   "t": "Rain started Monday night, but the National Weather Service expects the heaviest rounds from late Thursday through Friday evening, with 3 to 8 inches in the coasts and valleys and 8 to 16 inches on foothill and mountain slopes. Coastal slopes could see an inch or two an hour, thunderstorms are possible, and gusts could reach 45 mph in the lowlands and top 60 mph in the mountains. A flood watch covers most of LA County into early Saturday, rain should ease late Friday or early Saturday, and Sunday looks mostly dry before a weaker system Sunday night. LA fire stations hand out free sandbags, and LADWP has extra crews ready for outages (800-342-5397).",
+   "hoods": [],
+   "src": [
+    [
+     "National Weather Service",
+     "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"
+    ],
+    [
+     "LAist",
+     "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain"
+    ],
+    [
+     "LADWP",
+     "https://ladwpnews.com/ladwp-crews-ready-to-respond-to-wet-windy-weather-through-new-years-holiday/"
+    ]
+   ]
+  },
+  {
+   "tag": "Westside",
+   "h": "Evacuation warnings for the Palisades burn area, Mandeville Canyon and the Sunset fire scar",
+   "t": "Evacuation warnings take effect at 6 p.m. Wednesday, Dec. 30, and are expected to last until at least 8 a.m. Saturday, because heavy rain could send mud and debris off the burn scars. The zones cover much of the Palisades burn area, part of Mandeville Canyon and the Sunset fire scar in the Hollywood Hills, and any address can be checked at protect.genasys.com. City officials said residents of about 200 of the most at-risk properties would be ordered to leave. Stay out of Ballona Creek and other flood channels, and never drive through a flooded road.",
+   "hoods": [
+    "pacific-palisades",
+    "brentwood",
+    "hollywood-hills"
+   ],
+   "src": [
+    [
+     "WestsideToday",
+     "https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/"
+    ],
+    [
+     "AP via PBS",
+     "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in"
+    ]
+   ]
+  },
+  {
+   "tag": "New Year's Eve",
+   "h": "Grand Park and Marina del Rey both call off their parties, and Metro is free",
+   "t": "The two big free countdowns are off because of the storm: NYELA at Gloria Molina Grand Park downtown, and the Marina del Rey fireworks and glow party at Burton Chace Park, which had been billed as rain or shine. If you are still heading out, Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. The C and K lines stop at 2 a.m. and start again at 4 a.m.",
+   "hoods": [
+    "marina-del-rey"
+   ],
+   "src": [
+    [
+     "Time Out Los Angeles",
+     "https://www.timeout.com/los-angeles/news/las-largest-free-new-years-eve-celebration-has-just-been-canceled-heres-why-123026"
+    ],
+    [
+     "LA County Beaches and Harbors",
+     "https://beaches.lacounty.gov/nye/"
+    ],
+    [
+     "NBC LA",
+     "https://www.nbclosangeles.com/news/local/la-metro-announces-free-fares-for-holiday-celebrations/3985900/"
+    ]
+   ]
+  },
+  {
+   "tag": "Sports",
+   "h": "The Rose Parade weighs its start time, and the Rose Bowl kicks off Friday at 5",
+   "t": "Tournament of Roses officials said they would decide Wednesday whether to change Friday's 8 a.m. parade start, since high winds and lightning, more than rain, are the safety concern. The 138th parade was still set for 8 a.m. as of Wednesday afternoon. No. 5 Texas plays No. 4 Wake Forest in the Rose Bowl, a College Football Playoff quarterfinal, at 5 p.m. Friday on ESPN.",
+   "hoods": [],
+   "src": [
+    [
+     "KFI (City News Service)",
+     "https://kfiam640.iheart.com/content/2026-12-29-tournament-of-roses-closely-monitoring-weather-forecasts/"
+    ],
+    [
+     "Pasadena Now",
+     "https://pasadenanow.com/main/rose-parade-officials-weigh-schedule-changes-amid-storm-threat"
+    ],
+    [
+     "NCAA.com",
+     "https://www.ncaa.com/game/6677596"
+    ]
+   ]
+  },
+  {
+   "tag": "Housing",
+   "h": "City reverses course and clears 398 homes at the Woodland Hills Country Club",
+   "t": "Los Angeles planners now say about 20 acres of the Woodland Hills Country Club at 4868 Canoga Ave. do not count as mountain lion habitat under the state's AB 2011, undoing the August finding that had stalled the project. Owner Arrimus Capital plans 175 for-sale homes and 223 apartments in buildings up to four stories, with 61 set aside for low-income households. The shift followed an October warning from the state housing department and a YIMBY Law petition, and the rest of the golf course is expected to close.",
+   "hoods": [
+    "woodland-hills"
+   ],
+   "src": [
+    [
+     "Urbanize LA",
+     "https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club"
+    ],
+    [
+     "LAist",
+     "https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing"
+    ]
+   ]
+  },
+  {
+   "tag": "Luxury",
+   "h": "A 1951 estate on Club View Drive sells for $22 million",
+   "t": "A five-bedroom house built in 1951 on 1.4 acres at 650 Club View Drive, where Westwood meets Holmby Hills, sold for $22 million, The Registry reports. It is the property's first recorded sale since 1964, and the price reflects the land far more than the house. The deal carries roughly $1.3 million in city transfer taxes.",
+   "hoods": [
+    "westwood"
+   ],
+   "src": [
+    [
+     "The Registry",
+     "https://theregistrysocal.com/1951-westwood-estate-on-1-4-acres-at-650-club-view-drive-sells-for-22mm-first-recorded-sale-since-1964/"
+    ]
+   ]
+  },
+  {
+   "tag": "Playa Vista",
+   "h": "Google files plans for a 268,000-square-foot building in Playa Vista",
+   "t": "Google has asked the city to approve a three-story, 267,863-square-foot office and production support building at 5805 S. Campus Center Drive, on Playa Vista land it bought for $120 million in 2014. The case was filed Dec. 22 and is on hold for now, with no hearing date set.",
+   "hoods": [
+    "playa-vista"
+   ],
+   "src": [
+    [
+     "LA City Planning",
+     "https://planning.lacity.gov/pdiscaseinfo/Search/casenumber/DIR-2026-6682-SPPC-PR"
+    ],
+    [
+     "The Registry",
+     "https://theregistrysocal.com/"
+    ]
+   ]
+  },
+  {
+   "tag": "This weekend",
+   "h": "See the Rose Parade floats up close at Floatfest, Jan. 1 to 3",
+   "t": "After the parade, the floats line up along Sierra Madre and Washington boulevards in east Pasadena for Floatfest: 1:30 to 5 p.m. Friday, 9 a.m. to 5 p.m. Saturday (7 to 9 a.m. is reserved for seniors and visitors with mobility needs) and 9 a.m. to 4 p.m. Sunday. Tickets are $26.50, free for kids 5 and under, sold only online through Sharp Seating, and they include free shuttles from Pasadena City College, Caltech and other lots. It is billed as rain or shine, so check the site before you go. Sunday looks like the driest day.",
+   "hoods": [],
+   "src": [
+    [
+     "Visit Pasadena",
+     "https://www.visitpasadena.com/events/annual-events/floatfest"
+    ],
+    [
+     "National Weather Service",
+     "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD"
+    ]
+   ]
+  }
+ ]
+}

@@ -558,6 +558,14 @@ LA News
 
 New Year's Eve
 
+### Grand Park and Marina del Rey both call off their parties, and Metro is free
+
+The two big free countdowns are off because of the storm: NYELA at Gloria Molina Grand Park downtown, and the Marina del Rey fireworks and glow party at Burton Chace Park, which had been billed as rain or shine. If you are still heading out, Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. The C and K lines stop at 2 a.m. and start again at 4 a.m.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Time Out Los Angeles](https://www.timeout.com/los-angeles/news/las-largest-free-new-years-eve-celebration-has-just-been-canceled-heres-why-123026), [LA County Beaches and Harbors](https://beaches.lacounty.gov/nye/), [NBC LA](https://www.nbclosangeles.com/news/local/la-metro-announces-free-fares-for-holiday-celebrations/3985900/)
+
+New Year's Eve
+
 ### Free ways to ring in 2027: Grand Park, Marina del Rey fireworks and free Metro
 
 Grand Park's NYELA runs from 8 p.m. to 1 a.m. Thursday with two music stages, food trucks and a midnight countdown projected on City Hall; it's free with an online RSVP, and the Music Center and Disney Hall garages charge a flat $10. On the Westside, Marina del Rey's free Glow Party at Burton Chace Park runs from 7 p.m. to midnight, followed by a 10-minute fireworks show off the south jetty at 11:59 p.m., rain or shine, with county lots charging $11 to $20. Metro buses and trains are free from 4 a.m. Thursday to 3 a.m. Friday, and the A, B, D and E lines run all night. Pack a rain jacket, since some of the week's heaviest rain could fall on Wednesday and Thursday.
@@ -579,14 +587,6 @@ Next week
 The Holiday Boat Parade runs on the second Saturday of December, which this year is Dec. 12, and opens with a light show over the main channel. This year's theme is Hollywood Under the Stars.
 
 [December 2, 2026](https://www.nathanielgrivas.com/journal/2026-12-02) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/event/2026/12/12/marina-del-rey-holiday-boat-parade)
-
-This week
-
-### Holiday lights to plan around the rain
-
-Marina Lights opens at Burton Chace Park on Tuesday, Dec. 1, and runs nightly from 4 to 10 p.m. through New Year's Eve. L.A. Zoo Lights continues through Jan. 10, and the free Holiday Village at Westfield Century City runs through Dec. 27. With the heaviest rain on Tuesday, later in the week looks like the better bet.
-
-[November 29, 2026](https://www.nathanielgrivas.com/journal/2026-11-29) · Neighborhoods: [Marina del Rey](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey), [Century City](https://www.nathanielgrivas.com/neighborhoods/century-city), [Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz) · Sources: [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/the-best-holiday-lights-in-los-angeles), [LA Unfolded](https://launfolded.substack.com/p/weekend-ideas-nov-27-29-2026)
 
 Questions
 

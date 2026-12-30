@@ -650,6 +650,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Luxury
+
+### A 1951 estate on Club View Drive sells for $22 million
+
+A five-bedroom house built in 1951 on 1.4 acres at 650 Club View Drive, where Westwood meets Holmby Hills, sold for $22 million, The Registry reports. It is the property's first recorded sale since 1964, and the price reflects the land far more than the house. The deal carries roughly $1.3 million in city transfer taxes.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Westwood](https://www.nathanielgrivas.com/neighborhoods/westwood) · Sources: [The Registry](https://theregistrysocal.com/1951-westwood-estate-on-1-4-acres-at-650-club-view-drive-sells-for-22mm-first-recorded-sale-since-1964/)
+
 Next weekend
 
 ### Next weekend: the Nutcracker at Royce Hall and fireworks in Manhattan Beach

@@ -314,6 +314,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Housing
+
+### City reverses course and clears 398 homes at the Woodland Hills Country Club
+
+Los Angeles planners now say about 20 acres of the Woodland Hills Country Club at 4868 Canoga Ave. do not count as mountain lion habitat under the state's AB 2011, undoing the August finding that had stalled the project. Owner Arrimus Capital plans 175 for-sale homes and 223 apartments in buildings up to four stories, with 61 set aside for low-income households. The shift followed an October warning from the state housing department and a YIMBY Law petition, and the rest of the golf course is expected to close.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Woodland Hills](https://www.nathanielgrivas.com/neighborhoods/woodland-hills) · Sources: [Urbanize LA](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club), [LAist](https://laist.com/news/housing-homelessness/los-angeles-mountain-lion-habitat-designation-woodland-hills-golf-course-housing)
+
 Storm
 
 ### Flash flood warning across the Valley, and 217 burn-scar properties still under orders

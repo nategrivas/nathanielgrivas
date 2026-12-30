@@ -512,6 +512,14 @@ LA News
 
 [All LA news →](https://www.nathanielgrivas.com/news)
 
+Playa Vista
+
+### Google files plans for a 268,000-square-foot building in Playa Vista
+
+Google has asked the city to approve a three-story, 267,863-square-foot office and production support building at 5805 S. Campus Center Drive, on Playa Vista land it bought for $120 million in 2014. The case was filed Dec. 22 and is on hold for now, with no hearing date set.
+
+[December 30, 2026](https://www.nathanielgrivas.com/journal/2026-12-30) · Neighborhoods: [Playa Vista](https://www.nathanielgrivas.com/neighborhoods/playa-vista) · Sources: [LA City Planning](https://planning.lacity.gov/pdiscaseinfo/Search/casenumber/DIR-2026-6682-SPPC-PR), [The Registry](https://theregistrysocal.com/)
+
 Real estate
 
 ### Google files for a new Playa Vista building, and two spec homes lead luxury contracts
