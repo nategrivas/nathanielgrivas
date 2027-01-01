@@ -183,7 +183,7 @@ Sources: [Daily Bruin](https://dailybruin.com/2026/11/15/la-voters-set-to-approv
 
 ## From the history desk Local LA, then and now
 
-[Reseda Was the Northridge earthquake really centered in Northridge? No. The epicenter was just west of Reseda Boulevard in Reseda. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/reseda#history) [Silver Lake Where are the Music Box Steps? Off Vendome Street, where Laurel and Hardy filmed The Music Box in 1932. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/silver-lake#history) [Van Nuys When did Van Nuys Airport open? December 17, 1928, the 25th anniversary of the Wright brothers' first flight. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/van-nuys#history)
+[Studio City Where was the Treaty of Cahuenga signed? At the Campo de Cahuenga, now a small park on Lankershim Boulevard. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/studio-city#history) [Venice Where did Gold's Gym start? In Venice, in 1965. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/venice#history) [Westchester Did the Graf Zeppelin really land here? Yes. It moored at Mines Field in 1929 during its flight around the world. Read the full story →](https://www.nathanielgrivas.com/neighborhoods/westchester#history)
 
 ## Previous editions Every day, archived
 
