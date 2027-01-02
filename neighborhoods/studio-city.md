@@ -109,7 +109,7 @@ Local LA
 
 Studio City runs along Ventura Boulevard at the foot of the Santa Monica Mountains, with the CBS studio lot, a long strip of sushi bars and neighborhood restaurants, a classic jazz club on Cahuenga and trailheads like Fryman Canyon a few minutes up the hill.
 
-25 hand-picked places · Updated 2026-11-26
+25 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -136,17 +136,17 @@ A busy neighborhood coffee shop with well-balanced espresso drinks and good past
 
 Coffee Breakfast
 
-### Aroma Cafe
+### Aroma Coffee & Tea
 
 $$
 
-Ventura Blvd
+4360 Tujunga Ave
 
-An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.
+An all-day cafe in Tujunga Village with a garden patio, where the pastry case and big breakfasts draw a steady line.
 
-**Order:** Coffee and something from the bakery case.
+**Order:** Breakfast on the patio. Expect a wait on weekends.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Cafe+Ventura+Blvd+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Coffee+%26+Tea+4360+Tujunga+Ave+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
 
 Breakfast Coffee Lunch
 

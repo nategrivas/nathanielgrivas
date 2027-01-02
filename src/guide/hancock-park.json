@@ -1,6 +1,6 @@
 {
  "slug": "hancock-park",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Hancock Park is a historic neighborhood of 1920s homes and tree-lined streets. Larchmont Village, its small walkable main street, is where locals go for sandwiches, books and errands, and Melrose Avenue on the north edge adds some of the city's best Italian restaurants.",
  "sources": {
   "inf": [
@@ -34,24 +34,6 @@
    "ll": [
     34.0771,
     -118.32374
-   ]
-  },
-  {
-   "n": "Louise's Trattoria",
-   "c": [
-    "dinner",
-    "lunch"
-   ],
-   "a": "232 N Larchmont Blvd",
-   "p": "$$",
-   "w": "A long-running neighborhood Italian restaurant on Larchmont.",
-   "o": "A pasta and the tiramisu.",
-   "s": [
-    "gm"
-   ],
-   "ll": [
-    34.0751,
-    -118.32344
    ]
   },
   {

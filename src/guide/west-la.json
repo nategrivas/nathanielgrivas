@@ -1,6 +1,6 @@
 {
  "slug": "west-la",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "West LA's heart is Sawtelle Japantown, a few walkable blocks of ramen counters, izakayas, dessert shops and pop-culture stores between Santa Monica and Olympic Boulevards. Around it, Pico and National have some of the Westside's best neighborhood bars.",
  "sources": {
   "to": [
@@ -18,6 +18,10 @@
   "gm": [
    "Google Maps reviews (local favorites Nathaniel checked)",
    "https://www.google.com/maps/search/?api=1&query=West+Los+Angeles+CA"
+  ],
+  "tokoj": [
+   "Time Out: Kojima",
+   "https://www.timeout.com/los-angeles/restaurants/kojima"
   ]
  },
  "places": [
@@ -432,6 +436,24 @@
    "ll": [
     34.02212,
     -118.43887
+   ]
+  },
+  {
+   "n": "Kojima",
+   "c": [
+    "dinner",
+    "date"
+   ],
+   "a": "2130 Sawtelle Blvd, Suite 211",
+   "p": "$$$$",
+   "w": "A small upstairs counter on Sawtelle with a set menu of about a dozen courses, loosely based on kaiseki, for less than the city's big tasting menus.",
+   "o": "The set menu. Book ahead.",
+   "s": [
+    "tokoj"
+   ],
+   "ll": [
+    34.03925,
+    -118.44186
    ]
   }
  ]

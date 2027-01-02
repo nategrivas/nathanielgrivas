@@ -904,6 +904,20 @@ An upstairs bar with a lovely patio and some of the best margaritas on the Easts
 
 Rooftops & views
 
+### Ramona Room
+
+$$
+
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
+
+A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.
+
+**Order:** Weekday happy hour, 5 to 7 PM. No reservations.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Ramona+Room+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
+
+Wine bars Dinner
+
 ### Mírate
 
 $$$
@@ -969,20 +983,6 @@ A dive-y gay dance bar with a mixed, local crowd, cheap drinks and events in the
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Akbar+4356+W+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide) [Time Out](https://www.timeout.com/los-angeles/bars/the-best-silver-lake-bars)
 
 Comedy & theater Late night
-
-### The Ruby Fruit
-
-$$
-
-[Silver Lake](https://www.nathanielgrivas.com/neighborhoods/silver-lake#eat) · Sunset Blvd
-
-A bright pink lesbian bar in a strip mall where the party spills onto the sidewalk most nights.
-
-**Order:** Go late on a weekend.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=The+Ruby+Fruit+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide)
-
-Late night
 
 ### El Cid
 
@@ -1128,7 +1128,7 @@ Keep browsing
 
 ## More categories
 
-[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 63](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 49](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 140](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 240](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 113](https://www.nathanielgrivas.com/guide/best/date) [Pizza 23](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 23](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Wine bars 19](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 17](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 32](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 14](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
+[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 62](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 48](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 139](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 238](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 114](https://www.nathanielgrivas.com/guide/best/date) [Pizza 22](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 20](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Wine bars 21](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 15](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 31](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 13](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
 
 Free, no obligation
 

@@ -121,7 +121,7 @@ Local LA
 
 Echo Park wraps around its lake, with swan boats and a palm-lined loop, and Sunset Boulevard runs through it with some of the Eastside's best bars, taquerias and music rooms. Dodger Stadium sits right above it in Chavez Ravine.
 
-29 hand-picked places · Updated 2026-11-26
+28 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -221,20 +221,6 @@ A neighborhood American spot that works for a sandwich lunch or a full dinner.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Henrietta+343+Glendale+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-restaurants-Echo-Park)
 
 Lunch Dinner
-
-### Cosa Buona
-
-$$
-
-2100 Sunset Blvd
-
-A true neighborhood pizzeria, with blistered pies and a lively room.
-
-**Order:** A pizza and the fried mozzarella.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Cosa+Buona+2100+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Pizza Dinner
 
 ### Masa of Echo Park
 
@@ -412,20 +398,6 @@ A Roman-inspired Italian restaurant with a big wood-framed dining room and patio
 
 Dinner Date night Brunch
 
-### Elf Cafe
-
-$$
-
-2135 Sunset Blvd
-
-A small, dependable Mediterranean restaurant where vegetables are the stars.
-
-**Order:** The vegetable plates and the lamb kebab.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Elf+Cafe+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Dinner Healthy & plant-based
-
 Drink
 
 ### Nightlife
@@ -471,6 +443,20 @@ An upstairs bar with a lovely patio and some of the best margaritas on the Easts
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Bar+Flores+1542+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
 
 Cocktail bars & lounges Rooftops & views
+
+### Ramona Room
+
+$$
+
+2135 Sunset Blvd
+
+A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.
+
+**Order:** Weekday happy hour, 5 to 7 PM. No reservations.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Ramona+Room+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
+
+Wine bars Cocktail bars & lounges Dinner
 
 Do
 

@@ -6,7 +6,7 @@ Local LA
 
 # The best wine bars in Los Angeles
 
-19 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
+21 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
 
 ### Coast
 
@@ -170,6 +170,20 @@ A wine and cheese shop with a sandwich counter that draws a lunch line. Closed S
 
 Lunch
 
+### Padi
+
+$$
+
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6464 Sunset Blvd, Suite 100
+
+Modern Indonesian cooking on Sunset, with a wine bar and Indonesian coffee. It is one of the strongest new restaurants Hollywood got in 2026.
+
+**Order:** The wagyu rendang skewers and the grilled prawns.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Padi+6464+Sunset+Blvd%2C+Suite+100+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Dinner Lunch
+
 ### Coucou
 
 $$
@@ -213,6 +227,20 @@ Tsubaki's casual sake bar next door, made for sharing plates.
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Ototo+1360+Allison+Ave+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-restaurants-Echo-Park)
 
 Sushi & Japanese
+
+### Ramona Room
+
+$$
+
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
+
+A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.
+
+**Order:** Weekday happy hour, 5 to 7 PM. No reservations.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Ramona+Room+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
+
+Cocktail bars & lounges Dinner
 
 ### Bar Covell
 
@@ -288,7 +316,7 @@ Keep browsing
 
 ## More categories
 
-[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 63](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 49](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 140](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 240](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 113](https://www.nathanielgrivas.com/guide/best/date) [Pizza 23](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 23](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Rooftops & views 17](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 32](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 14](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
+[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 62](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 48](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 139](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 238](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 114](https://www.nathanielgrivas.com/guide/best/date) [Pizza 22](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 20](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Rooftops & views 15](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 31](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 13](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
 
 Free, no obligation
 

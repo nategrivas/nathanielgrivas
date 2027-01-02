@@ -109,7 +109,7 @@ Local LA
 
 West LA's heart is Sawtelle Japantown, a few walkable blocks of ramen counters, izakayas, dessert shops and pop-culture stores between Santa Monica and Olympic Boulevards. Around it, Pico and National have some of the Westside's best neighborhood bars.
 
-27 hand-picked places · Updated 2026-11-26
+28 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -400,6 +400,20 @@ Stylish Thai street food from a sister-led kitchen, with a Bangkok-inspired mura
 
 Dinner Lunch
 
+### Kojima
+
+$$$$
+
+2130 Sawtelle Blvd, Suite 211
+
+A small upstairs counter on Sawtelle with a set menu of about a dozen courses, loosely based on kaiseki, for less than the city's big tasting menus.
+
+**Order:** The set menu. Book ahead.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Kojima+2130+Sawtelle+Blvd%2C+Suite+211+West+LA+%26+Sawtelle+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/kojima)
+
+Dinner Date night
+
 Go
 
 ### Places to go
@@ -526,6 +540,7 @@ Sources
 - [Discover Los Angeles: A walking tour of Sawtelle Japantown](https://discoverlosangeles.com/things-to-do/a-walking-tour-of-sawtelle-japantown)
 - [The Infatuation: Sawtelle Japantown](https://theinfatuation.com/los-angeles/neighborhoods/sawtelle-japantown)
 - [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=West+Los+Angeles+CA)
+- [Time Out: Kojima](https://www.timeout.com/los-angeles/restaurants/kojima)
 
 The story of West LA & Sawtelle
 

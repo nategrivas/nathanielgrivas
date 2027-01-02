@@ -143,17 +143,17 @@ A bright Arts District coffee bar with creative lattes and plenty of dairy-free 
 
 Coffee
 
-### Aroma Cafe
+### Aroma Coffee & Tea
 
 $$
 
-Next door in [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · 1.5 mi · Ventura Blvd
+Next door in [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · 1.5 mi · 4360 Tujunga Ave
 
-An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.
+An all-day cafe in Tujunga Village with a garden patio, where the pastry case and big breakfasts draw a steady line.
 
-**Order:** Coffee and something from the bakery case.
+**Order:** Breakfast on the patio. Expect a wait on weekends.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Cafe+Ventura+Blvd+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Coffee+%26+Tea+4360+Tujunga+Ave+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
 
 Breakfast Coffee Lunch
 

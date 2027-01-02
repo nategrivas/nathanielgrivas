@@ -1,6 +1,6 @@
 {
  "slug": "silver-lake",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Silver Lake is the Eastside's living room: a reservoir to walk around, a long run of restaurants on Sunset, and some of the best bars in the city. The best stretches are Sunset Junction and the strip of Silver Lake Boulevard just south of the reservoir.",
  "sources": {
   "inf": [
@@ -408,20 +408,6 @@
    "ll": [
     34.09569,
     -118.28425
-   ]
-  },
-  {
-   "n": "The Ruby Fruit",
-   "c": [
-    "bars",
-    "latenight"
-   ],
-   "a": "Sunset Blvd",
-   "p": "$$",
-   "w": "A bright pink lesbian bar in a strip mall where the party spills onto the sidewalk most nights.",
-   "o": "Go late on a weekend.",
-   "s": [
-    "infeast"
    ]
   },
   {

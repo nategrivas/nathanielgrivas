@@ -247,7 +247,7 @@ Down the hill
 
 Hancock Park is a historic neighborhood of 1920s homes and tree-lined streets. Larchmont Village, its small walkable main street, is where locals go for sandwiches, books and errands, and Melrose Avenue on the north edge adds some of the city's best Italian restaurants.
 
-16 hand-picked places · Updated 2026-11-26
+15 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -355,20 +355,6 @@ What's my home worth? Get Hancock Park & Larchmont listings
 Eat
 
 ### Dinner
-
-### Louise's Trattoria
-
-$$
-
-232 N Larchmont Blvd
-
-A long-running neighborhood Italian restaurant on Larchmont.
-
-**Order:** A pasta and the tiramisu.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Louise%27s+Trattoria+232+N+Larchmont+Blvd+Hancock+Park+%26+Larchmont+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hancock+Park+Los+Angeles+CA)
-
-Dinner Lunch
 
 ### Osteria Mamma
 

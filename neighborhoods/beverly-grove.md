@@ -121,7 +121,7 @@ Local LA
 
 Beverly Grove is one of LA's most restaurant-dense neighborhoods, centered on West 3rd Street and Beverly Boulevard between La Cienega and Fairfax. It's an easy place to walk from coffee to lunch to a long dinner, with the Beverly Center at its west end.
 
-18 hand-picked places · Updated 2026-11-26
+18 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -240,13 +240,13 @@ Lunch Cheap eats
 
 $
 
-Beverly Grove
+7454 1/2 Beverly Blvd
 
 A smashburger shop.
 
 **Order:** A double smash.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Burger+She+Wrote+Beverly+Grove+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Burger+She+Wrote+7454+1%2F2+Beverly+Blvd+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
 
 Lunch Cheap eats
 
@@ -346,13 +346,13 @@ Dinner Date night
 
 $
 
-Beverly Grove
+8044 W 3rd St
 
 A casual Thai spot made for walk-ins, curry and beer.
 
 **Order:** A curry and a cold beer.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+Beverly+Grove+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+8044+W+3rd+St+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
 
 Dinner Cheap eats
 

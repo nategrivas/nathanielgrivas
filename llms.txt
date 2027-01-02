@@ -228,15 +228,15 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Brentwood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/brentwood): 20 hand-picked places
 - [Century City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/century-city): 6 hand-picked places
 - [Cheviot Hills & Rancho Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills): 4 hand-picked places
-- [Culver City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/culver-city): 30 hand-picked places
+- [Culver City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/culver-city): 29 hand-picked places
 - [East Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/east-hollywood): 21 hand-picked places
-- [Echo Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/echo-park): 26 hand-picked places
+- [Echo Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/echo-park): 25 hand-picked places
 - [Encino: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/encino): 5 hand-picked places
 - [Fairfax District: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/fairfax): 18 hand-picked places
-- [Hancock Park & Larchmont: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hancock-park): 7 hand-picked places
+- [Hancock Park & Larchmont: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hancock-park): 6 hand-picked places
 - [Hollywood Hills: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills): 5 hand-picked places
 - [Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hollywood): 34 hand-picked places
-- [Los Feliz: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/los-feliz): 35 hand-picked places
+- [Los Feliz: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/los-feliz): 34 hand-picked places
 - [Malibu: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/malibu): 24 hand-picked places
 - [Mar Vista: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/mar-vista): 17 hand-picked places
 - [Marina del Rey: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey): 16 hand-picked places
@@ -250,14 +250,14 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Reseda: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/reseda): 3 hand-picked places
 - [Santa Monica: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/santa-monica): 36 hand-picked places
 - [Sherman Oaks: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks): 11 hand-picked places
-- [Silver Lake: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/silver-lake): 27 hand-picked places
+- [Silver Lake: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/silver-lake): 26 hand-picked places
 - [Studio City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/studio-city): 21 hand-picked places
 - [Tarzana: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/tarzana): 6 hand-picked places
 - [Valley Village: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/valley-village): 3 hand-picked places
 - [Van Nuys: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/van-nuys): 5 hand-picked places
-- [Venice: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/venice): 39 hand-picked places
+- [Venice: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/venice): 38 hand-picked places
 - [West Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-hollywood): 61 hand-picked places
-- [West LA & Sawtelle: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-la): 23 hand-picked places
+- [West LA & Sawtelle: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-la): 24 hand-picked places
 - [Westchester: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/westchester): 6 hand-picked places
 - [Westwood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/westwood): 20 hand-picked places
 - [Woodland Hills: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/woodland-hills): 4 hand-picked places

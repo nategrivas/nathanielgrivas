@@ -13,7 +13,6 @@ P = [
     # ---------------------------------------------------------------- eat
     ("eat", "Gjelina", "Venice", 33.9905, -118.4645, "Wood-fired pizza and vegetables on Abbot Kinney."),
     ("eat", "Gjusta", "Venice", 33.9967, -118.4776, "Bakery and deli counter. Get there before the lunch line."),
-    ("eat", "The Rose Venice", "Venice", 33.9993, -118.4770, "All-day restaurant on Rose Avenue with a big patio."),
     ("eat", "Felix Trattoria", "Venice", 33.9918, -118.4667, "Handmade pasta on Abbot Kinney."),
     ("eat", "Father's Office", "Santa Monica", 34.0377, -118.4996, "The burger bar on Montana Avenue. No substitutions."),
     ("eat", "Bay Cities Italian Deli", "Santa Monica", 34.0174, -118.4880, "Order the Godmother ahead online."),

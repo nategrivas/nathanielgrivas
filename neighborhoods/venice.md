@@ -139,7 +139,7 @@ Local LA
 
 Venice packs a beach town, one of LA's best restaurant streets and a handful of genuinely odd landmarks into a couple of square miles. Abbot Kinney and Rose Avenue carry most of the eating and drinking; the boardwalk, canals and skatepark carry the rest.
 
-41 hand-picked places · Updated 2026-11-26
+40 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -236,20 +236,6 @@ A bakery and deli with a big canopied courtyard that critics and locals both tre
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Gjusta+320+Sunset+Ave+Venice+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-venice-restaurants) [Secret LA](https://secretlosangeles.com/best-breakfasts-los-angeles/) [Foursquare](https://foursquare.com/top-places/venice-los-angeles/best-places-trendy)
 
 Breakfast Lunch Bakeries & dessert
-
-### The Rose Venice
-
-$$
-
-220 Rose Ave
-
-A big, sunny all-day restaurant on Rose that locals use for long weekend brunches. It holds a strong Foursquare score across nearly 200 tips.
-
-**Order:** Weekend brunch on the patio.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=The+Rose+Venice+220+Rose+Ave+Venice+Los+Angeles+CA) Sources: [Foursquare](https://foursquare.com/top-places/venice-los-angeles/best-places-trendy)
-
-Brunch Breakfast
 
 Eat
 

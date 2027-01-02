@@ -128,7 +128,7 @@ Local LA
 
 Los Feliz sits at the foot of Griffith Park, with two walkable village streets, Hillhurst and Vermont, lined with cafes, old-school Italian spots, bookstores and a century-old movie palace. It's also the easiest way up to the Observatory and the Greek Theatre.
 
-36 hand-picked places · Updated 2026-11-26
+35 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -391,20 +391,6 @@ A candlelit British restaurant that's become the hardest table in the neighborho
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Wilde%27s+1850+Hillhurst+Ave+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz)
 
 Dinner Date night
-
-### Kismet
-
-$$$
-
-4648 Hollywood Blvd
-
-Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
-
-**Order:** Spicy pickles, the cauliflower and the crispy rice.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Kismet+4648+Hollywood+Blvd+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz) [Time Out](https://www.timeout.com/los-angeles/restaurants/best-los-feliz-restaurants)
-
-Dinner Healthy & plant-based
 
 ### Mírate
 

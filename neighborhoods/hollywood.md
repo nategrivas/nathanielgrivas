@@ -127,7 +127,7 @@ Local LA
 
 Hollywood is LA's entertainment district, with historic movie palaces, the Walk of Fame, the Bowl and the Pantages, plus serious restaurants on Melrose, Highland and Sunset. Runyon Canyon and the hills around the Hollywood Sign start just above the flats.
 
-36 hand-picked places · Updated 2026-11-26
+37 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -214,20 +214,6 @@ Ludo Lefebvre's small, buzzy French bistro.
 
 Lunch Dinner
 
-### Mother Tongue
-
-$$$
-
-Hollywood
-
-A wellness-minded rooftop restaurant known for its happy hour.
-
-**Order:** The shiitake larb at happy hour.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Mother+Tongue+Hollywood+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-hollywood-restaurants)
-
-Healthy & plant-based Rooftops & views Dinner
-
 ### Pizzeria Mozza
 
 $$$
@@ -241,6 +227,20 @@ Nancy Silverton's pizzeria, known for blistered, chewy-crisp pies.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Pizzeria+Mozza+641+N+Highland+Ave+Hancock+Park+%26+Larchmont+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-hollywood) [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hancock+Park+Los+Angeles+CA)
 
 Pizza Dinner
+
+### Sabores Oaxaqueños
+
+$$
+
+Next door in [East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood) · 1.1 mi · 5520 Santa Monica Blvd
+
+Oaxacan cooking anchored by a smoky goat birria.
+
+**Order:** The oversized goat birria taco and a tlayuda to share.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sabores+Oaxaque%C3%B1os+5520+Santa+Monica+Blvd+East+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-restaurants-east-hollywood-thai-town)
+
+Tacos & Mexican Dinner
 
 **Love Hollywood? Live here.** New listings here, including off-market ones, or a free value on yours.
 
@@ -347,6 +347,20 @@ A hillside Japanese palace with one of the best views over Hollywood.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Yamashiro+1999+N+Sycamore+Ave+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-hollywood)
 
 Dinner Rooftops & views Landmarks & sights
+
+### Padi
+
+$$
+
+6464 Sunset Blvd, Suite 100
+
+Modern Indonesian cooking on Sunset, with a wine bar and Indonesian coffee. It is one of the strongest new restaurants Hollywood got in 2026.
+
+**Order:** The wagyu rendang skewers and the grilled prawns.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Padi+6464+Sunset+Blvd%2C+Suite+100+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Dinner Lunch Wine bars
 
 Drink
 
@@ -679,6 +693,7 @@ Sources
 - [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hollywood+Los+Angeles+CA)
 - [Michelin Guide: Thompson Hollywood and Bar Lis](https://guide.michelin.com/en/hotels-stays/los-angeles-area/thompson-hollywood-12410)
 - [Time Out: Bar Lis](https://www.timeout.com/los-angeles/bars/bar-lis)
+- [The Infatuation: LA's best new restaurants of 2026](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
 
 The story of Hollywood
 

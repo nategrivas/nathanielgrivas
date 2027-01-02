@@ -1,6 +1,6 @@
 {
  "slug": "hollywood",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Hollywood is LA's entertainment district, with historic movie palaces, the Walk of Fame, the Bowl and the Pantages, plus serious restaurants on Melrose, Highland and Sunset. Runyon Canyon and the hills around the Hollywood Sign start just above the flats.",
  "sources": {
   "to": [
@@ -22,6 +22,10 @@
   "tobarlis": [
    "Time Out: Bar Lis",
    "https://www.timeout.com/los-angeles/bars/bar-lis"
+  ],
+  "infnew26": [
+   "The Infatuation: LA's best new restaurants of 2026",
+   "https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026"
   ]
  },
  "places": [
@@ -227,21 +231,6 @@
    "ll": [
     34.09944,
     -118.33189
-   ]
-  },
-  {
-   "n": "Mother Tongue",
-   "c": [
-    "healthy",
-    "rooftop",
-    "dinner"
-   ],
-   "a": "Hollywood",
-   "p": "$$$",
-   "w": "A wellness-minded rooftop restaurant known for its happy hour.",
-   "o": "The shiitake larb at happy hour.",
-   "s": [
-    "to"
    ]
   },
   {
@@ -639,6 +628,25 @@
    "ll": [
     34.09895,
     -118.33136
+   ]
+  },
+  {
+   "n": "Padi",
+   "c": [
+    "dinner",
+    "lunch",
+    "wine"
+   ],
+   "a": "6464 Sunset Blvd, Suite 100",
+   "p": "$$",
+   "w": "Modern Indonesian cooking on Sunset, with a wine bar and Indonesian coffee. It is one of the strongest new restaurants Hollywood got in 2026.",
+   "o": "The wagyu rendang skewers and the grilled prawns.",
+   "s": [
+    "infnew26"
+   ],
+   "ll": [
+    34.09764,
+    -118.33135
    ]
   }
  ]

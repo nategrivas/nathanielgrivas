@@ -6,7 +6,7 @@ Local LA
 
 # The best healthy and plant-based food in Los Angeles
 
-23 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
+20 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
 
 ### Coast
 
@@ -188,20 +188,6 @@ Breakfast Coffee
 
 ### Central
 
-### Mother Tongue
-
-$$$
-
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood
-
-A wellness-minded rooftop restaurant known for its happy hour.
-
-**Order:** The shiitake larb at happy hour.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Mother+Tongue+Hollywood+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-hollywood-restaurants)
-
-Rooftops & views Dinner
-
 ### Strings of Life
 
 $$
@@ -286,36 +272,6 @@ An all-vegan Italian restaurant and wine bar that doesn't feel like a compromise
 
 Dinner Pizza
 
-### Eastside
-
-### Elf Cafe
-
-$$
-
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
-
-A small, dependable Mediterranean restaurant where vegetables are the stars.
-
-**Order:** The vegetable plates and the lamb kebab.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Elf+Cafe+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Dinner
-
-### Kismet
-
-$$$
-
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4648 Hollywood Blvd
-
-Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
-
-**Order:** Spicy pickles, the cauliflower and the crispy rice.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Kismet+4648+Hollywood+Blvd+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz) [Time Out](https://www.timeout.com/los-angeles/restaurants/best-los-feliz-restaurants)
-
-Dinner
-
 ### Valley
 
 ### Vinh Loi
@@ -350,7 +306,7 @@ Keep browsing
 
 ## More categories
 
-[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 63](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 49](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 140](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 240](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 113](https://www.nathanielgrivas.com/guide/best/date) [Pizza 23](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Wine bars 19](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 17](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 32](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 14](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
+[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 62](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 48](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 139](https://www.nathanielgrivas.com/guide/best/lunch) [Dinner 238](https://www.nathanielgrivas.com/guide/best/dinner) [Date night 114](https://www.nathanielgrivas.com/guide/best/date) [Pizza 22](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Wine bars 21](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 15](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 31](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 13](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
 
 Free, no obligation
 

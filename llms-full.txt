@@ -228,15 +228,15 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Brentwood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/brentwood): 20 hand-picked places
 - [Century City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/century-city): 6 hand-picked places
 - [Cheviot Hills & Rancho Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/cheviot-hills): 4 hand-picked places
-- [Culver City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/culver-city): 30 hand-picked places
+- [Culver City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/culver-city): 29 hand-picked places
 - [East Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/east-hollywood): 21 hand-picked places
-- [Echo Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/echo-park): 26 hand-picked places
+- [Echo Park: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/echo-park): 25 hand-picked places
 - [Encino: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/encino): 5 hand-picked places
 - [Fairfax District: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/fairfax): 18 hand-picked places
-- [Hancock Park & Larchmont: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hancock-park): 7 hand-picked places
+- [Hancock Park & Larchmont: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hancock-park): 6 hand-picked places
 - [Hollywood Hills: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hollywood-hills): 5 hand-picked places
 - [Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/hollywood): 34 hand-picked places
-- [Los Feliz: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/los-feliz): 35 hand-picked places
+- [Los Feliz: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/los-feliz): 34 hand-picked places
 - [Malibu: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/malibu): 24 hand-picked places
 - [Mar Vista: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/mar-vista): 17 hand-picked places
 - [Marina del Rey: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/marina-del-rey): 16 hand-picked places
@@ -250,14 +250,14 @@ Every page on this site has a plain-text twin: add .md to the address (for examp
 - [Reseda: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/reseda): 3 hand-picked places
 - [Santa Monica: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/santa-monica): 36 hand-picked places
 - [Sherman Oaks: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/sherman-oaks): 11 hand-picked places
-- [Silver Lake: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/silver-lake): 27 hand-picked places
+- [Silver Lake: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/silver-lake): 26 hand-picked places
 - [Studio City: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/studio-city): 21 hand-picked places
 - [Tarzana: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/tarzana): 6 hand-picked places
 - [Valley Village: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/valley-village): 3 hand-picked places
 - [Van Nuys: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/van-nuys): 5 hand-picked places
-- [Venice: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/venice): 39 hand-picked places
+- [Venice: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/venice): 38 hand-picked places
 - [West Hollywood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-hollywood): 61 hand-picked places
-- [West LA & Sawtelle: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-la): 23 hand-picked places
+- [West LA & Sawtelle: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/west-la): 24 hand-picked places
 - [Westchester: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/westchester): 6 hand-picked places
 - [Westwood: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/westwood): 20 hand-picked places
 - [Woodland Hills: restaurants, bars and things to do](https://www.nathanielgrivas.com/neighborhoods/woodland-hills): 4 hand-picked places
@@ -6242,7 +6242,7 @@ Local LA
 
 Venice packs a beach town, one of LA's best restaurant streets and a handful of genuinely odd landmarks into a couple of square miles. Abbot Kinney and Rose Avenue carry most of the eating and drinking; the boardwalk, canals and skatepark carry the rest.
 
-41 hand-picked places · Updated 2026-11-26
+40 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -6339,20 +6339,6 @@ A bakery and deli with a big canopied courtyard that critics and locals both tre
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Gjusta+320+Sunset+Ave+Venice+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-venice-restaurants) [Secret LA](https://secretlosangeles.com/best-breakfasts-los-angeles/) [Foursquare](https://foursquare.com/top-places/venice-los-angeles/best-places-trendy)
 
 Breakfast Lunch Bakeries & dessert
-
-### The Rose Venice
-
-$$
-
-220 Rose Ave
-
-A big, sunny all-day restaurant on Rose that locals use for long weekend brunches. It holds a strong Foursquare score across nearly 200 tips.
-
-**Order:** Weekend brunch on the patio.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=The+Rose+Venice+220+Rose+Ave+Venice+Los+Angeles+CA) Sources: [Foursquare](https://foursquare.com/top-places/venice-los-angeles/best-places-trendy)
-
-Brunch Breakfast
 
 Eat
 
@@ -9168,7 +9154,7 @@ Local LA
 
 Culver City is the Westside's studio town, with a walkable downtown around the Culver Hotel and Culver Steps, the Helms and Platform districts for food and shopping, and the Baldwin Hills overlook for the best view on this side of town. It's one of the easiest places in LA to spend a whole day on foot.
 
-35 hand-picked places · Updated 2026-11-26
+34 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -9395,20 +9381,6 @@ A polished hearth-cooking restaurant downtown, good for a business lunch.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Laurel+Grill+9300+Culver+Blvd+Culver+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/lunch-culver-city-restaurants)
 
 Lunch Dinner
-
-### Citizen Public Market
-
-$$
-
-9355 Culver Blvd
-
-A downtown food hall with a laid-back rooftop bar.
-
-**Order:** Fried chicken, then drinks on the roof.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Citizen+Public+Market+9355+Culver+Blvd+Culver+City+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-culver-city-restaurants)
-
-Lunch Markets Rooftops & views
 
 **Love Culver City? Live here.** New listings here, including off-market ones, or a free value on yours.
 
@@ -11663,7 +11635,7 @@ Local LA
 
 West LA's heart is Sawtelle Japantown, a few walkable blocks of ramen counters, izakayas, dessert shops and pop-culture stores between Santa Monica and Olympic Boulevards. Around it, Pico and National have some of the Westside's best neighborhood bars.
 
-27 hand-picked places · Updated 2026-11-26
+28 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -11954,6 +11926,20 @@ Stylish Thai street food from a sister-led kitchen, with a Bangkok-inspired mura
 
 Dinner Lunch
 
+### Kojima
+
+$$$$
+
+2130 Sawtelle Blvd, Suite 211
+
+A small upstairs counter on Sawtelle with a set menu of about a dozen courses, loosely based on kaiseki, for less than the city's big tasting menus.
+
+**Order:** The set menu. Book ahead.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Kojima+2130+Sawtelle+Blvd%2C+Suite+211+West+LA+%26+Sawtelle+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/kojima)
+
+Dinner Date night
+
 Go
 
 ### Places to go
@@ -12080,6 +12066,7 @@ Sources
 - [Discover Los Angeles: A walking tour of Sawtelle Japantown](https://discoverlosangeles.com/things-to-do/a-walking-tour-of-sawtelle-japantown)
 - [The Infatuation: Sawtelle Japantown](https://theinfatuation.com/los-angeles/neighborhoods/sawtelle-japantown)
 - [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=West+Los+Angeles+CA)
+- [Time Out: Kojima](https://www.timeout.com/los-angeles/restaurants/kojima)
 
 The story of West LA & Sawtelle
 
@@ -16420,7 +16407,7 @@ Local LA
 
 Beverly Grove is one of LA's most restaurant-dense neighborhoods, centered on West 3rd Street and Beverly Boulevard between La Cienega and Fairfax. It's an easy place to walk from coffee to lunch to a long dinner, with the Beverly Center at its west end.
 
-18 hand-picked places · Updated 2026-11-26
+18 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -16539,13 +16526,13 @@ Lunch Cheap eats
 
 $
 
-Beverly Grove
+7454 1/2 Beverly Blvd
 
 A smashburger shop.
 
 **Order:** A double smash.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Burger+She+Wrote+Beverly+Grove+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Burger+She+Wrote+7454+1%2F2+Beverly+Blvd+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
 
 Lunch Cheap eats
 
@@ -16645,13 +16632,13 @@ Dinner Date night
 
 $
 
-Beverly Grove
+8044 W 3rd St
 
 A casual Thai spot made for walk-ins, curry and beer.
 
 **Order:** A curry and a cold beer.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+Beverly+Grove+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+8044+W+3rd+St+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
 
 Dinner Cheap eats
 
@@ -17868,7 +17855,7 @@ Down the hill
 
 Hancock Park is a historic neighborhood of 1920s homes and tree-lined streets. Larchmont Village, its small walkable main street, is where locals go for sandwiches, books and errands, and Melrose Avenue on the north edge adds some of the city's best Italian restaurants.
 
-16 hand-picked places · Updated 2026-11-26
+15 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -17976,20 +17963,6 @@ What's my home worth? Get Hancock Park & Larchmont listings
 Eat
 
 ### Dinner
-
-### Louise's Trattoria
-
-$$
-
-232 N Larchmont Blvd
-
-A long-running neighborhood Italian restaurant on Larchmont.
-
-**Order:** A pasta and the tiramisu.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Louise%27s+Trattoria+232+N+Larchmont+Blvd+Hancock+Park+%26+Larchmont+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hancock+Park+Los+Angeles+CA)
-
-Dinner Lunch
 
 ### Osteria Mamma
 
@@ -18343,7 +18316,7 @@ Local LA
 
 Hollywood is LA's entertainment district, with historic movie palaces, the Walk of Fame, the Bowl and the Pantages, plus serious restaurants on Melrose, Highland and Sunset. Runyon Canyon and the hills around the Hollywood Sign start just above the flats.
 
-36 hand-picked places · Updated 2026-11-26
+37 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -18430,20 +18403,6 @@ Ludo Lefebvre's small, buzzy French bistro.
 
 Lunch Dinner
 
-### Mother Tongue
-
-$$$
-
-Hollywood
-
-A wellness-minded rooftop restaurant known for its happy hour.
-
-**Order:** The shiitake larb at happy hour.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Mother+Tongue+Hollywood+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-hollywood-restaurants)
-
-Healthy & plant-based Rooftops & views Dinner
-
 ### Pizzeria Mozza
 
 $$$
@@ -18457,6 +18416,20 @@ Nancy Silverton's pizzeria, known for blistered, chewy-crisp pies.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Pizzeria+Mozza+641+N+Highland+Ave+Hancock+Park+%26+Larchmont+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-hollywood) [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hancock+Park+Los+Angeles+CA)
 
 Pizza Dinner
+
+### Sabores Oaxaqueños
+
+$$
+
+Next door in [East Hollywood](https://www.nathanielgrivas.com/neighborhoods/east-hollywood) · 1.1 mi · 5520 Santa Monica Blvd
+
+Oaxacan cooking anchored by a smoky goat birria.
+
+**Order:** The oversized goat birria taco and a tlayuda to share.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Sabores+Oaxaque%C3%B1os+5520+Santa+Monica+Blvd+East+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-restaurants-east-hollywood-thai-town)
+
+Tacos & Mexican Dinner
 
 **Love Hollywood? Live here.** New listings here, including off-market ones, or a free value on yours.
 
@@ -18563,6 +18536,20 @@ A hillside Japanese palace with one of the best views over Hollywood.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Yamashiro+1999+N+Sycamore+Ave+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-hollywood)
 
 Dinner Rooftops & views Landmarks & sights
+
+### Padi
+
+$$
+
+6464 Sunset Blvd, Suite 100
+
+Modern Indonesian cooking on Sunset, with a wine bar and Indonesian coffee. It is one of the strongest new restaurants Hollywood got in 2026.
+
+**Order:** The wagyu rendang skewers and the grilled prawns.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Padi+6464+Sunset+Blvd%2C+Suite+100+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Dinner Lunch Wine bars
 
 Drink
 
@@ -18895,6 +18882,7 @@ Sources
 - [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hollywood+Los+Angeles+CA)
 - [Michelin Guide: Thompson Hollywood and Bar Lis](https://guide.michelin.com/en/hotels-stays/los-angeles-area/thompson-hollywood-12410)
 - [Time Out: Bar Lis](https://www.timeout.com/los-angeles/bars/bar-lis)
+- [The Infatuation: LA's best new restaurants of 2026](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
 
 The story of Hollywood
 
@@ -21842,7 +21830,7 @@ Local LA
 
 Echo Park wraps around its lake, with swan boats and a palm-lined loop, and Sunset Boulevard runs through it with some of the Eastside's best bars, taquerias and music rooms. Dodger Stadium sits right above it in Chavez Ravine.
 
-29 hand-picked places · Updated 2026-11-26
+28 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -21942,20 +21930,6 @@ A neighborhood American spot that works for a sandwich lunch or a full dinner.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Henrietta+343+Glendale+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-restaurants-Echo-Park)
 
 Lunch Dinner
-
-### Cosa Buona
-
-$$
-
-2100 Sunset Blvd
-
-A true neighborhood pizzeria, with blistered pies and a lively room.
-
-**Order:** A pizza and the fried mozzarella.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Cosa+Buona+2100+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Pizza Dinner
 
 ### Masa of Echo Park
 
@@ -22133,20 +22107,6 @@ A Roman-inspired Italian restaurant with a big wood-framed dining room and patio
 
 Dinner Date night Brunch
 
-### Elf Cafe
-
-$$
-
-2135 Sunset Blvd
-
-A small, dependable Mediterranean restaurant where vegetables are the stars.
-
-**Order:** The vegetable plates and the lamb kebab.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Elf+Cafe+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Dinner Healthy & plant-based
-
 Drink
 
 ### Nightlife
@@ -22192,6 +22152,20 @@ An upstairs bar with a lovely patio and some of the best margaritas on the Easts
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Bar+Flores+1542+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
 
 Cocktail bars & lounges Rooftops & views
+
+### Ramona Room
+
+$$
+
+2135 Sunset Blvd
+
+A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.
+
+**Order:** Weekday happy hour, 5 to 7 PM. No reservations.
+
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Ramona+Room+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
+
+Wine bars Cocktail bars & lounges Dinner
 
 Do
 
@@ -22623,7 +22597,7 @@ Local LA
 
 Los Feliz sits at the foot of Griffith Park, with two walkable village streets, Hillhurst and Vermont, lined with cafes, old-school Italian spots, bookstores and a century-old movie palace. It's also the easiest way up to the Observatory and the Greek Theatre.
 
-36 hand-picked places · Updated 2026-11-26
+35 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -22886,20 +22860,6 @@ A candlelit British restaurant that's become the hardest table in the neighborho
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Wilde%27s+1850+Hillhurst+Ave+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz)
 
 Dinner Date night
-
-### Kismet
-
-$$$
-
-4648 Hollywood Blvd
-
-Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
-
-**Order:** Spicy pickles, the cauliflower and the crispy rice.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Kismet+4648+Hollywood+Blvd+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz) [Time Out](https://www.timeout.com/los-angeles/restaurants/best-los-feliz-restaurants)
-
-Dinner Healthy & plant-based
 
 ### Mírate
 
@@ -23552,7 +23512,7 @@ Local LA
 
 Silver Lake is the Eastside's living room: a reservoir to walk around, a long run of restaurants on Sunset, and some of the best bars in the city. The best stretches are Sunset Junction and the strip of Silver Lake Boulevard just south of the reservoir.
 
-30 hand-picked places · Updated 2026-11-26
+29 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -23874,20 +23834,6 @@ A dive-y gay dance bar with a mixed, local crowd, cheap drinks and events in the
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Akbar+4356+W+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide) [Time Out](https://www.timeout.com/los-angeles/bars/the-best-silver-lake-bars)
 
 Cocktail bars & lounges Comedy & theater Late night
-
-### The Ruby Fruit
-
-$$
-
-Sunset Blvd
-
-A bright pink lesbian bar in a strip mall where the party spills onto the sidewalk most nights.
-
-**Order:** Go late on a weekend.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=The+Ruby+Fruit+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide)
-
-Cocktail bars & lounges Late night
 
 ### El Cid
 
@@ -26273,7 +26219,7 @@ Local LA
 
 Studio City runs along Ventura Boulevard at the foot of the Santa Monica Mountains, with the CBS studio lot, a long strip of sushi bars and neighborhood restaurants, a classic jazz club on Cahuenga and trailheads like Fryman Canyon a few minutes up the hill.
 
-25 hand-picked places · Updated 2026-11-26
+25 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -26300,17 +26246,17 @@ A busy neighborhood coffee shop with well-balanced espresso drinks and good past
 
 Coffee Breakfast
 
-### Aroma Cafe
+### Aroma Coffee & Tea
 
 $$
 
-Ventura Blvd
+4360 Tujunga Ave
 
-An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.
+An all-day cafe in Tujunga Village with a garden patio, where the pastry case and big breakfasts draw a steady line.
 
-**Order:** Coffee and something from the bakery case.
+**Order:** Breakfast on the patio. Expect a wait on weekends.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Cafe+Ventura+Blvd+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Coffee+%26+Tea+4360+Tujunga+Ave+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
 
 Breakfast Coffee Lunch
 
@@ -27432,17 +27378,17 @@ A bright Arts District coffee bar with creative lattes and plenty of dairy-free 
 
 Coffee
 
-### Aroma Cafe
+### Aroma Coffee & Tea
 
 $$
 
-Next door in [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · 1.5 mi · Ventura Blvd
+Next door in [Studio City](https://www.nathanielgrivas.com/neighborhoods/studio-city) · 1.5 mi · 4360 Tujunga Ave
 
-An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.
+An all-day cafe in Tujunga Village with a garden patio, where the pastry case and big breakfasts draw a steady line.
 
-**Order:** Coffee and something from the bakery case.
+**Order:** Breakfast on the patio. Expect a wait on weekends.
 
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Cafe+Ventura+Blvd+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
+[Directions ↗](https://www.google.com/maps/search/?api=1&query=Aroma+Coffee+%26+Tea+4360+Tujunga+Ave+Studio+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/studio-city-restaurants)
 
 Breakfast Coffee Lunch
 

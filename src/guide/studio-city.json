@@ -1,6 +1,6 @@
 {
  "slug": "studio-city",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Studio City runs along Ventura Boulevard at the foot of the Santa Monica Mountains, with the CBS studio lot, a long strip of sushi bars and neighborhood restaurants, a classic jazz club on Cahuenga and trailheads like Fryman Canyon a few minutes up the hill.",
  "sources": {
   "inf": [
@@ -36,17 +36,17 @@
    ]
   },
   {
-   "n": "Aroma Cafe",
+   "n": "Aroma Coffee & Tea",
    "c": [
     "breakfast",
     "coffee",
     "lunch",
     "bakery"
    ],
-   "a": "Ventura Blvd",
+   "a": "4360 Tujunga Ave",
    "p": "$$",
-   "w": "An all-day neighborhood cafe where the pastry case and sandwiches draw a steady line.",
-   "o": "Coffee and something from the bakery case.",
+   "w": "An all-day cafe in Tujunga Village with a garden patio, where the pastry case and big breakfasts draw a steady line.",
+   "o": "Breakfast on the patio. Expect a wait on weekends.",
    "s": [
     "inf"
    ],

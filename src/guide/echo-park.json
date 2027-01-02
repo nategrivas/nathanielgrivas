@@ -1,6 +1,6 @@
 {
  "slug": "echo-park",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Echo Park wraps around its lake, with swan boats and a palm-lined loop, and Sunset Boulevard runs through it with some of the Eastside's best bars, taquerias and music rooms. Dodger Stadium sits right above it in Chavez Ravine.",
  "sources": {
   "inf": [
@@ -239,24 +239,6 @@
    ]
   },
   {
-   "n": "Cosa Buona",
-   "c": [
-    "pizza",
-    "dinner"
-   ],
-   "a": "2100 Sunset Blvd",
-   "p": "$$",
-   "w": "A true neighborhood pizzeria, with blistered pies and a lively room.",
-   "o": "A pizza and the fried mozzarella.",
-   "s": [
-    "infep"
-   ],
-   "ll": [
-    34.07737,
-    -118.26385
-   ]
-  },
-  {
    "n": "Masa of Echo Park",
    "c": [
     "pizza",
@@ -289,24 +271,6 @@
    "ll": [
     34.0758,
     -118.2543
-   ]
-  },
-  {
-   "n": "Elf Cafe",
-   "c": [
-    "dinner",
-    "healthy"
-   ],
-   "a": "2135 Sunset Blvd",
-   "p": "$$",
-   "w": "A small, dependable Mediterranean restaurant where vegetables are the stars.",
-   "o": "The vegetable plates and the lamb kebab.",
-   "s": [
-    "infep"
-   ],
-   "ll": [
-    34.07758,
-    -118.26462
    ]
   },
   {
@@ -490,6 +454,25 @@
    "ll": [
     34.07363,
     -118.23985
+   ]
+  },
+  {
+   "n": "Ramona Room",
+   "c": [
+    "wine",
+    "bars",
+    "dinner"
+   ],
+   "a": "2135 Sunset Blvd",
+   "p": "$$",
+   "w": "A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.",
+   "o": "Weekday happy hour, 5 to 7 PM. No reservations.",
+   "s": [
+    "gm"
+   ],
+   "ll": [
+    34.07761,
+    -118.26465
    ]
   }
  ]

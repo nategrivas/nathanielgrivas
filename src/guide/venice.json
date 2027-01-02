@@ -1,6 +1,6 @@
 {
  "slug": "venice",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Venice packs a beach town, one of LA's best restaurant streets and a handful of genuinely odd landmarks into a couple of square miles. Abbot Kinney and Rose Avenue carry most of the eating and drinking; the boardwalk, canals and skatepark carry the rest.",
  "sources": {
   "inf": [
@@ -154,24 +154,6 @@
    "ll": [
     33.9953,
     -118.47458
-   ]
-  },
-  {
-   "n": "The Rose Venice",
-   "c": [
-    "brunch",
-    "breakfast"
-   ],
-   "a": "220 Rose Ave",
-   "p": "$$",
-   "w": "A big, sunny all-day restaurant on Rose that locals use for long weekend brunches. It holds a strong Foursquare score across nearly 200 tips.",
-   "o": "Weekend brunch on the patio.",
-   "s": [
-    "fsq"
-   ],
-   "ll": [
-    33.99629,
-    -118.47711
    ]
   },
   {

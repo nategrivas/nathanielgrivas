@@ -1,6 +1,6 @@
 {
  "slug": "los-feliz",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Los Feliz sits at the foot of Griffith Park, with two walkable village streets, Hillhurst and Vermont, lined with cafes, old-school Italian spots, bookstores and a century-old movie palace. It's also the easiest way up to the Observatory and the Greek Theatre.",
  "sources": {
   "inf": [
@@ -211,25 +211,6 @@
    "ll": [
     34.10469,
     -118.28726
-   ]
-  },
-  {
-   "n": "Kismet",
-   "c": [
-    "dinner",
-    "healthy"
-   ],
-   "a": "4648 Hollywood Blvd",
-   "p": "$$$",
-   "w": "Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.",
-   "o": "Spicy pickles, the cauliflower and the crispy rice.",
-   "s": [
-    "inf",
-    "to"
-   ],
-   "ll": [
-    34.10019,
-    -118.29069
    ]
   },
   {

@@ -6,7 +6,7 @@ Local LA
 
 # The best dinner in Los Angeles
 
-240 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
+238 picks across the neighborhoods Nathaniel covers, grouped by area. Each one is written from what critics and real people consistently say about it.
 
 ### Coast
 
@@ -1284,6 +1284,20 @@ A Mexican bar with a great patio and inventive cocktails.
 
 Tacos & Mexican Cocktail bars & lounges
 
+### Kojima
+
+$$$$
+
+[West LA & Sawtelle](https://www.nathanielgrivas.com/neighborhoods/west-la#eat) · 2130 Sawtelle Blvd, Suite 211
+
+A small upstairs counter on Sawtelle with a set menu of about a dozen courses, loosely based on kaiseki, for less than the city's big tasting menus.
+
+**Order:** The set menu. Book ahead.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Kojima+2130+Sawtelle+Blvd%2C+Suite+211+West+LA+%26+Sawtelle+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/kojima)
+
+Date night
+
 ### Tomat
 
 $$$
@@ -1704,13 +1718,13 @@ Date night
 
 $
 
-[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · Beverly Grove
+[Beverly Grove](https://www.nathanielgrivas.com/neighborhoods/beverly-grove#eat) · 8044 W 3rd St
 
 A casual Thai spot made for walk-ins, curry and beer.
 
 **Order:** A curry and a cold beer.
 
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+Beverly+Grove+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Sticky+Rice+8044+W+3rd+St+Beverly+Grove+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/beverly-grove)
 
 Cheap eats
 
@@ -1797,20 +1811,6 @@ A clubby Afro-Caribbean restaurant.
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Lucia+351+N+Fairfax+Ave+Fairfax+District+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-beverly-grove)
 
 Date night
-
-### Louise's Trattoria
-
-$$
-
-[Hancock Park & Larchmont](https://www.nathanielgrivas.com/neighborhoods/hancock-park#eat) · 232 N Larchmont Blvd
-
-A long-running neighborhood Italian restaurant on Larchmont.
-
-**Order:** A pasta and the tiramisu.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Louise%27s+Trattoria+232+N+Larchmont+Blvd+Hancock+Park+%26+Larchmont+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Hancock+Park+Los+Angeles+CA)
-
-Lunch
 
 ### Osteria Mamma
 
@@ -1966,20 +1966,6 @@ A Yucatán-inspired restaurant inside the Tommie hotel that feels like a resort.
 
 Tacos & Mexican Date night
 
-### Mother Tongue
-
-$$$
-
-[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · Hollywood
-
-A wellness-minded rooftop restaurant known for its happy hour.
-
-**Order:** The shiitake larb at happy hour.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Mother+Tongue+Hollywood+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-hollywood-restaurants)
-
-Healthy & plant-based Rooftops & views
-
 ### Yamashiro
 
 $$$
@@ -1993,6 +1979,20 @@ A hillside Japanese palace with one of the best views over Hollywood.
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Yamashiro+1999+N+Sycamore+Ave+Hollywood+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/things-to-do/things-to-do-in-hollywood)
 
 Rooftops & views Landmarks & sights
+
+### Padi
+
+$$
+
+[Hollywood](https://www.nathanielgrivas.com/neighborhoods/hollywood#eat) · 6464 Sunset Blvd, Suite 100
+
+Modern Indonesian cooking on Sunset, with a wine bar and Indonesian coffee. It is one of the strongest new restaurants Hollywood got in 2026.
+
+**Order:** The wagyu rendang skewers and the grilled prawns.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Padi+6464+Sunset+Blvd%2C+Suite+100+Hollywood+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/best-new-restaurants-la-2026)
+
+Lunch Wine bars
 
 ### Andre's
 
@@ -2506,20 +2506,6 @@ A Roman-inspired Italian restaurant with a big wood-framed dining room and patio
 
 Date night Brunch
 
-### Cosa Buona
-
-$$
-
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2100 Sunset Blvd
-
-A true neighborhood pizzeria, with blistered pies and a lively room.
-
-**Order:** A pizza and the fried mozzarella.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Cosa+Buona+2100+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Pizza
-
 ### Masa of Echo Park
 
 $$
@@ -2533,20 +2519,6 @@ A long-running spot famous for Chicago-style deep-dish pizza.
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Masa+of+Echo+Park+1800+W+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Fodor's](https://www.fodors.com/world/north-america/usa/california/los-angeles/neighborhoods/los-feliz-and-the-eastside/echo-park/restaurants)
 
 Pizza
-
-### Elf Cafe
-
-$$
-
-[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
-
-A small, dependable Mediterranean restaurant where vegetables are the stars.
-
-**Order:** The vegetable plates and the lamb kebab.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Elf+Cafe+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/neighborhoods/echo-park)
-
-Healthy & plant-based
 
 ### The Park's Finest
 
@@ -2575,6 +2547,20 @@ A warm, wood-paneled cocktail bar with Mediterranean food, a vintage sound syste
 [Map ↗](https://www.google.com/maps/search/?api=1&query=The+Semi-Tropic+1412+Glendale+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
 
 Cocktail bars & lounges
+
+### Ramona Room
+
+$$
+
+[Echo Park](https://www.nathanielgrivas.com/neighborhoods/echo-park#eat) · 2135 Sunset Blvd
+
+A tiny wine bar with organic bottles and vegetarian Mediterranean small plates, in the old Elf Cafe space.
+
+**Order:** Weekday happy hour, 5 to 7 PM. No reservations.
+
+[Map ↗](https://www.google.com/maps/search/?api=1&query=Ramona+Room+2135+Sunset+Blvd+Echo+Park+Los+Angeles+CA) Sources: [Google Maps reviews (local favorites Nathaniel checked)](https://www.google.com/maps/search/?api=1&query=Echo+Park+Los+Angeles+CA)
+
+Wine bars Cocktail bars & lounges
 
 ### Home Restaurant
 
@@ -2631,20 +2617,6 @@ A candlelit British restaurant that's become the hardest table in the neighborho
 [Map ↗](https://www.google.com/maps/search/?api=1&query=Wilde%27s+1850+Hillhurst+Ave+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz)
 
 Date night
-
-### Kismet
-
-$$$
-
-[Los Feliz](https://www.nathanielgrivas.com/neighborhoods/los-feliz#eat) · 4648 Hollywood Blvd
-
-Bright Middle Eastern cooking that still sets the bar for dinner in Los Feliz.
-
-**Order:** Spicy pickles, the cauliflower and the crispy rice.
-
-[Map ↗](https://www.google.com/maps/search/?api=1&query=Kismet+4648+Hollywood+Blvd+Los+Feliz+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/the-best-restaurants-in-los-feliz) [Time Out](https://www.timeout.com/los-angeles/restaurants/best-los-feliz-restaurants)
-
-Healthy & plant-based
 
 ### Mírate
 
@@ -3350,7 +3322,7 @@ Keep browsing
 
 ## More categories
 
-[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 63](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 49](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 140](https://www.nathanielgrivas.com/guide/best/lunch) [Date night 113](https://www.nathanielgrivas.com/guide/best/date) [Pizza 23](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 23](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Wine bars 19](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 17](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 32](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 14](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
+[Coffee 60](https://www.nathanielgrivas.com/guide/best/coffee) [Breakfast 62](https://www.nathanielgrivas.com/guide/best/breakfast) [Brunch 48](https://www.nathanielgrivas.com/guide/best/brunch) [Lunch 139](https://www.nathanielgrivas.com/guide/best/lunch) [Date night 114](https://www.nathanielgrivas.com/guide/best/date) [Pizza 22](https://www.nathanielgrivas.com/guide/best/pizza) [Tacos & Mexican 27](https://www.nathanielgrivas.com/guide/best/tacos) [Seafood 28](https://www.nathanielgrivas.com/guide/best/seafood) [Sushi & Japanese 29](https://www.nathanielgrivas.com/guide/best/sushi) [Bakeries & dessert 30](https://www.nathanielgrivas.com/guide/best/bakery) [Healthy & plant-based 20](https://www.nathanielgrivas.com/guide/best/healthy) [Cheap eats 84](https://www.nathanielgrivas.com/guide/best/cheap) [Cocktail bars & lounges 80](https://www.nathanielgrivas.com/guide/best/bars) [Wine bars 21](https://www.nathanielgrivas.com/guide/best/wine) [Rooftops & views 15](https://www.nathanielgrivas.com/guide/best/rooftop) [Late night 31](https://www.nathanielgrivas.com/guide/best/latenight) [Live music 24](https://www.nathanielgrivas.com/guide/best/music) [Comedy & theater 8](https://www.nathanielgrivas.com/guide/best/comedy) [Movies 14](https://www.nathanielgrivas.com/guide/best/film) [Museums 13](https://www.nathanielgrivas.com/guide/best/museum) [Art & galleries 15](https://www.nathanielgrivas.com/guide/best/art) [Landmarks & sights 65](https://www.nathanielgrivas.com/guide/best/landmark) [Parks 31](https://www.nathanielgrivas.com/guide/best/park) [Hikes & nature 19](https://www.nathanielgrivas.com/guide/best/hike) [Beaches 11](https://www.nathanielgrivas.com/guide/best/beach) [Shopping 28](https://www.nathanielgrivas.com/guide/best/shop) [Markets 13](https://www.nathanielgrivas.com/guide/best/market) [Fitness & outdoor sports 21](https://www.nathanielgrivas.com/guide/best/fitness) [Kids & family 45](https://www.nathanielgrivas.com/guide/best/kids) [Dog-friendly 14](https://www.nathanielgrivas.com/guide/best/dogs)
 
 Free, no obligation
 

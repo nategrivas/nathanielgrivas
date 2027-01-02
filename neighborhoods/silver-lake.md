@@ -128,7 +128,7 @@ Local LA
 
 Silver Lake is the Eastside's living room: a reservoir to walk around, a long run of restaurants on Sunset, and some of the best bars in the city. The best stretches are Sunset Junction and the strip of Silver Lake Boulevard just south of the reservoir.
 
-30 hand-picked places · Updated 2026-11-26
+29 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -450,20 +450,6 @@ A dive-y gay dance bar with a mixed, local crowd, cheap drinks and events in the
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Akbar+4356+W+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide) [Time Out](https://www.timeout.com/los-angeles/bars/the-best-silver-lake-bars)
 
 Cocktail bars & lounges Comedy & theater Late night
-
-### The Ruby Fruit
-
-$$
-
-Sunset Blvd
-
-A bright pink lesbian bar in a strip mall where the party spills onto the sidewalk most nights.
-
-**Order:** Go late on a weekend.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=The+Ruby+Fruit+Sunset+Blvd+Silver+Lake+Los+Angeles+CA) Sources: [The Infatuation](https://theinfatuation.com/los-angeles/guides/the-eastside-bar-guide)
-
-Cocktail bars & lounges Late night
 
 ### El Cid
 

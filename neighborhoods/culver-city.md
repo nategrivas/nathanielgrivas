@@ -145,7 +145,7 @@ Local LA
 
 Culver City is the Westside's studio town, with a walkable downtown around the Culver Hotel and Culver Steps, the Helms and Platform districts for food and shopping, and the Baldwin Hills overlook for the best view on this side of town. It's one of the easiest places in LA to spend a whole day on foot.
 
-35 hand-picked places · Updated 2026-11-26
+34 hand-picked places · Updated 2027-01-01
 
 ### Spots to know
 
@@ -372,20 +372,6 @@ A polished hearth-cooking restaurant downtown, good for a business lunch.
 [Directions ↗](https://www.google.com/maps/search/?api=1&query=Laurel+Grill+9300+Culver+Blvd+Culver+City+Los+Angeles+CA) Sources: [The Infatuation](https://www.theinfatuation.com/los-angeles/guides/lunch-culver-city-restaurants)
 
 Lunch Dinner
-
-### Citizen Public Market
-
-$$
-
-9355 Culver Blvd
-
-A downtown food hall with a laid-back rooftop bar.
-
-**Order:** Fried chicken, then drinks on the roof.
-
-[Directions ↗](https://www.google.com/maps/search/?api=1&query=Citizen+Public+Market+9355+Culver+Blvd+Culver+City+Los+Angeles+CA) Sources: [Time Out](https://www.timeout.com/los-angeles/restaurants/best-culver-city-restaurants)
-
-Lunch Markets Rooftops & views
 
 **Love Culver City? Live here.** New listings here, including off-market ones, or a free value on yours.
 

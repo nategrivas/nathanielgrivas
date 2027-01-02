@@ -1,6 +1,6 @@
 {
  "slug": "beverly-grove",
- "updated": "2026-11-26",
+ "updated": "2027-01-01",
  "intro": "Beverly Grove is one of LA's most restaurant-dense neighborhoods, centered on West 3rd Street and Beverly Boulevard between La Cienega and Fairfax. It's an easy place to walk from coffee to lunch to a long dinner, with the Beverly Center at its west end.",
  "sources": {
   "inf": [
@@ -258,7 +258,7 @@
     "dinner",
     "cheap"
    ],
-   "a": "Beverly Grove",
+   "a": "8044 W 3rd St",
    "p": "$",
    "w": "A casual Thai spot made for walk-ins, curry and beer.",
    "o": "A curry and a cold beer.",
@@ -290,7 +290,7 @@
     "lunch",
     "cheap"
    ],
-   "a": "Beverly Grove",
+   "a": "7454 1/2 Beverly Blvd",
    "p": "$",
    "w": "A smashburger shop.",
    "o": "A double smash.",
